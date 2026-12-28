@@ -1,19 +1,24 @@
-// A small menu for development. Type "dev" anywhere on the page, or press the logo five times.
-let typed = '', presses = [];
+// A small menu for development. Type "dev" anywhere on the page, or hold the big heading for a moment.
+let typed = '';
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey || e.key.length !== 1 || e.target.closest?.('input, dialog')) return;
   typed = (typed + e.key.toLowerCase()).slice(-3);
   if (typed === 'dev') { typed = ''; e.preventDefault(); menu(); }
 });
-const logo = document.querySelector('.name');
-logo.style.touchAction = 'manipulation';
-logo.addEventListener('click', e => {
-  presses = [...presses.filter(t => e.timeStamp - t < 2500), e.timeStamp];
-  if (presses.length < 5) return;
-  presses = [];
-  e.preventDefault();
-  menu();
+const heading = document.querySelector('h1');
+heading.style.cssText += '-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation';
+let held, from;
+const release = () => { clearTimeout(held); held = 0; };
+heading.addEventListener('pointerdown', e => {
+  release();
+  if (!e.isPrimary || e.button) return;
+  from = [e.clientX, e.clientY];
+  held = setTimeout(menu, 1200);
 });
+// A finger is never quite still. Scrolling lets go by itself: the browser then sends pointercancel.
+addEventListener('pointermove', e => { if (held && Math.hypot(e.clientX - from[0], e.clientY - from[1]) > 24) release(); });
+for (const e of ['pointerup', 'pointercancel']) addEventListener(e, release);
+heading.addEventListener('contextmenu', e => e.preventDefault());
 
 async function menu() {
   if (document.getElementById('dev')) return;
