@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips', 'photos')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -54,6 +54,25 @@ if ($env:CI) {
     }
 }
 
+# For the pictures on the website: a Steam library of real games. Covers come from Steam, the way they do for everybody; hours and dates are made up.
+if ($Part -eq 'photos') {
+    if (-not $env:CI) { throw 'This part writes a sample Steam library and is only for a machine of the CI.' }
+    $games = @(
+        @(1145360, 'Hades', 4210, 1), @(367520, 'Hollow Knight', 2890, 2), @(413150, 'Stardew Valley', 9120, 4), @(1245620, 'ELDEN RING', 6480, 6), @(620, 'Portal 2', 1260, 9), @(105600, 'Terraria', 15300, 12),
+        @(504230, 'Celeste', 1740, 20), @(264710, 'Subnautica', 2310, 31), @(548430, 'Deep Rock Galactic', 5530, 44), @(730, 'Counter-Strike 2', 31200, 60), @(1091500, 'Cyberpunk 2077', 5880, 75), @(292030, 'The Witcher 3: Wild Hunt', 7440, 90),
+        @(252950, 'Rocket League', 8820, 120), @(753640, 'Outer Wilds', 1980, 150), @(427520, 'Factorio', 12840, 180), @(400, 'Portal', 540, 300), @(588650, 'Dead Cells', 3060, 210), @(268910, 'Cuphead', 1320, 250))
+    $now = [DateTimeOffset]::UtcNow; $apps = ''
+    foreach ($g in $games) {
+        New-Item -ItemType Directory -Force "$st\steamapps\common\$($g[0])" | Out-Null
+        Set-Content "$st\steamapps\appmanifest_$($g[0]).acf" "`"AppState`"`n{`n`"appid`" `"$($g[0])`"`n`"name`" `"$($g[1])`"`n`"StateFlags`" `"4`"`n`"installdir`" `"$($g[0])`"`n`"SizeOnDisk`" `"$([long]$g[2] * 5000000)`"`n}"
+        $apps += "`"$($g[0])`"`n{`n`"LastPlayed`" `"$($now.AddDays(-$g[3]).ToUnixTimeSeconds())`"`n`"Playtime`" `"$($g[2])`"`n}`n"
+        New-Item -ItemType Directory -Force "$st\appcache\librarycache\$($g[0])\art" | Out-Null
+        try { Invoke-WebRequest "https://cdn.cloudflare.steamstatic.com/steam/apps/$($g[0])/library_hero.jpg" -OutFile "$st\appcache\librarycache\$($g[0])\art\library_hero.jpg" } catch { "NO WIDE PICTURE $($g[1]) $_" }
+    }
+    Set-Content "$st\userdata\55\config\localconfig.vdf" "`"UserLocalConfigStore`"`n{`n`"Software`"`n{`n`"Valve`"`n{`n`"Steam`"`n{`n`"apps`"`n{`n$apps}`n}`n}`n}`n}"
+    $c = "$p\instances\Sample\instance.cfg"; (Get-Content $c) -replace '^name=.*', 'name=Survival with friends' -replace '^lastLaunchTime=.*', "lastLaunchTime=$($now.AddDays(-3).ToUnixTimeMilliseconds())" | Set-Content $c
+}
+
 $data = Join-Path ([IO.Path]::GetTempPath()) ("sleekhub-ui-" + [guid]::NewGuid().ToString('N'))
 $sw = [Diagnostics.Stopwatch]::StartNew(); $env:SLEEKHUB_SEE_OVERLAY = '1'
 $proc = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data, '--untranslated' -PassThru
@@ -97,8 +116,8 @@ function Shot([string]$name) {
     $b = New-Object Drawing.Bitmap $w, $h; $g = [Drawing.Graphics]::FromImage($b); $g.CopyFromScreen([int]$r.X, [int]$r.Y, 0, 0, $b.Size); $g.Dispose()
     $b.Save((Join-Path (Resolve-Path $Out) "$name.png"))
     if ($Log) {
-        $k = if ($name -in 'hunt', 'will-it-update', 'windows-debloater') { 1 } else { [Math]::Min(1, 1000 / $w) }; $s = New-Object Drawing.Bitmap $b, ([int]($w * $k)), ([int]($h * $k)); $m = New-Object IO.MemoryStream
-        $enc = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'; $q = New-Object Drawing.Imaging.EncoderParameters 1; $q.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 72L
+        $k = if ($name -in 'hunt', 'will-it-update', 'windows-debloater' -or $Part -eq 'photos') { 1 } else { [Math]::Min(1, 1000 / $w) }; $s = New-Object Drawing.Bitmap $b, ([int]($w * $k)), ([int]($h * $k)); $m = New-Object IO.MemoryStream
+        $enc = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'; $q = New-Object Drawing.Imaging.EncoderParameters 1; $q.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality),  $(if ($Part -eq 'photos') { 95L } else { 72L })
         $s.Save($m, $enc, $q); $t = [Convert]::ToBase64String($m.ToArray())
         for ($i = 0; $i -lt $t.Length; $i += 4000) { "IMG $name $($t.Substring($i, [Math]::Min(4000, $t.Length - $i)))" }
     }
@@ -123,6 +142,22 @@ using System; using System.Runtime.InteropServices; using System.Text;
 public static class Db { [DllImport("winsqlite3.dll")] static extern int sqlite3_open(byte[] f, out IntPtr db); [DllImport("winsqlite3.dll")] static extern int sqlite3_exec(IntPtr db, byte[] sql, IntPtr a, IntPtr b, IntPtr c); [DllImport("winsqlite3.dll")] static extern int sqlite3_close(IntPtr db);
 public static int Run(string file, string sql) { IntPtr db; int r = sqlite3_open(Encoding.UTF8.GetBytes(file + "\0"), out db); if (r == 0) r = sqlite3_exec(db, Encoding.UTF8.GetBytes(sql + "\0"), IntPtr.Zero, IntPtr.Zero, IntPtr.Zero); sqlite3_close(db); return r; } }
 "@
+if ($Part -eq 'photos') {
+    function Use([string]$theme) {
+        Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'More themes' 5000
+        $u = $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.AndCondition((New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $theme)), (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Button)))))
+        if ($u) { $u.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 9 } else { $script:failed += "theme $theme" }
+    }
+    # Off to the side, so nothing looks pointed at.
+    function Away { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + 6)); Start-Sleep 1 }
+    Start-Sleep 25; Away; Shot 'photo-home'; Click 'Game Library' 6000; Away; Shot 'photo-library'; Click 'Hades' 5000; Away; Shot 'photo-game'
+    Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'More themes' 9000; Away; Shot 'photo-shop'
+    foreach ($t in 'Northern lights', 'City at dusk', 'Deep water', 'Dunes', 'Paper hills', 'Morning mist', 'Cherry', 'Night ridge') {
+        Use $t; $n = $t.ToLower().Replace(' ', '-'); Click 'Home' 3000; Away; Shot "photo-$n-home"; Click 'Game Library' 3000; Away; Shot "photo-$n-library"
+    }
+    Get-Content "$data\logs\sleekhub.log" | Select-String 'ERROR|WARN' | Select-Object -First 10
+    Stop-Process -Id $proc.Id; if ($failed) { throw "Failed: $($failed -join ', ')" }; exit 0
+}
 Shot 'home'
 if ($Part -eq 'update') {
     # The exe given here says it is an old version. The newer one comes from a release page on this machine: the real one would count every check as a download.
