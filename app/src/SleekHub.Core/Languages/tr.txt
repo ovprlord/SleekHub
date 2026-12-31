@@ -1,5 +1,8 @@
 # Turkish. English, then the translation, then an empty line. Texts that are not here show in English.
 
+"Record what happened" keeps recording while you play. Turn it off if you do not use it.
+“Olanları kaydet” sen oynarken sürekli kaydeder. Kullanmıyorsan kapat.
+
 (from {0})
 ({0} konumundan)
 
@@ -21,6 +24,9 @@
 1 action
 1 eylem
 
+1 action read, as Minecraft last saved them. Mods that keep their keys in a file of their own are not included.
+1 işlem okundu, Minecraft'ın son kaydettiği gibi. Tuşlarını kendi dosyasında tutan modlar dahil değil.
+
 1 app
 1 uygulama
 
@@ -32,6 +38,9 @@
 
 1 area
 1 bölge
+
+1 area of 512 × 512 blocks. Drag to move, scroll to zoom.
+512 × 512 blokluk 1 alan. Taşımak için sürükle, yakınlaştırmak için kaydır.
 
 1 change
 1 değişiklik
@@ -86,6 +95,9 @@ o zamandan beri 1 chunk değişti
 
 1 file skipped because they are in use or changed.
 1 dosya kullanımda olduğu veya değiştiği için atlandı.
+
+1 file with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
+Fazladan kopyası olan 1 dosya, toplam {1}{2}. Adı ne olursa olsun içeriği aynı kopyalar.
 
 1 file with extra copies, {d} in all.
 Fazla kopyası olan 1 dosya, toplam {d}.
@@ -173,6 +185,9 @@ Fazla kopyası olan 1 dosya, toplam {d}.
 
 1 mod will be copied.
 1 mod kopyalanacak.
+
+1 mod. Send the file to your friend, who opens it here in SleekHub.{1}
+1 mod. Dosyayı arkadaşına gönder, o da SleekHub'da burada açsın.{1}
 
 1 older version
 1 eski sürüm
@@ -348,6 +363,9 @@ Orada değiştirmediysen 8085.
 A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
 Yedek, SleekHub'ın kendi klasöründeki bir zip kopyasıdır. Geri yükleme onu yeni dünya olarak ekler, hiçbir şeyin üzerine yazılmaz.
 
+A bug in the game, a mod or an overlay wrote where it should not.
+Oyundaki, bir moddaki veya katmandaki hata yazmaması gereken yere yazdı.
+
 A cable would help more than anything else.
 En çok bir kablo işe yarar.
 
@@ -362,6 +380,9 @@ A copy of {0}
 
 A crash report was written during this try.
 Bu denemede bir çökme raporu yazıldı.
+
+A deprecated engine kept for old scripts. Current PowerShell is not affected.
+Eski betikler için tutulan modası geçmiş bir motor. Şimdiki PowerShell etkilenmez.
 
 A file is damaged
 Bir dosya bozuk
@@ -390,8 +411,14 @@ Artık kitaplıkta olmayan bir oyun
 A key is saved
 Bir anahtar kayıtlı
 
+A legacy file transfer tool for network equipment.
+Ağ cihazları için eski bir dosya aktarma aracı.
+
 A legacy, unencrypted remote terminal.
 Eski, şifresiz bir uzak terminal.
+
+A lower resolution can be a choice, for more speed. If it was not yours, the display settings can put it back.
+Düşük çözünürlük hız için seçilmiş olabilir. Sen seçmediysen ekran ayarlarından geri al.
 
 A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
 Eksik veya çift bir mod, Minecraft'ı penceresi açılmadan durdurur. Paket denetimi bunu bulur.
@@ -441,6 +468,9 @@ programın bir parçası bulunamadı.
 A part the game needs is missing
 Oyunun ihtiyaç duyduğu bir parça eksik
 
+A private network such as Tailscale or Radmin VPN: everyone installs it once
+Tailscale veya Radmin VPN gibi özel ağ: herkes bir kez kurar
+
 A quiet notification while a game is running. Windows may hold it back in full screen.
 Oyun çalışırken sessiz bir bildirim. Windows tam ekranda bekletebilir.
 
@@ -450,14 +480,38 @@ Makul bir sayı.
 A removed game
 Kaldırılmış bir oyun
 
+A restart clears out programs that have grown over time. Choose Restart, since Shut down keeps part of Windows asleep.
+Yeniden başlatma, zamanla şişen programları temizler. Yeniden Başlat'ı seç; Kapat, Windows'un bir kısmını uykuda tutar.
+
+A running server would write over the restored world.
+Çalışan sunucu geri yüklenen dünyanın üzerine yazardı.
+
 A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
 Set, hangi modların açık olduğunu hatırlar. Değiştirmek yalnızca modları açıp kapatır; hiçbir şey indirilmez veya silinmez.
+
+A shortcut to Microsoft 365 online. Installed Office apps are not affected.
+Çevrimiçi Microsoft 365 kısayolu. Kurulu Office uygulamaları etkilenmez.
+
+A shortcut with the same name is already in the Startup folder.
+Başlangıç klasöründe aynı adlı bir kısayol zaten var.
+
+A shortcut with the same name was saved earlier. Scan again and repeat this.
+Aynı adlı bir kısayol daha önce kaydedilmiş. Yeniden tara ve tekrarla.
+
+A show moves here when you mark its last episode as watched.
+Bir yapım, son bölümünü izlendi diye işaretleyince buraya gelir.
+
+A show that has ended moves here when you mark its last episode as watched.
+Biten bir dizi, son bölümünü izlendi diye işaretleyince buraya gelir.
 
 A small file for your friend: names, versions and checksums of your mods
 Arkadaşın için küçük bir dosya: modlarının adları, sürümleri ve sağlama toplamları
 
 A touch of colour in the page and the cards.
 Sayfada ve kartlarda hafif bir renk.
+
+A tunnel such as playit.gg or e4mc: easier, nothing to change on the router
+playit.gg veya e4mc gibi bir tünel: daha kolay, modemde değişiklik gerekmez
 
 A web address
 Bir web adresi
@@ -516,6 +570,9 @@ Vurgu rengi
 Accidental double clicks
 İstenmeyen çift tıklamalar
 
+Account tokens and user names in paths are hidden.
+Hesap anahtarları ve yollardaki kullanıcı adları gizlenir.
+
 Achievements
 Başarımlar
 
@@ -566,6 +623,9 @@ Anahtar ekle
 
 Add mod files
 Mod dosyası ekle
+
+Add mods here. Whatever they need is added with them.
+Modları buradan ekle. Gerekenler birlikte eklenir.
 
 Add MP3, WAV or other sound files from this PC. They stay where they are.
 Bu PC'den MP3, WAV veya başka sesler ekle. Yerlerinde kalırlar.
@@ -648,6 +708,9 @@ Adres kopyalandı
 Address not found
 Adres bulunamadı
 
+Adds Bing web results to Windows Search.
+Windows Arama'ya Bing sonuçları ekler.
+
 Adds sleekhub_practice.cfg, so one short command is enough
 sleekhub_practice.cfg ekler, kısa bir komut yeter
 
@@ -666,6 +729,9 @@ Reklam kimliği
 Adverts and suggestions, nothing removed
 Reklam ve öneriler, hiçbir şey silinmez
 
+Adverts, tips and feeds, turned off with settings Microsoft documents.
+Reklamlar, ipuçları ve akışlar; Microsoft'un belgelediği ayarlarla kapatılır.
+
 After
 Sonra
 
@@ -680,6 +746,9 @@ Oynadıktan sonra
 
 After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
 Oyun kapanınca SleekHub kayıtların değiştiği klasörü arar ve kopyasını saklar. Yanılabilir; Kayıtlar sekmesi ne bulduğunu gösterir. Senin seçimlerin korunur.
+
+Air times from AniList, {0}. Crunchyroll and Netflix can add an episode later than it airs in Japan.
+Yayın saatleri AniList'ten, {0}. Crunchyroll ve Netflix bölümü Japonya'dan sonra ekleyebilir.
 
 Airing
 Yayında
@@ -717,6 +786,9 @@ Tanınan tüm modlar güncel.
 All round
 Çok yönlü
 
+All Steam games are up to date, as far as Steam has noticed. It only finds new updates while it is open.
+Steam'in bildiği kadarıyla tüm oyunlar güncel. Yeni güncellemeleri yalnızca açıkken bulur.
+
 All subjects
 Tüm konular
 
@@ -728,6 +800,9 @@ Tüm kullanıcılar
 
 All {0}
 Tümü: {0}
+
+All {0} files are downloaded from Modrinth when a friend imports it.
+Arkadaşın içe aktarınca {0} dosyanın hepsi Modrinth'ten iner.
 
 All {0} mods are ready for {1}
 {0} modun hepsi {1} için hazır
@@ -747,6 +822,15 @@ Bu da işe yaradı: {t}
 Always this loud
 Hep bu ses düzeyi
 
+An answer takes {n} ms and nothing worth mentioning got lost. If a game still lags, its own server is the likely reason.
+Yanıt {n} ms sürüyor, kayda değer kayıp yok. Oyun yine de takılıyorsa neden büyük olasılıkla kendi sunucusu.
+
+An answer takes {n} ms and that varies by {n1} ms. A download on this or another device can cause it.
+Yanıt {n} ms sürüyor ve {n1} ms oynuyor. Bu veya başka cihazdaki indirme neden olabilir.
+
+An answer takes {n} ms. Shooters and fighting games will feel late.
+Yanıt {n} ms sürüyor. Nişancı ve dövüş oyunları gecikmeli hissettirir.
+
 An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
 Modlarla dolduracağın boş bir Prism kurulumu. SleekHub yalnızca uyan modları önerir ve gerekenleri ekler.
 
@@ -762,14 +846,35 @@ DirectX'in eski bir parçası eksik
 An older Visual C++ is missing
 Eski bir Visual C++ eksik
 
+An outdated, insecure file-sharing protocol that Microsoft recommends removing. Only very old network devices need it.
+Microsoft'un kaldırılmasını önerdiği eski, güvensiz bir paylaşım protokolü. Yalnızca çok eski ağ cihazları ister.
+
+An unexpected program connected to the helper channel.
+Yardımcı kanalına beklenmedik bir program bağlandı.
+
 and {n} more
 ve {n} tane daha
+
+AniList lists neither Crunchyroll nor Netflix for this show. It may still be there in your country.
+AniList bu yapım için ne Crunchyroll ne Netflix gösteriyor. Ülkende yine de olabilir.
 
 AniList sent an unexpected reply.
 AniList beklenmedik yanıt verdi.
 
 Anime page
 Anime sayfası
+
+Another app already uses that shortcut. Pick a different one in Settings › General.
+Bu kısayolu başka uygulama kullanıyor. Ayarlar › Genel'den başka seç.
+
+Another app already uses that shortcut. Pick a different one on the Soundboard page.
+Bu kısayolu başka uygulama kullanıyor. Ses panosu sayfasından başka seç.
+
+Another app is using the clipboard. Try again.
+Panoyu başka uygulama kullanıyor. Tekrar dene.
+
+Another copy named {0} is already in the mods folder.
+Mod klasöründe {0} adlı başka bir kopya zaten var.
 
 Another game is in the same folder.
 Aynı klasörde başka bir oyun var.
@@ -780,8 +885,23 @@ Başka bir kurulumun
 Another one
 Başka bir tane
 
+Another program is using the clipboard. Try again.
+Panoyu başka uygulama kullanıyor. Tekrar dene.
+
+Another program may have changed the saved shortcut, so it was not put back. It is still at {0}.
+Kayıtlı kısayolu başka bir program değiştirmiş olabilir, bu yüzden geri konmadı. Hâlâ {0} konumunda.
+
 Another program opens in its place
 Yerine başka bir program açılıyor
+
+Another program or server already uses this port. Stop it, or pick another port.
+Bu bağlantı noktasını başka program veya sunucu kullanıyor. Onu durdur ya da başka nokta seç.
+
+Another program that draws over the game stopped it
+Oyunun üstüne çizim yapan başka bir program durdurdu
+
+Another SleekHub is open on this PC.\n\nRight-click its icon next to the clock, choose Quit, and start this one again.
+Bu PC'de başka bir SleekHub açık.\n\nSaatin yanındaki simgesine sağ tıkla, Çık'ı seç ve bunu yeniden başlat.
 
 Any font installed on this PC.
 Bu PC'de yüklü herhangi bir yazı tipi.
@@ -834,6 +954,12 @@ Değişiklikler uygulanıyor…
 Apps
 Uygulamalar
 
+Apps cannot link adverts to your account's ID. You may still see adverts.
+Uygulamalar reklamları hesap kimliğine bağlayamaz. Yine de reklam görebilirsin.
+
+Apps that came with Windows. The Store, Defender, drivers and shared components are never listed.
+Windows ile gelen uygulamalar. Store, Defender, sürücüler ve ortak bileşenler asla listelenmez.
+
 Armor, Tools, and Weapons
 Zırh, aletler ve silahlar
 
@@ -864,11 +990,20 @@ Açılışta ve günde bir kez GitHub'a sorar. Güncelle'ye basana kadar bir şe
 Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
 Steam, Epic, GOG ve sabitlenen siteye sorar. Kapalıyken yalnızca bu PC'deki resimler kullanılır.
 
+At least one copy of each file stays. Space is freed once the Recycle Bin is emptied.
+Her dosyanın en az bir kopyası kalır. Yer, Geri Dönüşüm Kutusu boşaltılınca açılır.
+
+At {n}° parts slow themselves down to cool off. Check for dust, blocked air and fans that have stopped.
+{n}° sıcaklıkta parçalar soğumak için yavaşlar. Toz, kapalı hava yolu ve duran fanlara bak.
+
 Attack or destroy
 Saldır veya kır
 
 Automatic
 Otomatik
+
+Automatically installed promotional apps
+Kendiliğinden kurulan tanıtım uygulamaları
 
 Average on days played
 Oynanan günlerin ortalaması
@@ -897,6 +1032,9 @@ O sürücüdeki önemli şeyleri yedekle
 Back up worlds after playing
 Oynadıktan sonra dünyaları yedekle
 
+Back up your saves first, on the Saves tab here
+Önce kayıtlarını yedekle, buradaki Kayıtlar sekmesinde
+
 Background
 Arka plan
 
@@ -914,6 +1052,9 @@ Arka plan resmi
 
 Background recording
 Arka planda kayıt
+
+Background recording uses the GPU's video encoder while you play.
+Arka planda kayıt, oynarken ekran kartının video kodlayıcısını kullanır.
 
 Backing up
 Yedekleniyor
@@ -1161,6 +1302,12 @@ Change {0}?
 Changed
 Değişti
 
+Changed again since, by you or another program: {0}. Undoing replaces that newer setting with the original.
+O zamandan beri sen veya başka program yine değiştirdi: {0}. Geri almak yeni ayarı özgün olanla değiştirir.
+
+Changed again since, by you or another program: {0}. Undoing replaces that newer setting with the original. A newer shortcut is left alone.
+O zamandan beri sen veya başka program yine değiştirdi: {0}. Geri almak özgün ayarı koyar. Daha yeni kısayola dokunulmaz.
+
 Changed from version {0} to {1}
 {0} sürümünden {1} sürümüne geçti
 
@@ -1169,6 +1316,9 @@ Değişti, artık sürüm {0}
 
 changelog mods updates release notes
 değişiklikler modlar güncellemeler notlar
+
+Changes the active power plan from Power saver to Balanced.
+Güç planını Güç tasarrufu yerine Dengeli yapar.
 
 changes timeline installed updated driver new
 değişiklikler geçmiş kuruldu güncellendi sürücü yeni
@@ -1191,6 +1341,9 @@ Yeni bölümlere bak
 Check for updates
 Güncellemeleri denetle
 
+Check for updates first. If it still happens, turn off one of the mods named in this line.
+Önce güncellemelere bak. Sürerse bu satırda adı geçen modlardan birini kapat.
+
 Check keyboard, mouse and controller.
 Klavye, fare ve oyun kolunu denetle.
 
@@ -1200,8 +1353,14 @@ Check now
 Check prices
 Fiyatlara bak
 
+Check that Windows uses your monitor's full refresh rate. New monitors are often left at 60 Hz.
+Windows'un monitörün tam yenileme hızını kullandığını denetle. Yeni monitörler çoğu zaman 60 Hz'de kalır.
+
 Check the API key in Settings.
 Ayarlar'daki API anahtarını denetle.
+
+Check the drive's health under Tools, Drive health
+Sürücünün sağlığına Araçlar, Sürücü sağlığı'ndan bak
 
 Check the files in Steam
 Dosyaları Steam'de denetle
@@ -1263,6 +1422,12 @@ Bir oyun seç veya program ekle
 Choose a Minecraft version.
 Bir Minecraft sürümü seç.
 
+Choose a newer Java for the instance in Prism: Edit, Settings, Java.
+Prism'de bu kurulum için daha yeni Java seç: Edit, Settings, Java.
+
+Choose a number from 1024 to 65535. Minecraft's own is 25565.
+1024 ile 65535 arasında bir sayı seç. Minecraft'ınki 25565.
+
 Choose a picture
 Resim seç
 
@@ -1275,8 +1440,14 @@ Hizmet seç
 Choose a video
 Video seç
 
+Choose an .exe file or a shortcut to one.
+.exe ile biten bir dosya veya kısayolunu seç.
+
 Choose an app
 Uygulama seç
+
+Choose another output device in Windows and try again
+Windows'ta başka çıkış aygıtı seçip tekrar dene
 
 Choose at least half a second
 En az yarım saniye seç
@@ -1302,6 +1473,9 @@ Choose from 1 to 1000.
 Choose how long you want to play each week.
 Her hafta ne kadar oynamak istediğini seç.
 
+Choose Installed Files on the page Steam opens
+Steam'in açtığı sayfada Yüklü Dosyalar'ı seç
+
 Choose Manage, then Files
 Yönet'i, sonra Dosyalar'ı seç
 
@@ -1314,8 +1488,14 @@ Prism Launcher'ı seç
 Choose sounds
 Sesleri seç
 
+Choose the folder with your files on the show's page.
+Yapımın sayfasından dosyalarının olduğu klasörü seç.
+
 Choose the game
 Oyunu seç
+
+Choose the game's own folder, not a whole drive.
+Bütün sürücüyü değil, oyunun kendi klasörünü seç.
 
 Choose the game's program.
 Oyunun programını seç.
@@ -1326,11 +1506,20 @@ Oyunu seç. SleekHub bilinen nedenlere bakar ve kendiliğinden bir şey değişt
 Choose the other installation first.
 Önce diğer kurulumu seç.
 
+Choose the prismlauncher.exe file in its folder.
+Klasöründeki prismlauncher.exe dosyasını seç.
+
 Choose the save folder first.
 Önce kayıt klasörünü seç.
 
+Choose the service on the show's page. SleekHub remembers it.
+Yapımın sayfasından hizmeti seç. SleekHub hatırlar.
+
 Choose where to keep the list
 Listenin yerini seç
+
+Choose which GPU each game uses and turn on optimisations for windowed games.
+Her oyunun ekran kartını seç ve pencereli oyun iyileştirmelerini aç.
 
 Choose your USB stick or a folder
 USB belleğini veya bir klasör seç
@@ -1377,6 +1566,9 @@ Buraya tıklayıp bir tuşa bas
 Click here and press the keys
 Buraya tıkla ve tuşlara bas
 
+Click slowly a few times with each button.
+Her düğmeyle birkaç kez yavaşça tıkla.
+
 Click the box and press the keys. Backspace turns it off.
 Kutuya tıkla ve tuşlara bas. Backspace kapatır.
 
@@ -1413,11 +1605,20 @@ Oynamadan önce diğer programları kapat
 Close Prism Launcher first
 Önce Prism Launcher'ı kapat
 
+Close recording and overlay programs and try again
+Kayıt ve katman programlarını kapatıp tekrar dene
+
 Close results
 Sonuçları kapat
 
 Close the game first.
 Önce oyunu kapat.
+
+Close the game first. A world copied while it is being saved can come out broken.
+Önce oyunu kapat. Kaydedilirken kopyalanan dünya bozuk çıkabilir.
+
+Close the game first. Its mods cannot be changed while it uses them.
+Önce oyunu kapat. Oyun kullanırken modları değiştirilemez.
 
 Close them for one try: {0}.
 Bir denemeliğine kapat: {0}.
@@ -1425,8 +1626,17 @@ Bir denemeliğine kapat: {0}.
 Close your game first
 Önce oyununu kapat
 
+Close your game first. SleekHub is still counting its playtime.
+Önce oyununu kapat. SleekHub hâlâ süresini sayıyor.
+
+Close your own modpack first. Its mods cannot be changed while it runs.
+Önce kendi mod paketini kapat. Çalışırken modları değiştirilemez.
+
 Close {0} first
 Önce {0} uygulamasını kapat
+
+Close {0} first. Its files cannot be changed while it uses them.
+Önce {0} uygulamasını kapat. Kullanırken dosyaları değiştirilemez.
 
 Closed the connection
 Bağlantıyı kapattı
@@ -1503,6 +1713,9 @@ Küçük bir dosya değiş tokuş ederek ayını arkadaşlarınla karşılaştı
 Compare your pack with a friend's and get what is missing.
 Paketini arkadaşınınkiyle karşılaştır ve eksikleri al.
 
+Compare your processor with the game's minimum
+İşlemcini oyunun en düşük gereksinimiyle karşılaştır
+
 Compared with {0}, {1} {2}.
 {0} ile karşılaştırınca {1} {2}.
 
@@ -1568,6 +1781,12 @@ Kopyalandı
 
 Copied {n} to {1}.
 {n} tanesi {1} içine kopyalandı.
+
+Copies of web pages. Passwords, history and logins are kept.
+Web sayfası kopyaları. Parolalar, geçmiş ve oturumlar kalır.
+
+Copies with the same contents, whatever their names.
+Adı ne olursa olsun içeriği aynı kopyalar.
 
 Copy
 Kopyala
@@ -1650,11 +1869,20 @@ Kaydedilemedi:
 Could not save: {t}
 Kaydedilemedi: {t}
 
+Counted by SleekHub since {0}. Hours from before that are not included.
+SleekHub {0} tarihinden beri sayıyor. Öncesi dahil değil.
+
 Counted by SleekHub while it was running.
 SleekHub çalışırken sayıldı.
 
 Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
 Counter-Strike 2 bu PC'de bulunamadı. Nişangâhlar, antrenman komutları ve başlatma seçenekleri onsuz da çalışır. Ayarlar ve demolar Steam'den kurulunca görünür.
+
+Counter-Strike 2 was not found, so there is nowhere to look for demos.
+Counter-Strike 2 bulunamadı, demolara bakılacak yer yok.
+
+Counter-Strike has not saved any settings on this PC yet.
+Counter-Strike bu PC'de henüz ayar kaydetmedi.
 
 covers playtime
 kapaklar oynama süresi
@@ -1667,6 +1895,9 @@ Crash dumps and error reports
 
 Crashes
 Çökmeler
+
+Crashes of your games in the last 30 days, from what Windows and Minecraft wrote down.
+Windows ve Minecraft'ın yazdığına göre son 30 gündeki oyun çökmeleri.
 
 Create
 Oluştur
@@ -1704,6 +1935,9 @@ CurseForge anahtarı kabul etti.
 CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
 CurseForge ücretsiz anahtarları uygulamalara değil kişilere verir. Konsoluna giriş yap, API anahtarını kopyala ve buraya yapıştır. Windows hesabın için şifrelenir ve yalnızca CurseForge'a gönderilir.
 
+CurseForge needs an API key. Add yours in Settings.
+CurseForge API anahtarı ister. Ayarlar'dan ekle.
+
 CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
 CurseForge yalnızca anahtarı olan uygulamalara yanıt verir. Seninki ücretsizdir ve bir dakika sürer. Modrinth anahtarsız çalışır.
 
@@ -1733,6 +1967,9 @@ Ana sayfa ve izleme
 
 Data
 Veri
+
+Dates from TVmaze, {0}. They are for the first showing, so your country can get an episode later.
+Tarihler TVmaze'den, {0}. İlk gösterime aittir, ülkene daha geç gelebilir.
 
 Day by day
 Günden güne
@@ -1817,6 +2054,9 @@ Ayrıntılar
 
 Details are in the log.
 Ayrıntılar günlükte.
+
+Diagnostic files saved when an app crashed.
+Bir uygulama çöktüğünde kaydedilen tanı dosyaları.
 
 Did not answer like a Minecraft server
 Minecraft sunucusu gibi yanıt vermedi
@@ -1926,6 +2166,9 @@ Sunucu dosyalarını Mojang'dan ve mod yükleyicinin sitesinden indirir. Bir ya 
 Drag the ends to choose what to keep
 Kalacak kısmı seçmek için uçları sürükle
 
+Drag the file onto the page, or press Select a file and choose it, then save
+Dosyayı sayfaya sürükle veya Select a file'a bas, dosyayı seçip kaydet
+
 Drag to move the map, scroll to zoom.
 Haritayı kaydırmak için sürükle, yakınlaştırmak için tekerleği çevir.
 
@@ -1968,17 +2211,29 @@ Dinamik
 Dynamic quadrant
 Dinamik çeyrek
 
+Each game gets a folder in {0}. Videos of no known game stay where they are. You can undo this right afterwards.
+Her oyuna {0} içinde bir klasör açılır. Oyunu bilinmeyen videolar yerinde kalır. Hemen ardından geri alabilirsin.
+
 Each launcher asks you where to put the game.
 Her başlatıcı oyunu nereye koyacağını sorar.
 
+Each of these turns something off. Read what it does before choosing it.
+Bunların her biri bir şeyi kapatır. Seçmeden önce ne yaptığını oku.
+
 Each one uses memory from the moment you sign in.
 Her biri oturum açtığın andan itibaren bellek kullanır.
+
+Each video is in its game's folder already, or nothing says which game it is of.
+Her video zaten oyununun klasöründe ya da hangi oyundan olduğu belli değil.
 
 Earlier
 Önce
 
 Easy
 Kolay
+
+Easy to live with. Anything that cannot be undone says so.
+Günlük kullanımda pek fark etmez. Geri alınamayanlar bunu belirtir.
 
 Edit details
 Ayrıntıları düzenle
@@ -1988,6 +2243,9 @@ Edit {0}
 
 Education
 Eğitim
+
+Either the processor is too old for this game, or an overclock makes it fail.
+Ya işlemci bu oyun için eski ya da hız aşırtma onu bozuyor.
 
 Elevated worker failed
 Yönetici yardımcısı başarısız oldu
@@ -2169,6 +2427,12 @@ Hepsi Geri Yükleme Merkezi'nde yazar.
 Everything is sorted
 Her şey düzenli
 
+Everything SleekHub recognises here is up to date.
+SleekHub'ın burada tanıdığı her şey güncel.
+
+Everything SleekHub recognises is up to date.
+SleekHub'ın tanıdığı her şey güncel.
+
 Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
 Her şey bu PC'de kalır. SleekHub'da reklam, hesap ve izleme yoktur.
 
@@ -2192,6 +2456,9 @@ Facebook uygulamaları
 
 Fade it into the background
 Arka plana karıştır
+
+Faded to {0}% here, so that text stays readable on this picture.
+Yazılar bu resimde okunsun diye burada %{0} oranına soldurulur.
 
 Failed
 Başarısız
@@ -2229,6 +2496,9 @@ Daha az bildirim.
 Fewer personalised promotions.
 Daha az kişiselleştirilmiş tanıtım.
 
+Fewer programs opening at sign-in. You can still start it yourself.
+Oturum açılışında daha az program. Kendin yine başlatabilirsin.
+
 Fewer promotions on the lock screen.
 Kilit ekranında daha az tanıtım.
 
@@ -2264,6 +2534,9 @@ Dizi bul
 
 Find a show
 Dizi bul
+
+Find a show under Discover and choose Start watching. It then waits here with the next episode, whichever service it is on.
+Keşfet'te bir yapım bul ve İzlemeye başla'yı seç. Hangi hizmette olursa olsun sonraki bölümüyle burada bekler.
 
 Find an anime
 Anime bul
@@ -2301,6 +2574,9 @@ Sorunları bul
 Find the bad mod
 Bozuk modu bul
 
+Find the game in the Xbox app and open its ••• menu
+Xbox uygulamasında oyunu bul ve ••• menüsünü aç
+
 Find the games you and your friends all own.
 Senin ve tüm arkadaşlarının sahip olduğu oyunları bul.
 
@@ -2315,6 +2591,12 @@ Ne gerektiği araştırılıyor…
 
 Finding out what they need…
 Neye ihtiyaç duydukları araştırılıyor…
+
+Finding the bad mod: try {0}, at most 1 try left
+Kötü mod aranıyor: deneme {0}, en çok 1 kaldı
+
+Finding the bad mod: try {0}, at most {n1} tries left
+Kötü mod aranıyor: deneme {0}, en çok {n1} kaldı
 
 Finds missing files and packages when a game does not open.
 Bir oyun açılmadığında eksik dosya ve paketleri bulur.
@@ -2349,6 +2631,9 @@ Firefox önbelleği
 First shown on {0}
 İlk gösterim {0}
 
+Five rounds. Click as soon as the field turns green. The space bar works too.
+Beş tur. Alan yeşile döner dönmez tıkla. Boşluk çubuğu da olur.
+
 Fix the memory
 Belleği düzelt
 
@@ -2366,6 +2651,9 @@ Yazı tipi
 
 Food
 Yiyecek
+
+For discontinued Windows Mixed Reality headsets.
+Artık üretilmeyen Windows Mixed Reality başlıkları için.
 
 For modded games
 Modlu oyunlar için
@@ -2400,6 +2688,9 @@ Bulundu
 Found automatically
 Otomatik bulundu
 
+Found in {0}. You can change that on its Saves tab.
+{0} içinde bulundu. Kayıtlar sekmesinden değiştirebilirsin.
+
 Found it: {0}
 Bulundu: {0}
 
@@ -2415,11 +2706,20 @@ Free games
 Free now
 Şu an ücretsiz
 
+Free some space, for example in the Cleanup Center.
+Yer aç, örneğin Temizlik merkezinde.
+
 Free space
 Boş alan
 
 Free up space
 Yer aç
+
+Frees its disk space and removes it from Start. Any data stored only in the app is lost.
+Disk alanı açar ve Başlat'tan kaldırır. Yalnızca uygulamadaki veriler kaybolur.
+
+Frees the memory its background processes use. Removes the widgets button from the taskbar.
+Arka plan işlemlerinin belleğini açar. Görev çubuğundan pencere öğeleri düğmesini kaldırır.
 
 Frees up to {0}.
 En çok {0} açar.
@@ -2438,6 +2738,9 @@ Arkadaşın paketi
 
 Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
 Arkadaşların sesleri ancak sanal ses kablon varsa duyar: sesi oraya çal ve Discord'da mikrofon olarak seç. SleekHub kurmaz.
+
+Friends in the same network use it under Multiplayer › Direct Connection.
+Aynı ağdaki arkadaşların Çok Oyunculu › Doğrudan Bağlan'da kullanır.
 
 Friends see the names and addresses
 Arkadaşlar adları ve adresleri görür
@@ -2480,6 +2783,9 @@ Yaklaşık 1 haftada dolar
 
 Full in about {n} weeks
 Yaklaşık {n} haftada dolar
+
+Full processor speed when needed, at the cost of some battery life.
+Gerektiğinde tam işlemci hızı, biraz pil ömrü karşılığında.
 
 Full processor speed when needed.
 Gerektiğinde tam işlemci hızı.
@@ -2607,11 +2913,26 @@ GitHub'a ulaşılamadı. Bağlantını denetle.
 GitHub did not answer in time.
 GitHub zamanında yanıt vermedi.
 
+GitHub did not show the release page (error {0}).
+GitHub sürüm sayfasını göstermedi (hata {0}).
+
+GitHub is answering too many questions from your connection. Try again in an hour.
+GitHub bağlantından çok fazla istek alıyor. Bir saat sonra dene.
+
 Give the game a name.
 Oyuna bir ad ver.
 
+Give the instance more memory in Prism: Edit, Settings, Java, Maximum memory allocation. 4 to 8 GB suits most modpacks.
+Prism'de kuruluma daha çok bellek ver: Edit, Settings, Java, Maximum memory allocation. Çoğu pakete 4–8 GB uyar.
+
+Give the modpack a name of up to 80 letters.
+Mod paketine en çok 80 harfli bir ad ver.
+
 Give the modpack a name.
 Mod paketine bir ad ver.
+
+Give the server a name of up to 60 letters.
+Sunucuya en çok 60 harfli bir ad ver.
 
 Give {0} {1}?
 {0} için {1} verilsin mi?
@@ -2715,6 +3036,9 @@ Donanım izleyici
 has it
 sahip
 
+Has no mod loader. Open Sleek Host from here instead when you want to share a world.
+Mod yükleyicisi yok. Dünya paylaşmak istersen Sleek Host'u buradan aç.
+
 have it
 sahip
 
@@ -2760,8 +3084,14 @@ Bu boyutta en yüksek
 Highlight players (spectator)
 Oyuncuları vurgula (izleyici)
 
+Holds back Windows Update installs and notifications while a game runs. On by default.
+Oyun açıkken Windows Update kurulum ve bildirimlerini bekletir. Varsayılan olarak açık.
+
 Home
 Ana sayfa
+
+Host a match under Play › Practice, open the console, paste and press Enter.
+Oyna › Antrenman'da maç kur, konsolu aç, yapıştır ve Enter'a bas.
 
 host multiplayer minecraft hosting
 sunucu çok oyunculu minecraft barındırma
@@ -2835,6 +3165,9 @@ Nasıl taşınır
 How to use it
 Nasıl kullanılır
 
+How Windows balances speed and power use.
+Windows'un hız ve güç kullanımını nasıl dengelediği.
+
 How your drives are doing, and when they will be full.
 Disklerin nasıl ve ne zaman dolacaklar.
 
@@ -2871,6 +3204,21 @@ Simgeler: Lucide, ISC lisansı. Microsoft, Valve, Epic Games, Mojang, Prism Laun
 If it works, the old folder goes to the Recycle Bin. If it does not, SleekHub goes back to the old one and the copy goes there instead.
 Çalışırsa eski klasör Geri Dönüşüm Kutusu'na gider. Çalışmazsa SleekHub eskisine döner, kopya oraya gider.
 
+If something turns up later, Go back on the Mods tab puts the old versions in again.
+Sonradan sorun çıkarsa Modlar sekmesindeki Geri dön eski sürümleri koyar.
+
+If Steam Cloud is on for Counter-Strike, Steam may bring back the settings from your account when the game starts. If that happens, turn Steam Cloud off for the game and use the copy again.
+Counter-Strike için Steam Cloud açıksa Steam açılışta hesabındaki ayarları geri getirebilir. Öyle olursa oyun için kapatıp kopyayı yeniden kullan.
+
+If the other drive is not in the list, add it first in Steam under Settings › Storage.
+Diğer sürücü listede yoksa önce Steam'de Ayarlar › Depolama'dan ekle.
+
+If there is none, uninstall the game there and install it again on the other drive
+Yoksa oyunu oradan kaldırıp diğer sürücüye yeniden kur
+
+Images and media Discord has already shown you.
+Discord'un sana daha önce gösterdiği resim ve medyalar.
+
 Import a modpack file
 Mod paketi dosyası içe aktar
 
@@ -2883,14 +3231,29 @@ in 1 day {n1} h
 in all
 toplam
 
+In Counter-Strike: Settings › Game › Crosshair › Share or Import.
+Counter-Strike'ta: Ayarlar › Oyun › Nişangah › Paylaş veya İçe Aktar.
+
+In one to two minutes. To stop it, open SleekHub and press Do not turn off, or use the SleekHub icon by the clock.
+Bir iki dakika içinde. Durdurmak için SleekHub'ı açıp Kapatma'ya bas ya da saatin yanındaki simgeyi kullan.
+
 In place
 Yerinde
+
+In Prism Launcher you can also do this under Accounts › Manage Accounts › Manage Skins.
+Prism Launcher'da da yapılır: Accounts › Manage Accounts › Manage Skins.
 
 In progress
 Sürüyor
 
+In Steam: Properties › General › Launch options.
+Steam'de: Özellikler › Genel › Başlatma Seçenekleri.
+
 In the game's backups
 Oyunun yedeklerinde
+
+In the same home network they use {0}. For friends elsewhere, one of these is needed. SleekHub does not change your router or firewall, so these steps are yours.
+Aynı ev ağında {0} kullanırlar. Başka yerdeki arkadaşlar için bunlardan biri gerekir. SleekHub modemini ve güvenlik duvarını değiştirmez, bu adımlar sana ait.
 
 In use
 Kullanımda
@@ -2940,6 +3303,12 @@ Kur
 Install it and open it once. Then the modpacks have a place to go.
 Kur ve bir kez aç. O zaman paketlerin gidecek yeri olur.
 
+Install it, or choose its location in Settings.
+Kur ya da yerini Ayarlar'dan seç.
+
+Install the current Visual C++ packages from Microsoft, both x64 and x86
+Microsoft'un güncel Visual C++ paketlerini kur, hem x64 hem x86
+
 Install this one yourself
 Bunu kendin kur
 
@@ -2963,6 +3332,9 @@ Burada yüklü
 
 Installed or last updated on this day
 Bu gün yüklendi veya güncellendi
+
+Installed or last updated on this day, version {0}
+Bu gün kuruldu veya güncellendi, sürüm {0}
 
 Installed, version {0}
 Kuruldu, sürüm {0}
@@ -2994,6 +3366,15 @@ Sorun Wi-Fi'da mı, sağlayıcıda mı, oyunda mı?
 Is your screen running as fast as it can?
 Ekranın olabildiğince hızlı mı çalışıyor?
 
+It appears once you have played a game that has a cover.
+Kapağı olan bir oyun oynayınca görünür.
+
+It came out a little over the limit. Keep a bit less of it and try again.
+Sınırı biraz aştı. Biraz daha azını bırakıp tekrar dene.
+
+It comes with SleekHub. Add it under Play together.
+SleekHub ile gelir. Birlikte oyna altından ekle.
+
 It could not be reinstalled
 Yeniden yüklenemedi
 
@@ -3024,11 +3405,35 @@ Arada kendin değiştirmediysen eski hâline döner.
 It goes to the Recycle Bin.
 Geri Dönüşüm Kutusu'na gider.
 
+It goes up and down too much to name a date.
+Tarih vermek için çok inip çıkıyor.
+
+It got stuck in a circle. This is nearly always a bug in the game or a mod.
+Bir döngüde takıldı. Bu neredeyse hep oyunun veya bir modun hatasıdır.
+
+It grew by about {0} a week. At that pace it takes more than two years to fill.
+Haftada yaklaşık {0} arttı. Bu hızla dolması iki yıldan uzun sürer.
+
+It grew by about {0} a week. This is the trend so far, not a promise: one big game changes it.
+Haftada yaklaşık {0} arttı. Bu gidişat, söz değil: tek bir büyük oyun değiştirir.
+
+It happens often. If other games crash too, test the PC's memory with Windows Memory Diagnostic
+Sık oluyor. Başka oyunlar da çöküyorsa belleği Windows Bellek Tanılama ile sına
+
+It has been hot for a minute. Check that the PC's vents are clear and its fans are turning.
+Bir dakikadır sıcak. PC'nin havalandırması açık ve fanlar dönüyor mu, bak.
+
+It has had a minute to save. Ending it now can lose what was built in the last few minutes.
+Kaydetmek için bir dakikası oldu. Şimdi bitirmek son dakikalarda yapılanı kaybettirebilir.
+
 It has more memory than it needs
 Gerekenden çok belleği var
 
 It has no files to download.
 İndirilecek dosyası yok.
+
+It has no window to close. You can end it, but unsaved work in it would be lost.
+Kapatılacak penceresi yok. Bitirebilirsin ama kaydedilmemiş işler kaybolur.
 
 It has to start with https:// and lead to the list your friend shares.
 https:// ile başlamalı ve arkadaşının listesine gitmeli.
@@ -3036,14 +3441,35 @@ https:// ile başlamalı ve arkadaşının listesine gitmeli.
 It has too little memory
 Belleği çok az
 
+It holds {0}, {1} and {2}. Your library, playtime, pins, mod sets and settings are replaced. Your games and the Restore Center's history stay as they are.
+İçinde {0}, {1} ve {2} var. Kütüphane, süre, sabitlenenler, mod kümeleri ve ayarlar değişir. Oyunların ve Geri yükleme merkezi geçmişi kalır.
+
 It is a draw so far
 Şimdilik berabere
+
+It is at {n}%, spread over many programs. No single one stands out.
+%{n} dolu, birçok programa yayılmış. Öne çıkan yok.
 
 It is in {0}.
 {0} içinde.
 
+It is made for Fabric, and this installation uses {1}.
+Fabric için yapılmış, bu kurulum ise {1} kullanıyor.
+
+It is made for Quilt, and this installation uses {1}.
+Quilt için yapılmış, bu kurulum ise {1} kullanıyor.
+
 It is one of your favourites.
 Favorilerinden biri.
+
+It is only on CurseForge, which needs a key in Settings.
+Yalnızca CurseForge'da var ve o Ayarlar'da anahtar ister.
+
+It is open now. Files it is using will be skipped.
+Şu an açık. Kullandığı dosyalar atlanacak.
+
+It is probably not made for this Minecraft version or clashes with another mod. Update it or turn it off.
+Büyük olasılıkla bu Minecraft sürümü için değil ya da başka modla çakışıyor. Güncelle veya kapat.
 
 It is still open in the background
 Hâlâ arka planda açık
@@ -3051,17 +3477,38 @@ Hâlâ arka planda açık
 It is your world
 Bu senin dünyan
 
+It keeps browser processes in the background to refresh news.
+Haberleri yenilemek için arka planda tarayıcı işlemleri tutar.
+
+It met something it was not made for and gave up. The game's own log often says more.
+Beklemediği bir şeyle karşılaşıp vazgeçti. Oyunun kendi günlüğü çoğu zaman daha çok şey söyler.
+
 It needs the least time of all your unfinished games.
 Bitmemiş oyunların içinde en az süreyi isteyen bu.
 
+It needs version {0}, but {1} is installed.
+{0} sürümü gerekiyor ama {1} kurulu.
+
 It noted: {0} This mostly means that an older Visual C++ is missing.
 Not: {0} Bu çoğunlukla eski bir Visual C++'ın eksik olduğunu gösterir.
+
+It noticed that something was badly wrong and closed on purpose.
+Ciddi bir sorun fark edip bilerek kapandı.
+
+It only runs while open. Its notifications may stop.
+Yalnızca açıkken çalışır. Bildirimleri kesilebilir.
 
 It only serves advertising.
 Yalnızca reklam için.
 
 It opened and crashed
 Açıldı ve çöktü
+
+It ran out of memory. Close other programs or change the memory setting.
+Belleği bitti. Diğer programları kapat veya bellek ayarını değiştir.
+
+It read memory that was not its own. That is most often a bug in the game, a mod, or a damaged file.
+Kendine ait olmayan belleği okudu. Çoğunlukla oyun hatası, mod veya bozuk dosyadır.
 
 It should run, with one thing to look at
 Çalışması gerekir, bakılacak bir şey var
@@ -3075,11 +3522,20 @@ Güncellemelerle açılıyor
 It took away or blocked {0}. Look in its history before you allow anything: only allow it when you are sure where the game came from.
 {0} kaldırıldı veya engellendi. İzin vermeden önce geçmişine bak; yalnızca oyunun kaynağından eminsen izin ver.
 
+It uses memory from the moment you sign in, even if you do not open it.
+Açmasan bile oturum açtığın andan itibaren bellek kullanır.
+
 It uses Prism's default, normally
 Prism'in varsayılanını kullanıyor, normalde
 
 It uses {0} now.
 Artık {0} kullanıyor.
+
+It uses {n}% of the processor. The rest is still free, so this matters most while a game runs.
+İşlemcinin %{n} kadarını kullanıyor. Kalanı boş, bu en çok oyun açıkken önemli.
+
+It was busy {n}% of the time. {1}Updates, downloads and virus scans do this, and it usually passes.
+Zamanın %{n} kadarında meşguldü. {1}Güncelleme, indirme ve virüs taramaları yapar, genelde geçer.
 
 it was changed since the scan
 taramadan beri değişti
@@ -3093,8 +3549,26 @@ Kurulumun dışına giderdi.
 It would write its own copy of this setting back.
 Bu ayarın kendi kopyasını geri yazardı.
 
+It would write its own settings back when it closes.
+Kapanırken kendi ayarlarını geri yazardı.
+
+It writes its settings when it closes, so a copy made now could miss your last changes.
+Ayarlarını kapanırken yazar, bu yüzden şimdi alınan kopyada son değişiklikler eksik olabilir.
+
+Its author does not allow other apps to download it. Drop the file onto Prism Launcher afterwards.
+Yazarı başka uygulamaların indirmesine izin vermiyor. Sonra dosyayı Prism Launcher'a bırak.
+
+its author only allows downloads from the website
+yazarı yalnızca siteden indirmeye izin veriyor
+
 Its author only allows downloads from the website, so SleekHub cannot update it.
 Yazarı yalnızca siteden indirmeye izin veriyor, SleekHub güncelleyemez.
+
+Its author only allows downloads from the website.
+Yazarı yalnızca siteden indirmeye izin veriyor.
+
+Its developer has posted nothing on Steam yet.
+Geliştiricisi Steam'de henüz bir şey paylaşmadı.
 
 Its file is missing
 Dosyası yok
@@ -3104,6 +3578,12 @@ Dosyaları, Windows paketleri ve sürücü iyi görünüyor. PC'yi yeniden başl
 
 Its files, Windows' packages and the drive look fine. Restart the PC, then let the launcher check the game's files.
 Dosyaları, Windows paketleri ve sürücü iyi görünüyor. PC'yi yeniden başlat, sonra başlatıcı oyunun dosyalarını denetlesin.
+
+Its mods cannot be changed while it uses them.
+Kullanırken modları değiştirilemez.
+
+Its program is not there yet. Let the launcher finish first.
+Programı henüz yok. Önce başlatıcı bitirsin.
 
 Its saves are backed up first.
 Önce kayıtları yedeklenir.
@@ -3119,6 +3599,9 @@ Ses düzeyi
 
 Java did not start.
 Java başlamadı.
+
+JEI listens only while an inventory is open.
+JEI yalnızca envanter açıkken dinler.
 
 Join
 Katıl
@@ -3161,6 +3644,12 @@ Oyun değiştirirken aynı nişanı koru.
 
 Keep your skins together and see them before you wear them.
 Görünümlerini bir arada tut ve giymeden önce gör.
+
+Keeps offline maps updated. Not needed unless an app uses offline maps.
+Çevrimdışı haritaları günceller. Kullanan uygulama yoksa gerekmez.
+
+Keeps the processor from slowing down. Uses more power and runs warmer. Gains in games are usually small.
+İşlemcinin yavaşlamasını önler. Daha çok güç ve ısı; oyunlarda kazanç genelde küçük.
 
 Keeps track of anime you watch on Crunchyroll, Netflix and other services, or from your own files. Off means it is gone from the sidebar and search, asks no website and sends no reminders. Your list is kept.
 Crunchyroll, Netflix ve başka hizmetlerde ya da kendi dosyalarından izlediğin animeleri takip eder. Kapatınca kenar çubuğundan ve aramadan kalkar, hiçbir siteye sormaz, hatırlatmaz. Listen kalır.
@@ -3252,6 +3741,9 @@ Son sürüm
 Latest snapshot
 Son deneme sürümü
 
+Launch cancelled at the administrator prompt.
+Başlatma yönetici isteminde iptal edildi.
+
 Launch options
 Başlatma seçenekleri
 
@@ -3297,6 +3789,9 @@ Kol desteğini dışarıda bırak
 Left
 Sol
 
+Left at its real size on a 1080 screen, right four times as big.
+Solda 1080 ekrandaki gerçek boyutu, sağda dört kat büyüğü.
+
 Left Ctrl
 Sol Ctrl
 
@@ -3324,11 +3819,17 @@ Sol:
 Left: {t}
 Sol: {t}
 
+Leftovers from installers and apps, older than one day.
+Kurucu ve uygulamalardan kalan, bir günden eski dosyalar.
+
 Length
 Uzunluk
 
 Length unknown
 Süre bilinmiyor
+
+Lengths count pixels on a screen {0} high, as in the code. The game scales them to yours.
+Uzunluklar, koddaki gibi {0} yüksekliğinde ekranda piksel olarak. Oyun ekranına uyarlar.
 
 Less time
 Daha az süre
@@ -3338,6 +3839,18 @@ Less time for {0}
 
 Less while minimised or hidden.
 Küçültülmüş veya gizliyken daha az.
+
+Let Steam check the game's files: right-click the game, Properties, Installed Files, Verify
+Steam dosyaları denetlesin: oyuna sağ tıkla, Özellikler, Yüklü Dosyalar, Doğrula
+
+Let the game's launcher repair or verify its files
+Oyunun başlatıcısı dosyalarını onarsın veya doğrulasın
+
+Let Windows manage the page file, and keep some space free on the drive
+Disk belleği dosyasını Windows yönetsin ve sürücüde boş yer bırak
+
+Lets other computers on the network edit this PC's registry. Home PCs do not need it.
+Ağdaki diğer bilgisayarların bu PC'nin kayıt defterini düzenlemesini sağlar. Ev PC'lerine gerekmez.
 
 Level
 Seviye
@@ -3441,17 +3954,32 @@ En uzun oturum
 Look again
 Yeniden bak
 
+Look around in the test game if you like. Then close it and update your own modpack. The old mod files are kept, so you can still go back later.
+İstersen deneme oyununda gezin. Sonra kapat ve mod paketini güncelle. Eski mod dosyaları saklanır, sonra yine dönebilirsin.
+
 Look at old backups of a world on a map and go back to one.
 Bir dünyanın eski yedeklerine haritada bak ve birine dön.
 
+Look at the game yourself and say below how it went.
+Oyuna kendin bak ve nasıl gittiğini aşağıda söyle.
+
 Look at the mods too
 Modlara da bak
+
+Look for a move option in the launcher's own page for this game
+Başlatıcının bu oyunun sayfasında taşıma seçeneği ara
+
+Look for an update of it, or keep it off.
+Güncellemesini ara ya da kapalı tut.
 
 Look for games in
 Oyunları şurada ara
 
 Look for new versions
 Yeni sürümlere bak
+
+Look in your security program's history whether it blocked a file of the game
+Güvenlik programının geçmişinde oyunun bir dosyasını engellemiş mi, bak
 
 Look inside
 İçine bak
@@ -3461,6 +3989,12 @@ Look it up
 
 Look now
 Şimdi bak
+
+Look on your graphics card maker's website for a newer driver, or go back to the last one if this began after an update
+Ekran kartı üreticisinin sitesinde daha yeni sürücü ara ya da güncellemeden sonra başladıysa öncekine dön
+
+Looked {0}. SleekHub looks once a day while it runs.
+Bakıldı: {0}. SleekHub çalışırken günde bir bakar.
 
 Looking at 1 mod…
 1 moda bakılıyor…
@@ -3548,6 +4082,9 @@ Made on {0}, with {1}, {2} and {3}
 
 Magic
 Büyü
+
+Mail and calendar. Keep it if you read email in it.
+Posta ve takvim. E-postalarını orada okuyorsan bırak.
 
 Main screen
 Ana ekran
@@ -3663,6 +4200,9 @@ PC'ni ölç, iyileştir ve gerçek sonucu gör.
 Measure, optimize, restart, measure again. You see real numbers, also when nothing changed.
 Ölç, iyileştir, yeniden başlat, tekrar ölç. Hiçbir şey değişmese de gerçek sayıları görürsün.
 
+Measured for 6 seconds:  {0}  ·  {1}  ·  {2}  ·  {3}
+6 saniye ölçüldü:  {0}  ·  {1}  ·  {2}  ·  {3}
+
 Measuring did not work
 Ölçüm olmadı
 
@@ -3699,8 +4239,14 @@ Bellek neredeyse dolu
 Menu
 Menü
 
+Microsoft documents this setting for Windows Pro and above, so Windows Home may ignore it.
+Microsoft bu ayarı Windows Pro ve üstü için belgeler, Windows Home yok sayabilir.
+
 Microsoft Edge cache
 Microsoft Edge önbelleği
+
+Microsoft support chat. Some Windows troubleshooters open in it.
+Microsoft destek sohbeti. Bazı Windows sorun gidericileri orada açılır.
 
 Microsoft Teams (personal)
 Microsoft Teams (kişisel)
@@ -3719,6 +4265,12 @@ Minecraft hesap makinesi
 
 Minecraft cannot use that key
 Minecraft bu tuşu kullanamaz
+
+Minecraft comes this way. The actions work at different times.
+Minecraft böyle gelir. İşlemler farklı zamanlarda çalışır.
+
+Minecraft crashed without a reason SleekHub knows
+Minecraft, SleekHub'ın bilmediği bir nedenle çöktü
 
 Minecraft for Windows
 Windows için Minecraft
@@ -3744,8 +4296,20 @@ Minecraft sürümü
 minecraft world overview
 minecraft dünya özet
 
+Minecraft writes its own copy of the controls when it closes.
+Minecraft kapanırken kontrollerin kendi kopyasını yazar.
+
 Minecraft wrote a crash report
 Minecraft bir çökme raporu yazdı
+
+Minecraft's debug actions only work together with F3.
+Minecraft'ın hata ayıklama işlemleri yalnızca F3 ile çalışır.
+
+Minecraft's licence has to be accepted before a server may run.
+Sunucu çalışmadan önce Minecraft lisansı kabul edilmeli.
+
+Minecraft's licence has to be accepted first.
+Önce Minecraft lisansı kabul edilmeli.
 
 Minimise
 Küçült
@@ -3759,6 +4323,9 @@ Eksik modlar, çakışmalar, eski modlar ve bellek tek denetimde.
 Missing mods, conflicts, old mods, memory and keys in one look. Nothing changes until you press a button.
 Eksik modlar, çakışmalar, eski modlar, bellek ve tuşlar bir bakışta. Bir düğmeye basana kadar bir şey değişmez.
 
+Missing or unsupported mandatory dependencies
+Zorunlu bağımlılıklar eksik veya desteklenmiyor
+
 Missing startup entry name.
 Başlangıç öğesinin adı eksik.
 
@@ -3770,6 +4337,9 @@ Karma Gerçeklik Portalı
 
 Mobs
 Yaratıklar
+
+Mod files cannot be changed while the game is using them.
+Oyun kullanırken mod dosyaları değiştirilemez.
 
 Mod list copied
 Mod listesi kopyalandı
@@ -3792,11 +4362,20 @@ Mod güncellemeleri
 Modpack health
 Mod paketi denetimi
 
+Modrinth could not be asked about the others, so some may not belong on a server.
+Diğerleri Modrinth'e sorulamadı, bazıları sunucuya uygun olmayabilir.
+
 Modrinth lists it for players only
 Modrinth'e göre yalnızca oyuncular için
 
 Modrinth sent an unexpected reply.
 Modrinth beklenmedik yanıt verdi.
+
+Mods for looks and menus do no harm. Ones that add blocks or items usually keep you out. SleekHub leaves these alone.
+Görünüm ve menü modları zarar vermez. Blok veya eşya ekleyenler genelde girişi engeller. SleekHub bunlara dokunmaz.
+
+Mods need a mod loader such as Fabric or Forge, and this installation has none.
+Modlar Fabric veya Forge gibi bir yükleyici ister, bu kurulumda yok.
 
 mods same compare sync friend modpack
 modlar aynı karşılaştır eşitle arkadaş paket
@@ -3804,8 +4383,14 @@ modlar aynı karşılaştır eşitle arkadaş paket
 Mojang does not list Minecraft {0}.
 Mojang, Minecraft {0} sürümünü listelemiyor.
 
+Mojang offers no server for Minecraft {0}.
+Mojang, Minecraft {0} için sunucu sunmuyor.
+
 Mojang sent an unexpected reply.
 Mojang beklenmedik yanıt verdi.
+
+Mojang sent something that is not a skin.
+Mojang görünüm olmayan bir şey gönderdi.
 
 Monitor
 Monitör
@@ -3840,6 +4425,9 @@ En çok indirilen
 Most people land between 200 and 300 ms. Your screen and mouse are part of the number: a 60 Hz screen adds up to 17 ms, and wireless or old mice a few more. Compare your own results on the same PC.
 Çoğu kişi 200-300 ms arasındadır. Ekran ve fare de sayıya dahildir: 60 Hz ekran 17 ms'ye kadar, kablosuz veya eski fare birkaç ms ekler. Kendi sonuçlarını aynı PC'de karşılaştır.
 
+Most people never open it, and nothing else in Windows depends on it.
+Çoğu kişi hiç açmaz ve Windows'ta başka bir şey ona bağlı değil.
+
 Most played
 En çok oynananlar
 
@@ -3870,6 +4458,9 @@ Move 1 file to the Recycle Bin ({1})
 Move 1 video to the Recycle Bin?
 1 video Geri Dönüşüm Kutusu'na taşınsın mı?
 
+Move closer to it, use the 5 GHz network, or plug in a cable.
+Yaklaş, 5 GHz ağı kullan ya da kablo tak.
+
 Move it
 Taşı
 
@@ -3878,6 +4469,9 @@ Sola taşı
 
 Move right
 Sağa taşı
+
+Move the ends of the bar to choose what to keep
+Kalacak kısmı seçmek için çubuğun uçlarını kaydır
 
 Move the pointer in here
 İmleci buraya getir
@@ -4008,11 +4602,23 @@ NBT kökü yanlış türde.
 Needed by a mod you have
 Bir modun buna ihtiyacı var
 
+Needed by one of these mods. Its author only allows downloads from the website.
+Bu modlardan biri istiyor. Yazarı yalnızca siteden indirmeye izin veriyor.
+
 Needed by the mod you chose
 Seçtiğin modun buna ihtiyacı var
 
 Needed by {0}.
 {0} için gerekli.
+
+Neither site knows this file. Ask your friend where it is from.
+İki site de bu dosyayı bilmiyor. Arkadaşına nereden aldığını sor.
+
+Neither site knows this file. Look on its author's page.
+İki site de bu dosyayı bilmiyor. Yazarının sayfasına bak.
+
+Neither your router nor the internet answered. Some networks block this kind of test, so if websites open, it does not mean much.
+Ne modem ne internet yanıt verdi. Bazı ağlar bu testi engeller; siteler açılıyorsa pek anlamı yok.
 
 netflix add
 netflix ekle
@@ -4046,6 +4652,12 @@ SleekHub'ın bildiği kadarıyla hiç
 
 New DPI, if it changes
 Yeni DPI, değişirse
+
+New episodes of the shows you watch or planned show up here once TVmaze knows their date.
+İzlediğin veya planladığın yapımların yeni bölümleri, TVmaze tarihini öğrenince burada görünür.
+
+New episodes of the shows you watch or planned show up here with their day and time.
+İzlediğin veya planladığın yapımların yeni bölümleri burada gün ve saatiyle görünür.
 
 New game session
 Yeni oyun oturumu
@@ -4107,6 +4719,12 @@ Sonraki bölüm
 Next picture
 Sonraki resim
 
+Next time you open a world to LAN there, it asks whether to share it.
+Orada bir dahaki sefere dünyayı LAN'a açınca paylaşılsın mı diye sorar.
+
+Next time: {0}. SleekHub has to be running, resting in the notification area is enough.
+Sonraki: {0}. SleekHub çalışıyor olmalı, bildirim alanında durması yeter.
+
 Next track
 Sonraki parça
 
@@ -4118,6 +4736,9 @@ Yanıt yok
 
 No app has that name.
 Bu adda bir uygulama yok.
+
+No background app is using a lot of memory or processor time right now.
+Şu an çok bellek veya işlemci kullanan arka plan uygulaması yok.
 
 No backups of this world yet.
 Bu dünyanın henüz yedeği yok.
@@ -4131,17 +4752,26 @@ Bot yok
 No clear trend
 Belirgin bir eğilim yok
 
+No click followed another too fast to be yours.
+Hiçbir tık senin olamayacak kadar hızlı gelmedi.
+
 No connection
 Bağlantı yok
 
 No controller found
 Oyun kolu bulunamadı
 
+No Counter-Strike 2 settings were found on this PC. They appear after you start the game once.
+Bu PC'de Counter-Strike 2 ayarı bulunamadı. Oyunu bir kez açınca görünür.
+
 No crashes in the last 30 days
 Son 30 günde çökme yok
 
 No date yet
 Henüz tarih yok
+
+No demos yet. Download one in the game under Watch › Your matches, and it shows up here.
+Henüz demo yok. Oyunda İzle › Maçların'dan indir, burada görünür.
 
 No duplicates over 1 MB.
 1 MB üstünde çift dosya yok.
@@ -4167,6 +4797,9 @@ Oyun yok
 No game has a profile yet.
 Henüz hiçbir oyunun profili yok.
 
+No game is running right now. Start one first.
+Şu an çalışan oyun yok. Önce birini başlat.
+
 No game without a limit matches "{0}".
 “{0}” ile eşleşen sınırsız oyun yok.
 
@@ -4182,6 +4815,12 @@ Eşleşen oyun yok
 No games match.
 Eşleşen oyun yok.
 
+No installed apps were found. Use Browse for a program.
+Kurulu uygulama bulunamadı. Program için Gözat'ı kullan.
+
+No installed game matches the current filters.
+Filtrelere uyan kurulu oyun yok.
+
 No installed games with a folder of their own were found.
 Kendi klasörü olan yüklü oyun bulunamadı.
 
@@ -4193,6 +4832,12 @@ Büyük geçici dosya bulunamadı.
 
 No limit
 Sınır yok
+
+No link is known, so {0} opens on its start page. You can paste the right link on the show's page.
+Bağlantı bilinmiyor, bu yüzden {0} ana sayfasında açılır. Doğrusunu yapımın sayfasına yapıştırabilirsin.
+
+No link is known, so {0}'s search opens. You can paste the right link on the show's page.
+Bağlantı bilinmiyor, bu yüzden {0} araması açılır. Doğrusunu yapımın sayfasına yapıştırabilirsin.
 
 No loader
 Yükleyici yok

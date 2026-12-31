@@ -1,5 +1,8 @@
 # Chinese, simplified. English, then the translation, then an empty line. Texts that are not here show in English.
 
+"Record what happened" keeps recording while you play. Turn it off if you do not use it.
+“录制发生的事情”会在你玩游戏时持续录制。不用就关掉。
+
 (from {0})
 （来自 {0}）
 
@@ -21,6 +24,9 @@
 1 action
 1 个操作
 
+1 action read, as Minecraft last saved them. Mods that keep their keys in a file of their own are not included.
+已读取 1 个操作，以 Minecraft 上次保存为准。将按键存在自己文件中的模组不包括在内。
+
 1 app
 1 个应用
 
@@ -32,6 +38,9 @@
 
 1 area
 1 个区域
+
+1 area of 512 × 512 blocks. Drag to move, scroll to zoom.
+1 个 512 × 512 方块的区域。拖动移动，滚轮缩放。
 
 1 change
 1 项更改
@@ -86,6 +95,9 @@
 
 1 file skipped because they are in use or changed.
 1 个文件被跳过，因为正在使用或已更改。
+
+1 file with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
+1 个文件有多余副本，共 {1}{2}。内容相同的副本，不论名称。
 
 1 file with extra copies, {d} in all.
 1 个文件有多余副本，共 {d}。
@@ -173,6 +185,9 @@
 
 1 mod will be copied.
 将复制 1 个模组。
+
+1 mod. Send the file to your friend, who opens it here in SleekHub.{1}
+1 个模组。把文件发给朋友，对方在 SleekHub 的这里打开。{1}
 
 1 older version
 1 个旧版本
@@ -348,6 +363,9 @@ Minecraft {1} 有 1 个更新。
 A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
 备份是保存在 SleekHub 文件夹中的 zip 副本。还原时会作为新世界添加，不会覆盖任何现有内容。
 
+A bug in the game, a mod or an overlay wrote where it should not.
+游戏、模组或覆盖层的错误写入了不该写的位置。
+
 A cable would help more than anything else.
 用网线最有效。
 
@@ -362,6 +380,9 @@ A copy of {0}
 
 A crash report was written during this try.
 这次尝试产生了崩溃报告。
+
+A deprecated engine kept for old scripts. Current PowerShell is not affected.
+为旧脚本保留的弃用引擎。不影响当前 PowerShell。
 
 A file is damaged
 有文件损坏
@@ -390,8 +411,14 @@ A game no longer in the library
 A key is saved
 已保存密钥
 
+A legacy file transfer tool for network equipment.
+用于网络设备的旧式文件传输工具。
+
 A legacy, unencrypted remote terminal.
 过时且未加密的远程终端。
+
+A lower resolution can be a choice, for more speed. If it was not yours, the display settings can put it back.
+较低的分辨率可能是为了速度而选。如果不是你选的，可在显示设置中改回。
 
 A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
 缺少或重复的模组会让 Minecraft 在窗口出现前就停止。整合包体检能找出来。
@@ -441,6 +468,9 @@ a part of the program was not found.
 A part the game needs is missing
 缺少游戏需要的组件
 
+A private network such as Tailscale or Radmin VPN: everyone installs it once
+Tailscale 或 Radmin VPN 等专用网络：每人安装一次
+
 A quiet notification while a game is running. Windows may hold it back in full screen.
 游戏运行时的安静通知。全屏时 Windows 可能会暂缓显示。
 
@@ -450,14 +480,38 @@ A reasonable number.
 A removed game
 已移除的游戏
 
+A restart clears out programs that have grown over time. Choose Restart, since Shut down keeps part of Windows asleep.
+重启会清除逐渐膨胀的程序。请选择“重启”，因为“关机”会让部分 Windows 处于休眠。
+
+A running server would write over the restored world.
+正在运行的服务器会覆盖还原的世界。
+
 A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
 方案会记住哪些模组已启用。切换只会启用或停用模组，不会下载或删除任何内容。
+
+A shortcut to Microsoft 365 online. Installed Office apps are not affected.
+Microsoft 365 在线版的快捷方式。不影响已安装的 Office 应用。
+
+A shortcut with the same name is already in the Startup folder.
+启动文件夹中已有同名快捷方式。
+
+A shortcut with the same name was saved earlier. Scan again and repeat this.
+之前已保存过同名快捷方式。请重新扫描后再试。
+
+A show moves here when you mark its last episode as watched.
+将最后一集标为已看后，节目会移到这里。
+
+A show that has ended moves here when you mark its last episode as watched.
+已完结的节目在最后一集标为已看后会移到这里。
 
 A small file for your friend: names, versions and checksums of your mods
 给朋友的小文件：你的模组名称、版本和校验值
 
 A touch of colour in the page and the cards.
 给页面和卡片加一点颜色。
+
+A tunnel such as playit.gg or e4mc: easier, nothing to change on the router
+playit.gg 或 e4mc 等隧道：更简单，无需改动路由器
 
 A web address
 网址
@@ -516,6 +570,9 @@ Accent colour
 Accidental double clicks
 意外双击
 
+Account tokens and user names in paths are hidden.
+账号令牌和路径中的用户名已隐藏。
+
 Achievements
 成就
 
@@ -566,6 +623,9 @@ Add key
 
 Add mod files
 添加模组文件
+
+Add mods here. Whatever they need is added with them.
+在这里添加模组。它们需要的内容会一并添加。
 
 Add MP3, WAV or other sound files from this PC. They stay where they are.
 添加此电脑上的 MP3、WAV 或其他声音文件。文件留在原处。
@@ -648,6 +708,9 @@ Address copied
 Address not found
 找不到地址
 
+Adds Bing web results to Windows Search.
+在 Windows 搜索中加入必应网页结果。
+
 Adds sleekhub_practice.cfg, so one short command is enough
 添加 sleekhub_practice.cfg，一条短命令就够了
 
@@ -666,6 +729,9 @@ Advertising ID
 Adverts and suggestions, nothing removed
 广告和建议，不会删除任何东西
 
+Adverts, tips and feeds, turned off with settings Microsoft documents.
+广告、提示和资讯流，用 Microsoft 公开说明的设置关闭。
+
 After
 之后
 
@@ -680,6 +746,9 @@ After playing
 
 After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
 关闭游戏后，SleekHub 会查找存档有变化的文件夹并保留副本。判断可能有误，游戏的“存档”标签会显示结果。你自己设置的不会改变。
+
+Air times from AniList, {0}. Crunchyroll and Netflix can add an episode later than it airs in Japan.
+播出时间来自 AniList，{0}。Crunchyroll 和 Netflix 可能比日本播出晚上线。
 
 Airing
 连载中
@@ -717,6 +786,9 @@ All recognised mods are up to date.
 All round
 全能
 
+All Steam games are up to date, as far as Steam has noticed. It only finds new updates while it is open.
+据 Steam 所知，所有游戏都是最新的。它只有打开时才会发现新更新。
+
 All subjects
 所有主题
 
@@ -728,6 +800,9 @@ All users
 
 All {0}
 全部 {0}
+
+All {0} files are downloaded from Modrinth when a friend imports it.
+朋友导入时，全部 {0} 个文件都从 Modrinth 下载。
 
 All {0} mods are ready for {1}
 全部 {0} 个模组都支持 {1}
@@ -747,6 +822,15 @@ Also worked: {t}
 Always this loud
 始终保持此音量
 
+An answer takes {n} ms and nothing worth mentioning got lost. If a game still lags, its own server is the likely reason.
+响应需 {n} 毫秒，几乎没有丢失。如果游戏仍然卡顿，多半是其服务器的问题。
+
+An answer takes {n} ms and that varies by {n1} ms. A download on this or another device can cause it.
+响应需 {n} 毫秒，波动 {n1} 毫秒。可能是本机或其他设备在下载。
+
+An answer takes {n} ms. Shooters and fighting games will feel late.
+响应需 {n} 毫秒。射击和格斗游戏会感到延迟。
+
 An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
 一个空的 Prism 实例，供你添加模组。SleekHub 只提供适合的模组，并自动添加所需依赖。
 
@@ -762,14 +846,35 @@ An older part of DirectX is missing
 An older Visual C++ is missing
 缺少旧版 Visual C++
 
+An outdated, insecure file-sharing protocol that Microsoft recommends removing. Only very old network devices need it.
+过时且不安全的文件共享协议，Microsoft 建议移除。只有很旧的网络设备需要。
+
+An unexpected program connected to the helper channel.
+意外的程序连接到了助手通道。
+
 and {n} more
 以及另外 {n} 个
+
+AniList lists neither Crunchyroll nor Netflix for this show. It may still be there in your country.
+AniList 未列出此节目的 Crunchyroll 或 Netflix。你所在的国家仍可能有。
 
 AniList sent an unexpected reply.
 AniList 返回了意外的响应。
 
 Anime page
 动漫页面
+
+Another app already uses that shortcut. Pick a different one in Settings › General.
+该快捷键已被其他应用使用。请在“设置 › 常规”中另选。
+
+Another app already uses that shortcut. Pick a different one on the Soundboard page.
+该快捷键已被其他应用使用。请在音效板页面另选。
+
+Another app is using the clipboard. Try again.
+其他应用正在使用剪贴板，请重试。
+
+Another copy named {0} is already in the mods folder.
+模组文件夹中已有另一个名为 {0} 的副本。
 
 Another game is in the same folder.
 同一文件夹中有另一款游戏。
@@ -780,8 +885,23 @@ Another installation of yours
 Another one
 换一个
 
+Another program is using the clipboard. Try again.
+其他应用正在使用剪贴板，请重试。
+
+Another program may have changed the saved shortcut, so it was not put back. It is still at {0}.
+其他程序可能更改了保存的快捷方式，因此没有放回。它仍在 {0}。
+
 Another program opens in its place
 打开的是另一个程序
+
+Another program or server already uses this port. Stop it, or pick another port.
+该端口已被其他程序或服务器占用。请停止它或换一个端口。
+
+Another program that draws over the game stopped it
+另一个在游戏上绘制的程序使它停止
+
+Another SleekHub is open on this PC.\n\nRight-click its icon next to the clock, choose Quit, and start this one again.
+此电脑上已打开另一个 SleekHub。\n\n右键点击时钟旁的图标，选择“退出”，然后重新启动这个。
 
 Any font installed on this PC.
 这台电脑上的任意字体。
@@ -834,6 +954,12 @@ Applying changes…
 Apps
 应用
 
+Apps cannot link adverts to your account's ID. You may still see adverts.
+应用无法将广告与你的账户 ID 关联。你仍可能看到广告。
+
+Apps that came with Windows. The Store, Defender, drivers and shared components are never listed.
+随 Windows 附带的应用。绝不会列出商店、Defender、驱动和共享组件。
+
 Armor, Tools, and Weapons
 盔甲、工具和武器
 
@@ -864,11 +990,20 @@ Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you 
 Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
 向 Steam、Epic、GOG 和固定的网站查询。关闭后只使用此电脑上已有的图片。
 
+At least one copy of each file stays. Space is freed once the Recycle Bin is emptied.
+每个文件至少保留一份。清空回收站后才会释放空间。
+
+At {n}° parts slow themselves down to cool off. Check for dust, blocked air and fans that have stopped.
+达到 {n}° 时硬件会自动降速散热。请检查灰尘、通风受阻和停转的风扇。
+
 Attack or destroy
 攻击/摧毁
 
 Automatic
 自动
+
+Automatically installed promotional apps
+自动安装的推广应用
 
 Average on days played
 玩游戏的日子平均
@@ -897,6 +1032,9 @@ Back up what matters on that drive
 Back up worlds after playing
 游戏后备份世界
 
+Back up your saves first, on the Saves tab here
+先在此处的“存档”标签页备份存档
+
 Background
 后台
 
@@ -914,6 +1052,9 @@ Background picture
 
 Background recording
 后台录制
+
+Background recording uses the GPU's video encoder while you play.
+后台录制会在游戏时占用显卡的视频编码器。
 
 Backing up
 正在备份
@@ -1161,6 +1302,12 @@ Change {0}?
 Changed
 已更改
 
+Changed again since, by you or another program: {0}. Undoing replaces that newer setting with the original.
+此后又被你或其他程序更改：{0}。撤销会用原始设置替换较新的设置。
+
+Changed again since, by you or another program: {0}. Undoing replaces that newer setting with the original. A newer shortcut is left alone.
+此后又被你或其他程序更改：{0}。撤销会恢复原始设置。较新的快捷方式不会改动。
+
 Changed from version {0} to {1}
 版本从 {0} 变为 {1}
 
@@ -1169,6 +1316,9 @@ Changed, now version {0}
 
 changelog mods updates release notes
 更新日志 模组 更新 版本说明
+
+Changes the active power plan from Power saver to Balanced.
+将电源计划从节能改为平衡。
 
 changes timeline installed updated driver new
 更改 历史 安装 更新 驱动 新增
@@ -1191,6 +1341,9 @@ Check for new episodes
 Check for updates
 检查更新
 
+Check for updates first. If it still happens, turn off one of the mods named in this line.
+先检查更新。如果仍然出现，请关闭此行提到的其中一个模组。
+
 Check keyboard, mouse and controller.
 检查键盘、鼠标和手柄。
 
@@ -1200,8 +1353,14 @@ Check now
 Check prices
 查看价格
 
+Check that Windows uses your monitor's full refresh rate. New monitors are often left at 60 Hz.
+检查 Windows 是否使用显示器的最高刷新率。新显示器常停留在 60 Hz。
+
 Check the API key in Settings.
 请在设置中检查 API 密钥。
+
+Check the drive's health under Tools, Drive health
+在“工具”的“驱动器健康”中检查驱动器状态
 
 Check the files in Steam
 在 Steam 中检查文件
@@ -1263,6 +1422,12 @@ Choose a game or add a program
 Choose a Minecraft version.
 选择一个 Minecraft 版本。
 
+Choose a newer Java for the instance in Prism: Edit, Settings, Java.
+在 Prism 中为实例选择更新的 Java：Edit、Settings、Java。
+
+Choose a number from 1024 to 65535. Minecraft's own is 25565.
+选择 1024 到 65535 之间的数字。Minecraft 默认为 25565。
+
 Choose a picture
 选择图片
 
@@ -1275,8 +1440,14 @@ Choose a service
 Choose a video
 选择视频
 
+Choose an .exe file or a shortcut to one.
+选择 .exe 文件或其快捷方式。
+
 Choose an app
 选择应用
+
+Choose another output device in Windows and try again
+在 Windows 中选择其他输出设备后重试
 
 Choose at least half a second
 至少选半秒
@@ -1302,6 +1473,9 @@ Choose from 1 to 1000.
 Choose how long you want to play each week.
 决定每周想玩多久。
 
+Choose Installed Files on the page Steam opens
+在 Steam 打开的页面中选择“已安装文件”
+
 Choose Manage, then Files
 选择“管理”，再选“文件”
 
@@ -1314,8 +1488,14 @@ Choose Prism Launcher
 Choose sounds
 选择声音
 
+Choose the folder with your files on the show's page.
+在节目页面选择存放你文件的文件夹。
+
 Choose the game
 选择游戏
+
+Choose the game's own folder, not a whole drive.
+请选择游戏自己的文件夹，而不是整个驱动器。
 
 Choose the game's program.
 选择游戏的程序。
@@ -1326,11 +1506,20 @@ Choose the game. SleekHub looks for the usual reasons and changes nothing by its
 Choose the other installation first.
 先选另一个安装。
 
+Choose the prismlauncher.exe file in its folder.
+请选择其文件夹中的 prismlauncher.exe。
+
 Choose the save folder first.
 请先选择存档文件夹。
 
+Choose the service on the show's page. SleekHub remembers it.
+在节目页面选择服务，SleekHub 会记住。
+
 Choose where to keep the list
 选择列表保存位置
+
+Choose which GPU each game uses and turn on optimisations for windowed games.
+选择每款游戏使用的显卡，并开启窗口化游戏优化。
 
 Choose your USB stick or a folder
 选择你的 U 盘或文件夹
@@ -1377,6 +1566,9 @@ Click here and press a key
 Click here and press the keys
 点这里，然后按下按键
 
+Click slowly a few times with each button.
+用每个按键慢慢点击几次。
+
 Click the box and press the keys. Backspace turns it off.
 点击方框，然后按下按键。Backspace 可关闭。
 
@@ -1413,11 +1605,20 @@ Close other programs before playing
 Close Prism Launcher first
 先关闭 Prism Launcher
 
+Close recording and overlay programs and try again
+关闭录制和覆盖层程序后重试
+
 Close results
 关闭结果
 
 Close the game first.
 先关闭游戏。
+
+Close the game first. A world copied while it is being saved can come out broken.
+请先关闭游戏。保存过程中复制的世界可能会损坏。
+
+Close the game first. Its mods cannot be changed while it uses them.
+请先关闭游戏。使用中的模组无法更改。
 
 Close them for one try: {0}.
 先关闭它们试一次：{0}。
@@ -1425,8 +1626,17 @@ Close them for one try: {0}.
 Close your game first
 先关闭你的游戏
 
+Close your game first. SleekHub is still counting its playtime.
+请先关闭游戏。SleekHub 仍在记录游戏时间。
+
+Close your own modpack first. Its mods cannot be changed while it runs.
+请先关闭你自己的整合包。运行时无法更改模组。
+
 Close {0} first
 请先关闭 {0}
+
+Close {0} first. Its files cannot be changed while it uses them.
+请先关闭 {0}。使用中的文件无法更改。
 
 Closed the connection
 连接已关闭
@@ -1503,6 +1713,9 @@ Compare your month with friends by swapping a small file.
 Compare your pack with a friend's and get what is missing.
 和朋友的整合包比较,获取缺少的内容。
 
+Compare your processor with the game's minimum
+将你的处理器与游戏的最低要求比较
+
 Compared with {0}, {1} {2}.
 与 {0} 相比：{1} {2}。
 
@@ -1568,6 +1781,12 @@ Copied
 
 Copied {n} to {1}.
 已将 {n} 个复制到 {1}。
+
+Copies of web pages. Passwords, history and logins are kept.
+网页副本。密码、历史和登录状态会保留。
+
+Copies with the same contents, whatever their names.
+内容相同的副本，不论名称。
 
 Copy
 复制
@@ -1650,11 +1869,20 @@ Could not save:
 Could not save: {t}
 无法保存：{t}
 
+Counted by SleekHub since {0}. Hours from before that are not included.
+由 SleekHub 自 {0} 起统计，不含之前的时长。
+
 Counted by SleekHub while it was running.
 由 SleekHub 在运行期间统计。
 
 Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
 此电脑上未找到 Counter-Strike 2。准星、练习命令和启动选项仍可使用。通过 Steam 安装后会显示设置和录像。
+
+Counter-Strike 2 was not found, so there is nowhere to look for demos.
+找不到 Counter-Strike 2，因此无处查找录像。
+
+Counter-Strike has not saved any settings on this PC yet.
+Counter-Strike 尚未在此电脑上保存任何设置。
 
 covers playtime
 封面 游戏时长
@@ -1667,6 +1895,9 @@ Crash dumps and error reports
 
 Crashes
 崩溃
+
+Crashes of your games in the last 30 days, from what Windows and Minecraft wrote down.
+你的游戏最近 30 天的崩溃，来自 Windows 和 Minecraft 的记录。
 
 Create
 创建
@@ -1704,6 +1935,9 @@ CurseForge 接受了密钥。
 CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
 CurseForge 的免费密钥只发给个人而非应用。登录其控制台，复制 API 密钥并粘贴到这里。密钥会按你的 Windows 账户加密，且只发送给 CurseForge。
 
+CurseForge needs an API key. Add yours in Settings.
+CurseForge 需要 API 密钥。请在设置中添加。
+
 CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
 CurseForge 只响应有密钥的应用。密钥免费，一分钟即可获取。Modrinth 无需密钥。
 
@@ -1733,6 +1967,9 @@ Dashboard and monitoring
 
 Data
 数据
+
+Dates from TVmaze, {0}. They are for the first showing, so your country can get an episode later.
+日期来自 TVmaze，{0}。为首播日期，你所在国家可能更晚。
 
 Day by day
 按天
@@ -1817,6 +2054,9 @@ Details
 
 Details are in the log.
 详情见日志。
+
+Diagnostic files saved when an app crashed.
+应用崩溃时保存的诊断文件。
 
 Did not answer like a Minecraft server
 响应不像 Minecraft 服务器
@@ -1926,6 +2166,9 @@ Downloads the server files from Mojang and the mod loader's own site. That takes
 Drag the ends to choose what to keep
 拖动两端选择保留部分
 
+Drag the file onto the page, or press Select a file and choose it, then save
+将文件拖到页面上，或点击 Select a file 选择后保存
+
 Drag to move the map, scroll to zoom.
 拖动可移动地图，滚轮缩放。
 
@@ -1968,17 +2211,29 @@ Dynamic
 Dynamic quadrant
 动态四分之一
 
+Each game gets a folder in {0}. Videos of no known game stay where they are. You can undo this right afterwards.
+每款游戏在 {0} 中有一个文件夹。未知游戏的视频保持原位。之后可立即撤销。
+
 Each launcher asks you where to put the game.
 各启动器会询问游戏的安装位置。
 
+Each of these turns something off. Read what it does before choosing it.
+每一项都会关闭某个功能。选择前请先阅读说明。
+
 Each one uses memory from the moment you sign in.
 每个应用从你登录起就占用内存。
+
+Each video is in its game's folder already, or nothing says which game it is of.
+每个视频都已在其游戏的文件夹中，或无法判断属于哪款游戏。
 
 Earlier
 更早
 
 Easy
 简单
+
+Easy to live with. Anything that cannot be undone says so.
+对日常使用影响不大。无法撤销的会注明。
 
 Edit details
 编辑详情
@@ -1988,6 +2243,9 @@ Edit {0}
 
 Education
 教育
+
+Either the processor is too old for this game, or an overclock makes it fail.
+可能是处理器太旧，也可能是超频导致出错。
 
 Elevated worker failed
 管理员助手失败
@@ -2169,6 +2427,12 @@ Everything is listed in the Restore Center.
 Everything is sorted
 全部整理好了
 
+Everything SleekHub recognises here is up to date.
+SleekHub 在这里能识别的都是最新的。
+
+Everything SleekHub recognises is up to date.
+SleekHub 能识别的都是最新的。
+
 Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
 一切都留在此电脑上。SleekHub 没有广告、没有账号、不跟踪使用情况。
 
@@ -2192,6 +2456,9 @@ Facebook 应用
 
 Fade it into the background
 融入背景
+
+Faded to {0}% here, so that text stays readable on this picture.
+此处淡化到 {0}%，以保证文字在图片上可读。
 
 Failed
 失败
@@ -2229,6 +2496,9 @@ Fewer notifications.
 Fewer personalised promotions.
 个性化推广更少。
 
+Fewer programs opening at sign-in. You can still start it yourself.
+登录时启动的程序更少。你仍可自行启动。
+
 Fewer promotions on the lock screen.
 锁屏上的推广更少。
 
@@ -2264,6 +2534,9 @@ Find a series
 
 Find a show
 查找剧集
+
+Find a show under Discover and choose Start watching. It then waits here with the next episode, whichever service it is on.
+在“发现”中找到节目并选择“开始观看”。无论在哪个服务，它都会带着下一集在这里等你。
 
 Find an anime
 查找动漫
@@ -2301,6 +2574,9 @@ Find problems
 Find the bad mod
 找出有问题的模组
 
+Find the game in the Xbox app and open its ••• menu
+在 Xbox 应用中找到游戏并打开 ••• 菜单
+
 Find the games you and your friends all own.
 找出你和朋友都有的游戏。
 
@@ -2315,6 +2591,12 @@ Finding out what is needed…
 
 Finding out what they need…
 正在找出它们需要什么…
+
+Finding the bad mod: try {0}, at most 1 try left
+正在查找问题模组：第 {0} 次，最多还剩 1 次
+
+Finding the bad mod: try {0}, at most {n1} tries left
+正在查找问题模组：第 {0} 次，最多还剩 {n1} 次
 
 Finds missing files and packages when a game does not open.
 游戏打不开时查找缺少的文件和组件。
@@ -2349,6 +2631,9 @@ Firefox 缓存
 First shown on {0}
 首播 {0}
 
+Five rounds. Click as soon as the field turns green. The space bar works too.
+共五轮。区域变绿时立即点击，空格键也可以。
+
 Fix the memory
 调整内存
 
@@ -2366,6 +2651,9 @@ Font
 
 Food
 食物
+
+For discontinued Windows Mixed Reality headsets.
+用于已停产的 Windows Mixed Reality 头显。
 
 For modded games
 适合装模组的游戏
@@ -2400,6 +2688,9 @@ Found
 Found automatically
 自动找到
 
+Found in {0}. You can change that on its Saves tab.
+位于 {0}。可在“存档”标签页更改。
+
 Found it: {0}
 已找到：{0}
 
@@ -2415,11 +2706,20 @@ Free games
 Free now
 现在免费
 
+Free some space, for example in the Cleanup Center.
+释放一些空间，例如在清理中心。
+
 Free space
 可用空间
 
 Free up space
 释放空间
+
+Frees its disk space and removes it from Start. Any data stored only in the app is lost.
+释放磁盘空间并从“开始”移除。仅存于应用内的数据会丢失。
+
+Frees the memory its background processes use. Removes the widgets button from the taskbar.
+释放其后台进程占用的内存，并移除任务栏上的小组件按钮。
 
 Frees up to {0}.
 最多释放 {0}。
@@ -2438,6 +2738,9 @@ Friend's pack
 
 Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
 朋友只有在你有虚拟音频线时才能在语音中听到：把声音播放到它，并在 Discord 中选作麦克风。SleekHub 不会安装。
+
+Friends in the same network use it under Multiplayer › Direct Connection.
+同一网络的朋友在“多人游戏 › 直接连接”中使用它。
 
 Friends see the names and addresses
 朋友能看到名称和地址
@@ -2480,6 +2783,9 @@ Full in about 1 week
 
 Full in about {n} weeks
 约 {n} 周后满
+
+Full processor speed when needed, at the cost of some battery life.
+需要时处理器全速运行，会多耗一些电池。
 
 Full processor speed when needed.
 需要时处理器全速运行。
@@ -2607,11 +2913,26 @@ GitHub could not be reached. Check your connection.
 GitHub did not answer in time.
 GitHub 没有及时回应。
 
+GitHub did not show the release page (error {0}).
+GitHub 未显示发布页面（错误 {0}）。
+
+GitHub is answering too many questions from your connection. Try again in an hour.
+GitHub 收到来自你网络的请求过多。请一小时后再试。
+
 Give the game a name.
 给游戏起个名字。
 
+Give the instance more memory in Prism: Edit, Settings, Java, Maximum memory allocation. 4 to 8 GB suits most modpacks.
+在 Prism 中为实例分配更多内存：Edit、Settings、Java、Maximum memory allocation。多数整合包 4 到 8 GB 即可。
+
+Give the modpack a name of up to 80 letters.
+为整合包取一个不超过 80 个字的名称。
+
 Give the modpack a name.
 给整合包起个名字。
+
+Give the server a name of up to 60 letters.
+为服务器取一个不超过 60 个字的名称。
 
 Give {0} {1}?
 给 {0} 分配 {1}？
@@ -2715,6 +3036,9 @@ Hardware monitor
 has it
 拥有
 
+Has no mod loader. Open Sleek Host from here instead when you want to share a world.
+没有模组加载器。想分享世界时，请从这里打开 Sleek Host。
+
 have it
 拥有
 
@@ -2760,8 +3084,14 @@ Highest at this size
 Highlight players (spectator)
 高亮玩家（旁观者）
 
+Holds back Windows Update installs and notifications while a game runs. On by default.
+游戏运行时暂缓 Windows 更新的安装和通知。默认开启。
+
 Home
 主页
+
+Host a match under Play › Practice, open the console, paste and press Enter.
+在“开始 › 练习”中创建比赛，打开控制台，粘贴并按 Enter。
 
 host multiplayer minecraft hosting
 服务器 多人 我的世界 开服
@@ -2835,6 +3165,9 @@ How to move it
 How to use it
 使用方法
 
+How Windows balances speed and power use.
+Windows 如何平衡速度与耗电。
+
 How your drives are doing, and when they will be full.
 硬盘状况如何,什么时候会满。
 
@@ -2871,6 +3204,21 @@ Icons by Lucide, ISC licence. Not affiliated with Microsoft, Valve, Epic Games, 
 If it works, the old folder goes to the Recycle Bin. If it does not, SleekHub goes back to the old one and the copy goes there instead.
 如果可用，旧文件夹会移到回收站。如果不行，SleekHub 会恢复使用旧的，副本则移到回收站。
 
+If something turns up later, Go back on the Mods tab puts the old versions in again.
+如果之后出现问题，“模组”标签页中的“返回”会换回旧版本。
+
+If Steam Cloud is on for Counter-Strike, Steam may bring back the settings from your account when the game starts. If that happens, turn Steam Cloud off for the game and use the copy again.
+如果 Counter-Strike 开启了 Steam 云，启动时 Steam 可能会恢复账号中的设置。若发生这种情况，请为该游戏关闭 Steam 云并再次使用副本。
+
+If the other drive is not in the list, add it first in Steam under Settings › Storage.
+如果列表中没有另一个驱动器，请先在 Steam 的“设置 › 存储”中添加。
+
+If there is none, uninstall the game there and install it again on the other drive
+如果没有，请在那里卸载游戏并重新安装到另一个驱动器
+
+Images and media Discord has already shown you.
+Discord 已向你显示过的图片和媒体。
+
 Import a modpack file
 导入整合包文件
 
@@ -2883,14 +3231,29 @@ in 1 day {n1} h
 in all
 总计
 
+In Counter-Strike: Settings › Game › Crosshair › Share or Import.
+在 Counter-Strike 中：设置 › 游戏 › 准星 › 分享或导入。
+
+In one to two minutes. To stop it, open SleekHub and press Do not turn off, or use the SleekHub icon by the clock.
+将在一到两分钟内执行。要停止，请打开 SleekHub 点击“不要关机”，或使用时钟旁的图标。
+
 In place
 已就位
+
+In Prism Launcher you can also do this under Accounts › Manage Accounts › Manage Skins.
+在 Prism Launcher 中也可以：Accounts › Manage Accounts › Manage Skins。
 
 In progress
 进行中
 
+In Steam: Properties › General › Launch options.
+在 Steam 中：属性 › 通用 › 启动选项。
+
 In the game's backups
 在游戏的备份中
+
+In the same home network they use {0}. For friends elsewhere, one of these is needed. SleekHub does not change your router or firewall, so these steps are yours.
+在同一家庭网络中使用 {0}。其他地方的朋友需要以下方式之一。SleekHub 不会更改路由器或防火墙，这些步骤需你自己完成。
 
 In use
 使用中
@@ -2940,6 +3303,12 @@ Install it
 Install it and open it once. Then the modpacks have a place to go.
 安装并打开一次，整合包就有存放位置了。
 
+Install it, or choose its location in Settings.
+请安装它，或在设置中选择其位置。
+
+Install the current Visual C++ packages from Microsoft, both x64 and x86
+安装 Microsoft 当前的 Visual C++ 组件包，x64 和 x86 都要
+
 Install this one yourself
 这个需自行安装
 
@@ -2963,6 +3332,9 @@ Installed here
 
 Installed or last updated on this day
 这一天安装或更新
+
+Installed or last updated on this day, version {0}
+当天安装或更新，版本 {0}
 
 Installed, version {0}
 已安装，版本 {0}
@@ -2994,6 +3366,15 @@ Is it your Wi-Fi, your provider or the game?
 Is your screen running as fast as it can?
 你的屏幕是否以最高速度运行?
 
+It appears once you have played a game that has a cover.
+玩过有封面的游戏后就会出现。
+
+It came out a little over the limit. Keep a bit less of it and try again.
+结果略微超出限制。请少保留一点再试。
+
+It comes with SleekHub. Add it under Play together.
+它随 SleekHub 附带。请在“一起玩”中添加。
+
 It could not be reinstalled
 无法重新安装
 
@@ -3024,11 +3405,35 @@ It goes back to what it was, unless you changed it yourself in between.
 It goes to the Recycle Bin.
 会移到回收站。
 
+It goes up and down too much to name a date.
+起伏太大，无法给出日期。
+
+It got stuck in a circle. This is nearly always a bug in the game or a mod.
+它陷入了循环。这几乎总是游戏或模组的错误。
+
+It grew by about {0} a week. At that pace it takes more than two years to fill.
+每周约增加 {0}。照此速度需两年以上才会满。
+
+It grew by about {0} a week. This is the trend so far, not a promise: one big game changes it.
+每周约增加 {0}。这是目前的趋势而非保证：一款大型游戏就会改变。
+
+It happens often. If other games crash too, test the PC's memory with Windows Memory Diagnostic
+这种情况经常发生。如果其他游戏也崩溃，请用 Windows 内存诊断测试内存
+
+It has been hot for a minute. Check that the PC's vents are clear and its fans are turning.
+已持续高温一分钟。请检查通风口是否畅通、风扇是否转动。
+
+It has had a minute to save. Ending it now can lose what was built in the last few minutes.
+它已有一分钟用于保存。现在结束可能会丢失最近几分钟的建造内容。
+
 It has more memory than it needs
 内存多于所需
 
 It has no files to download.
 没有可下载的文件。
+
+It has no window to close. You can end it, but unsaved work in it would be lost.
+它没有可关闭的窗口。可以结束它，但未保存的内容会丢失。
 
 It has to start with https:// and lead to the list your friend shares.
 必须以 https:// 开头并指向朋友共享的列表。
@@ -3036,14 +3441,35 @@ It has to start with https:// and lead to the list your friend shares.
 It has too little memory
 内存太少
 
+It holds {0}, {1} and {2}. Your library, playtime, pins, mod sets and settings are replaced. Your games and the Restore Center's history stay as they are.
+其中包含 {0}、{1} 和 {2}。你的游戏库、时长、固定项、模组组合和设置会被替换。游戏和还原中心的历史保持不变。
+
 It is a draw so far
 目前平局
+
+It is at {n}%, spread over many programs. No single one stands out.
+当前为 {n}%，分散在许多程序中，没有特别突出的。
 
 It is in {0}.
 位于 {0}。
 
+It is made for Fabric, and this installation uses {1}.
+它适用于 Fabric，而此安装使用 {1}。
+
+It is made for Quilt, and this installation uses {1}.
+它适用于 Quilt，而此安装使用 {1}。
+
 It is one of your favourites.
 这是你的收藏之一。
+
+It is only on CurseForge, which needs a key in Settings.
+只在 CurseForge 上提供，需要在设置中填写密钥。
+
+It is open now. Files it is using will be skipped.
+当前已打开，正在使用的文件会被跳过。
+
+It is probably not made for this Minecraft version or clashes with another mod. Update it or turn it off.
+它可能不适用于此 Minecraft 版本，或与其他模组冲突。请更新或关闭它。
 
 It is still open in the background
 仍在后台运行
@@ -3051,17 +3477,38 @@ It is still open in the background
 It is your world
 这是你的世界
 
+It keeps browser processes in the background to refresh news.
+在后台保留浏览器进程以刷新新闻。
+
+It met something it was not made for and gave up. The game's own log often says more.
+它遇到了无法处理的情况而放弃。游戏自己的日志往往有更多信息。
+
 It needs the least time of all your unfinished games.
 在你未通关的游戏中耗时最短。
 
+It needs version {0}, but {1} is installed.
+需要版本 {0}，但安装的是 {1}。
+
 It noted: {0} This mostly means that an older Visual C++ is missing.
 记录：{0} 这通常表示缺少旧版 Visual C++。
+
+It noticed that something was badly wrong and closed on purpose.
+它发现严重问题并主动关闭。
+
+It only runs while open. Its notifications may stop.
+只在打开时运行。它的通知可能会停止。
 
 It only serves advertising.
 它只用于广告。
 
 It opened and crashed
 打开后崩溃
+
+It ran out of memory. Close other programs or change the memory setting.
+内存耗尽。请关闭其他程序或更改内存设置。
+
+It read memory that was not its own. That is most often a bug in the game, a mod, or a damaged file.
+它读取了不属于自己的内存。多为游戏错误、模组或文件损坏。
 
 It should run, with one thing to look at
 应该能运行，有一处值得看看
@@ -3075,11 +3522,20 @@ It starts with the updates
 It took away or blocked {0}. Look in its history before you allow anything: only allow it when you are sure where the game came from.
 它移除或阻止了 {0}。允许之前先查看历史记录，仅在确定游戏来源时才允许。
 
+It uses memory from the moment you sign in, even if you do not open it.
+即使不打开，从登录起就占用内存。
+
 It uses Prism's default, normally
 使用 Prism 默认值，通常为
 
 It uses {0} now.
 现在使用 {0}。
+
+It uses {n}% of the processor. The rest is still free, so this matters most while a game runs.
+它占用 {n}% 的处理器。其余仍空闲，因此主要在运行游戏时才有影响。
+
+It was busy {n}% of the time. {1}Updates, downloads and virus scans do this, and it usually passes.
+{n}% 的时间处于繁忙。{1}更新、下载和病毒扫描会这样，通常会过去。
 
 it was changed since the scan
 扫描后已更改
@@ -3093,8 +3549,26 @@ It would land outside the installation.
 It would write its own copy of this setting back.
 它会把自己保存的这项设置写回去。
 
+It would write its own settings back when it closes.
+它关闭时会写回自己的设置。
+
+It writes its settings when it closes, so a copy made now could miss your last changes.
+它在关闭时写入设置，因此现在的副本可能缺少最近的更改。
+
+Its author does not allow other apps to download it. Drop the file onto Prism Launcher afterwards.
+作者不允许其他应用下载。之后请将文件拖到 Prism Launcher。
+
+its author only allows downloads from the website
+作者只允许从网站下载
+
 Its author only allows downloads from the website, so SleekHub cannot update it.
 作者只允许从网站下载，SleekHub 无法更新它。
+
+Its author only allows downloads from the website.
+作者只允许从网站下载。
+
+Its developer has posted nothing on Steam yet.
+开发者尚未在 Steam 上发布内容。
 
 Its file is missing
 文件不见了
@@ -3104,6 +3578,12 @@ Its files, Windows' packages and the drive look fine. Restart the PC and try onc
 
 Its files, Windows' packages and the drive look fine. Restart the PC, then let the launcher check the game's files.
 文件、Windows 组件和驱动器看起来正常。重启电脑，然后让启动器检查游戏文件。
+
+Its mods cannot be changed while it uses them.
+使用中的模组无法更改。
+
+Its program is not there yet. Let the launcher finish first.
+程序还没有就绪。请先让启动器完成。
 
 Its saves are backed up first.
 会先备份存档。
@@ -3119,6 +3599,9 @@ Its volume
 
 Java did not start.
 Java 未启动。
+
+JEI listens only while an inventory is open.
+JEI 仅在物品栏打开时响应。
 
 Join
 加入
@@ -3161,6 +3644,12 @@ Keep the same aim when you change games.
 
 Keep your skins together and see them before you wear them.
 把皮肤放在一起,穿上之前先看看。
+
+Keeps offline maps updated. Not needed unless an app uses offline maps.
+保持离线地图更新。除非有应用使用离线地图，否则不需要。
+
+Keeps the processor from slowing down. Uses more power and runs warmer. Gains in games are usually small.
+防止处理器降速。耗电和发热更多，游戏提升通常很小。
 
 Keeps track of anime you watch on Crunchyroll, Netflix and other services, or from your own files. Off means it is gone from the sidebar and search, asks no website and sends no reminders. Your list is kept.
 记录你在 Crunchyroll、Netflix 等服务或本地文件观看的动画。关闭后会从侧边栏和搜索中消失，不访问网站也不提醒。列表会保留。
@@ -3252,6 +3741,9 @@ Latest release
 Latest snapshot
 最新快照
 
+Launch cancelled at the administrator prompt.
+已在管理员提示中取消启动。
+
 Launch options
 启动选项
 
@@ -3297,6 +3789,9 @@ Leave out controller support
 Left
 左
 
+Left at its real size on a 1080 screen, right four times as big.
+左侧为 1080 屏幕上的实际大小，右侧放大四倍。
+
 Left Ctrl
 左 Ctrl
 
@@ -3324,11 +3819,17 @@ Left:
 Left: {t}
 左：{t}
 
+Leftovers from installers and apps, older than one day.
+安装程序和应用的残留，超过一天。
+
 Length
 长度
 
 Length unknown
 时长未知
+
+Lengths count pixels on a screen {0} high, as in the code. The game scales them to yours.
+长度以高 {0} 的屏幕像素计，与代码一致。游戏会按你的屏幕缩放。
 
 Less time
 减少时间
@@ -3338,6 +3839,18 @@ Less time for {0}
 
 Less while minimised or hidden.
 最小化或隐藏时更少。
+
+Let Steam check the game's files: right-click the game, Properties, Installed Files, Verify
+让 Steam 检查游戏文件：右键游戏，属性，已安装文件，验证
+
+Let the game's launcher repair or verify its files
+让游戏的启动器修复或验证文件
+
+Let Windows manage the page file, and keep some space free on the drive
+让 Windows 管理页面文件，并在驱动器上保留一些空间
+
+Lets other computers on the network edit this PC's registry. Home PCs do not need it.
+允许网络上的其他电脑编辑此电脑的注册表。家用电脑不需要。
 
 Level
 等级
@@ -3441,17 +3954,32 @@ Longest session
 Look again
 再看一次
 
+Look around in the test game if you like. Then close it and update your own modpack. The old mod files are kept, so you can still go back later.
+可以在测试游戏里四处看看。然后关闭它并更新你的整合包。旧模组文件会保留，以后仍可返回。
+
 Look at old backups of a world on a map and go back to one.
 在地图上查看世界的旧备份，并回到其中一个。
 
+Look at the game yourself and say below how it went.
+请自己看看游戏，并在下方说明情况。
+
 Look at the mods too
 也看看模组
+
+Look for a move option in the launcher's own page for this game
+在启动器中该游戏的页面查找移动选项
+
+Look for an update of it, or keep it off.
+查找它的更新，或保持关闭。
 
 Look for games in
 在这些平台查找游戏
 
 Look for new versions
 查找新版本
+
+Look in your security program's history whether it blocked a file of the game
+查看安全软件的历史，看是否阻止了游戏文件
 
 Look inside
 查看内容
@@ -3461,6 +3989,12 @@ Look it up
 
 Look now
 现在查看
+
+Look on your graphics card maker's website for a newer driver, or go back to the last one if this began after an update
+在显卡厂商网站查找更新的驱动；如果是更新后开始的，请退回上一版
+
+Looked {0}. SleekHub looks once a day while it runs.
+上次查看：{0}。SleekHub 运行时每天查看一次。
 
 Looking at 1 mod…
 正在查看 1 个模组…
@@ -3548,6 +4082,9 @@ Made on {0}, with {1}, {2} and {3}
 
 Magic
 魔法
+
+Mail and calendar. Keep it if you read email in it.
+邮件和日历。如果你用它看邮件，请保留。
 
 Main screen
 主屏幕
@@ -3663,6 +4200,9 @@ Measure your PC, optimize, and see what it really did.
 Measure, optimize, restart, measure again. You see real numbers, also when nothing changed.
 测量、优化、重启、再测量。看到的都是真实数字，即使没有变化。
 
+Measured for 6 seconds:  {0}  ·  {1}  ·  {2}  ·  {3}
+测量了 6 秒：  {0}  ·  {1}  ·  {2}  ·  {3}
+
 Measuring did not work
 测量没有成功
 
@@ -3699,8 +4239,14 @@ Memory is nearly full
 Menu
 菜单
 
+Microsoft documents this setting for Windows Pro and above, so Windows Home may ignore it.
+Microsoft 的说明仅针对 Windows 专业版及以上，家庭版可能会忽略此设置。
+
 Microsoft Edge cache
 Microsoft Edge 缓存
+
+Microsoft support chat. Some Windows troubleshooters open in it.
+Microsoft 支持聊天。部分 Windows 疑难解答会在其中打开。
 
 Microsoft Teams (personal)
 Microsoft Teams（个人版）
@@ -3719,6 +4265,12 @@ Minecraft 计算器
 
 Minecraft cannot use that key
 Minecraft 无法使用该按键
+
+Minecraft comes this way. The actions work at different times.
+Minecraft 默认如此。这些操作在不同时机生效。
+
+Minecraft crashed without a reason SleekHub knows
+Minecraft 崩溃，原因 SleekHub 无法识别
 
 Minecraft for Windows
 Windows 版 Minecraft
@@ -3744,8 +4296,20 @@ Minecraft 版本
 minecraft world overview
 我的世界 世界 概览
 
+Minecraft writes its own copy of the controls when it closes.
+Minecraft 关闭时会写入自己的控制设置。
+
 Minecraft wrote a crash report
 Minecraft 写入了崩溃报告
+
+Minecraft's debug actions only work together with F3.
+Minecraft 的调试操作只能与 F3 一起使用。
+
+Minecraft's licence has to be accepted before a server may run.
+运行服务器前必须接受 Minecraft 许可协议。
+
+Minecraft's licence has to be accepted first.
+必须先接受 Minecraft 许可协议。
 
 Minimise
 最小化
@@ -3759,6 +4323,9 @@ Missing mods, conflicts, old mods and memory in one check.
 Missing mods, conflicts, old mods, memory and keys in one look. Nothing changes until you press a button.
 一眼看清缺少的模组、冲突、旧模组、内存和按键。点按钮之前不会有任何更改。
 
+Missing or unsupported mandatory dependencies
+缺少必需依赖或版本不支持
+
 Missing startup entry name.
 缺少启动项名称。
 
@@ -3770,6 +4337,9 @@ Mixed Reality Portal
 
 Mobs
 生物
+
+Mod files cannot be changed while the game is using them.
+游戏正在使用时无法更改模组文件。
 
 Mod list copied
 模组列表已复制
@@ -3792,11 +4362,20 @@ Mod updates
 Modpack health
 整合包体检
 
+Modrinth could not be asked about the others, so some may not belong on a server.
+其余模组无法向 Modrinth 查询，其中一些可能不适合服务器。
+
 Modrinth lists it for players only
 Modrinth 标注为仅限客户端
 
 Modrinth sent an unexpected reply.
 Modrinth 返回了意外的响应。
+
+Mods for looks and menus do no harm. Ones that add blocks or items usually keep you out. SleekHub leaves these alone.
+外观和菜单类模组没有影响。添加方块或物品的模组通常会让你无法进入。SleekHub 不改动它们。
+
+Mods need a mod loader such as Fabric or Forge, and this installation has none.
+模组需要 Fabric 或 Forge 等加载器，而此安装没有。
 
 mods same compare sync friend modpack
 模组 相同 比较 同步 朋友 整合包
@@ -3804,8 +4383,14 @@ mods same compare sync friend modpack
 Mojang does not list Minecraft {0}.
 Mojang 未列出 Minecraft {0}。
 
+Mojang offers no server for Minecraft {0}.
+Mojang 不提供 Minecraft {0} 的服务器。
+
 Mojang sent an unexpected reply.
 Mojang 返回了意外的响应。
+
+Mojang sent something that is not a skin.
+Mojang 返回的不是皮肤。
 
 Monitor
 显示器
@@ -3840,6 +4425,9 @@ Most downloaded
 Most people land between 200 and 300 ms. Your screen and mouse are part of the number: a 60 Hz screen adds up to 17 ms, and wireless or old mice a few more. Compare your own results on the same PC.
 大多数人在 200 到 300 毫秒之间。屏幕和鼠标也计算在内：60 Hz 屏幕最多增加 17 毫秒，无线或旧鼠标再多几毫秒。请在同一台电脑上比较自己的成绩。
 
+Most people never open it, and nothing else in Windows depends on it.
+大多数人从不打开它，Windows 也不依赖它。
+
 Most played
 最常玩
 
@@ -3870,6 +4458,9 @@ Move 1 file to the Recycle Bin ({1})
 Move 1 video to the Recycle Bin?
 将 1 个视频移到回收站？
 
+Move closer to it, use the 5 GHz network, or plug in a cable.
+靠近一些、使用 5 GHz 网络，或插上网线。
+
 Move it
 移动
 
@@ -3878,6 +4469,9 @@ Move left
 
 Move right
 向右移
+
+Move the ends of the bar to choose what to keep
+移动进度条两端选择保留部分
 
 Move the pointer in here
 把指针移到这里
@@ -4008,11 +4602,23 @@ NBT 根标签类型不正确。
 Needed by a mod you have
 你的某个模组需要它
 
+Needed by one of these mods. Its author only allows downloads from the website.
+其中一个模组需要它。作者只允许从网站下载。
+
 Needed by the mod you chose
 所选模组需要它
 
 Needed by {0}.
 {0} 需要它。
+
+Neither site knows this file. Ask your friend where it is from.
+两个网站都查不到此文件。请问朋友它的来源。
+
+Neither site knows this file. Look on its author's page.
+两个网站都查不到此文件。请查看作者的页面。
+
+Neither your router nor the internet answered. Some networks block this kind of test, so if websites open, it does not mean much.
+路由器和互联网都没有响应。有些网络会阻止这种测试，如果网站能打开就无需在意。
 
 netflix add
 netflix 添加
@@ -4046,6 +4652,12 @@ Never, as far as SleekHub knows
 
 New DPI, if it changes
 新的 DPI (如有变化)
+
+New episodes of the shows you watch or planned show up here once TVmaze knows their date.
+你在看或计划看的节目，TVmaze 有日期后新集会显示在这里。
+
+New episodes of the shows you watch or planned show up here with their day and time.
+你在看或计划看的节目，新集会带日期和时间显示在这里。
 
 New game session
 新建游戏场景
@@ -4107,6 +4719,12 @@ Next episode
 Next picture
 下一张图片
 
+Next time you open a world to LAN there, it asks whether to share it.
+下次你在那里将世界对局域网开放时，会询问是否分享。
+
+Next time: {0}. SleekHub has to be running, resting in the notification area is enough.
+下次：{0}。SleekHub 需要在运行，待在通知区域即可。
+
 Next track
 下一首
 
@@ -4118,6 +4736,9 @@ No answer
 
 No app has that name.
 没有这个名字的应用。
+
+No background app is using a lot of memory or processor time right now.
+目前没有后台应用占用大量内存或处理器。
 
 No backups of this world yet.
 这个世界还没有备份。
@@ -4131,17 +4752,26 @@ No bots
 No clear trend
 没有明显趋势
 
+No click followed another too fast to be yours.
+没有快到不像你自己点击的情况。
+
 No connection
 无连接
 
 No controller found
 没有找到手柄
 
+No Counter-Strike 2 settings were found on this PC. They appear after you start the game once.
+此电脑上找不到 Counter-Strike 2 设置。启动一次游戏后就会出现。
+
 No crashes in the last 30 days
 最近 30 天没有崩溃
 
 No date yet
 还没有日期
+
+No demos yet. Download one in the game under Watch › Your matches, and it shows up here.
+还没有录像。在游戏的“观看 › 你的比赛”中下载后会显示在这里。
 
 No duplicates over 1 MB.
 没有大于 1 MB 的重复文件。
@@ -4167,6 +4797,9 @@ No game
 No game has a profile yet.
 还没有游戏有配置。
 
+No game is running right now. Start one first.
+当前没有运行的游戏。请先启动一个。
+
 No game without a limit matches "{0}".
 没有未设限制的游戏匹配“{0}”。
 
@@ -4182,6 +4815,12 @@ No games match
 No games match.
 没有匹配的游戏。
 
+No installed apps were found. Use Browse for a program.
+未找到已安装的应用。请用“浏览”选择程序。
+
+No installed game matches the current filters.
+没有已安装的游戏符合当前筛选。
+
 No installed games with a folder of their own were found.
 没有找到有独立文件夹的已安装游戏。
 
@@ -4193,6 +4832,12 @@ No large temporary files were found.
 
 No limit
 无限制
+
+No link is known, so {0} opens on its start page. You can paste the right link on the show's page.
+没有已知链接，{0} 会打开首页。你可以在节目页面粘贴正确链接。
+
+No link is known, so {0}'s search opens. You can paste the right link on the show's page.
+没有已知链接，将打开 {0} 的搜索。你可以在节目页面粘贴正确链接。
 
 No loader
 无加载器
