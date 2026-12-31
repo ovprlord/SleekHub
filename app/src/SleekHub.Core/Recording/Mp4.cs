@@ -83,6 +83,8 @@ public static class Mp4
         var mdat = to.Position;
         to.Write(new Box("mdat").Zero(8).Done()); // its real length is filled in at the end
         // Picture and sound take turns, half a second each, so a player never has to jump around.
+        // Windows plays the last sound of a file and everybody else the first. So the mix is listed twice, with the same data behind both.
+        var twice = sounds.Count > 0 && tracks.Count > 2 ? tracks.ToList().FindIndex(t => !t.Video) : -1;
         var at = new int[tracks.Count];
         var size = tracks.Select(t => new uint[t.Samples.Count]).ToArray();
         var chunks = tracks.Select(_ => new List<(long Offset, uint Count)>()).ToArray();
@@ -104,8 +106,9 @@ public static class Mp4
         var end = to.Position;
         double Seconds(Mp4Track t) => t.Samples.Count == 0 ? 0 : (t.Samples.Max(s => s.Time) - t.Samples[0].Time + t.LastLength - t.Lead) / (double)t.Scale;
         var length = (uint)(tracks.Max(Seconds) * 1000);
-        var moov = new Box("moov").Add(new Box("mvhd").U32(0).U32(0).U32(0).U32(1000).U32(length).U32(0x10000).U16(0x100).Zero(10).Raw(Unity).Zero(24).U32((uint)tracks.Count + 1));
+        var moov = new Box("moov").Add(new Box("mvhd").U32(0).U32(0).U32(0).U32(1000).U32(length).U32(0x10000).U16(0x100).Zero(10).Raw(Unity).Zero(24).U32((uint)tracks.Count + (twice < 0 ? 1u : 2u)));
         for (var i = 0; i < tracks.Count; i++) moov.Add(Track(tracks[i], (uint)i + 1, size[i], chunks[i], (uint)(Seconds(tracks[i]) * 1000)));
+        if (twice >= 0) moov.Add(Track(tracks[twice], (uint)tracks.Count + 1, size[twice], chunks[twice], (uint)(Seconds(tracks[twice]) * 1000)));
         if (sounds.Count > 0) moov.Add(new Box("udta").Add(new Box("slkh").Raw(JsonSerializer.SerializeToUtf8Bytes(sounds, Json.Default.IReadOnlyListClipSound))));
         to.Write(moov.Done());
         var last = to.Position;
@@ -219,6 +222,7 @@ public static class Mp4
             foreach (var (type, a, b) in Boxes(moov, 0, moov.Length))
                 if (type == "trak") { if (ReadTrack(moov, a, b, s) is { } t) tracks.Add(t); }
                 else if (type == "udta") foreach (var u in Boxes(moov, a, b)) if (u.Type == "slkh") sounds = JsonSerializer.Deserialize(moov.AsSpan(u.From, u.To - u.From), Json.Default.IReadOnlyListClipSound) ?? [];
+            if (tracks.Count == sounds.Count + 3) tracks.RemoveAt(tracks.Count - 1); // the mix once more
             if (sounds.Count == 0 || tracks.Count(t => t.Video) != 1 || tracks.Count != sounds.Count + 2) return null;
             var v = tracks.First(t => t.Video);
             return new(tracks, sounds, TimeSpan.FromSeconds((v.Samples.Max(x => x.Time) - v.Samples.Min(x => x.Time) + v.LastLength) / (double)v.Scale));

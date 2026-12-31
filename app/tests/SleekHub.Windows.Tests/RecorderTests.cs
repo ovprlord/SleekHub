@@ -124,22 +124,8 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
             o.WriteLine($"ORDER {what}: {ClipFile.Reader.Chosen(f)} / {string.Join(" ", t)}");
         }
         Say("as it is", file);
-        using (var f = File.OpenRead(file))
-        {
-            var t = Mp4.Read(f)!.Tracks;
-            Mp4Track With(Mp4Track x, long lead = 0, ushort group = 0, bool? on = null) => new() { Video = x.Video, Name = x.Name, On = on ?? x.On, Scale = x.Scale, Width = x.Width, Height = x.Height, Format = x.Format, LastLength = x.LastLength, Samples = x.Samples, Load = x.Load, Lead = lead, Group = group };
-            void Try(string what, IEnumerable<Mp4Track> l) { var p = Path.Combine(_dir, "try.mp4"); try { using (var w = File.Create(p)) Mp4.Write(w, [.. l], []); Say(what, p); } catch (Exception e) { o.WriteLine($"ORDER {what}: {e.Message}"); } }
-            Try("lead 1024 on all sounds", t.Select(x => With(x, x.Video ? 0 : 1024)));
-            Try("lead 1 on all sounds", t.Select(x => With(x, x.Video ? 0 : 1)));
-            Try("lead 1 on the mix", t.Select((x, i) => With(x, i == 1 ? 1 : 0)));
-            Try("group 1", t.Select(x => With(x, 0, (ushort)(x.Video ? 0 : 1))));
-            Try("group 1, video 2", t.Select(x => With(x, 0, (ushort)(x.Video ? 2 : 1))));
-            Try("group 1, lead 1024", t.Select(x => With(x, x.Video ? 0 : 1024, (ushort)(x.Video ? 0 : 1))));
-            Try("all on", t.Select(x => With(x, 0, 0, true)));
-            Try("sounds backwards", [t[0], .. t.Skip(1).Reverse()]);
-            Try("sounds backwards, group", [With(t[0]), .. t.Skip(1).Reverse().Select(x => With(x, 0, 1))]);
-            Try("mix before the video", [t[1], t[0], .. t.Skip(2)]);
-        }
+        // What Windows plays by itself has to be everything, as chosen, and not one of the parts.
+        Assert.Equal(1, ClipFile.Reader.Chosen(file).Split(' ').Take(4).Count(x => x == "on"));
         var both = All(file);
         var without = Path.Combine(_dir, "without.mp4");
         ClipFile.Remix(file, without, [0, 1], false);
