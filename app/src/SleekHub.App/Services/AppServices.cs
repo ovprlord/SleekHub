@@ -74,6 +74,9 @@ public sealed class AppServices : IAsyncDisposable
     public OffTimer Off { get; } = new();
     /// <summary>Whether what the user waits for before turning off is still going on.</summary>
     public bool StillBusy(OffWhen w) => w switch { OffWhen.Game => Library.Running.Count > 0, OffWhen.Downloads => Steam.FindSteam() is { } p && SteamUpdates.Busy(p), _ => true };
+    public Looks Looks { get; }
+    public Sounds Sounds { get; }
+    public Soundboard Soundboard { get; }
     public DialogService Dialogs { get; } = new();
     public ToastService Toasts { get; } = new();
 
@@ -126,6 +129,8 @@ public sealed class AppServices : IAsyncDisposable
         Series = new Core.Series.SeriesStore(Database);
         DriveLog = new DriveLog(Database);
         (Inventory, PcChanges) = (new PcInventory(Startup, Log), new SleekHub.Core.Monitoring.PcChanges(Database));
+        (Looks, Sounds) = (new Looks(this), new Sounds(Database));
+        Soundboard = new Soundboard(this);
         Skins = new Skins(Path.Combine(DataDir, "skins"));
         (LikedPictures, PlayLimits) = (new LikedPictures(Database), new PlayLimits(Database));
         KeyEdits = new KeyEdits(Path.Combine(DataDir, "key-backups"));

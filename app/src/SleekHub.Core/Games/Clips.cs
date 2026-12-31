@@ -23,6 +23,55 @@ public static class Clips
         return [.. l.Values.OrderByDescending(c => c.ChangedUtc).Take(max)];
     }
 
+    public const string Unknown = "Other videos";
+    /// <summary>Which game a recording is of, from the folder its recorder made or the name it gave. Null when nothing says so.</summary>
+    /// <param name="titles">From <see cref="Titles"/>.</param>
+    public static string? GameOf(Clip c, IReadOnlyDictionary<string, string> titles)
+    {
+        if (titles.TryGetValue(Captures.Key(c.Folder), out var byFolder)) return byFolder;
+        // "Rally Unlimited 2026-03-01 20-15-33", "Rally Unlimited 2026.03.01 - 20.15.33.02.DVR", "Rally Unlimited_2026.03.01-20.15".
+        var n = System.Text.RegularExpressions.Regex.Replace(c.Name, @"[\s_-]+(19|20)\d\d[-_. ]\d{1,2}[-_. ]\d{1,2}.*$", "");
+        return titles.GetValueOrDefault(Captures.Key(n)) ?? titles.GetValueOrDefault(Captures.Key(Captures.BeforeDate(c.Name)));
+    }
+    public static IReadOnlyDictionary<string, string> Titles(IEnumerable<Game> games)
+    {
+        var d = new Dictionary<string, string>();
+        foreach (var g in games) foreach (var t in new[] { g.Title, g.DetectedTitle }) if (Captures.Key(t) is { Length: > 1 } k) d.TryAdd(k, g.Title);
+        return d;
+    }
+
+    /// <summary>Where each video would go when every game gets its own folder. What is there already, or is of no known game, stays.</summary>
+    public static IReadOnlyList<(string From, string To)> Sort(IEnumerable<Clip> clips, IReadOnlyDictionary<string, string> titles, string videos)
+    {
+        var l = new List<(string, string)>();
+        var taken = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var c in clips)
+        {
+            if (GameOf(c, titles) is not { } g || titles.TryGetValue(Captures.Key(c.Folder), out var there) && there == g) continue;
+            var dir = Path.Combine(videos, SafeName(g));
+            var to = Path.Combine(dir, Path.GetFileName(c.Path));
+            for (var n = 2; File.Exists(to) || !taken.Add(to); n++) to = Path.Combine(dir, $"{c.Name} {n}{Path.GetExtension(c.Path)}");
+            l.Add((c.Path, to));
+        }
+        return l;
+    }
+    /// <summary>Moves within one drive, so nothing is copied and nothing can be half done.</summary>
+    /// <returns>What was moved, to be able to go back.</returns>
+    public static IReadOnlyList<(string From, string To)> Move(IEnumerable<(string From, string To)> plan, Action<string, Exception> failed)
+    {
+        var done = new List<(string, string)>();
+        foreach (var (from, to) in plan)
+            try { Directory.CreateDirectory(Path.GetDirectoryName(to)!); File.Move(from, to); done.Add((from, to)); }
+            catch (Exception e) when (SafeIo.IsExpected(e)) { failed(from, e); }
+        return done;
+    }
+    private static string SafeName(string s)
+    {
+        var bad = "<>:\"/\\|?*".ToCharArray();
+        var n = new string([.. s.Where(c => !bad.Contains(c) && !char.IsControl(c))]).Trim(' ', '.');
+        return n.Length == 0 ? "Game" : n.Length > 80 ? n[..80].Trim() : n;
+    }
+
     /// <summary>The bitrate that fits a clip into a size, with a tenth to spare because encoders overshoot. Null when it could only look awful.</summary>
     public static ClipPlan? Fit(double seconds, long maxBytes, uint height)
     {

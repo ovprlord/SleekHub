@@ -80,6 +80,7 @@ public sealed class Database
           added_utc TEXT NOT NULL, touched_utc TEXT NOT NULL, checked_utc TEXT, told TEXT);
         CREATE TABLE drive_log(day TEXT NOT NULL, root TEXT NOT NULL, free INTEGER NOT NULL, total INTEGER NOT NULL, PRIMARY KEY(day, root));
         """,
+        "CREATE TABLE sounds(id INTEGER PRIMARY KEY, name TEXT NOT NULL, path TEXT NOT NULL, keys TEXT, volume INTEGER NOT NULL DEFAULT 80);",
     ];
 
     private static void Migrate(SqliteConnection c)

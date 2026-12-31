@@ -137,10 +137,16 @@ public partial class App : Application
         WatchOff();
         WatchSeries();
         WatchChanges();
+        lib.Changed += () => { if (_s.Settings.Current.Look.Picture == "Game") Dispatcher.InvokeAsync(Paint, DispatcherPriority.Background); };
         lib.BreakDue += (g, t) => Notify("Time for a short break?", $"You have been playing {g.Title} for {Format.Playtime(t)}.");
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyGameSessions && t > TimeSpan.FromMinutes(1)) Notify(g.Title, $"You played for {Format.Playtime(t)}."); };
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.BackUpWorldsAfterPlaying && g.Platform is GamePlatform.Prism or GamePlatform.Minecraft) _ = BackUpWorldsAsync(g, t); };
         lib.SessionEnded += (g, t) => { if (_s.Saves.Folder(g.Id) is { Automatic: true }) _ = BackUpSavesAsync(g, t); };
+        lib.SessionEnded += (g, t) => { if (_s.Settings.Current.BackUpAllSaves && _s.Saves.Folder(g.Id) is null && g.Platform is not (GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Roblox)) _ = BackUpSavesAsync(g, t); };
+        lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyCrashes) _ = LookAtCrashAsync(g, t); };
+        lib.Changed += WatchMoves;
+        _s.Sounds.Changed += () => Dispatcher.InvokeAsync(SetSoundKeys);
+        _ = Task.Run(async () => { await Task.Delay(TimeSpan.FromSeconds(30)); ClearTestCopies(); });
         // Starting a game lifts efficiency mode; once the game is up SleekHub steps back again.
         lib.Launched += (_, _) => Dispatcher.InvokeAsync(async () => { await Task.Delay(15_000); if (_shell.Resting) Efficiency.Set(true); });
         _s.PacksFilled += l => Notify("Sleek Host was added", $"{(l.Count > 3 ? $"{l[0]}, {l[1]} and {l.Count - 2} more modpacks have it" : string.Join(", ", l) + (l.Count == 1 ? " has it" : " have it"))}, so you can play in your worlds with friends. Change this under Settings, Minecraft.");
@@ -284,6 +290,15 @@ public partial class App : Application
                 _s.Settings.Update(x => x.UpdateNightLast = DateTime.Now);
                 if (UpdateNightViewModel.Run(_s) is { Count: > 0 } n) Notify("Update night", $"Opening {string.Join(", ", n)} so your games can update.");
             }
+            if (c.NotifyMonth && _s.Library.Running.Count == 0 && $"{DateTime.Now:yyyy-MM}" is var month && c.MonthTold != month)
+            {
+                // Switched on in the middle of a month, it waits for the next one.
+                var first = c.MonthTold is null && DateTime.Now.Day > 7;
+                _s.Settings.Update(x => x.MonthTold = month);
+                var last = DateOnly.FromDateTime(DateTime.Now).AddMonths(-1);
+                var r = MonthReview.For(_s.Games.SessionsSince(DateTime.UtcNow.AddDays(-100)), _s.Backlog.All().Values, last, TimeZoneInfo.Local);
+                if (!first && r.Total > TimeSpan.FromHours(1)) Notify($"Your {last:MMMM} in games", $"You played for {Format.Playtime(r.Total)} on {Format.Count(r.DaysPlayed, "day")}. Tools, Your month shows the rest.");
+            }
             if (!c.NotifyWishlist || DateTime.UtcNow - _pricesAsked < TimeSpan.FromHours(12)) return;
             _pricesAsked = DateTime.UtcNow;
             await WishlistViewModel.UpdatePricesAsync(_s, _stop.Token);
@@ -347,6 +362,9 @@ public partial class App : Application
         if (_window is null)
         {
             _window = new MainWindow { DataContext = _shell };
+            _window.Scale(SystemParameters.HighContrast ? 1 : _s.Settings.Current.Look.Scale / 100.0);
+            _window.Back.Source = _s.Looks.Picture;
+            _s.Looks.PictureChanged += () => _window.Back.Source = _s.Looks.Picture;
             _window.Closing += (_, e) =>
             {
                 if (_s.Settings.Current.CloseToTray) { e.Cancel = true; _window.Hide(); SetOutOfSight(true); }
@@ -381,6 +399,7 @@ public partial class App : Application
         Efficiency.Set(false);
         _s.Library.Quiet = false;
         _shell.SetResting(false);
+        Paint();
     }
 
     private void Rest()
@@ -390,6 +409,7 @@ public partial class App : Application
         _shell.SetResting(true);
         _s.Library.Quiet = true;
         ImageLoader.Forget();
+        Paint(); // lets go of the background picture
         Microsoft.Data.Sqlite.SqliteConnection.ClearAllPools();
         // Once the released controls are really gone, their memory can be handed back.
         Dispatcher.InvokeAsync(async () =>
@@ -462,10 +482,73 @@ public partial class App : Application
         {
             await Task.Delay(5000, _stop.Token); // games often write a last save while closing
             if (_s.Library.Running.Any(r => r.Game.Id == g.Id)) return;
-            await Task.Run(() => _s.Saves.Create(g.Id, true, DateTime.UtcNow - played - TimeSpan.FromMinutes(1), null, _stop.Token));
+            await Task.Run(() =>
+            {
+                var since = DateTime.UtcNow - played - TimeSpan.FromMinutes(1);
+                if (_s.Saves.Folder(g.Id) is null)
+                {
+                    if (_s.Saves.FindChanged(g, _s.Steam.FindSteam(), since, _stop.Token) is not { } dir || _s.Saves.Problem(dir) is not null) return;
+                    _s.Saves.SetFolder(g.Id, new SaveFolder(dir, true));
+                    _s.Log.Info($"Found the saves of {g.Title} in {dir}");
+                    Notify($"The saves of {g.Title} are backed up from now on", $"Found in {dir}. You can change that on its Saves tab.");
+                }
+                _s.Saves.Create(g.Id, true, since, null, _stop.Token);
+            });
         }
         catch (OperationCanceledException) { }
         catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException or Microsoft.Data.Sqlite.SqliteException) { _s.Log.Error("Automatic save backup", e); Notify($"The saves of {g.Title} were not backed up", e.Message); }
+    }
+
+    private async Task LookAtCrashAsync(Game g, TimeSpan played)
+    {
+        try
+        {
+            await Task.Delay(8000, _stop.Token); // Windows writes its note a little after the crash
+            var since = DateTime.UtcNow - played - TimeSpan.FromMinutes(2);
+            var note = await Task.Run(() =>
+            {
+                if (g.Platform is GamePlatform.Prism or GamePlatform.Minecraft) return _s.Minecraft.Resolve(g) is { } t && ModHunt.CrashSince(t.GameDir, since) is not null ? "Minecraft wrote a crash report" : null;
+                var last = CrashNotes.Make(WindowsCrashes.Since(DateTime.UtcNow - since), [g]).FirstOrDefault();
+                return last is null || DateTime.UtcNow - last.Event.AtUtc > TimeSpan.FromMinutes(3) ? null : last.Reason.Title;
+            });
+            if (note is not null) Notify($"{g.Title} crashed", $"{note}. Tools, Why did it crash? has more.");
+        }
+        catch (OperationCanceledException) { }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { _s.Log.Error("Looking for a crash", e); }
+    }
+    /// <summary>A game that its launcher was asked to move has turned up somewhere else.</summary>
+    private void WatchMoves()
+    {
+        if (_s.Settings.Current.Moving.Count == 0) return;
+        foreach (var g in _s.Library.Games.Where(g => g.Platform != GamePlatform.Manual && g is { Installed: true, InstallDir.Length: > 2 }))
+        {
+            if (!_s.Settings.Current.Moving.TryGetValue(g.Id, out var old) || g.InstallDir!.TrimEnd('\\').Equals(old.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase) || !Directory.Exists(g.InstallDir)) continue;
+            _s.Settings.Update(s => s.Moving.Remove(g.Id));
+            var there = g.ExePath is null || File.Exists(g.ExePath);
+            Dispatcher.InvokeAsync(() => _s.Toasts.Show($"{g.Title} is on {Path.GetPathRoot(g.InstallDir)?.TrimEnd('\\')} now", there ? "Start it once to be sure that it works there." : "Its program is not there yet. Let the launcher finish first.", ToastKind.Success, there ? "Start it" : null, there ? () => _ = _shell.Actions.PlayAsync(g) : null));
+        }
+    }
+    /// <summary>Copies from trying mod updates that could not be removed last time.</summary>
+    private void ClearTestCopies()
+    {
+        try { foreach (var dir in _s.Prism.FindInstalls().SelectMany(PackTrial.Leftovers).Where(d => !TryUpdatesDialog.InUse(d)).ToList()) try { PackTrial.Remove(dir); _s.Log.Info($"Removed the test copy {dir}"); } catch (Exception e) when (SafeIo.IsExpected(e)) { } }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { _s.Log.Error("Test copies", e); }
+    }
+
+    private readonly HashSet<int> _soundKeys = [];
+    private void SetSoundKeys()
+    {
+        if (_keys is null) return;
+        void Key(int id, string? keys, Action run) { if (!_keys.Set(id, keys, run)) _s.Toasts.Show($"{keys} is taken", "Another app already uses that shortcut. Pick a different one on the Soundboard page.", ToastKind.Error); }
+        Key(2, _s.Settings.Current.SoundStopKeys, () => _s.Soundboard.Stop());
+        var now = new HashSet<int>();
+        var all = _s.Sounds.All();
+        // First away with the old ones, so two sounds can swap their keys.
+        foreach (var x in all) { var id = 100 + (int)(x.Id % 40_000); now.Add(id); }
+        foreach (var id in _soundKeys.Except(now)) _keys.Set(id, null, () => { });
+        foreach (var x in all.OrderBy(x => x.Keys is null ? 0 : 1)) Key(100 + (int)(x.Id % 40_000), x.Keys, () => { if (_s.Sounds.All().FirstOrDefault(s => s.Id == x.Id) is { } s) _ = _s.Soundboard.ToggleAsync(s); });
+        _soundKeys.Clear();
+        _soundKeys.UnionWith(now);
     }
 
     private AppTheme? _applied;
@@ -479,11 +562,17 @@ public partial class App : Application
         Ui.ReduceMotion = s.ReduceMotion || s.SaveResources || !SystemParameters.ClientAreaAnimation;
         var want = s.Theme == AppTheme.System ? SystemIsLight() ? AppTheme.Light : AppTheme.Dark : s.Theme;
         if (SystemParameters.HighContrast) want = AppTheme.Dark;
-        if (want == _applied) return;
-        _applied = want;
-        Resources.MergedDictionaries[0] = new ResourceDictionary { Source = new Uri($"Themes/{want}.xaml", UriKind.Relative) };
-        _window?.ThemeChanged(want == AppTheme.Dark);
+        if (want != _applied)
+        {
+            _applied = want;
+            Resources.MergedDictionaries[0] = new ResourceDictionary { Source = new Uri($"Themes/{want}.xaml", UriKind.Relative) };
+            _window?.ThemeChanged(want == AppTheme.Dark);
+        }
+        Paint();
+        _window?.Scale(SystemParameters.HighContrast ? 1 : s.Look.Scale / 100.0);
+        SetSoundKeys();
     }
+    private void Paint() => _s.Looks.Apply(IsDark, SystemParameters.HighContrast, !_shell?.Resting ?? true);
     public bool IsDark => _applied != AppTheme.Light;
     private static bool SystemIsLight() { using var k = Registry.CurrentUser.OpenSubKey(@"Software\Microsoft\Windows\CurrentVersion\Themes\Personalize"); return k?.GetValue("AppsUseLightTheme") is 1; }
 

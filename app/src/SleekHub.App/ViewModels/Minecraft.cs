@@ -421,6 +421,37 @@ public sealed partial class MinecraftViewModel : ObservableObject
         S.Toasts.Show("Mod list copied", "Paste it anywhere. Mods that are turned off are left out.", ToastKind.Success);
     }, "The list was not copied");
 
+    [RelayCommand]
+    private async Task SaveListPicture()
+    {
+        if (MidHunt()) return;
+        var on = _mods.Where(m => m.Mod.Enabled).OrderBy(m => m.Name, StringComparer.CurrentCultureIgnoreCase).ToList();
+        if (on.Count == 0) { S.Toasts.Show("There are no mods to show", "Only mods that are turned on are in the picture.", ToastKind.Error); return; }
+        var d = new Microsoft.Win32.SaveFileDialog { Title = "Save the mod list as a picture", Filter = "Picture|*.png", FileName = string.Concat($"Mods in {_game.Title}".Split(Path.GetInvalidFileNameChars())) + ".png" };
+        if (d.ShowDialog() != true) return;
+        try
+        {
+            var icons = await Task.WhenAll(on.Select(m => m.Icon is { } i ? Controls.ImageLoader.LoadAsync(i, 96) : Task.FromResult<System.Windows.Media.ImageSource?>(null)));
+            var cover = (_game.IconPath ?? _game.EffectiveCover) is { } c ? await Controls.ImageLoader.LoadAsync(c, 256) : null;
+            Controls.ModPicture.Save(d.FileName, _game.Title, $"{string.Join(" ", new[] { Target.Loader, Target.MinecraftVersion }.Where(x => x is not null))}  ·  {Controls.Words.Say(Format.Count(on.Count, "mod"))}".TrimStart(' ', '·'), cover, [.. on.Select((m, i) => (m.Name, icons[i]))]);
+            S.Toasts.Show("Picture saved", null, ToastKind.Success, "Open", () => _shell.Actions.Try(() => Shell.OpenPicture(d.FileName), "The picture did not open"));
+        }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { S.Toasts.Error("The picture was not saved", e); }
+    }
+
+    /// <summary>Tries the updates on a copy of the pack first. Only for Prism, which can have two of the same pack.</summary>
+    public bool CanTry => _prism is not null;
+    [RelayCommand]
+    private async Task TryUpdates()
+    {
+        if (Blocked() || _prism is not var (install, pack)) return;
+        var ups = _mods.Select(m => m.Update).OfType<ModUpdate>().ToList();
+        if (ups.Count == 0) return;
+        if (!await TryUpdatesDialog.ShowAsync(_shell, _game, Target, install, pack, ups)) return;
+        foreach (var m in _mods) { m.Update = null; m.Known = null; }
+        await ReloadAsync();
+    }
+
     private CancellationTokenSource? _ping;
     private DateTime _pinged;
     [RelayCommand]

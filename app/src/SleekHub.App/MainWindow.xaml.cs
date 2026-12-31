@@ -29,8 +29,8 @@ public partial class MainWindow : Window
         DataContextChanged += (_, _) =>
         {
             if (DataContext is not ShellViewModel vm) return;
-            vm.Narrow = Width < 1120;
-            SizeChanged += (_, e) => vm.Narrow = e.NewSize.Width < 1120;
+            vm.Narrow = Width / _scale < 1120;
+            SizeChanged += (_, e) => vm.Narrow = e.NewSize.Width / _scale < 1120;
             Side.Width = vm.IsCollapsed ? 68 : 236;
             Labels(vm.IsCollapsed);
             vm.PropertyChanged += (_, e) => { if (e.PropertyName == nameof(vm.IsCollapsed) && _shown != vm.IsCollapsed) Slide(vm.IsCollapsed); if (e.PropertyName == nameof(vm.Big)) FullScreen(vm.Big is not null); };
@@ -61,6 +61,16 @@ public partial class MainWindow : Window
 
     private void Set(int attr, int v) => DwmSetWindowAttribute(new WindowInteropHelper(this).Handle, attr, v, 4);
     public void ThemeChanged(bool dark) => Set(20, dark ? 1 : 0);
+
+    private double _scale = 1;
+    /// <summary>Everything bigger or smaller, on top of what Windows itself is set to.</summary>
+    public void Scale(double by)
+    {
+        if (by == _scale) return;
+        _scale = by;
+        Body.LayoutTransform = BigLayer.LayoutTransform = Asked.LayoutTransform = by == 1 ? System.Windows.Media.Transform.Identity : new System.Windows.Media.ScaleTransform(by, by);
+        if (DataContext is ShellViewModel vm) vm.Narrow = ActualWidth / by < 1120;
+    }
 
     private void FitScreen()
     {

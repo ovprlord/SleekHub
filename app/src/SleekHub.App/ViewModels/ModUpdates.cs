@@ -25,6 +25,8 @@ public sealed partial class InstanceUpdates(Game game, MinecraftTarget target, I
     public string ButtonText => $"Update {Updates.Count}";
     public string List => string.Join(Environment.NewLine, Updates.Select(u => $"{u.Title}: {u.Current.VersionName} to {u.New.VersionName}"));
     [RelayCommand] private Task Update() => owner.UpdateAsync([this]);
+    public bool CanTry => game.Platform == GamePlatform.Prism;
+    [RelayCommand] private Task Try() => owner.TryAsync(this);
     [RelayCommand] private void Open() => owner.Shell.Open(new GameDetailViewModel(owner.Shell, game) { Tab = "Mods" });
 }
 
@@ -100,6 +102,14 @@ public sealed partial class ModUpdatesViewModel(ShellViewModel shell) : PageView
     {
         Total = Items.Sum(i => i.Updates.Count);
         Summary = Nothing ? "" : Total == 0 ? Items.Any(i => i.Problem is not null) ? "No updates found, but not everything could be checked." : "Everything SleekHub recognises is up to date." : $"{Format.Count(Total, "update")} in {Format.Count(Items.Count(i => i.HasUpdates), "installation")}.";
+    }
+
+    public async Task TryAsync(InstanceUpdates x)
+    {
+        if (Busy || !x.HasUpdates) return;
+        if (S.Library.Running.Any(r => r.Game.Id == x.Game.Id)) { S.Toasts.Show($"Close {x.Name} first", "Mod files cannot be changed while the game is using them.", ToastKind.Error); return; }
+        if (await Task.Run(() => S.Minecraft.FindPrism(x.Game)) is not var (install, pack)) return;
+        if (await TryUpdatesDialog.ShowAsync(Shell, x.Game, x.Target, install, pack, x.Updates)) { await CheckOneAsync(x, CancellationToken.None); Sum(); }
     }
 
     [RelayCommand] private Task UpdateAll() => UpdateAsync([.. Items.Where(i => i.HasUpdates)]);

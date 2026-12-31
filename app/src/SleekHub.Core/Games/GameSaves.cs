@@ -81,6 +81,12 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
         return found;
     }
 
+    /// <summary>The save folder of a game that was just played: the best guess in which something changed since then.</summary>
+    public string? FindChanged(Game g, string? steam, DateTime since, CancellationToken ct = default) =>
+        Suggest(g, steam, ct).FirstOrDefault(d => { try { var f = FolderZip.Files(d); return f.Any(x => x.LastWriteTimeUtc >= since) && f.Sum(x => x.Length) < Guess; } catch (Exception e) when (SafeIo.IsExpected(e)) { return false; } });
+    /// <summary>Saves nobody pointed at are only taken when they are of a normal size for saves.</summary>
+    private const long Guess = 2L << 30;
+
     private static string? ExeName(string? exe) => exe is null ? null : Path.GetFileNameWithoutExtension(exe).Replace("-Win64-Shipping", "", StringComparison.OrdinalIgnoreCase).Replace("-WinGDK-Shipping", "", StringComparison.OrdinalIgnoreCase);
     private static string Key(string s) => new([.. s.ToLowerInvariant().Where(char.IsLetterOrDigit)]);
 

@@ -33,6 +33,7 @@ public sealed partial class SearchDialog : DialogBase
         void Do(string title, string icon, string words, Action a) => _all.Add(new(title, "Action", null, icon, "Run", a, Extra: words));
         Do("Playtime", "chart-column", "stats statistics hours history", () => shell.Open(new PlaytimeViewModel(shell)));
         foreach (var t in ToolsViewModel.All(shell).SelectMany(g => g.Cards)) _all.Add(new(t.Title, "Tool", null, t.Icon, "Open", () => t.Open.Execute(null), Extra: t.Words));
+        _all.Add(new("Themes", "Page", null, "palette", "Go", () => shell.Open(new ThemeViewModel(shell)), Extra: "theme colour color background picture wallpaper font size accent look dark light"));
         Do("Full screen", "maximize-2", "controller gamepad big picture tv couch", shell.OpenBig);
         Do("Update Minecraft mods", "circle-arrow-up", "all instances prism check updates", () => shell.Open(new ModUpdatesViewModel(shell)));
         Do("Find duplicate files", "copy", "cleanup space disk", () => shell.Navigate<CleanupViewModel>("Cleanup", c => c.Tab = "Duplicates"));

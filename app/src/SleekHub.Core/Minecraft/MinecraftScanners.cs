@@ -21,6 +21,7 @@ public sealed class PrismScanner(PrismService prism) : IGameScanner
         foreach (var x in PrismService.ReadInstances(i))
         {
             ct.ThrowIfCancellationRequested();
+            if (PackTrial.Is(x.Dir)) continue; // Gone again in a few minutes.
             games.Add(new DetectedGame
             {
                 Platform = Platform,

@@ -2,6 +2,8 @@
   <SolidColorBrush x:Key="Bg" Color="#0C0F0E"/>
   <SolidColorBrush x:Key="Sidebar" Color="#090B0A"/>
   <SolidColorBrush x:Key="Surface" Color="#141816"/>
+  <!-- Menus and dialogs. Never see-through. -->
+  <SolidColorBrush x:Key="Solid" Color="#141816"/>
   <SolidColorBrush x:Key="Raised" Color="#1B211E"/>
   <SolidColorBrush x:Key="Hover" Color="#222925"/>
   <SolidColorBrush x:Key="Border" Color="#232A26"/>

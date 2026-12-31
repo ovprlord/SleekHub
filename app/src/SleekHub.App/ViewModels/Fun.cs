@@ -114,10 +114,13 @@ public sealed partial class ClipItem(Clip c, ClipsViewModel owner) : ObservableO
     public string Name => c.Name;
     public string Details => $"{Format.Bytes(c.Size)}  ·  {Format.Ago(c.ChangedUtc)}";
     public string Folder => c.Folder;
+    public string? Game { get; init; }
+    public string Where => Game ?? c.Folder;
     [ObservableProperty] public partial bool Selected { get; set; }
     partial void OnSelectedChanged(bool value) => owner.Count();
     [RelayCommand] private void Open() => owner.Shell.Open(new ClipViewModel(owner.Shell, c));
 }
+public sealed record ClipGroup(string Name, string? Key, int Count, long Size) { public string Text => $"{Format.Count(Count, "video")}, {Format.Bytes(Size)}"; }
 public sealed partial class ClipsViewModel(ShellViewModel shell) : PageViewModel(shell)
 {
     public override string Title => "Clips";
@@ -135,11 +138,49 @@ public sealed partial class ClipsViewModel(ShellViewModel shell) : PageViewModel
     {
         Busy = true;
         var l = await Task.Run(() => Clips.Find([Videos]));
-        Items = [.. l.Select(c => new ClipItem(c, this))];
+        _titles = Clips.Titles(S.Library.Games);
+        _all = [.. l.Select(c => new ClipItem(c, this) { Game = Clips.GameOf(c, _titles) })];
+        var old = Group?.Name;
+        Groups = [new("All games", null, _all.Count, _all.Sum(i => i.Clip.Size)), .. _all.GroupBy(i => i.Game ?? Clips.Unknown).Select(g => new ClipGroup(g.Key, g.Key, g.Count(), g.Sum(i => i.Clip.Size))).OrderBy(g => g.Name == Clips.Unknown).ThenByDescending(g => g.Size)];
+        Group = Groups.FirstOrDefault(g => g.Name == old) ?? Groups[0];
+        Filter();
         Empty = l.Count == 0;
         Summary = l.Count == 0 ? "" : $"{Format.Count(l.Count, "video")}, {Format.Bytes(l.Sum(c => (double)c.Size))} in {Videos}";
         Count();
         Busy = false;
+    }
+    private List<ClipItem> _all = [];
+    private IReadOnlyDictionary<string, string> _titles = new Dictionary<string, string>();
+    [ObservableProperty] public partial IReadOnlyList<ClipGroup> Groups { get; private set; } = [];
+    [ObservableProperty] public partial ClipGroup? Group { get; set; }
+    [ObservableProperty] public partial string Order { get; set; } = "New";
+    partial void OnGroupChanged(ClipGroup? value) => Filter();
+    partial void OnOrderChanged(string value) => Filter();
+    private void Filter()
+    {
+        var l = _all.Where(i => Group?.Key is not { } k || (i.Game ?? Clips.Unknown) == k);
+        Items = [.. Order == "Big" ? l.OrderByDescending(i => i.Clip.Size) : l.OrderByDescending(i => i.Clip.ChangedUtc)];
+        // What is out of sight must not be deleted along with the rest.
+        foreach (var i in _all.Except(Items)) i.Selected = false;
+        Count();
+    }
+    [RelayCommand]
+    private async Task Sort()
+    {
+        var plan = await Task.Run(() => Clips.Sort(_all.Select(i => i.Clip), _titles, Videos));
+        if (plan.Count == 0) { S.Toasts.Show("Everything is sorted", "Each video is in its game's folder already, or nothing says which game it is of."); return; }
+        if (!await S.Dialogs.ConfirmAsync($"Move {Format.Count(plan.Count, "video")} into folders by game?", $"Each game gets a folder in {Videos}. Videos of no known game stay where they are. You can undo this right afterwards.", "Move them",
+            items: [.. plan.Take(12).Select(p => $"{System.IO.Path.GetFileName(p.From)} to {System.IO.Path.GetFileName(System.IO.Path.GetDirectoryName(p.To))}"), .. plan.Count > 12 ? new[] { $"and {plan.Count - 12} more" } : []])) return;
+        var bad = 0;
+        var done = await Task.Run(() => Clips.Move(plan, (f, e) => { bad++; S.Log.Error($"Sorting clips: {System.IO.Path.GetFileName(f)}", e); }));
+        S.Toasts.Show($"{Format.Count(done.Count, "video")} moved", bad > 0 ? $"{bad} could not be moved. They may be open in another program." : null, bad > 0 ? ToastKind.Error : ToastKind.Success, "Undo", async () =>
+        {
+            var missed = 0;
+            await Task.Run(() => Clips.Move(done.Select(d => (d.To, d.From)), (_, e) => { missed++; S.Log.Error("Undoing the sorting of clips", e); }));
+            S.Toasts.Show(missed == 0 ? "The videos are back where they were" : $"{missed} could not be moved back", null, missed == 0 ? ToastKind.Success : ToastKind.Error);
+            await Load();
+        });
+        await Load();
     }
     public void Count() { var s = Items.Where(i => i.Selected).ToList(); Picked = s.Count == 0 ? null : $"{Format.Count(s.Count, "video")} selected, {Format.Bytes(s.Sum(i => (double)i.Clip.Size))}"; }
     [RelayCommand] private void SelectOld() { foreach (var i in Items) i.Selected = DateTime.UtcNow - i.Clip.ChangedUtc > TimeSpan.FromDays(30); if (Picked is null) S.Toasts.Show("Nothing is older than 30 days"); }
@@ -316,7 +357,8 @@ public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(
         try
         {
             var covers = await Task.WhenAll(Top.Select(t => (t.Cover ?? t.Icon) is { } c ? ImageLoader.LoadAsync(c, 400) : Task.FromResult<System.Windows.Media.ImageSource?>(null)));
-            YearPicture.Save(d.FileName, this, covers);
+            YearPicture.Save(d.FileName, $"My {Year} in games", $"{Total} played", Top, [("Longest session", Longest, LongestNote), ("Best month", Best, BestNote), ("Days played", Days, DaysNote)],
+                [.. Bars.Select((b, i) => b with { Label = System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetAbbreviatedMonthName(i + 1) })], covers);
             S.Toasts.Show("Picture saved", null, ToastKind.Success, "Open", () => Shell.Actions.Try(() => Platform.Shell.OpenPicture(d.FileName), "The picture did not open"));
         }
         catch (Exception e) when (SafeIo.IsExpected(e)) { S.Toasts.Error("The picture was not saved", e); }
@@ -446,6 +488,8 @@ public sealed partial class MoveGameDialog : DialogBase
         };
         if (g.Platform == GamePlatform.Steam) { Button = "Open it in Steam"; _open = () => shell.Actions.Try(() => GameLauncher.OpenUri($"steam://gameproperties/{g.PlatformId}"), "Steam did not open"); }
     }
-    [RelayCommand] private void Open() { Finish(true); _open?.Invoke(); }
-    public static bool Fits(Game g) => g.Installed && g.InstallDir is { Length: > 2 } && g.Platform is not (GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Manual or GamePlatform.Roblox or GamePlatform.Other);
+    /// <summary>Remembers where the game was, so SleekHub can say when it has arrived and offer to test it.</summary>
+    [RelayCommand] private void Open() { _shell.S.Settings.Update(s => s.Moving[_g.Id] = _g.InstallDir!); Finish(true); _open?.Invoke(); }
+    public static DialogBase For(ShellViewModel shell, Game g) => g.Platform == GamePlatform.Manual ? new MoveFolderDialog(shell, g) : new MoveGameDialog(shell, g);
+    public static bool Fits(Game g) => g is { Platform: GamePlatform.Manual, Installed: true, ExePath: not null } || g.Installed && g.InstallDir is { Length: > 2 } && g.Platform is not (GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Manual or GamePlatform.Roblox or GamePlatform.Other);
 }

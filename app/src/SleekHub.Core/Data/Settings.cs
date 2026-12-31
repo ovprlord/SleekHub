@@ -7,6 +7,7 @@ public enum AppTheme { Dark, Light, System }
 public sealed class AppSettings
 {
     public AppTheme Theme { get; set; } = AppTheme.Dark;
+    public Look Look { get; set; } = new();
     /// <summary>A code such as "pt". Empty follows Windows.</summary>
     public string Language { get; set; } = "";
     /// <summary>The Anime page. Null, before anyone chose: only there for someone who already follows a show in it.</summary>
@@ -78,6 +79,20 @@ public sealed class AppSettings
     public string? CurseForgeKeyProtected { get; set; }
     public bool AllowBetaMods { get; set; }
     public bool BackUpWorldsAfterPlaying { get; set; }
+    /// <summary>Off until the user turns it on: finds the save folder of every game that is played and backs it up afterwards.</summary>
+    public bool BackUpAllSaves { get; set; }
+    /// <summary>Off until the user turns it on: a word about last month when a new one begins.</summary>
+    public bool NotifyMonth { get; set; }
+    public string? MonthTold { get; set; }
+    /// <summary>Where the soundboard plays. Empty is the usual speakers.</summary>
+    public string SoundDevice { get; set; } = "";
+    /// <summary>With another device chosen: whether the usual speakers play along.</summary>
+    public bool SoundAlsoHere { get; set; } = true;
+    public string? SoundStopKeys { get; set; }
+    /// <summary>Says so when a game crashed and Windows wrote down why.</summary>
+    public bool NotifyCrashes { get; set; } = true;
+    /// <summary>Games the user is moving with their launcher: the game's number and the folder it was in.</summary>
+    public Dictionary<long, string> Moving { get; set; } = [];
     /// <summary>Puts the Sleek Host mod into every modpack, once each. A pack it was taken out of stays without it.</summary>
     public bool SleekHostInPacks { get; set; } = true;
     /// <summary>Folders of the packs already seen to, and the mod's version at that time.</summary>
@@ -109,6 +124,7 @@ public sealed class SettingsStore
             try { s = JsonSerializer.Deserialize(json, Json.Default.AppSettings); } catch (JsonException) { /* fall back to defaults */ }
         }
         Current = s ?? new AppSettings();
+        Current.Look.Tidy();
         Current.MonitorIntervalMs = Math.Clamp(Current.MonitorIntervalMs, 500, 10000);
     }
 
@@ -122,6 +138,7 @@ public sealed class SettingsStore
             AppSettings? s;
             try { s = JsonSerializer.Deserialize(json, Json.Default.AppSettings); } catch (JsonException) { return; }
             if (s is null) return;
+            s.Look.Tidy();
             s.MonitorIntervalMs = Math.Clamp(s.MonitorIntervalMs, 500, 10000);
             foreach (var p in typeof(AppSettings).GetProperties().Where(p => p is { CanRead: true, CanWrite: true })) p.SetValue(Current, p.GetValue(s));
         }

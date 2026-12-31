@@ -26,6 +26,8 @@
     <ResourceDictionary Source="Views/DriveHealth.xaml"/>
     <ResourceDictionary Source="Views/Series.xaml"/>
     <ResourceDictionary Source="Views/System.xaml"/>
+    <ResourceDictionary Source="Views/Theme.xaml"/>
+    <ResourceDictionary Source="Views/PlayMore.xaml"/>
     <ResourceDictionary Source="Views/Settings.xaml"/>
   </ResourceDictionary.MergedDictionaries></ResourceDictionary></Application.Resources>
 </Application>

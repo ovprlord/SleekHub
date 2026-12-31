@@ -140,6 +140,8 @@ public sealed class DayBars : FrameworkElement
 {
     public static readonly DependencyProperty BarsProperty = DependencyProperty.Register(nameof(Bars), typeof(IReadOnlyList<Bar>), typeof(DayBars), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
     public IReadOnlyList<Bar>? Bars { get => (IReadOnlyList<Bar>?)GetValue(BarsProperty); set => SetValue(BarsProperty, value); }
+    /// <summary>Whether the last bar is today, and is called so.</summary>
+    public bool EndsToday { get; set; } = true;
     private int _hot = -1;
     private Rect _plot;
 
@@ -200,7 +202,7 @@ public sealed class DayBars : FrameworkElement
         var every = Math.Max(1, (int)Math.Ceiling(84 / step));
         for (var i = bars.Count - 1; i >= 0; i -= every)
         {
-            var t = Txt(i == bars.Count - 1 ? "Today" : bars[i].Label, "Text3");
+            var t = Txt(EndsToday && i == bars.Count - 1 ? "Today" : bars[i].Label, "Text3");
             dc.DrawText(t, new Point(Math.Clamp(_plot.Left + step * (i + 0.5) - t.Width / 2, 0, Math.Max(0, ActualWidth - t.Width)), _plot.Bottom + 7));
         }
         if (_hot < 0 || _hot >= bars.Count) return;

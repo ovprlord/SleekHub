@@ -66,6 +66,7 @@ public sealed partial class SettingsViewModel : PageViewModel
     public IReadOnlyList<Core.Text.Phrases.Language> Languages { get; } = [new("", "Same as Windows"), .. Core.Text.Phrases.All];
     public string Language { get => C.Language; set { if (value is null) return; S.Settings.Update(s => s.Language = value); OnPropertyChanged(); OnPropertyChanged(nameof(LanguageNote)); } }
     public string? LanguageNote => Core.Text.Phrases.All.First(l => l.Code == Core.Text.Phrases.Pick(C.Language, System.Globalization.CultureInfo.CurrentUICulture.Name)).Whole ? null : "This language is not complete yet. What is missing shows in English.";
+    [RelayCommand] private void OpenThemes() => Shell.Open(new ThemeViewModel(Shell));
     public int Interval { get => C.MonitorIntervalMs; set { S.Settings.Update(s => s.MonitorIntervalMs = value); OnPropertyChanged(); } }
     public string StartPage { get => C.StartPage; set { S.Settings.Update(s => s.StartPage = value); OnPropertyChanged(); } }
     public string LhmPort
@@ -95,11 +96,14 @@ public sealed partial class SettingsViewModel : PageViewModel
             T("Start minimised", "Applies when you open SleekHub yourself.", s => s.StartMinimized, (s, v) => s.StartMinimized = v)];
         Notifications = [T("Session summaries", "After a game closes, show how long you played.", s => s.NotifyGameSessions, (s, v) => s.NotifyGameSessions = v),
             T("New games", "When a newly installed game is added.", s => s.NotifyNewGames, (s, v) => s.NotifyNewGames = v),
+            T("Crashes", "When a game crashed and Windows or Minecraft wrote down why.", s => s.NotifyCrashes, (s, v) => s.NotifyCrashes = v),
+            T("Your month", "A word about last month when a new one begins.", s => s.NotifyMonth, (s, v) => s.NotifyMonth = v),
             T("Low disk space", "When a drive has less than about 10 GB left. Looked at every half hour.", s => s.NotifyLowSpace, (s, v) => s.NotifyLowSpace = v),
             T("Free games", "When Epic or Steam gives a game away, and again on its last day. Asks both shops twice a day while SleekHub runs.", s => s.NotifyFreeGames, (s, v) => s.NotifyFreeGames = v),
             T("SleekHub updates", "When the update check finds a newer version.", s => s.NotifyUpdates, (s, v) => s.NotifyUpdates = v)];
         Library = [T("Scan when SleekHub opens", "", s => s.ScanOnStartup, (s, v) => s.ScanOnStartup = v),
             new("Watch for new games", "Notices installs and removals while SleekHub is open.", () => C.WatchLibraries, v => { S.Settings.Update(s => s.WatchLibraries = v); S.Library.RestartWatching(); }),
+            T("Back up the saves of every game", "After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.", s => s.BackUpAllSaves, (s, v) => s.BackUpAllSaves = v),
             T("Track playtime", "Kept on this PC only.", s => s.TrackPlaytime, (s, v) => s.TrackPlaytime = v),
             T("Download covers and website icons", "Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.", s => s.DownloadArtwork, (s, v) => s.DownloadArtwork = v)];
         Platforms = [.. Enum.GetValues<GamePlatform>().Where(p => p != GamePlatform.Manual).Select(p => new Toggle(p == GamePlatform.Other ? "Other games Windows knows about" : PlatformInfo.Name(p), "", () => !C.DisabledPlatforms.Contains(p.ToString()), v => S.Library.SetPlatform(p, v)))];

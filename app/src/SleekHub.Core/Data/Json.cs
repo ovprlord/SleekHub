@@ -7,4 +7,5 @@ namespace SleekHub.Core.Data;
 [JsonSourceGenerationOptions(GenerationMode = JsonSourceGenerationMode.Metadata)]
 [JsonSerializable(typeof(AppSettings))]
 [JsonSerializable(typeof(LaunchSpec))]
+[JsonSerializable(typeof(Look))]
 public sealed partial class Json : JsonSerializerContext;

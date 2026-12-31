@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -40,6 +40,11 @@ if ($env:CI) {
         Set-Content "$st\steamapps\libraryfolders.vdf" "`"libraryfolders`"`n{`n`"0`"`n{`n`"path`" `"$($st.Replace('\','\\'))`"`n}`n}"
         Set-Content "$st\steamapps\appmanifest_440.acf" "`"AppState`"`n{`n`"appid`" `"440`"`n`"name`" `"Team Fortress 2`"`n`"StateFlags`" `"4`"`n`"installdir`" `"Team Fortress 2`"`n`"SizeOnDisk`" `"26000000000`"`n}"
         New-Item 'HKCU:\Software\Valve\Steam' -Force | Out-Null; Set-ItemProperty 'HKCU:\Software\Valve\Steam' SteamPath $st
+        # Achievements the way Steam keeps them.
+        New-Item -ItemType Directory -Force "$st\appcache\stats", "$st\userdata\55\config\librarycache" | Out-Null; Set-Content "$st\userdata\55\config\localconfig.vdf" 'x'
+        [IO.File]::WriteAllBytes("$st\appcache\stats\UserGameStatsSchema_440.bin", [Convert]::FromBase64String('ADQ0MAABZ2FtZW5hbWUAVGVhbSBGb3J0cmVzcyAyAABzdGF0cwAAMQABdHlwZQA0AAFpZAAxAABiaXRzAAAwAAFuYW1lAFRGXzAAAmJpdAAAAAAAAGRpc3BsYXkAAG5hbWUAAWVuZ2xpc2gASGVhZCBvZiB0aGUgQ2xhc3MACABkZXNjAAFlbmdsaXNoAFBsYXkgYSBjb21wbGV0ZSByb3VuZCB3aXRoIGV2ZXJ5IGNsYXNzLgAIAWhpZGRlbgAwAAgIADEAAW5hbWUAVEZfMQACYml0AAEAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABXb3JsZCBUcmF2ZWxlcgAIAGRlc2MAAWVuZ2xpc2gAUGxheSBhIGNvbXBsZXRlIGdhbWUgb24gc2l4IGRpZmZlcmVudCBtYXBzLgAIAWhpZGRlbgAwAAgIADIAAW5hbWUAVEZfMgACYml0AAIAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABUZWFtIERvY3RvcgAIAGRlc2MAAWVuZ2xpc2gAQnVpbGQgdXAgNzAwMCBoZWFsIHBvaW50cyBhcyBhIE1lZGljLgAIAWhpZGRlbgAwAAgIADMAAW5hbWUAVEZfMwACYml0AAMAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABTZW50cnkgR3VubmVyAAgAZGVzYwABZW5nbGlzaABHZXQgMTAga2lsbHMgd2l0aCBhIHNpbmdsZSBzZW50cnkuAAgBaGlkZGVuADAACAgANAABbmFtZQBURl80AAJiaXQABAAAAABkaXNwbGF5AABuYW1lAAFlbmdsaXNoAE5lbWVzaXMACABkZXNjAAFlbmdsaXNoAEdldCBmaXZlIGRvbWluYXRpb25zLgAIAWhpZGRlbgAwAAgIADUAAW5hbWUAVEZfNQACYml0AAUAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABXaXRoIEZyaWVuZHMgTGlrZSBUaGVzZQAIAGRlc2MAAWVuZ2xpc2gAUGxheSBpbiBhIGdhbWUgd2l0aCBzZXZlbiBvciBtb3JlIGZyaWVuZHMuAAgBaGlkZGVuADAACAgANgABbmFtZQBURl82AAJiaXQABgAAAABkaXNwbGF5AABuYW1lAAFlbmdsaXNoAEhhcmQgdG8gS2lsbAAIAGRlc2MAAWVuZ2xpc2gAR2V0IGZpdmUga2lsbHMgaW4gYSByb3cgd2l0aG91dCBkeWluZy4ACAFoaWRkZW4AMAAICAgICAgI'))
+        [IO.File]::WriteAllBytes("$st\appcache\stats\UserGameStats_55_440.bin", [Convert]::FromBase64String('AGNhY2hlAAJjcmMABQAAAAAxAAJkYXRhAAsAAAAAQWNoaWV2ZW1lbnRUaW1lcwACMAAAgSRpAjEAQMMzaQIzAIAFQ2kICAgI'))
+        Set-Content "$st\userdata\55\config\librarycache\440.json" '[["achievements",{"version":2,"data":{"vecUnachieved":[{"strID":"TF_2","strName":"x","flAchieved":31.4},{"strID":"TF_4","strName":"x","flAchieved":22.8},{"strID":"TF_5","strName":"x","flAchieved":4.1},{"strID":"TF_6","strName":"x","flAchieved":18.0}]}}]]'
         $b = New-Object byte[] 3000000; (New-Object Random 1).NextBytes($b); New-Item -ItemType Directory -Force "$HOME\Videos\old" | Out-Null
         'clip.mp4', 'old\clip copy.mp4' | ForEach-Object { [IO.File]::WriteAllBytes("$HOME\Videos\$_", $b); Start-Sleep -Milliseconds 50 }
         Copy-Item "$PSScriptRoot\..\tests\samples\clip.mp4" "$HOME\Videos\Good moment.mp4"; (Get-Item "$HOME\Videos\Good moment.mp4").LastWriteTime = (Get-Date).AddMinutes(1)
@@ -184,6 +189,71 @@ Tool 'Teams and tournaments' 1500; Click 'Players' 400; [Windows.Forms.SendKeys]
 Tool 'Reaction test' 1200; Click 'Reaction field' 300; Shot 'reaction-wait'; Click 'Reaction field' 300; Shot 'reaction-early'
 Click 'Settings' 1500; Down; Click 'Anime page' 1500; Shot 'anime-turned-off'
 if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Discover')))) { $failed += 'Anime still there' }
+}
+if ($Part -in 'all', 'more') {
+function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
+function File([string]$path) { Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait("$path{ENTER}"); Start-Sleep 3 }
+$inst = "$env:APPDATA\PrismLauncher\instances"
+# Two months of play, written the way SleekHub writes it.
+Add-Type @"
+using System; using System.Runtime.InteropServices; using System.Text;
+public static class Db { [DllImport("winsqlite3.dll")] static extern int sqlite3_open(byte[] f, out IntPtr db); [DllImport("winsqlite3.dll")] static extern int sqlite3_exec(IntPtr db, byte[] sql, IntPtr a, IntPtr b, IntPtr c); [DllImport("winsqlite3.dll")] static extern int sqlite3_close(IntPtr db);
+public static int Run(string file, string sql) { IntPtr db; int r = sqlite3_open(Encoding.UTF8.GetBytes(file + "\0"), out db); if (r == 0) r = sqlite3_exec(db, Encoding.UTF8.GetBytes(sql + "\0"), IntPtr.Zero, IntPtr.Zero, IntPtr.Zero); sqlite3_close(db); return r; } }
+"@
+$sql = 0..45 | Where-Object { $_ % 3 } | ForEach-Object { "INSERT INTO sessions(game_id, start_utc, seconds) SELECT id, '$([DateTime]::UtcNow.AddDays(-$_).AddHours(-3).ToString('o'))', $(1500 + 700 * ($_ % 7)) FROM games ORDER BY id LIMIT 1 OFFSET $($_ % 2);" }
+"SESSIONS $([Db]::Run("$data\sleekhub.db", ($sql -join "`n")))"
+# What Windows writes when a program crashes.
+try {
+    $exe = "$env:LOCALAPPDATA\SampleSteam\steamapps\common\Team Fortress 2\hl2.exe"; Copy-Item "$env:WINDIR\System32\PING.EXE" $exe
+    [Diagnostics.EventLog]::WriteEvent('Application Error', (New-Object Diagnostics.EventInstance 1000, 100, 'Error'), @('hl2.exe', '1.0.0.0', '65f00000', 'nvwgf2umx.dll', '31.0.15.0', '65f00001', 'c0000005', '000000000001', '1a2b', '01db000000000000', $exe, 'C:\Windows\System32\nvwgf2umx.dll', 'id', '', ''))
+} catch { "No crash event: $_" }
+New-Item -ItemType Directory -Force "$inst\Sample\minecraft\crash-reports" | Out-Null
+Set-Content "$inst\Sample\minecraft\crash-reports\crash-2026-12-30_20.00.00-client.txt" "---- Minecraft Crash Report ----`n// Oops.`n`nTime: 2026-12-30 20:00:00`nDescription: Initializing game`n`njava.lang.OutOfMemoryError: Java heap space`n`tat net.minecraft.client.main.Main.main(Main.java:1)"
+
+Tool 'What to play tonight' 2000; Shot 'tonight'; Click 'Not today' 1000; Click 'Two hours' 1000; Shot 'tonight-other'
+Tool 'Your month' 2500; Shot 'month'; $pic = "$env:TEMP\month.png"; Click 'Save as a picture' 500; File $pic; if (Test-Path $pic) { "MONTH PICTURE $((Get-Item $pic).Length)" } else { $failed += 'month picture' }
+Tool 'Why did it crash?' 5000; Shot 'crashes'
+Tool 'Achievements' 3000; Shot 'achievements'; Click 'Team Fortress 2' 2000; Shot 'achievements-game'; Click 'Reached' 1000; Shot 'achievements-reached'
+Tool 'Soundboard' 2000; Shot 'soundboard-empty'; Click 'Add sounds' 500; File "$env:WINDIR\Media\tada.wav"; Shot 'soundboard'; Click 'tada' 700; Shot 'soundboard-plays'
+Click 'Keys' 400; [Windows.Forms.SendKeys]::SendWait('^%k'); Start-Sleep 1; Shot 'soundboard-keys'
+# Clips by game
+$v = "$HOME\Videos"; Copy-Item "$PSScriptRoot\..\tests\samples\clip.mp4" "$v\Team Fortress 2 2026-12-01 20-15-00.mp4"
+Tool 'Clips' 4000; Click 'Biggest' 1000; Shot 'clips-biggest'; Click 'Sort into folders' 1500; Shot 'clips-sort-ask'; Click 'Move them' 2000 -Last; Shot 'clips-sorted'
+if (-not (Test-Path "$v\Team Fortress 2\Team Fortress 2 2026-12-01 20-15-00.mp4")) { $failed += 'clip was not sorted' }
+Click 'Undo' 2500; if (-not (Test-Path "$v\Team Fortress 2 2026-12-01 20-15-00.mp4")) { $failed += 'sorting was not undone' } else { 'CLIPS sorted and undone' }
+# Mod list as a picture, and updates tried on a copy
+Click 'Game Launcher' 1500; Click 'Fabric Sample' 3000; Shot 'pack-crashed'; Click 'Mods' 2500; $pic = "$env:TEMP\mods.png"; Click 'List as a picture' 500; File $pic; if (Test-Path $pic) { "MOD PICTURE $((Get-Item $pic).Length)" } else { $failed += 'mod picture' }
+Click 'Check for updates' 8000; Click 'Try them first' 1500; Shot 'try-ask'; $mine = (Get-ChildItem "$inst\Sample\minecraft\mods" -File -Name) -join ' | '
+Click 'Try the updates' 9000 -Last; Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process; Start-Sleep 1; Shot 'try-starting'
+$copy = Get-ChildItem $inst -Directory | Where-Object { Test-Path "$($_.FullName)\sleekhub-test-copy.txt" } | Select-Object -First 1
+if (-not $copy) { $failed += 'no test copy' } else {
+    "TEST COPY $($copy.Name): $((Get-ChildItem "$($copy.FullName)\minecraft\mods" -File -Name) -join ' | ')"
+    if ((Get-ChildItem "$inst\Sample\minecraft\mods" -File -Name) -join ' | ' -ne $mine) { $failed += 'the trial changed the real pack' }
+    New-Item -ItemType Directory -Force "$($copy.FullName)\minecraft\logs" | Out-Null; Set-Content "$($copy.FullName)\minecraft\logs\latest.log" "[12:00:00] [Render thread/INFO]: Sound engine started"; Start-Sleep 4; Shot 'try-works'
+    Click 'Update my modpack' 9000 -Last; Shot 'try-done'; Click 'Done' 1500 -Last
+    if (Test-Path $copy.FullName) { $failed += 'test copy left behind' }
+    "UPDATED PACK $((Get-ChildItem "$inst\Sample\minecraft\mods" -File -Name) -join ' | ')"
+    if ((Get-ChildItem "$inst\Sample\minecraft\mods" -File -Name) -join ' | ' -eq $mine) { $failed += 'the pack was not updated' }
+}
+# Moving a game that has no launcher
+New-Item -ItemType Directory -Force 'C:\Rally\data' | Out-Null; Copy-Item "$env:WINDIR\System32\PING.EXE" 'C:\Rally\rally.exe'; Set-Content 'C:\Rally\data\track.txt' 'one'
+Click 'Game Library' 1500; Click 'Add a game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
+$boxes[0].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Rally\rally.exe'); $boxes[2].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Rally'); Start-Sleep 1; Shot 'add-game'; Click 'Add' 2000 -Last
+Click 'Rally' 2500; Shot 'rally'; Click 'Move' 1500; Shot 'move-ask'
+if ((Get-PSDrive D -ErrorAction SilentlyContinue)) {
+    Click 'Move it' 5000 -Last; Shot 'move-test'; "MOVED $((Get-ChildItem 'D:\Games\Rally' -Recurse -File -Name -ErrorAction SilentlyContinue) -join ' | ')"
+    if (-not (Test-Path 'C:\Rally\rally.exe')) { $failed += 'the old folder went too early' }
+    Click 'It works' 4000 -Last; Shot 'move-done'; if ((Test-Path 'C:\Rally') -or -not (Test-Path 'D:\Games\Rally\data\track.txt')) { $failed += 'moving the game' }
+} else { Click 'Close' 1000 -Last }
+# Themes. The picture is as hard as it gets: white, bright and busy.
+$photo = "$env:TEMP\photo.jpg"; $b = New-Object Drawing.Bitmap 1920, 1080; $g = [Drawing.Graphics]::FromImage($b); $g.Clear([Drawing.Color]::White)
+$rnd = New-Object Random 3; 1..90 | ForEach-Object { $c = [Drawing.Color]::FromArgb(150 + $rnd.Next(100), $rnd.Next(120), 200 + $rnd.Next(55)); $s = 60 + $rnd.Next(320); $g.FillEllipse((New-Object Drawing.SolidBrush $c), $rnd.Next(1920) - 100, $rnd.Next(1080) - 100, $s, $s) }; $g.Dispose(); $b.Save($photo, [Drawing.Imaging.ImageFormat]::Jpeg)
+Click 'Settings' 1500; Click 'Make it yours' 2500; Shot 'themes'; Click 'Violet' 1200; Shot 'themes-violet'; Click 'My own picture' 500; File $photo; Start-Sleep 1; Shot 'themes-picture'
+Click 'Take its colours' 2000; Down; Shot 'themes-below'; Click 'Home' 2500; Shot 'home-picture'; Click 'Game Library' 2000; Shot 'library-picture'; Click 'Performance Monitor' 5000; Shot 'monitor-picture'
+[Windows.Forms.SendKeys]::SendWait('^k'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('theme'); Start-Sleep 1; Shot 'search-picture'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2
+$theme = "$env:TEMP\mine.sleektheme"; Click 'Save this theme' 500; File $theme; if (Test-Path $theme) { "THEME $((Get-Item $theme).Length)" } else { $failed += 'theme file' }
+Click 'Light' 2500; Shot 'themes-light'; Click 'Home' 2000; Shot 'home-light-picture'
+Click 'Settings' 1500; Click 'Make it yours' 2000; Click 'Plain look' 1000; Click 'Go back' 1500 -Last; Shot 'themes-plain'; Click 'Open a theme' 500; File $theme; Shot 'themes-opened'
 }
 if ($Part -in 'all', 'languages') {
 # Buttons are found by where they stand in English, since their names change with the language.

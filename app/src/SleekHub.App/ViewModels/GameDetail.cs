@@ -55,6 +55,7 @@ public sealed partial class GameDetailViewModel : PageViewModel
         (MinimizeOnLaunch, CheckBackgroundApps, _scheme) = (p.MinimizeOnLaunch, p.CheckBackgroundApps, p.PowerScheme);
         _filled = true;
         _ = LoadAsync(p.PowerScheme);
+        _ = LookForCrashesAsync();
     }
 
     private async Task LoadAsync(Guid? scheme)
@@ -118,7 +119,15 @@ public sealed partial class GameDetailViewModel : PageViewModel
         set { if (value is null || value == Status) return; S.Backlog.Set(Game.Id, Enum.GetValues<PlayStatus>().First(x => Backlog.Name(x) == value), DateTime.UtcNow); OnPropertyChanged(); }
     }
     public bool CanMove => MoveGameDialog.Fits(Game);
-    [RelayCommand] private Task Move() => S.Dialogs.ShowAsync(new MoveGameDialog(Shell, Game));
+    [RelayCommand] private Task Move() => S.Dialogs.ShowAsync(MoveGameDialog.For(Shell, Game));
+    [RelayCommand] private void ShowAchievements() => Shell.Open(new GameAchievementsViewModel(Shell, Game));
+    [ObservableProperty] public partial string? CrashText { get; private set; }
+    [RelayCommand] private void ShowCrashes() => Shell.Open(new CrashesViewModel(Shell, Game));
+    private async Task LookForCrashesAsync()
+    {
+        var l = await Task.Run(() => CrashesViewModel.Find(Shell, [Game]).Items);
+        if (l.Count > 0) CrashText = $"It crashed {Format.Ago(l[0].AtUtc)}: {l[0].Reason}";
+    }
     public string Tagline => string.Join("  ·  ", new[] { Item.Platform, Game.Subtitle, Item.PlaytimeText }.Where(s => !string.IsNullOrEmpty(s)));
 
     [RelayCommand] private void ShowInPrism() { if (S.Minecraft.FindPrism(Game) is var (i, x)) Shell.Actions.Start(PrismService.Show(i, x.Id), "Prism Launcher"); }
