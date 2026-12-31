@@ -57,7 +57,7 @@ internal sealed unsafe partial class PictureSource : IDisposable
             if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 20348))
             {
                 // It has to be asked for first. That shows nothing to programs from outside the Store, and the answer comes at once.
-                Task.Run(() => GraphicsCaptureAccess.RequestAccessAsync(GraphicsCaptureAccessKind.Borderless).AsTask()).Wait(2000);
+                AskBorderless();
                 _session.IsBorderRequired = false;
             }
         }
@@ -70,6 +70,8 @@ internal sealed unsafe partial class PictureSource : IDisposable
         _item.Closed += OnClosed;
         _session.StartCapture();
     }
+    [System.Runtime.Versioning.SupportedOSPlatform("windows10.0.20348.0")]
+    private static void AskBorderless() => Task.Run(() => GraphicsCaptureAccess.RequestAccessAsync(GraphicsCaptureAccessKind.Borderless).AsTask()).Wait(2000);
     private static GraphicsCaptureItem Item(nint handle, bool screen)
     {
         nint name = 0, f = 0, item = 0;
