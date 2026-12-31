@@ -465,6 +465,9 @@ Eine Webadresse
 A word about last month when a new one begins.
 Ein paar Worte über den letzten Monat, wenn ein neuer beginnt.
 
+A world copied while it is being saved can come out broken.
+Eine Welt, die beim Speichern kopiert wird, kann kaputt sein.
+
 About
 Info
 
@@ -479,6 +482,12 @@ About the pack
 
 About the same
 Etwa gleich
+
+About {0} left
+Noch etwa {0}
+
+About {0} left, done around {1}
+Noch etwa {0}, fertig um {1}
 
 Above 80°
 Über 80°
@@ -594,11 +603,17 @@ Hinzugefügt
 Added by you or your PC's maker.
 Von dir oder dem Hersteller deines PCs hinzugefügt.
 
+Added to Prism
+Zu Prism hinzugefügt
+
 Added to Prism Launcher next to what is there.
 Kommen in den Prism Launcher neben das, was da ist.
 
 Added, but turned off
 Hinzugefügt, aber ausgeschaltet
+
+Adding modpacks…
+Modpacks werden hinzugefügt…
 
 Address
 Adresse
@@ -678,6 +693,15 @@ Eine leere Prism-Instanz für deine Mods. SleekHub bietet dann nur passende an u
 An hour
 Eine Stunde
 
+an hour
+eine Stunde
+
+An older part of DirectX is missing
+Ein älterer Teil von DirectX fehlt
+
+An older Visual C++ is missing
+Ein älteres Visual C++ fehlt
+
 Anime page
 Anime-Seite
 
@@ -686,6 +710,9 @@ Eine andere Installation von dir
 
 Another one
 Ein anderes
+
+Another program opens in its place
+Ein anderes Programm öffnet sich stattdessen
 
 Any font installed on this PC.
 Jede Schrift, die auf diesem PC installiert ist.
@@ -735,11 +762,17 @@ Apps
 As long as this file is here, SleekHub keeps its data in the folder beside it.
 Solange diese Datei hier liegt, hält SleekHub seine Daten im Ordner daneben.
 
+Ask your friends for theirs.
+Frag deine Freunde nach ihren.
+
 Asked to close…
 Zum Schließen aufgefordert…
 
 Asking GitHub…
 GitHub wird gefragt…
+
+Asking Modrinth and CurseForge about each mod…
+Modrinth und CurseForge werden zu jedem Mod befragt…
 
 Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
 Fragt GitHub beim Öffnen und einmal am Tag. Geladen wird erst, wenn du Aktualisieren drückst.
@@ -855,6 +888,9 @@ Bots, die stillstehen
 Break reminder
 Pausenerinnerung
 
+Bring it back
+Zurückholen
+
 Bring this one back
 Diese zurückholen
 
@@ -896,6 +932,9 @@ Per Kabel
 
 By time of day
 Nach Tageszeit
+
+By {0}
+Von {0}
 
 Can be undone
 Lässt sich rückgängig machen
@@ -939,8 +978,17 @@ Energieplan ändern
 Change the refresh rate
 Bildwiederholrate ändern
 
+Change the session
+Sitzung ändern
+
 Change your pack, and friends are asked if they want the same.
 Ändere dein Paket, und Freunde werden gefragt, ob sie es auch wollen.
+
+changelog mods updates release notes
+Änderungen Mods Updates Neuerungen
+
+changes timeline installed updated driver new
+Änderungen Verlauf installiert aktualisiert Treiber neu
 
 Check again
 Erneut prüfen
@@ -965,6 +1013,12 @@ Jetzt prüfen
 
 Check prices
 Preise prüfen
+
+Check the files in Steam
+Dateien in Steam prüfen
+
+Check the modpack
+Modpack prüfen
 
 Checking for updates…
 Suche nach Updates…
@@ -1002,14 +1056,23 @@ Cover wählen
 Choose a drive or folder and scan it. Scanning only reads sizes and changes nothing.
 Wähle ein Laufwerk oder einen Ordner und prüfe es. Dabei werden nur Größen gelesen, nichts wird geändert.
 
+Choose a file that ends in .exe, or a shortcut to one.
+Wähle eine Datei, die auf .exe endet, oder eine Verknüpfung dazu.
+
 Choose a folder
 Ordner wählen
+
+Choose a game or add a program
+Wähle ein Spiel oder füge ein Programm hinzu
 
 Choose a Minecraft version.
 Wähle eine Minecraft-Version.
 
 Choose a picture
 Bild wählen
+
+Choose a program
+Programm wählen
 
 Choose a service
 Dienst wählen
@@ -1140,6 +1203,9 @@ Ergebnisse schließen
 Close the game first.
 Schließe zuerst das Spiel.
 
+Close them for one try: {0}.
+Schließ sie für einen Versuch: {0}.
+
 Close your game first
 Schließe zuerst dein Spiel
 
@@ -1217,6 +1283,9 @@ Wird neu verglichen…
 
 Comparing…
 Wird verglichen…
+
+Compatibility settings are on
+Kompatibilitätseinstellungen sind an
 
 Connection test
 Verbindungstest
@@ -1341,6 +1410,9 @@ Fadenkreuze, Training, Einstellungen und Demos.
 Crunchyroll and Netflix do not share what you watched with other apps, so press Watched after an episode. Your own files are marked by themselves.
 Crunchyroll und Netflix verraten anderen Apps nicht, was du gesehen hast, also drücke nach einer Folge Gesehen. Eigene Dateien werden von selbst markiert.
 
+cs2 csgo cs go crosshair demo practice config launch options
+cs2 csgo Fadenkreuz Demo Training Einstellungen Startoptionen
+
 CurseForge accepted the key.
 CurseForge hat den Schlüssel angenommen.
 
@@ -1419,8 +1491,14 @@ Diesen Screenshot löschen?
 Delete this server
 Diesen Server löschen
 
+Delete {0}?
+{0} löschen?
+
 Details
 Details
+
+Different games
+Verschiedene Spiele
 
 Different version
 Andere Version
@@ -1445,6 +1523,9 @@ Entdecken
 
 Disk activity
 Festplatten-Aktivität
+
+disk ssd smart wear space forecast
+Festplatte ssd smart Verschleiß Platz Prognose
 
 Dismiss
 Schließen
@@ -1542,11 +1623,17 @@ Beenden
 End it anyway
 Trotzdem beenden
 
+End it here when you are done.
+Beende sie hier, wenn du fertig bist.
+
 End it now
 Jetzt beenden
 
 End it, losing unsaved work
 Beenden, Ungespeichertes geht verloren
+
+End the game session
+Spielsitzung beenden
 
 End this server first
 Beende zuerst diesen Server
@@ -1565,6 +1652,9 @@ Betreten
 
 Enter a web address such as netflix.com.
 Gib eine Webadresse ein, etwa netflix.com.
+
+epic steam giveaway deals
+epic steam Gratisspiele verschenkt Angebote
 
 Episode {n}
 Folge {n}
@@ -1635,6 +1725,9 @@ Alles Geprüfte sieht gut aus.
 Everything here was played in that time, or is a favourite.
 Alles hier wurde in der Zeit gespielt oder ist ein Favorit.
 
+Everything is in one file
+Alles ist in einer Datei
+
 Everything is listed in the Restore Center.
 Alles steht in der Wiederherstellung.
 
@@ -1682,6 +1775,9 @@ Dateien in diesem Ordner
 
 Files nothing needs any more.
 Dateien, die nichts mehr braucht.
+
+Files of the game are missing
+Dateien des Spiels fehlen
 
 Final
 Finale
@@ -1731,6 +1827,9 @@ Auf diesem PC suchen
 Find mods that fight over the same key.
 Finde Mods, die sich um dieselbe Taste streiten.
 
+Find out why
+Grund herausfinden
+
 Find problems
 Probleme finden
 
@@ -1775,6 +1874,9 @@ Durchgespielte Spiele
 
 Finished, with problems
 Fertig, mit Problemen
+
+Fix the memory
+Speicher anpassen
 
 Folder
 Ordner
@@ -1839,6 +1941,9 @@ Freunde hören die Klänge im Sprachchat nur mit einem virtuellen Audiokabel: Sp
 Friends see the names and addresses
 Freunde sehen die Namen und Adressen
 
+friends together common owned multiplayer
+Freunde zusammen gemeinsam Mehrspieler
+
 From level
 Von Stufe
 
@@ -1875,6 +1980,9 @@ Spiele-News
 Game night
 Spieleabend
 
+Game sessions
+Spielsitzungen
+
 Game settings and controls
 Spieleinstellungen und Steuerung
 
@@ -1884,11 +1992,23 @@ Spiele
 Games by size
 Spiele nach Größe
 
+Games Epic and Steam give away. Get one while the offer lasts and it is yours to keep.
+Spiele, die Epic und Steam verschenken. Hol sie dir, solange das Angebot gilt, dann gehören sie dir.
+
+Games marked Finished or Stopped are left out, and so is what you turned down.
+Spiele mit Fertig oder Aufgehört fehlen hier, ebenso alles, was du abgelehnt hast.
+
+Games you mark as Want to play or Playing show up here.
+Spiele, die du mit Will ich spielen oder Spiele ich markierst, erscheinen hier.
+
 Games you play show up here
 Spiele, die du spielst, erscheinen hier
 
 Games, pins, pages and actions
 Spiele, Angeheftetes, Seiten und Aktionen
+
+Games, playtime, covers, themes, pins, lists and notes.
+Spiele, Spielzeit, Cover, Themes, Angeheftetes, Listen und Notizen.
 
 Gaming
 Gaming
@@ -1914,20 +2034,32 @@ Schlüssel holen
 Get it
 Holen
 
+Get it from Microsoft
+Bei Microsoft holen
+
 Get mods
 Mods holen
 
 Get more
 Mehr holen
 
+Get Prism
+Prism holen
+
 Get Prism Launcher
 Prism Launcher holen
+
+Get the launcher
+Launcher holen
 
 Get their skin
 Skin holen
 
 Getting ready
 Wird vorbereitet
+
+GitHub could not be reached. Check your connection.
+GitHub war nicht erreichbar. Prüfe deine Verbindung.
 
 GitHub did not answer in time.
 GitHub hat nicht rechtzeitig geantwortet.
@@ -1959,6 +2091,15 @@ Hierhin zurück
 Go back to this backup?
 Zu diesem Backup zurück?
 
+Go back to {0}?
+Zurück zu {0}?
+
+Go on
+Weiter
+
+Go to bed while a download runs. Your PC turns itself off when it is done.
+Geh schlafen, während ein Download läuft. Dein PC schaltet sich danach selbst aus.
+
 Going back
 Zurück
 
@@ -1976,6 +2117,9 @@ Grafiktemperatur
 
 Graphics
 Grafik
+
+graphics card
+Grafikkarte
 
 Graphics driver
 Grafiktreiber
@@ -2003,6 +2147,9 @@ Praktisches für deine Spiele, Minecraft und diesen PC.
 
 Hard
 Schwer
+
+Have this show as files? SleekHub plays them, remembers where you stopped and marks them as seen. It cannot show subtitles or switch the sound language, so use your own player for files that need that.
+Hast du die Serie als Dateien? SleekHub spielt sie ab, merkt sich die Stelle und markiert sie als gesehen. Untertitel und andere Tonspuren gehen nicht, dafür nimm deinen eigenen Player.
 
 Health comes back
 Leben kommt zurück
@@ -2034,8 +2181,17 @@ Höchste bei dieser Größe
 Home
 Startseite
 
+host multiplayer minecraft hosting
+Server Mehrspieler Minecraft hosten
+
 Host your world for friends without port forwarding.
 Öffne deine Welt für Freunde ohne Portfreigabe.
+
+hours
+Stunden
+
+Hours to finish
+Stunden bis zum Ende
 
 How about this one?
 Wie wäre es damit?
@@ -2055,6 +2211,15 @@ So kommen Freunde rein
 How it works
 So geht es
 
+How long it takes from seeing green to clicking.
+Wie lange es vom Grün bis zum Klick dauert.
+
+How loud each program is, and should always be.
+Wie laut jedes Programm ist und immer sein soll.
+
+How many hours the game takes
+Wie viele Stunden das Spiel dauert
+
 How to move it
 So verschiebst du es
 
@@ -2064,14 +2229,38 @@ So geht es
 How your drives are doing, and when they will be full.
 Wie es deinen Laufwerken geht und wann sie voll sind.
 
+hz refresh rate resolution hdr display 144
+hz Bildwiederholrate Auflösung hdr Bildschirm 144
+
+I accept Minecraft's licence (EULA), which every server needs
+Ich akzeptiere die Minecraft-Lizenz (EULA), die jeder Server braucht
+
+I finished it
+Ich habe es durch
+
 I have
 Ich habe
 
 I have it
 Hab ich
 
+I make the pack
+Ich mache das Paket
+
+I need
+Ich brauche
+
+I stopped playing it
+Ich habe aufgehört
+
 I want to hear it too
 Ich will es auch hören
+
+Icons by Lucide, ISC licence. Not affiliated with Microsoft, Valve, Epic Games, Mojang, Prism Launcher, Modrinth or CurseForge.
+Symbole von Lucide, ISC-Lizenz. Keine Verbindung zu Microsoft, Valve, Epic Games, Mojang, Prism Launcher, Modrinth oder CurseForge.
+
+If it works, the old folder goes to the Recycle Bin. If it does not, SleekHub goes back to the old one and the copy goes there instead.
+Klappt es, kommt der alte Ordner in den Papierkorb. Wenn nicht, nimmt SleekHub wieder den alten, und die Kopie kommt hinein.
 
 Import a modpack file
 Modpack-Datei importieren
@@ -2079,8 +2268,14 @@ Modpack-Datei importieren
 Import a modpack or instance
 Modpack oder Instanz importieren
 
+In place
+Am Platz
+
 In progress
 Läuft
+
+In the game's backups
+In den Sicherungen des Spiels
 
 In use
 In Verwendung
@@ -2093,6 +2288,18 @@ Einschließen
 
 Install
 Installieren
+
+Install a game in any launcher and it appears here by itself. You can also add one by hand.
+Installiere ein Spiel in einem Launcher, und es erscheint hier von selbst. Du kannst auch eins von Hand hinzufügen.
+
+Install it
+Installieren
+
+Install it and open it once. Then the modpacks have a place to go.
+Installiere und öffne ihn einmal. Dann haben die Modpacks einen Platz.
+
+Install this one yourself
+Diesen musst du selbst installieren
 
 Installation
 Installation
@@ -2127,6 +2334,9 @@ Konnte nicht neu installiert werden
 It crashed
 Es ist abgestürzt
 
+It crashed {0}
+Abgestürzt {0}
+
 It did not open
 Es hat sich nicht geöffnet
 
@@ -2136,29 +2346,83 @@ Es geht nicht
 It does work
 Es geht doch
 
+It goes back to what it was, unless you changed it yourself in between.
+Es wird wieder wie vorher, außer du hast es dazwischen selbst geändert.
+
 It goes to the Recycle Bin.
 Es kommt in den Papierkorb.
+
+It has more memory than it needs
+Es hat mehr Speicher als nötig
 
 It has no files to download.
 Es hat keine Dateien zum Herunterladen.
 
+It has to start with https:// and lead to the list your friend shares.
+Er muss mit https:// beginnen und zur Liste deines Freundes führen.
+
+It has too little memory
+Es hat zu wenig Speicher
+
+It is a draw so far
+Bisher unentschieden
+
+It is still open in the background
+Es ist noch im Hintergrund offen
+
 It is your world
 Es ist deine Welt
+
+It needs the least time of all your unfinished games.
+Es braucht von allen offenen Spielen am wenigsten Zeit.
+
+It noted: {0} This mostly means that an older Visual C++ is missing.
+Notiert wurde: {0} Meist heißt das, dass ein älteres Visual C++ fehlt.
+
+It opened and crashed
+Öffnete sich und stürzte ab
+
+It should run, with one thing to look at
+Sollte laufen, eine Sache ist einen Blick wert
+
+It should run, with {0} things to look at
+Sollte laufen, {0} Sachen sind einen Blick wert
 
 It starts with the updates
 Es startet mit den Updates
 
+It took away or blocked {0}. Look in its history before you allow anything: only allow it when you are sure where the game came from.
+{0} wurde entfernt oder blockiert. Schau in den Verlauf, bevor du etwas zulässt, und nur, wenn du sicher weißt, woher das Spiel kommt.
+
 It works
 Es läuft
 
+It would write its own copy of this setting back.
+Es würde seine eigene Kopie dieser Einstellung zurückschreiben.
+
+Its author only allows downloads from the website, so SleekHub cannot update it.
+Der Autor erlaubt Downloads nur über die Webseite, darum kann SleekHub ihn nicht aktualisieren.
+
 Its file is missing
 Die Datei fehlt
+
+Its files, Windows' packages and the drive look fine. Restart the PC and try once more.
+Dateien, Windows-Pakete und Laufwerk sehen gut aus. Starte den PC neu und versuch es nochmal.
+
+Its files, Windows' packages and the drive look fine. Restart the PC, then let the launcher check the game's files.
+Dateien, Windows-Pakete und Laufwerk sehen gut aus. Starte den PC neu und lass dann den Launcher die Spieldateien prüfen.
+
+Its saves are backed up first.
+Zuerst werden die Spielstände gesichert.
 
 Its sensors pause too.
 Seine Sensoren pausieren auch.
 
 Its size could not be read.
 Die Größe konnte nicht gelesen werden.
+
+Its volume
+Seine Lautstärke
 
 Join
 Beitreten
@@ -2178,6 +2442,12 @@ Ausgeschaltet lassen
 Keep my settings of now
 Meine jetzigen Einstellungen behalten
 
+Keep older ones too
+Auch ältere behalten
+
+Keep older world backups too
+Auch ältere Welt-Sicherungen behalten
+
 Keep one
 Eine behalten
 
@@ -2190,6 +2460,9 @@ Behalte dein Zielgefühl beim Spielwechsel.
 Keep your skins together and see them before you wear them.
 Sammle deine Skins und sieh sie an, bevor du sie trägst.
 
+Keeps track of anime you watch on Crunchyroll, Netflix and other services, or from your own files. Off means it is gone from the sidebar and search, asks no website and sends no reminders. Your list is kept.
+Behält Anime im Blick, die du auf Crunchyroll, Netflix, anderen Diensten oder aus eigenen Dateien schaust. Aus heißt: weg aus Seitenleiste und Suche, keine Anfragen, keine Erinnerungen. Deine Liste bleibt.
+
 Kept on this PC only.
 Bleibt nur auf diesem PC.
 
@@ -2199,17 +2472,29 @@ Tastenkonflikte
 Key removed from this PC.
 Schlüssel von diesem PC entfernt.
 
+keybinds controls minecraft keys clash
+Tasten Steuerung Minecraft Konflikt
+
 Keyboard
 Tastatur
 
 Keys
 Tasten
 
+keys mouse polling double click controller drift stick test
+Tasten Maus Doppelklick Controller Drift Stick Test
+
 Keys that worked
 Tasten, die gingen
 
 Keys to stop all sounds
 Tasten, die alle Klänge stoppen
+
+Keys, mouse, sound, crosshair and video, as Counter-Strike keeps them on this PC. Handy before you try someone else's, or for more than one way to play.
+Tasten, Maus, Ton, Fadenkreuz und Video, wie Counter-Strike sie auf diesem PC ablegt. Praktisch, bevor du fremde ausprobierst, oder für mehrere Spielweisen.
+
+lag stutter freeze busy hang
+Lag Ruckeln einfrieren ausgelastet hängt
 
 Lagoon
 Lagune
@@ -2232,6 +2517,9 @@ Letzte 30 Tage
 Last 7 days
 Letzte 7 Tage
 
+Last changed in {0}
+Zuletzt geändert {0}
+
 Last played
 Zuletzt gespielt
 
@@ -2249,6 +2537,9 @@ Startoptionen (optional)
 
 Launch options copied
 Startoptionen kopiert
+
+Launch options do not make the game faster. Many lists online promise frames, but Counter-Strike 2 already picks threads, priority and memory by itself. These are the ones with a real use.
+Startoptionen machen das Spiel nicht schneller. Viele Listen versprechen Bilder, aber Counter-Strike 2 wählt Threads, Priorität und Speicher schon selbst. Das hier sind die mit echtem Nutzen.
 
 Launchers on this PC
 Launcher auf diesem PC
@@ -2310,8 +2601,14 @@ Verbraucht
 Light
 Hell
 
+Light from
+Hell ab
+
 Lime
 Limette
+
+limit goal time budget hours week
+Limit Ziel Zeit Budget Stunden Woche
 
 Limit removed
 Limit entfernt
@@ -2321,6 +2618,9 @@ Zeile
 
 Link saved
 Link gespeichert
+
+Link to the list
+Link zur Liste
 
 Linked portals
 Verbundene Portale
@@ -2334,8 +2634,14 @@ Schwere Hintergrund-Apps zuerst zeigen
 List saved
 Liste gespeichert
 
+Listening. Press Esc twice quickly, or click somewhere else, to stop.
+Hört zu. Zum Beenden zweimal schnell Esc drücken oder woanders hinklicken.
+
 Little to clean up
 Wenig aufzuräumen
+
+Load again
+Neu laden
 
 Load more
 Mehr laden
@@ -2361,6 +2667,12 @@ Längste Sitzung
 Look again
 Erneut nachsehen
 
+Look at old backups of a world on a map and go back to one.
+Sieh dir alte Sicherungen einer Welt auf einer Karte an und geh zu einer zurück.
+
+Look at the mods too
+Auch die Mods ansehen
+
 Look for games in
 Spiele suchen in
 
@@ -2369,6 +2681,9 @@ Nach neuen Versionen sehen
 
 Look inside
 Hineinsehen
+
+Look it up
+Nachschlagen
 
 Look now
 Jetzt nachsehen
@@ -2379,8 +2694,14 @@ Apps, Funktionen und Einstellungen werden angesehen…
 Looking at startup apps…
 Autostart-Apps werden angesehen…
 
+Looking at what can go along…
+Es wird geschaut, was mitkommen kann…
+
 Looking at your installations…
 Deine Installationen werden angesehen…
+
+Looking for games on this PC…
+Spiele auf diesem PC werden gesucht…
 
 Looking for games…
 Suche nach Spielen…
@@ -2409,14 +2730,29 @@ Wenig Speicherplatz
 Low risk
 Geringes Risiko
 
+Made a nice one?
+Eins gut gelungen?
+
+Made by itself
+Automatisch erstellt
+
+Made by you
+Von dir erstellt
+
 Made for players only
 Nur für Player gemacht
 
 Made from
 Erstellt aus
 
+Made on {0}, with {1}, {2} and {3}
+Erstellt am {0}, mit {1}, {2} und {3}
+
 Main screen
 Hauptbildschirm
+
+Make a session
+Sitzung anlegen
 
 Make a tournament
 Turnier erstellen
@@ -2427,8 +2763,14 @@ Erstellen
 Make it yours
 Mach es zu deinem
 
+Make one for the game you play most: add Discord, your music and how loud each should be.
+Leg eine für dein meistgespieltes Spiel an: Discord, deine Musik und wie laut jedes sein soll.
+
 Make teams
 Teams bilden
+
+Make the file
+Datei erstellen
 
 Make the server
 Server erstellen
@@ -2436,8 +2778,17 @@ Server erstellen
 Makes all of SleekHub smaller or bigger.
 Macht ganz SleekHub kleiner oder größer.
 
+Makes one small file. Friends get the same mods, versions and loader. Your worlds, account and logs are never included, and mods that are off are left out.
+Macht eine kleine Datei. Freunde bekommen dieselben Mods, Versionen und denselben Loader. Welten, Konto und Protokolle sind nie dabei, ausgeschaltete Mods bleiben weg.
+
 Making the instance…
 Instanz wird erstellt…
+
+Many fast screens run at 60 Hz for years because nobody told Windows. SleekHub looks, and you change it in Windows' own settings.
+Viele schnelle Bildschirme laufen jahrelang mit 60 Hz, weil es Windows niemand gesagt hat. SleekHub schaut nach, geändert wird in den Windows-Einstellungen.
+
+Many keyboards miss a key when certain three or more are held together, such as W, A and Space. Hold the ones you use in games and see if all light up. Windows keeps a few for itself, such as the Windows key and its shortcuts, and the Fn key usually never leaves the keyboard.
+Viele Tastaturen verschlucken eine Taste, wenn bestimmte drei oder mehr gehalten werden, etwa W, A und Leertaste. Halte die aus deinen Spielen und schau, ob alle leuchten. Einige behält Windows für sich, etwa die Windows-Taste, und Fn verlässt die Tastatur meist nie.
 
 Many routers ignore this test
 Viele Router ignorieren diesen Test
@@ -2448,8 +2799,14 @@ Karte
 Mark seen
 Als gesehen markieren
 
+Mark seen covers all episodes up to that one. Press Seen to take it back.
+Als gesehen markieren gilt für alle Folgen bis zu dieser. Gesehen nimmt es zurück.
+
 Marked Finished by you
 Von dir als durchgespielt markiert
+
+Marks every episode of this season that is out, and all before it
+Markiert alle erschienenen Folgen dieser Staffel und alles davor
 
 Marks where every shot hits.
 Zeigt, wo jeder Schuss trifft.
@@ -2472,6 +2829,9 @@ Maximieren
 Measure again
 Erneut messen
 
+measure compare optimize benchmark
+messen vergleichen optimieren Benchmark
+
 Measure now
 Jetzt messen
 
@@ -2481,11 +2841,17 @@ Diesen Moment messen
 Measure your PC, optimize, and see what it really did.
 Miss deinen PC, optimiere ihn und sieh, was es wirklich brachte.
 
+Measure, optimize, restart, measure again. You see real numbers, also when nothing changed.
+Messen, optimieren, neu starten, wieder messen. Du siehst echte Zahlen, auch wenn sich nichts geändert hat.
+
 Measuring did not work
 Die Messung hat nicht geklappt
 
 Measuring temporary files…
 Temporäre Dateien werden gemessen…
+
+Measuring. Do not touch the sticks…
+Es wird gemessen. Fass die Sticks nicht an…
 
 Measuring…
 Messe…
@@ -2517,14 +2883,32 @@ Minecraft-Rechner
 Minecraft is starting with the updates
 Minecraft startet mit den Updates
 
+Minecraft servers on this PC, made from your packs with the official files. They run as long as SleekHub does.
+Minecraft-Server auf diesem PC, aus deinen Paketen mit den offiziellen Dateien. Sie laufen, solange SleekHub läuft.
+
+Minecraft shows both under the same name. The old one is in the folder “{0}”.
+Minecraft zeigt beide unter demselben Namen. Die alte liegt im Ordner „{0}“.
+
+minecraft skin character
+Minecraft Skin Figur
+
 Minecraft version
 Minecraft-Version
+
+minecraft world overview
+Minecraft Welt Übersicht
 
 Minimise
 Minimieren
 
 Minimise SleekHub
 SleekHub minimieren
+
+Missing mods, conflicts, old mods and memory in one check.
+Fehlende Mods, Konflikte, alte Mods und Speicher in einer Prüfung.
+
+Missing mods, conflicts, old mods, memory and keys in one look. Nothing changes until you press a button.
+Fehlende Mods, Konflikte, alte Mods, Speicher und Tasten auf einen Blick. Nichts ändert sich, bis du einen Knopf drückst.
 
 Mix fair teams or run a small knockout cup.
 Mische faire Teams oder spiele einen kleinen Pokal aus.
@@ -2547,6 +2931,12 @@ Mod-Einstellungen
 Mod updates
 Mod-Updates
 
+Modpack health
+Modpack-Check
+
+mods same compare sync friend modpack
+Mods gleich vergleichen Freund Modpack
+
 Monitor
 Monitor
 
@@ -2559,6 +2949,9 @@ Monat
 Month by month
 Monat für Monat
 
+More themes
+Mehr Themes
+
 More time
 Mehr Zeit
 
@@ -2567,6 +2960,9 @@ Höchstens zugleich
 
 Most downloaded
 Meiste Downloads
+
+Most people land between 200 and 300 ms. Your screen and mouse are part of the number: a 60 Hz screen adds up to 17 ms, and wireless or old mice a few more. Compare your own results on the same PC.
+Die meisten liegen zwischen 200 und 300 ms. Bildschirm und Maus zählen mit: 60 Hz bringen bis zu 17 ms dazu, kabellose oder alte Mäuse ein paar mehr. Vergleiche deine Werte am selben PC.
 
 Most played
 Am meisten gespielt
@@ -2592,6 +2988,12 @@ Verschieben
 Move it
 Verschieben
 
+Move left
+Nach links
+
+Move right
+Nach rechts
+
 Move the pointer in here
 Zeiger hierher bewegen
 
@@ -2600,6 +3002,9 @@ Verschieben
 
 Move this game to another drive
 Spiel auf ein anderes Laufwerk verschieben
+
+Move to a new PC
+Umzug auf einen neuen PC
 
 Move to Recycle Bin
 In den Papierkorb
@@ -2615,6 +3020,9 @@ Wird verschoben…
 
 Muted
 Stumm
+
+Muted in Windows
+In Windows stummgeschaltet
 
 My crosshairs
 Meine Fadenkreuze
@@ -2646,6 +3054,9 @@ Name für dieses Fadenkreuz
 Name for this one
 Name dafür
 
+Name of the place
+Name des Ortes
+
 Name the mods that are on right now
 Gib den Mods, die gerade an sind, einen Namen
 
@@ -2664,6 +3075,9 @@ Wird von einem deiner Mods gebraucht
 Needed by the mod you chose
 Wird vom gewählten Mod gebraucht
 
+netflix tv shows movies watch list series disney prime
+netflix Serien Filme schauen Liste disney prime
+
 Nether to Overworld
 Nether zur Oberwelt
 
@@ -2676,6 +3090,9 @@ Neutral
 Never
 Nie
 
+Never played, added {0}
+Nie gespielt, hinzugefügt {0}
+
 Never run out of ammo
 Munition geht nie aus
 
@@ -2684,6 +3101,9 @@ Nie, soweit SleekHub weiß
 
 New DPI, if it changes
 Neue DPI, falls anders
+
+New game session
+Neue Spielsitzung
 
 New games
 Neue Spiele
@@ -2697,8 +3117,20 @@ Neues Modpack
 New name
 Neuer Name
 
+New note
+Neue Notiz
+
+New packs and the ones you have get it by themselves. Remove it from a pack and it stays out of that one.
+Neue Pakete und die vorhandenen bekommen ihn von selbst. Nimm ihn aus einem Paket, und er bleibt dort draußen.
+
+New packs and the ones you have get the mod for playing with friends. Take it out of a pack and it stays out.
+Neue und vorhandene Pakete bekommen den Mod zum Spielen mit Freunden. Nimm ihn aus einem Paket, und er bleibt draußen.
+
 New server
 Neuer Server
+
+New session
+Neue Sitzung
 
 New this month
 Neu in diesem Monat
@@ -2708,6 +3140,9 @@ Neueste
 
 News
 News
+
+news patch notes updates steam feed
+Neuigkeiten Patchnotes Updates steam
 
 Next
 Weiter
@@ -2732,6 +3167,9 @@ Keine App heißt so.
 
 No backups of this world yet.
 Noch keine Sicherungen dieser Welt.
+
+No big games lie around
+Keine großen Spiele liegen herum
 
 No bots
 Keine Bots
@@ -2760,8 +3198,14 @@ Noch keine Folgen bekannt
 No files over 100 MB.
 Keine Dateien über 100 MB.
 
+No folder with this game's name was found. If you know where it keeps its saves, choose the folder yourself. Some games only save online.
+Kein Ordner mit dem Namen des Spiels gefunden. Weißt du, wo es Spielstände ablegt, wähle den Ordner selbst. Manche Spiele speichern nur online.
+
 No freeze time at the start either.
 Auch am Anfang keine Freeze-Time.
+
+No game
+Kein Spiel
 
 No game has a profile yet.
 Noch kein Spiel hat ein Profil.
@@ -2789,6 +3233,15 @@ Kein Limit
 
 No logs yet. They appear after the game has run once.
 Noch keine Logs. Sie erscheinen, wenn das Spiel einmal lief.
+
+No Minecraft installation here has a mod loader with mods in it.
+Keine Minecraft-Installation hier hat einen Mod-Loader mit Mods.
+
+No Minecraft installation was found. You can still open Sleek Host above.
+Keine Minecraft-Installation gefunden. Sleek Host kannst du oben trotzdem öffnen.
+
+No Minecraft installation with a mod loader was found on this PC.
+Auf diesem PC gibt es kein Minecraft mit Mod-Loader.
 
 No Minecraft installations were found.
 Keine Minecraft-Installationen gefunden.
@@ -2832,6 +3285,9 @@ Kein Preis
 No price right now
 Gerade kein Preis
 
+No Prism Launcher instances were found. The official launcher keeps this setting under Installations › Edit › More options.
+Keine Prism-Launcher-Instanzen gefunden. Im offiziellen Launcher steht das unter Installations › Edit › More options.
+
 No reading yet
 Noch kein Messwert
 
@@ -2859,6 +3315,9 @@ Noch keine Screenshots
 No servers yet
 Noch keine Server
 
+No sessions yet
+Noch keine Sitzungen
+
 No single mod is to blame
 Kein einzelner Mod ist schuld
 
@@ -2882,6 +3341,12 @@ Noch keine Welten.
 
 Nobody
 Niemand
+
+Nobody else is here yet. Save your month, send it to a friend, and open the one you get back.
+Noch ist niemand sonst hier. Speichere deinen Monat, schick ihn einem Freund und öffne den, der zurückkommt.
+
+Nobody has played yet this month
+Diesen Monat hat noch niemand gespielt
 
 None
 Keine
@@ -2910,6 +3375,12 @@ Keine CS2-Demo, oder beschädigt
 Not added
 Nicht hinzugefügt
 
+Not all modpacks were added
+Nicht alle Modpacks wurden hinzugefügt
+
+Not all saves were put back
+Nicht alle Spielstände wurden zurückgeholt
+
 Not available
 Nicht verfügbar
 
@@ -2925,14 +3396,29 @@ Nicht jede Datei wurde hinzugefügt
 Not every mod was downloaded
 Nicht jeder Mod wurde geladen
 
+Not everything opened
+Nicht alles hat sich geöffnet
+
 Not filling up
 Füllt sich nicht
+
+Not installed
+Nicht installiert
+
+Not looked at yet
+Noch nicht nachgesehen
 
 Not now
 Jetzt nicht
 
+Not open now
+Gerade nicht offen
+
 Not out yet
 Noch nicht erschienen
+
+Not played for
+Nicht gespielt seit
 
 Not played this week
 Diese Woche nicht gespielt
@@ -2961,11 +3447,20 @@ Heute nicht
 Not yet
 Noch nicht
 
+Note
+Notiz
+
+Note deleted
+Notiz gelöscht
+
 Notes
 Notizen
 
 Nothing big, but this may play a part
 Nichts Großes, aber es kann mitspielen
+
+Nothing certain, but look at this
+Nichts Sicheres, aber schau dir das an
 
 Nothing changed since the last look
 Seit dem letzten Blick hat sich nichts geändert
@@ -2991,6 +3486,9 @@ Nichts muss geladen werden.
 Nothing here
 Hier ist nichts
 
+Nothing here needs attention. Optional services are on demand already, the power plan is fine and there is little to clean.
+Hier ist nichts zu tun. Optionale Dienste starten schon bei Bedarf, der Energiesparplan passt, und es gibt wenig aufzuräumen.
+
 Nothing in this time.
 Nichts in dieser Zeit.
 
@@ -3009,11 +3507,23 @@ Es kommt nichts
 Nothing is older than 30 days
 Nichts ist älter als 30 Tage
 
+Nothing is slowing your PC down right now
+Gerade bremst nichts deinen PC
+
+Nothing makes a sound now
+Gerade macht nichts Ton
+
 Nothing matches.
 Nichts gefunden.
 
 Nothing new to copy
 Nichts Neues zu kopieren
+
+Nothing new. Looked {0}, and again every six hours.
+Nichts Neues. Nachgesehen {0}, dann alle sechs Stunden.
+
+Nothing on your list
+Nichts auf deiner Liste
 
 Nothing on your wishlist yet
 Deine Wunschliste ist leer
@@ -3041,6 +3551,9 @@ Dieses Jahr noch nichts aufgezeichnet
 
 Nothing recorded yet
 Noch nichts erfasst
+
+Nothing saved yet. Paste a code or build one, then save it here.
+Noch nichts gespeichert. Füge einen Code ein oder baue einen, dann speichere ihn hier.
 
 Nothing selected
 Nichts ausgewählt
@@ -3078,6 +3591,12 @@ Nichts wurde kopiert
 Nothing was saved.
 Nichts wurde gespeichert.
 
+Nothing wrong was found
+Nichts Falsches gefunden
+
+Notices installs and removals while SleekHub is open.
+Bemerkt Installationen und Entfernungen, solange SleekHub offen ist.
+
 Notifications
 Benachrichtigungen
 
@@ -3086,6 +3605,9 @@ Jetzt
 
 now
 jetzt
+
+Now the saves and modpacks. SleekHub starts the rest of your lists fresh the next time it opens.
+Jetzt die Spielstände und Modpacks. Den Rest deiner Listen lädt SleekHub beim nächsten Öffnen neu.
 
 Now!
 Jetzt!
@@ -3098,6 +3620,12 @@ Anzahl der Teams
 
 Off
 Aus
+
+Off by default. SleekHub opens quietly in the notification area.
+Standardmäßig aus. SleekHub öffnet sich leise im Infobereich.
+
+Off means only full releases, unless a mod has nothing else.
+Aus heißt: nur fertige Versionen, außer ein Mod hat nichts anderes.
 
 Off, but possible
 Aus, aber möglich
@@ -3117,17 +3645,53 @@ An
 On a break
 Pausiert
 
+On top of what the game itself uses, if you play on this PC too
+Zusätzlich zu dem, was das Spiel braucht, wenn du auch hier spielst
+
+One a day for a week, one a week for two months.
+Eine pro Tag für eine Woche, eine pro Woche für zwei Monate.
+
+One button opens your game, your voice chat and your music, and sets the volume. It goes back when you stop playing.
+Ein Knopf öffnet Spiel, Sprachchat und Musik und stellt die Lautstärke ein. Danach wird sie zurückgestellt.
+
 One copy stays
 Eine Kopie bleibt
 
+One file with your library, playtime, pins, mod sets and settings. Good before a reinstall or for a new PC. Your CurseForge key and world backups are not in it.
+Eine Datei mit Bibliothek, Spielzeit, Angeheftetem, Mod-Sätzen und Einstellungen. Gut vor einer Neuinstallation oder für einen neuen PC. CurseForge-Schlüssel und Welt-Sicherungen sind nicht dabei.
+
+One month
+Ein Monat
+
 One name on each line.
 Ein Name pro Zeile.
+
+One thing can stop this pack
+Eine Sache kann dieses Paket stoppen
+
+One thing stops it
+Eine Sache verhindert es
+
+One year
+Ein Jahr
+
+Only adds what the other one does not have. Nothing there is overwritten.
+Fügt nur hinzu, was der anderen fehlt. Nichts wird überschrieben.
 
 Only cuts
 Nur Schnitte
 
 Only for people who know they need it.
 Nur für Leute, die wissen, dass sie es brauchen.
+
+Only games SleekHub recognises count, and only while it is open or resting in the notification area. Two games open at once both count. While you play in full screen, Windows may keep the message in its notification centre until you leave the game.
+Es zählen nur Spiele, die SleekHub erkennt, und nur, wenn es offen ist oder im Infobereich ruht. Zwei Spiele zugleich zählen beide. Im Vollbild hält Windows die Meldung vielleicht zurück, bis du das Spiel verlässt.
+
+Only of games whose save folder SleekHub knows. You can set it on a game’s page, under Saves.
+Nur bei Spielen, deren Spielstand-Ordner SleekHub kennt. Du stellst ihn auf der Seite des Spiels unter Spielstände ein.
+
+Only one of them reacts when you press the key.
+Nur eine davon reagiert, wenn du die Taste drückst.
 
 Only one of you is missing these
 Nur einem von euch fehlen diese
@@ -3141,8 +3705,14 @@ Nur Spieler, die ich erlaube, dürfen rein (Whitelist)
 Only promotions
 Nur Werbung
 
+Only send pictures you made yourself or may share.
+Schick nur Bilder, die du selbst gemacht hast oder teilen darfst.
+
 Only SSDs report this.
 Nur SSDs melden das.
+
+Only the folders listed above are cleaned. Documents, pictures, downloads, saved games and graphics driver caches are never touched.
+Nur die Ordner oben werden aufgeräumt. Dokumente, Bilder, Downloads, Spielstände und Caches des Grafiktreibers bleiben unberührt.
 
 Only they have
 Haben nur sie
@@ -3153,6 +3723,9 @@ Nur was sich rückgängig machen lässt
 Only you have
 Hast nur du
 
+Only {0} are left. This drive holds {1}. Games need room for saves, shaders and temporary files.
+Nur noch {0} frei. Auf diesem Laufwerk liegt {1}. Spiele brauchen Platz für Spielstände, Shader und temporäre Dateien.
+
 Open
 Öffnen
 
@@ -3162,8 +3735,20 @@ Liste eines Freundes öffnen
 Open a friend's mod list
 Modliste eines Freundes öffnen
 
+Open a friend's month
+Monat eines Freundes öffnen
+
+Open a game or some music, and it shows up here.
+Öffne ein Spiel oder Musik, und es erscheint hier.
+
+Open a game, your voice chat and music with one button.
+Spiel, Sprachchat und Musik mit einem Knopf öffnen.
+
 Open a theme
 Theme öffnen
+
+Open again now
+Jetzt neu öffnen
 
 Open both
 Beide öffnen
@@ -3179,6 +3764,9 @@ Spielseite öffnen
 
 Open Get mods to find some on Modrinth and CurseForge.
 Öffne Mods holen, um welche auf Modrinth und CurseForge zu finden.
+
+Open GitHub
+GitHub öffnen
 
 Open in my player
 In meinem Player öffnen
@@ -3219,6 +3807,9 @@ Launcher von selbst öffnen
 Open library
 Bibliothek öffnen
 
+Open notes
+Notizen öffnen
+
 Open on
 Öffnen mit
 
@@ -3227,6 +3818,9 @@ Seite öffnen
 
 Open Prism
 Prism öffnen
+
+Open Properties
+Eigenschaften öffnen
 
 Open Settings
 Einstellungen öffnen
@@ -3237,11 +3831,26 @@ Sleek Host öffnen
 Open SleekHub
 SleekHub öffnen
 
+Open Task Manager
+Task-Manager öffnen
+
+Open the file
+Datei öffnen
+
+Open the file from your old PC
+Datei vom alten PC öffnen
+
+Open the folder
+Ordner öffnen
+
 Open the game in the EA app
 Spiel in der EA-App öffnen
 
 Open the instances folder
 Instanzenordner öffnen
+
+Open the launcher
+Launcher öffnen
 
 Open the mods folder
 Mods-Ordner öffnen
@@ -3258,17 +3867,38 @@ Serie öffnen
 Open them now
 Jetzt öffnen
 
+Open Windows Security
+Windows-Sicherheit öffnen
+
 Open world folder
 Weltordner öffnen
+
+Open your friends' months
+Monate deiner Freunde öffnen
 
 Open your launchers at a set time so games update.
 Öffnet deine Launcher zur gewählten Zeit, damit Spiele aktuell sind.
 
+Opening the backup…
+Sicherung wird geöffnet…
+
 Opening the new version…
 Neue Version wird geöffnet…
 
+Opening…
+Wird geöffnet…
+
+Opens howlongtobeat.com in your browser
+Öffnet howlongtobeat.com in deinem Browser
+
 Opens in your browser
 Öffnet sich im Browser
+
+Opens on the wrong page? Paste the right Crunchyroll or Netflix link
+Falsche Seite? Füge den richtigen Link von Crunchyroll oder Netflix ein
+
+Opens on the wrong page? Paste the show's address from the service
+Falsche Seite? Füge die Adresse der Serie vom Dienst ein
 
 Opens the shop page in your browser
 Öffnet die Shop-Seite im Browser
@@ -3318,6 +3948,9 @@ Umriss
 Output
 Ausgabe
 
+Over Wi-Fi
+Über WLAN
+
 Overview
 Überblick
 
@@ -3327,6 +3960,12 @@ Oberwelt zum Nether
 Pack memory
 Speicher fürs Modpack
 
+Packing your library…
+Bibliothek wird gepackt…
+
+Packing…
+Wird gepackt…
+
 Packs
 Pakete
 
@@ -3335,6 +3974,9 @@ Seite
 
 Paper
 Papier
+
+Passwords and logins are not in the file. Your CurseForge key is tied to this Windows account, so type it in again on the new PC.
+Passwörter und Anmeldungen sind nicht in der Datei. Dein CurseForge-Schlüssel gehört zu diesem Windows-Konto, gib ihn am neuen PC neu ein.
 
 Paste
 Einfügen
@@ -3347,6 +3989,12 @@ Füge es in die Konsole des Spiels ein, um diese Demo anzusehen
 
 Paste the invite here, or the whole message it came in.
 Füge die Einladung hier ein, oder die ganze Nachricht.
+
+Paste the link your friend gave you. SleekHub looks every six hours and asks you when something changed.
+Füge den Link deines Freundes ein. SleekHub schaut alle sechs Stunden nach und fragt dich, wenn sich etwas geändert hat.
+
+Paste them in Steam under General › Launch options. SleekHub does not write them itself: Steam keeps them in memory and would undo it.
+Füge sie in Steam unter General › Launch options ein. SleekHub schreibt sie nicht selbst: Steam hält sie im Speicher und würde es rückgängig machen.
 
 Paste your API key
 API-Schlüssel einfügen
@@ -3363,8 +4011,14 @@ Friedlich
 Per day
 Pro Tag
 
+Per game: power plan, and a look at heavy background apps before it starts.
+Pro Spiel: Energiesparplan und vor dem Start ein Blick auf schwere Hintergrund-Apps.
+
 Performance Monitor
 Leistungsmonitor
+
+Pick a day and see the world as it was. Going back adds the old world next to yours.
+Wähle einen Tag und sieh die Welt, wie sie war. Beim Zurückgehen kommt die alte Welt neben deine.
 
 Pick a game for me
 Such mir ein Spiel aus
@@ -3374,6 +4028,9 @@ Für mich aussuchen
 
 Pick for us
 Für uns aussuchen
+
+Pick one of your modpacks and SleekHub makes a matching server from it: right version, right loader, and without the mods that only work for players.
+Wähle ein Modpack, und SleekHub macht daraus einen passenden Server: richtige Version, richtiger Loader, ohne Mods, die nur bei Spielern laufen.
 
 Pick one yourself below.
 Such dir unten selbst eine aus.
@@ -3387,6 +4044,9 @@ Bild
 Picture saved
 Bild gespeichert
 
+Pictures taken with Steam, the Xbox Game Bar or your graphics card's recorder. Right-click one to copy, find or delete it.
+Bilder aus Steam, der Xbox Game Bar oder dem Aufnahmeprogramm deiner Grafikkarte. Rechtsklick zum Kopieren, Finden oder Löschen.
+
 Pictures, description and versions
 Bilder, Beschreibung und Versionen
 
@@ -3395,6 +4055,9 @@ Website oder App anheften
 
 Pin website
 Website anheften
+
+ping internet lag loss jitter network
+Ping Internet Lag Verlust Netzwerk
 
 Pink
 Rosa
@@ -3407,6 +4070,12 @@ Angeheftete App
 
 Pinned website
 Angeheftete Webseite
+
+Place
+Ort
+
+Places
+Orte
 
 Plain look
 Schlichtes Aussehen
@@ -3423,8 +4092,20 @@ Plattform
 Play
 Spielen
 
+Play in your own world with friends anywhere. They do not need to be on your Wi-Fi, and nobody pays for a server.
+Spiel in deiner Welt mit Freunden, egal wo sie sind. Sie müssen nicht in deinem WLAN sein, und niemand zahlt für einen Server.
+
 Play limits
 Spielzeitlimits
+
+Play something with SleekHub open, or resting in the notification area, and it shows up here.
+Spiel etwas, während SleekHub offen ist oder im Infobereich ruht, und es erscheint hier.
+
+Play something with SleekHub open, or resting in the notification area, and your year fills up.
+Spiel, während SleekHub offen ist oder im Infobereich ruht, und dein Jahr füllt sich.
+
+Play sounds with a key, also through a virtual cable.
+Klänge per Taste, auch über ein virtuelles Kabel.
 
 Play together
 Zusammen spielen
@@ -3450,11 +4131,17 @@ Läuft gerade
 Playing with friends
 Mit Freunden spielen
 
+Playing without mods? Sleek Host also works as a window of its own, for joining and for sharing.
+Ohne Mods? Sleek Host geht auch als eigenes Fenster, zum Beitreten und zum Teilen.
+
 Playtime
 Spielzeit
 
 Playtime tracking is off
 Spielzeit wird nicht erfasst
+
+Plug one in or turn it on, and it appears here by itself. Windows shows Xbox-style controllers this way. A PlayStation or Switch controller usually only appears if a program such as Steam presents it as one.
+Schließ einen an oder schalte ihn ein, dann erscheint er von selbst. Windows zeigt so Controller im Xbox-Stil. PlayStation- oder Switch-Controller erscheinen meist nur, wenn ein Programm wie Steam sie so ausgibt.
 
 Port
 Port
@@ -3510,8 +4197,20 @@ Vorige Versionen sind zurück
 Price not checked yet
 Preis noch nicht geprüft
 
+price sale steam want discount
+Preis Angebot steam Wunsch Rabatt
+
+Prices come straight from Steam. No account needed.
+Die Preise kommen direkt von Steam. Kein Konto nötig.
+
+Prism Launcher is not here yet
+Der Prism Launcher ist noch nicht hier
+
 Prism Launcher was not found
 Prism Launcher wurde nicht gefunden
+
+Prism updates its own modpacks. In its window, choose Edit and then the modpack's page.
+Prism aktualisiert seine Modpacks selbst. Wähle in seinem Fenster Edit und dann die Seite des Modpacks.
 
 Prism's default
 Prisms Standard
@@ -3537,11 +4236,20 @@ Programm oder Link
 Programs
 Programme
 
+Programs and websites
+Programme und Webseiten
+
 Programs running
 Laufende Programme
 
+Programs that are open already are left as they are.
+Programme, die schon offen sind, bleiben, wie sie sind.
+
 Programs that open when you sign in.
 Programme, die sich beim Anmelden öffnen.
+
+Programs that some games do not like are open
+Programme, die manche Spiele nicht mögen, sind offen
 
 Progress changed
 Fortschritt geändert
@@ -3552,11 +4260,32 @@ Werbung
 Put back
 Zurücksetzen
 
+Put back the saves of {0}?
+Spielstände von {0} zurückholen?
+
+Put back the ticked ones
+Angehakte zurückholen
+
 Put it into every modpack
 In jedes Modpack einbauen
 
+Put mine back
+Meins zurückholen
+
 Put Sleek Host into every modpack
 Sleek Host in jedes Modpack einbauen
+
+Put the controller down so nothing touches the sticks, then start the check. The dashed ring is what most games ignore.
+Leg den Controller hin, sodass nichts die Sticks berührt, und starte die Prüfung. Was im gestrichelten Ring liegt, ignorieren die meisten Spiele.
+
+Put them back
+Zurückholen
+
+Puts SleekHub with your library and settings on a USB stick, to use on any PC with Windows 11. What it changes on a PC can only be undone on that PC, so each one has its own history.
+Legt SleekHub mit Bibliothek und Einstellungen auf einen USB-Stick, für jeden PC mit Windows 11. Änderungen an einem PC lassen sich nur dort zurücknehmen, darum hat jeder seinen eigenen Verlauf.
+
+Putting back saves…
+Spielstände werden zurückgeholt…
 
 Quarter-finals
 Viertelfinale
@@ -3566,6 +4295,9 @@ Schnell optimieren
 
 Quit
 Beenden
+
+ram allocate minecraft prism java
+RAM Speicher zuweisen Minecraft prism java
 
 Reached
 Erreicht
@@ -3579,6 +4311,15 @@ Reaktionstest
 Read
 Lesen
 
+Read CPU temperature from LibreHardwareMonitor
+CPU-Temperatur aus LibreHardwareMonitor lesen
+
+Read from Steam's files on this PC. It needs no login, and shows what Steam knew when it last looked.
+Aus den Dateien von Steam auf diesem PC gelesen. Ohne Anmeldung, mit dem Stand, den Steam zuletzt hatte.
+
+Read from what each mod file says it needs. It does not compare version numbers, so a mod can still be too old or too new.
+Gelesen aus dem, was jede Mod-Datei verlangt. Versionsnummern werden nicht verglichen, ein Mod kann also noch zu alt oder zu neu sein.
+
 Read it
 Lesen
 
@@ -3591,8 +4332,17 @@ Lies, was neu ist, bevor du aktualisierst.
 Reading Minecraft's versions…
 Minecraft-Versionen werden gelesen…
 
+Reading the mods…
+Mods werden gelesen…
+
+Reading your friend's list…
+Liste deines Freundes wird gelesen…
+
 Reading your installations…
 Deine Installationen werden gelesen…
+
+Reading your mouse
+Deine Maus wird gelesen
 
 Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
 Liest Sensoren halb so oft, schaltet Animationen aus, behält weniger Bilder im Speicher und ruht früher, wenn es verborgen ist.
@@ -3645,6 +4395,9 @@ Bildrate des Monitors
 Refresh rate now
 Aktuelle Bildwiederholrate
 
+Refresh rate of your monitor, only if fullscreen picks a lower one. Leave it empty otherwise.
+Bildwiederholrate deines Monitors, nur falls das Vollbild eine niedrigere wählt. Sonst leer lassen.
+
 Reinstall
 Neu installieren
 
@@ -3666,6 +4419,9 @@ Aus SleekHub entfernen
 Remove key
 Schlüssel entfernen
 
+Remove or switch off what you do not use. Defender, Firewall, Windows Update, the Store and drivers are never offered.
+Entferne oder schalte ab, was du nicht nutzt. Defender, Firewall, Windows Update, Store und Treiber werden nie angeboten.
+
 Remove this limit
 Limit entfernen
 
@@ -3681,6 +4437,9 @@ Umbenennen
 Replace
 Ersetzen
 
+Replace what SleekHub knows with this backup?
+Die Daten von SleekHub durch diese Sicherung ersetzen?
+
 Reports a second
 Meldungen pro Sekunde
 
@@ -3695,6 +4454,9 @@ Ressourcenpakete
 
 Restart Windows to finish.
 Starte Windows neu, um es abzuschließen.
+
+Restart Windows to finish. SleekHub does not restart it for you.
+Starte Windows neu, um es abzuschließen. SleekHub macht das nicht für dich.
 
 Restore
 Wiederherstellen
@@ -3719,6 +4481,9 @@ Ansehen
 
 Review and apply
 Prüfen und anwenden
+
+review recap wrapped stats
+Rückblick Jahr Statistik
 
 Right
 Rechts
@@ -3783,6 +4548,9 @@ SleekHub-Backup speichern
 Save as a picture
 Als Bild speichern
 
+Save everything for the new PC
+Alles für den neuen PC speichern
+
 Save folder
 Spielstandordner
 
@@ -3791,6 +4559,9 @@ Link speichern
 
 Save my list
 Meine Liste speichern
+
+Save my month
+Meinen Monat speichern
 
 Save picture
 Bild speichern
@@ -3803,6 +4574,9 @@ Modliste als Bild speichern
 
 Save the modpack
 Modpack speichern
+
+Save the name
+Namen speichern
 
 Save this crosshair
 Fadenkreuz speichern
@@ -3822,8 +4596,17 @@ Deine Spieleliste speichern
 Save your mod list
 Deine Modliste speichern
 
+Save your month
+Deinen Monat speichern
+
+Save your theme as a file first. Then your browser opens GitHub, where you put the file into a message. Everybody can see it there, and you need a GitHub account.
+Speichere dein Theme zuerst als Datei. Dann öffnet der Browser GitHub, wo du die Datei in eine Nachricht legst. Alle können sie dort sehen, und du brauchst ein GitHub-Konto.
+
 Saved
 Gespeichert
+
+Saved as you change it. SleekHub never changes the game's own files or settings.
+Wird sofort gespeichert. Dateien und Einstellungen des Spiels ändert SleekHub nie.
 
 Saved. It counts from the next start
 Gespeichert. Gilt ab dem nächsten Start
@@ -3831,11 +4614,20 @@ Gespeichert. Gilt ab dem nächsten Start
 Saves
 Spielstände
 
+saves and settings
+Spielstände und Einstellungen
+
+Saves copied while a game writes them can come out broken.
+Spielstände, die kopiert werden, während ein Spiel schreibt, können kaputt sein.
+
 Saves restored
 Spielstände wiederhergestellt
 
 Saving and stopping
 Speichern und Stoppen
+
+Say how much time you have and get three picks.
+Sag, wie viel Zeit du hast, und bekomm drei Vorschläge.
 
 Scaling
 Skalierung
@@ -3870,6 +4662,9 @@ Screenshot kopiert
 Screenshots
 Screenshots
 
+screenshots gallery pictures capture favourites
+Screenshots Galerie Bilder Favoriten
+
 Search
 Suchen
 
@@ -3881,6 +4676,9 @@ Nach Namen suchen
 
 Search everything (Ctrl+K)
 Alles durchsuchen (Strg+K)
+
+Search for a game above and add it. SleekHub keeps an eye on the price.
+Such oben ein Spiel und füge es hinzu. SleekHub behält den Preis im Auge.
 
 Search games
 Spiele suchen
@@ -3909,17 +4707,32 @@ Staffel
 Season seen
 Staffel gesehen
 
+Security software and drivers are shown but locked. Stopping an app here does not uninstall it.
+Sicherheitsprogramme und Treiber sind sichtbar, aber gesperrt. Etwas hier zu stoppen deinstalliert es nicht.
+
 See a world from above without opening the game.
 Sieh eine Welt von oben, ohne das Spiel zu öffnen.
 
 See background apps
 Hintergrund-Apps ansehen
 
+See how long your unfinished games take, and pick one.
+Sieh, wie lange deine offenen Spiele dauern, und nimm dir eins vor.
+
 See how much memory each modpack should have.
 Sieh, wie viel Speicher jedes Modpack haben sollte.
 
+See how your mods differ from a friend's, and get the same ones. Lists travel as a small file, so no account or website is involved.
+Sieh, worin sich deine Mods von denen eines Freundes unterscheiden, und hol dir dieselben. Listen gehen als kleine Datei hin und her, ohne Konto und Webseite.
+
+See the updates
+Updates ansehen
+
 See this world from above
 Diese Welt von oben sehen
+
+See what is different
+Unterschiede ansehen
 
 See what is filling your drive
 Sehen, was dein Laufwerk füllt
@@ -3933,11 +4746,20 @@ Sieh, was installiert oder aktualisiert wurde, seit dein PC gut lief.
 See where grenades go
 Sieh, wohin Granaten fliegen
 
+See whether every key, button and stick does its job. Nothing you press is saved.
+Prüfe, ob jede Taste, jeder Knopf und Stick funktioniert. Nichts davon wird gespeichert.
+
 See whether this pack has enough
 Sehen, ob dieses Modpack genug hat
 
+See which games all of you own. Lists travel as a small file, so no account or website is involved.
+Sieh, welche Spiele ihr alle habt. Listen gehen als kleine Datei hin und her, ohne Konto und Webseite.
+
 See which mods are ready for another Minecraft version
 Sehen, welche Mods für eine andere Minecraft-Version bereit sind
+
+See who played more this month, and what. Months travel as a small file. No account is needed.
+Sieh, wer diesen Monat mehr gespielt hat, und was. Monate gehen als kleine Datei hin und her, ohne Konto.
 
 See-through cards
 Durchsichtige Karten
@@ -3969,6 +4791,18 @@ Halbfinale
 Send
 Senden
 
+Send in a theme
+Theme einsenden
+
+Send in your theme?
+Dein Theme einsenden?
+
+Send it in, and it can be here for everybody. A person looks at each one first.
+Schick es ein, dann kann es hier für alle stehen. Ein Mensch schaut sich jedes vorher an.
+
+Send the file to your friends. It holds your name, your hours and your five most played games.
+Schick die Datei deinen Freunden. Darin stehen dein Name, deine Stunden und deine fünf meistgespielten Spiele.
+
 Sensitivity
 Empfindlichkeit
 
@@ -3993,6 +4827,9 @@ Dienste
 Session summaries
 Zusammenfassung nach dem Spielen
 
+Sessions SleekHub recorded itself. Hours from before it was installed are not included.
+Sitzungen, die SleekHub selbst aufgezeichnet hat. Stunden davor fehlen.
+
 Set a limit
 Limit setzen
 
@@ -4002,11 +4839,17 @@ Ein Limit für alle Spiele setzen
 Set in Steam now
 Jetzt in Steam eintragen
 
+Set its volume
+Lautstärke einstellen
+
 Set name
 Namen setzen
 
 Set the Minecraft version first
 Setze zuerst die Minecraft-Version
+
+Set the volume of the PC
+Lautstärke des PCs einstellen
 
 Set these in Windows
 In Windows einstellen
@@ -4041,6 +4884,9 @@ Dieses Modpack teilen
 Share your game list
 Deine Spieleliste teilen
 
+Shared modpack
+Geteiltes Modpack
+
 Shortcut that works anywhere
 Tastenkürzel, das überall geht
 
@@ -4055,6 +4901,9 @@ Als Liste anzeigen
 
 Show bullet impacts
 Einschusslöcher zeigen
+
+Show details and pictures by TVmaze.com, used under the CC BY-SA licence.
+Infos und Bilder von TVmaze.com, genutzt unter CC BY-SA.
 
 Show file
 Datei anzeigen
@@ -4095,6 +4944,9 @@ Datei anzeigen
 Show the log
 Log zeigen
 
+Show the mods
+Mods anzeigen
+
 Show the numbers
 Zahlen zeigen
 
@@ -4107,6 +4959,12 @@ Zeigt die Flugbahn und ein kleines Bild vom Landepunkt.
 Shows what is waiting
 Zeigt, was wartet
 
+Shows what your games take. Open a game's page to move it to another drive.
+Zeigt, wie viel Platz deine Spiele brauchen. Auf der Seite eines Spiels kannst du es auf ein anderes Laufwerk verschieben.
+
+Shows, covers and ratings come from AniList. Netflix has different shows in each country, so one listed here may be missing in yours.
+Serien, Cover und Bewertungen kommen von AniList. Netflix hat in jedem Land andere Serien, hier Gelistetes kann bei dir fehlen.
+
 Shut down
 Herunterfahren
 
@@ -4118,6 +4976,9 @@ Einzelne Spiele
 
 Single items
 Einzelne Gegenstände
+
+Six months
+Sechs Monate
 
 Size
 Größe
@@ -4140,11 +5001,38 @@ Sleek Host wurde nicht hinzugefügt
 Sleek Host was not removed
 Sleek Host wurde nicht entfernt
 
+sleek host world friends invite essential multiplayer lan
+sleek host Welt Freunde einladen Mehrspieler lan
+
+SleekHub asks Windows for a restore point first, and saves each original setting.
+SleekHub bittet Windows zuerst um einen Wiederherstellungspunkt und speichert jede ursprüngliche Einstellung.
+
 SleekHub cannot tell whether it started
 SleekHub kann nicht erkennen, ob es gestartet ist
 
+SleekHub copies the modpack without its worlds, updates the copy and starts it. Your own modpack is only updated once you have seen that it works.
+SleekHub kopiert das Modpack ohne Welten, aktualisiert die Kopie und startet sie. Deins wird erst aktualisiert, wenn du gesehen hast, dass es läuft.
+
+SleekHub could not look through everything
+SleekHub konnte nicht alles durchsehen
+
+SleekHub did not open again
+SleekHub hat sich nicht wieder geöffnet
+
+SleekHub does not know where this game keeps its saves. Many games leave them on the PC or keep them online, but not all do.
+SleekHub weiß nicht, wo dieses Spiel seine Spielstände hat. Viele lassen sie auf dem PC oder speichern online, aber nicht alle.
+
+SleekHub downloads the pack and Prism Launcher installs it as a new instance.
+SleekHub lädt das Paket, und der Prism Launcher installiert es als neue Instanz.
+
 SleekHub found nothing worth touching.
 SleekHub hat nichts gefunden, das sich lohnt.
+
+SleekHub has not seen you play lately, so it gives no dates.
+SleekHub hat dich in letzter Zeit nicht spielen sehen, darum gibt es keine Termine.
+
+SleekHub has to stay open, resting in the notification area is enough. No program is forced to close, so one with unsaved work can keep the PC on. Only Steam says when its downloads are done, and a paused download counts as not done.
+SleekHub muss offen bleiben, im Infobereich reicht. Kein Programm wird gewaltsam geschlossen, ungespeicherte Arbeit kann den PC also anlassen. Nur Steam meldet, wann Downloads fertig sind, ein pausierter zählt als nicht fertig.
 
 SleekHub is on your stick
 SleekHub ist auf deinem Stick
@@ -4152,8 +5040,29 @@ SleekHub ist auf deinem Stick
 SleekHub is still counting its playtime.
 SleekHub zählt seine Spielzeit noch.
 
+SleekHub keeps a small list of your mods in a file and writes it again when they change. Put it where friends can reach it, such as a Dropbox or OneDrive folder, or upload it to GitHub.
+SleekHub hält eine kleine Liste deiner Mods in einer Datei und schreibt sie bei Änderungen neu. Leg sie dorthin, wo Freunde rankommen, etwa in einen Dropbox- oder OneDrive-Ordner, oder lade sie auf GitHub hoch.
+
+SleekHub looks for Steam, Epic, GOG, Xbox, Prism Launcher, Minecraft and more by itself. Anything it misses can be added by hand.
+SleekHub sucht von selbst nach Steam, Epic, GOG, Xbox, Prism Launcher, Minecraft und mehr. Was fehlt, fügst du von Hand hinzu.
+
+SleekHub looks in your Videos folder, where Xbox Game Bar, NVIDIA, AMD and OBS usually save. With Game Bar, Win+Alt+R starts and stops a recording.
+SleekHub schaut in deinen Videos-Ordner, in den Xbox Game Bar, NVIDIA, AMD und OBS meist speichern. In der Game Bar startet und stoppt Win+Alt+R.
+
 SleekHub on your PC
 SleekHub auf deinem PC
+
+SleekHub only opens them. The launchers download updates themselves, by their own settings. If a game is running at that time, it waits until you are done.
+SleekHub öffnet sie nur. Updates laden die Launcher selbst, nach ihren Einstellungen. Läuft gerade ein Spiel, wartet es, bis du fertig bist.
+
+SleekHub opens the launcher or Windows, which removes the game and asks you once more.
+SleekHub öffnet den Launcher oder Windows. Die entfernen das Spiel und fragen dich noch einmal.
+
+SleekHub reads the program file, the drive and what Windows noted. It cannot see mistakes inside the game or on its servers.
+SleekHub liest die Programmdatei, das Laufwerk und was Windows notiert hat. Fehler im Spiel selbst oder auf seinen Servern sieht es nicht.
+
+SleekHub sets a remembered volume once, when the program first makes a sound. If you change it afterwards, yours stays.
+SleekHub stellt eine gemerkte Lautstärke einmal ein, beim ersten Ton des Programms. Änderst du sie danach, bleibt deine.
 
 SleekHub updates
 SleekHub-Updates
@@ -4167,8 +5076,23 @@ SleekHub wurde nicht aktualisiert
 SleekHub will not delete this
 SleekHub löscht das nicht
 
+SleekHub works with codes and your own files, and never touches the running game.
+SleekHub arbeitet mit Codes und deinen eigenen Dateien und rührt das laufende Spiel nie an.
+
+SleekHub writes it again whenever your mods change. Give friends a link to the file.
+SleekHub schreibt sie neu, sobald sich deine Mods ändern. Gib Freunden einen Link zur Datei.
+
 SleekHub's own
 SleekHubs eigene
+
+SleekHub's website could not be reached. Check your internet connection.
+Die Webseite von SleekHub war nicht erreichbar. Prüfe deine Internetverbindung.
+
+SleekHub's website did not answer as expected (error {0}). Try again later.
+Die Webseite von SleekHub hat unerwartet geantwortet (Fehler {0}). Versuch es später nochmal.
+
+SleekHub's website took too long to answer.
+Die Webseite von SleekHub hat zu lange gebraucht.
 
 Sleep
 Energie sparen
@@ -4182,14 +5106,23 @@ Langsamer, für längere Akkulaufzeit.
 Small
 Klein
 
+SmartScreen can hold it back without a message. If you trust where it came from, tick Unblock under Properties.
+SmartScreen kann es ohne Meldung zurückhalten. Vertraust du der Quelle, setz in den Eigenschaften den Haken bei Zulassen.
+
 So your own grenades do not end the round.
 Damit deine eigenen Granaten die Runde nicht beenden.
 
 Some files could not be put back
 Manche Dateien konnten nicht zurückgelegt werden
 
+Some games close without telling Windows anything. Those cannot show up here.
+Manche Spiele schließen sich, ohne Windows etwas zu sagen. Die können hier nicht erscheinen.
+
 Some trade-offs
 Hat Nachteile
+
+Somebody told Windows to run the game with: {0}. New games often do not open that way. Turn it off under Properties, Compatibility.
+Windows soll das Spiel so starten: {0}. Neue Spiele gehen so oft nicht auf. Schalte es unter Eigenschaften, Kompatibilität aus.
 
 Something went wrong
 Etwas ist schiefgegangen
@@ -4199,6 +5132,12 @@ Sortieren nach
 
 Sort into folders
 In Ordner sortieren
+
+Sort out the keys
+Tasten ordnen
+
+Sort recordings by game, cut them and shrink them to fit Discord.
+Sortiere Aufnahmen nach Spiel, schneide und verkleinere sie für Discord.
 
 Soundboard
 Soundboard
@@ -4223,6 +5162,9 @@ Gib einem Spiel einen Stern, dann erscheint es hier
 
 Start
 Starten
+
+Start at the top, then try the game again.
+Fang oben an und versuch dann das Spiel nochmal.
 
 Start episode 1
 Folge 1 starten
@@ -4311,6 +5253,9 @@ Alles stoppen
 Stop and put all mods back
 Aufhören und alle Mods zurück
 
+Stop following
+Nicht mehr folgen
+
 Stop starting
 Nicht mehr starten
 
@@ -4341,8 +5286,14 @@ Gestoppt. Nichts ist übrig geblieben.
 Stopping
 Wird gestoppt
 
+Stops reading sensors when the window is not visible.
+Liest keine Sensoren, wenn das Fenster nicht sichtbar ist.
+
 Storage
 Speicherplatz
+
+Storage advisor
+Speicherplatz-Ratgeber
 
 Storage map
 Speicherkarte
@@ -4362,6 +5313,9 @@ Store-Apps, die geschlossen weiterlaufen dürfen.
 Store apps, in Windows Settings
 Store-Apps, in den Windows-Einstellungen
 
+Streaming services do not share what you watched with other apps, so press Watched after an episode.
+Streamingdienste verraten anderen Apps nicht, was du gesehen hast, also drücke nach einer Folge Gesehen.
+
 Strength
 Stärke
 
@@ -4373,6 +5327,9 @@ Stil
 
 Subject
 Thema
+
+Such as Evening with friends
+Zum Beispiel Abend mit Freunden
 
 Surface
 Oberfläche
@@ -4386,6 +5343,9 @@ Liste wechseln
 Switched on for
 Eingeschaltet für
 
+Switches back when the game closes. Balanced suits most PCs, and gains from High performance are usually small.
+Wechselt beim Schließen des Spiels zurück. Ausbalanciert passt für die meisten PCs, Höchstleistung bringt meist wenig.
+
 System health
 Systemzustand
 
@@ -4395,11 +5355,41 @@ Systemwiederherstellung hat sich nicht geöffnet
 Take it off the board
 Vom Board nehmen
 
+Take it out
+Herausnehmen
+
+Take it over
+Übernehmen
+
 Take its colours
 Seine Farben übernehmen
 
+Take one with F12 in Steam games, F2 in Minecraft, or Win + Alt + Print Screen anywhere. They all show up here.
+Mach eins mit F12 in Steam-Spielen, F2 in Minecraft oder überall mit Win + Alt + Druck. Alle erscheinen hier.
+
+Take over the library first
+Übernimm zuerst die Bibliothek
+
+Take over the library first.
+Übernimm zuerst die Bibliothek.
+
+Take over the library from your old PC?
+Bibliothek vom alten PC übernehmen?
+
 Take SleekHub along
 SleekHub mitnehmen
+
+Take this month out
+Diesen Monat herausnehmen
+
+Take your library, saves and modpacks along in one file.
+Nimm Bibliothek, Spielstände und Modpacks in einer Datei mit.
+
+Takes about ten seconds. Close games and browsers first, both times, or you compare those instead. A few minutes after a restart is the fairest moment.
+Dauert etwa zehn Sekunden. Schließ beide Male vorher Spiele und Browser, sonst vergleichst du die. Am fairsten ist es ein paar Minuten nach einem Neustart.
+
+Taking over your library…
+Bibliothek wird übernommen…
 
 Teal
 Türkis
@@ -4443,11 +5433,26 @@ Testet die Updates an einer Kopie des Modpacks
 Text
 Text
 
+That did not work
+Das hat nicht geklappt
+
 That does not look like Prism Launcher
 Das sieht nicht nach Prism Launcher aus
 
+That drive has {0} free, and this may need {1}.
+Auf dem Laufwerk sind {0} frei, gebraucht werden vielleicht {1}.
+
 That file does not exist.
 Diese Datei gibt es nicht.
+
+That file is far too big for one month.
+Die Datei ist viel zu groß für einen Monat.
+
+That file is far too large for one month.
+Die Datei ist viel zu groß für einen Monat.
+
+That file is not a mod list from SleekHub.
+Die Datei ist keine Mod-Liste von SleekHub.
 
 That folder cannot be used
 Dieser Ordner geht nicht
@@ -4455,14 +5460,32 @@ Dieser Ordner geht nicht
 That installation could not be read.
 Diese Installation konnte nicht gelesen werden.
 
+That is not a link SleekHub can use
+Diesen Link kann SleekHub nicht nutzen
+
 That is not a Minecraft version
 Das ist keine Minecraft-Version
+
+That is not a month from SleekHub.
+Das ist kein Monat von SleekHub.
 
 That is not a price
 Das ist kein Preis
 
+That is not a program
+Das ist kein Programm
+
+That is not a web address
+Das ist keine Webadresse
+
 That is the key it has now.
 Diesen Schlüssel hat es schon.
+
+That is too short to be a CurseForge key.
+Das ist zu kurz für einen CurseForge-Schlüssel.
+
+That is your own file
+Das ist deine eigene Datei
 
 That number of players cannot be used
 Diese Spielerzahl geht nicht
@@ -4476,6 +5499,18 @@ Das war geraten
 The address was not copied
 Die Adresse wurde nicht kopiert
 
+The anti-cheat is switched off
+Der Anti-Cheat ist ausgeschaltet
+
+The authors' own notes for every version between yours and the new one.
+Die Hinweise der Autoren zu jeder Version zwischen deiner und der neuen.
+
+The backup from {0} goes to the Recycle Bin.
+Die Sicherung vom {0} kommt in den Papierkorb.
+
+The backup is added as a new world next to the one you have. Your world now stays as it is.
+Die Sicherung kommt als neue Welt neben deine. Deine jetzige Welt bleibt, wie sie ist.
+
 The backup is in the Recycle Bin.
 Das Backup ist im Papierkorb.
 
@@ -4488,6 +5523,12 @@ Das Backup wurde nicht gespeichert
 The buy menu stays open the whole round.
 Das Kaufmenü bleibt die ganze Runde offen.
 
+The channel under a title is where it was first shown. TVmaze does not know which services have it in your country.
+Unter dem Titel steht der Sender der Erstausstrahlung. Welche Dienste sie in deinem Land haben, weiß TVmaze nicht.
+
+The check did not finish
+Die Prüfung wurde nicht fertig
+
 The chosen output, not connected now
 Die gewählte Ausgabe, gerade nicht verbunden
 
@@ -4499,6 +5540,9 @@ Die Konsole zeigt, was der Server sagt, sobald er startet.
 
 The controller did not answer
 Der Controller hat nicht geantwortet
+
+The controller does not move around in SleekHub while this page is open. Use the mouse or keyboard to leave.
+Solange diese Seite offen ist, steuert der Controller SleekHub nicht. Zum Verlassen nimm Maus oder Tastatur.
 
 The copy did not start
 Die Kopie ist nicht gestartet
@@ -4515,11 +5559,23 @@ Die Kopie wurde nicht erstellt
 The copy was not renamed
 Die Kopie wurde nicht umbenannt
 
+The crash report has more.
+Mehr steht im Absturzbericht.
+
 The demo was not deleted
 Die Demo wurde nicht gelöscht
 
 The demo was not renamed
 Die Demo wurde nicht umbenannt
+
+The drive is nearly full
+Das Laufwerk ist fast voll
+
+The drive {0} is full
+Laufwerk {0} ist voll
+
+The drive {0} is not there
+Laufwerk {0} ist nicht da
 
 The end date is on its page
 Das Enddatum steht auf der Seite
@@ -4527,17 +5583,74 @@ Das Enddatum steht auf der Seite
 The episodes could not be loaded yet.
 Die Folgen konnten noch nicht geladen werden.
 
+The file from your old PC
+Die Datei von deinem alten PC
+
 The file goes to the Recycle Bin.
 Die Datei kommt in den Papierkorb.
+
+The file holds the names of your games and the name you type. No playtime, nothing about your PC.
+Die Datei enthält die Namen deiner Spiele und den Namen, den du eingibst. Keine Spielzeit, nichts über deinen PC.
 
 The file itself is still there.
 Die Datei selbst ist noch da.
 
+The file on the website is too large.
+Die Datei auf der Webseite ist zu groß.
+
+The file was not made
+Die Datei wurde nicht erstellt
+
+The file was not opened
+Die Datei wurde nicht geöffnet
+
+The file was not saved
+Die Datei wurde nicht gespeichert
+
 The folder did not open
 Der Ordner hat sich nicht geöffnet
 
+the game
+das Spiel
+
+The game and the programs stay as they are. Only this session goes.
+Spiel und Programme bleiben. Nur diese Sitzung verschwindet.
+
 The game I played last
 Mein zuletzt gespieltes Spiel
+
+The game is at its new place. Start it now and look whether it works.
+Das Spiel ist am neuen Ort. Starte es jetzt und schau, ob es läuft.
+
+The game is in {0}. If that is an external drive, connect it. If its letter changed, give it back the old one in Windows.
+Das Spiel liegt in {0}. Ist das ein externes Laufwerk, schließ es an. Hat sich der Buchstabe geändert, gib ihm in Windows den alten zurück.
+
+The game is made for another kind of processor
+Das Spiel ist für eine andere Art Prozessor gemacht
+
+The game is not installed
+Das Spiel ist nicht installiert
+
+The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
+Das Spiel braucht {0} aus einem Paket, das ein paar Jahre älter ist als das heutige. Microsoft bietet es noch an. Nimm das für {1}.
+
+The game needs {0}. That is part of a free package from Microsoft. Install the {1} one.
+Das Spiel braucht {0}. Das gehört zu einem kostenlosen Paket von Microsoft. Installiere das für {1}.
+
+The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
+Das Spiel braucht {0}. Windows bringt diese Dateien nicht mit. Microsofts kostenloses DirectX-Paket vom Juni 2010 ergänzt sie neben deinem DirectX.
+
+The game's folder is gone
+Der Ordner des Spiels ist weg
+
+The game's program is damaged
+Das Programm des Spiels ist beschädigt
+
+The game's program is missing
+Das Programm des Spiels fehlt
+
+The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
+Für das Internet werden zwei öffentliche Server gefragt: 1.1.1.1 von Cloudflare und 8.8.8.8 von Google. Der Server eines Spiels kann weiter weg sein, sein Wert ist meist höher. Die Downloadgeschwindigkeit wird nicht gemessen.
 
 The key was not changed
 Die Taste wurde nicht geändert
@@ -4545,11 +5658,44 @@ Die Taste wurde nicht geändert
 The key was not put back
 Die Taste wurde nicht zurückgesetzt
 
+The land is the same as now
+Das Land ist dasselbe wie jetzt
+
+The launcher did not open
+Der Launcher hat sich nicht geöffnet
+
+The launcher has to do the moving. If anything else moves the files, it loses track of the game.
+Verschieben muss der Launcher. Verschiebt etwas anderes die Dateien, findet er das Spiel nicht mehr.
+
+The library was not taken over
+Die Bibliothek wurde nicht übernommen
+
 The limit was not saved
 Das Limit wurde nicht gespeichert
 
+The link could not be reached. Check your internet connection.
+Der Link war nicht erreichbar. Prüfe deine Internetverbindung.
+
+The link could not be read (error {0}).
+Der Link konnte nicht gelesen werden (Fehler {0}).
+
+The link does not lead to a mod list from SleekHub. It has to lead to the file itself.
+Der Link führt nicht zu einer Mod-Liste von SleekHub. Er muss direkt zur Datei führen.
+
+The link leads to an address that is not secure.
+Der Link führt zu einer unsicheren Adresse.
+
+The link took too long to answer.
+Der Link hat zu lange gebraucht.
+
 The list could not be read
 Die Liste konnte nicht gelesen werden
+
+The list is saved
+Die Liste ist gespeichert
+
+The list of themes could not be read.
+Die Liste der Themes konnte nicht gelesen werden.
 
 The list was not copied
 Die Liste wurde nicht kopiert
@@ -4563,11 +5709,23 @@ Das Log hat sich nicht geöffnet
 The log does not say which mod it was.
 Das Log sagt nicht, welcher Mod es war.
 
+The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
+Der Minecraft Launcher hält Mods aller Versionen in einem Ordner, darum muss SleekHub wissen, zu welcher es passen soll.
+
 The missing mods were not added
 Die fehlenden Mods wurden nicht hinzugefügt
 
+The mod was not turned off
+Der Mod wurde nicht ausgeschaltet
+
+The mod was not turned on
+Der Mod wurde nicht eingeschaltet
+
 The modpack's page did not open
 Die Seite des Modpacks hat sich nicht geöffnet
+
+The modpacks need {0}.
+Die Modpacks brauchen {0}.
 
 The mods were not changed
 Die Mods wurden nicht geändert
@@ -4577,6 +5735,9 @@ Die Mods wurden nicht angeglichen
 
 The mods were not put back
 Die Mods wurden nicht zurückgesetzt
+
+The old world is back
+Die alte Welt ist wieder da
 
 The page did not open
 Die Seite hat sich nicht geöffnet
@@ -4611,8 +5772,17 @@ Der Bericht nennt keine übliche Ursache.
 The same
 Gleich
 
+The same volume as in Windows. Tick a program, and it gets that volume each time it opens.
+Dieselbe Lautstärke wie in Windows. Hak ein Programm an, und es bekommt sie bei jedem Öffnen.
+
+The saves belong to games that this SleekHub does not know yet.
+Die Spielstände gehören zu Spielen, die dieses SleekHub noch nicht kennt.
+
 The saves were not backed up
 Die Spielstände wurden nicht gesichert
+
+The saves were not backed up, so nothing was opened
+Die Spielstände wurden nicht gesichert, darum wurde nichts geöffnet
 
 The saves were not restored
 Die Spielstände wurden nicht wiederhergestellt
@@ -4637,6 +5807,9 @@ Der Server wurde nicht gelöscht
 
 The server was not ended
 Der Server wurde nicht beendet
+
+The session has nothing to open yet.
+Die Sitzung hat noch nichts zum Öffnen.
 
 The setting was not changed
 Die Einstellung wurde nicht geändert
@@ -4667,6 +5840,12 @@ Der Skin wurde nicht umbenannt
 
 The Store did not open
 Der Store hat sich nicht geöffnet
+
+The sums you would otherwise look up on the wiki.
+Die Rechnungen, die du sonst im Wiki nachschlägst.
+
+The theme was not applied
+Das Theme wurde nicht übernommen
 
 The theme was not opened
 Das Theme wurde nicht geöffnet
@@ -4704,6 +5883,9 @@ Die Welt wurde nicht gesichert
 The world was not restored
 Die Welt wurde nicht wiederhergestellt
 
+Their authors have published nothing for more than two years. They can still work well. If the pack gives trouble, look here first.
+Ihre Autoren haben seit über zwei Jahren nichts veröffentlicht. Sie können trotzdem gut laufen. Macht das Paket Ärger, schau zuerst hier.
+
 Theme
 Design
 
@@ -4728,8 +5910,20 @@ In diesem Ordner sind keine Videos.
 There is no game that all of you own.
 Es gibt kein Spiel, das ihr alle habt.
 
+There is no land in here that SleekHub can draw.
+Hier ist kein Land, das SleekHub zeichnen kann.
+
+There is no other Minecraft installation to copy to. New modpack, in the Game Launcher, makes one.
+Es gibt keine andere Minecraft-Installation zum Kopieren. Neues Modpack im Spiele-Launcher legt eine an.
+
 There is no place to put them yet
 Es gibt noch keinen Ort dafür
+
+There is not enough room
+Der Platz reicht nicht
+
+There is nothing behind this link any more.
+Hinter diesem Link ist nichts mehr.
 
 There is nothing to compare
 Es gibt nichts zu vergleichen
@@ -4737,8 +5931,29 @@ Es gibt nichts zu vergleichen
 There is nothing to save yet
 Es gibt noch nichts zu speichern
 
+These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
+Das sind wahrscheinliche Ursachen, keine sicheren. SleekHub liest nur, was notiert wurde, und ändert nichts.
+
+These background apps are using a lot right now. Close any you do not need. SleekHub leaves the rest alone.
+Diese Hintergrund-Apps brauchen gerade viel. Schließ, was du nicht brauchst. Den Rest lässt SleekHub in Ruhe.
+
+These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+Diese Ordner tragen den Namen des Spiels. Schau hinein und nimm den richtigen. Vorher wird nichts kopiert.
+
+These only work in a match you host. Valve's servers and other people's ignore them.
+Geht nur in einem Match, das du selbst hostest. Server von Valve und anderen ignorieren es.
+
+These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
+Das räumt Autostart, Speicher und Hinweise auf. Ein langsamer PC wird davon nicht schnell, und SleekHub verspricht nicht mehr Bilder pro Sekunde.
+
+They cannot be checked for updates. If you do not remember where they came from, be careful with them.
+Updates lassen sich für sie nicht prüfen. Weißt du nicht mehr, woher sie sind, sei vorsichtig.
+
 They come in
 Sie kommen in
+
+They go where the games look for them. Saves that are here already are never replaced.
+Sie kommen dorthin, wo die Spiele sie suchen. Spielstände, die schon hier sind, werden nie ersetzt.
 
 They look for updates by themselves.
 Sie suchen selbst nach Updates.
@@ -4746,17 +5961,44 @@ Sie suchen selbst nach Updates.
 Thickness
 Dicke
 
+This backup could not be opened. {0}
+Diese Sicherung ließ sich nicht öffnen. {0}
+
 This cannot be installed here
 Das kann hier nicht installiert werden
 
 This cannot be undone from SleekHub.
 Das kann SleekHub nicht rückgängig machen.
 
+This changes the memory setting in Prism's own file for this instance.
+Ändert die Speichereinstellung in Prisms eigener Datei für diese Instanz.
+
+This changes the memory setting in Prism's own file for this instance. Put back restores the old value as long as SleekHub stays open. You can always change it in Prism under Edit › Settings › Java.
+Ändert die Speichereinstellung in Prisms eigener Datei für diese Instanz. Zurücksetzen geht, solange SleekHub offen bleibt. In Prism geht es immer unter Edit › Settings › Java.
+
+This copy runs from a stick. Its data is in the folder beside it.
+Diese Kopie läuft von einem Stick. Ihre Daten liegen im Ordner daneben.
+
 This drive does not report it.
 Dieses Laufwerk meldet das nicht.
 
+This file contains something that points outside its folder.
+Die Datei enthält etwas, das aus ihrem Ordner hinausführt.
+
+This file is damaged.
+Diese Datei ist beschädigt.
+
 This file is no longer there.
 Diese Datei ist nicht mehr da.
+
+This file was made by a newer SleekHub. Update this one first.
+Die Datei stammt von einem neueren SleekHub. Aktualisiere zuerst dieses.
+
+This file was not made by SleekHub for moving to a new PC.
+Diese Datei hat SleekHub nicht für einen Umzug erstellt.
+
+This game starts through {0}. Install it, or open it once if you just did.
+Dieses Spiel startet über {0}. Installiere es, oder öffne es einmal, falls du das gerade getan hast.
 
 this installation
 diese Installation
@@ -4764,8 +6006,20 @@ diese Installation
 This instance has none
 Diese Instanz hat keine
 
+This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
+Das gilt fürs Umsehen ohne Zielfernrohr. Zielfernrohre haben meist eine eigene Einstellung, und die Mausbeschleunigung sollte aus sein. Manche Spiele runden, dreh dich also in jedem einmal und vergleiche.
+
+This is the new PC
+Das ist der neue PC
+
+This is the old PC
+Das ist der alte PC
+
 This language is not complete yet. What is missing shows in English.
 Diese Sprache ist noch nicht vollständig. Was fehlt, erscheint auf Englisch.
+
+This modpack is no longer on this PC.
+Dieses Modpack ist nicht mehr auf diesem PC.
 
 This PC
 Dieser PC
@@ -4773,8 +6027,14 @@ Dieser PC
 This picture has no strong colour
 Dieses Bild hat keine kräftige Farbe
 
+This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
+Dieser Server läuft noch von früher. SleekHub wurde geschlossen, ohne ihn zu stoppen, und kann nicht mehr mit ihm reden. Spielen geht, oder du beendest ihn hier.
+
 This week
 Diese Woche
+
+Three months
+Drei Monate
 
 Tick all but the oldest
 Alle außer den ältesten markieren
@@ -4787,6 +6047,12 @@ Zeit
 
 Time played
 Spielzeit
+
+Title of the note
+Titel der Notiz
+
+To do
+Zu tun
 
 To get by hand
 Von Hand zu holen
@@ -4815,11 +6081,17 @@ Zu früh
 Too early to say
 Zu früh, um es zu sagen
 
+Too little makes a modpack stutter or crash. Too much takes it away from the rest of your PC.
+Zu wenig lässt ein Modpack ruckeln oder abstürzen. Zu viel fehlt dem Rest deines PCs.
+
 Tool
 Werkzeug
 
 Tools
 Werkzeuge
+
+Tools, Shared modpack shows what is different. Nothing changes until you say so.
+Werkzeuge, Geteiltes Modpack zeigt die Unterschiede. Nichts ändert sich, bis du es sagst.
 
 Top and left
 Oben und links
@@ -4833,6 +6105,9 @@ Spielzeit erfassen
 Try again
 Erneut versuchen
 
+Try the game
+Spiel ausprobieren
+
 Try the updates
 Updates ausprobieren
 
@@ -4844,6 +6119,12 @@ Mach aus einem Modpack einen Server für deine Freunde.
 
 Turn it back on
 Wieder einschalten
+
+Turn it off
+Ausschalten
+
+Turn it on
+Einschalten
 
 Turn off
 Ausschalten
@@ -4857,8 +6138,17 @@ Einschalten
 Turn this mod on or off
 Diese Mod ein- oder ausschalten
 
+Turned off
+Ausgeschaltet
+
 Turned off in Task Manager
 Im Task-Manager ausgeschaltet
+
+Turned on
+Eingeschaltet
+
+Turning one off takes its games out of the library. Turn it back on and they return with their playtime.
+Schaltest du einen aus, verschwinden seine Spiele aus der Bibliothek. Wieder an, und sie kommen mit ihrer Spielzeit zurück.
 
 Turns off page and hover animations.
 Schaltet Animationen von Seiten und beim Zeigen aus.
@@ -4875,11 +6165,26 @@ Tippe einen Befehl, etwa op Steve
 Type a game's name and press Enter to play it
 Tippe den Namen eines Spiels und drücke Enter, um es zu spielen
 
+Type a number, such as 14.99, or leave it empty to hear about any sale.
+Gib eine Zahl ein, etwa 14.99, oder lass es leer, um von jedem Angebot zu hören.
+
 Type a whole number above 0.
 Gib eine ganze Zahl über 0 ein.
 
+Type how many hours a game takes, and the plan fills itself in.
+Gib ein, wie viele Stunden ein Spiel dauert, und der Plan füllt sich selbst.
+
+Type what you use in one game and get the same feel in the others.
+Gib ein, was du in einem Spiel nutzt, und bekomm dasselbe Gefühl in den anderen.
+
+Type who plays. SleekHub mixes them at random.
+Gib ein, wer mitspielt. SleekHub mischt zufällig.
+
 Type whole numbers.
 Gib ganze Zahlen ein.
+
+Type your name first
+Gib zuerst deinen Namen ein
 
 Under 1 ms
 Unter 1 ms
@@ -4908,6 +6213,9 @@ Rückgängig gemacht, zum Abschluss Windows neu starten
 Ungrouped
 Ohne Gruppe
 
+Uninstall
+Deinstallieren
+
 Uninstall in Epic
 In Epic deinstallieren
 
@@ -4919,6 +6227,9 @@ In Steam deinstallieren
 
 Uninstall in Windows
 In Windows deinstallieren
+
+Uninstall {0}?
+{0} deinstallieren?
 
 Uninstalled
 Deinstalliert
@@ -4932,6 +6243,9 @@ Unbekannte Map
 unknown version
 unbekannte Version
 
+Unpin
+Lösen
+
 Untick all
 Alle abwählen
 
@@ -4943,6 +6257,9 @@ Auf
 
 Up  Down
 Hoch  Runter
+
+Up and down to choose, Enter to run. Ctrl+Enter opens a game's page instead of playing it.
+Hoch und runter zum Wählen, Enter zum Ausführen. Strg+Enter öffnet die Seite des Spiels, statt es zu starten.
 
 Up to date
 Aktuell
@@ -4995,8 +6312,14 @@ Updates und Patchnotes zu deinen Spielen.
 Updates by itself once it is open
 Aktualisiert sich selbst, sobald es offen ist
 
+Updates often fix crashes. You can try them on a copy of the pack first.
+Updates beheben oft Abstürze. Du kannst sie zuerst an einer Kopie des Pakets testen.
+
 Updates only
 Nur Updates
+
+updates schedule steam launchers
+Updates Zeitplan steam Launcher
 
 Updating your modpack…
 Dein Modpack wird aktualisiert…
@@ -5025,11 +6348,17 @@ Verwenden
 Used
 Benutzt
 
+Uses the strongest colour of the picture for buttons and backgrounds
+Nimmt die kräftigste Farbe des Bildes für Knöpfe und Hintergründe
+
 Using a lot right now
 Brauchen gerade viel
 
 Usually needed to join their world.
 Meist nötig, um ihrer Welt beizutreten.
+
+Value
+Wert
 
 Version
 Version
@@ -5046,6 +6375,9 @@ Sehr wahrscheinlich
 Vibration
 Vibration
 
+video trim shrink discord recording record
+Video schneiden verkleinern discord Aufnahme
+
 View
 Ansehen
 
@@ -5055,8 +6387,17 @@ Violett
 Visible
 Sichtbar
 
+Visual C++ is missing
+Visual C++ fehlt
+
 Volume
 Lautstärke
+
+Volume of the PC
+Lautstärke des PCs
+
+Volume {0}%
+Lautstärke {0} %
 
 Wait a moment
 Einen Moment
@@ -5088,6 +6429,9 @@ Später ansehen
 Watch prices on Steam and hear about sales.
 Behalte Preise auf Steam im Blick und erfahre von Angeboten.
 
+Watches everything that runs for six seconds and says what holds your PC up. Nothing is closed or changed.
+Beobachtet sechs Sekunden lang alles, was läuft, und sagt, was deinen PC aufhält. Nichts wird geschlossen oder geändert.
+
 Watching
 Schaue ich
 
@@ -5115,8 +6459,23 @@ Was sich geändert hat
 What changed?
 Was hat sich geändert?
 
+What do you still want to do?
+Was willst du noch machen?
+
+What do your friends call you? This name and the titles of your games go into the file, and nothing else.
+Wie nennen dich deine Freunde? Dieser Name und die Titel deiner Spiele kommen in die Datei, sonst nichts.
+
 What Epic and Steam give away right now.
 Was Epic und Steam gerade verschenken.
+
+What goes along
+Was mitkommt
+
+What is behind this link is far too big for a mod list.
+Was hinter dem Link steckt, ist viel zu groß für eine Mod-Liste.
+
+What is missing was not found by name. Search for it under Get mods.
+Was fehlt, wurde unter dem Namen nicht gefunden. Such es unter Mods holen.
 
 What mod updates change
 Was Mod-Updates ändern
@@ -5127,6 +6486,12 @@ Wie soll es sein?
 What SleekHub does when you start this game
 Was SleekHub macht, wenn du dieses Spiel startest
 
+What the developers post on Steam. Steam games only: the other launchers have no news feed SleekHub can read.
+Was die Entwickler auf Steam schreiben. Nur Steam-Spiele: Andere Launcher haben keinen Nachrichtenfeed, den SleekHub lesen kann.
+
+What this SleekHub knows is replaced: games, playtime, themes, pins, lists and notes. Your files and games on this PC stay as they are.
+Ersetzt werden die Daten von SleekHub: Spiele, Spielzeit, Themes, Angeheftetes, Listen und Notizen. Deine Dateien und Spiele auf diesem PC bleiben.
+
 What to do
 Was tun
 
@@ -5136,11 +6501,23 @@ Was heute Abend spielen
 What to try
 Was du versuchen kannst
 
+What went wrong in plain words, and what to try.
+Was schiefging, in einfachen Worten, und was du versuchen kannst.
+
+What Windows and your drives report about themselves. SleekHub only reads this and changes nothing.
+Was Windows und deine Laufwerke über sich melden. SleekHub liest das nur und ändert nichts.
+
 What you get
 Was du bekommst
 
+What you have now is saved first as before-restore.sleekhub in SleekHub's data folder. Only use backups you made yourself: they decide what the Play buttons start.
+Dein jetziger Stand wird zuerst als before-restore.sleekhub im Datenordner von SleekHub gespeichert. Nimm nur eigene Sicherungen: Sie bestimmen, was die Spielen-Knöpfe starten.
+
 What you have on Steam and what is left.
 Was du auf Steam hast und was fehlt.
+
+What you played this month, next to the one before.
+Was du diesen Monat gespielt hast, neben dem Monat davor.
 
 What's new
 Neuigkeiten
@@ -5154,14 +6531,47 @@ Mausrad hoch / runter
 When
 Wann
 
+When a drive has less than about 10 GB left. Looked at every half hour.
+Wenn auf einem Laufwerk weniger als etwa 10 GB frei sind. Wird alle halbe Stunde geprüft.
+
+When a game crashed and Windows or Minecraft wrote down why.
+Wenn ein Spiel abgestürzt ist und Windows oder Minecraft den Grund notiert hat.
+
+When a Minecraft session ends, SleekHub copies the worlds you played. It keeps the newest five of each and never removes backups you made yourself.
+Nach dem Spielen kopiert SleekHub die Minecraft-Welten, in denen du warst. Es behält je die neuesten fünf und entfernt nie, was du selbst gesichert hast.
+
 When a newly installed game is added.
 Wenn ein neu installiertes Spiel hinzukommt.
+
+When Epic or Steam gives a game away, and again on its last day. Asks both shops twice a day while SleekHub runs.
+Wenn Epic oder Steam ein Spiel verschenkt, und nochmal am letzten Tag. Fragt zweimal am Tag, während SleekHub läuft.
 
 When I close my game
 Wenn ich mein Spiel schließe
 
+When Minecraft closes, never while it runs.
+Wenn Minecraft schließt, nie während es läuft.
+
 When Steam has finished downloading
 Wenn Steam fertig geladen hat
+
+When the game closes, the volume goes back by itself.
+Wenn das Spiel schließt, geht die Lautstärke von selbst zurück.
+
+When the saves changed. The newest 10 are kept; the ones you make yourself stay until you delete them.
+Wenn sich Spielstände geändert haben. Die neuesten 10 bleiben, deine eigenen, bis du sie löschst.
+
+When the update check finds a newer version.
+Wenn die Prüfung eine neuere Version findet.
+
+When two actions share a key, often only one of them reacts, or both do at once.
+Teilen sich zwei Aktionen eine Taste, reagiert oft nur eine oder beide zugleich.
+
+When your PC suddenly runs worse, look at what arrived just before.
+Wenn dein PC plötzlich schlechter läuft, schau, was kurz davor dazukam.
+
+Where a game has no saves here yet, they go into its folder. Where it has some, those stay, and the old ones go into the game's list of backups.
+Hat ein Spiel hier noch keine Spielstände, kommen sie in seinen Ordner. Hat es welche, bleiben die, und die alten kommen in die Liste seiner Sicherungen.
 
 Where are this game's saves?
 Wo liegen die Spielstände?
@@ -5172,11 +6582,20 @@ Wie weit bist du in diesem Spiel?
 Where do you watch it?
 Wo siehst du es?
 
+Where it is
+Wo es ist
+
+Where it is, such as 120 64 -300
+Wo es ist, zum Beispiel 120 64 -300
+
 Where it plays
 Wo es abgespielt wird
 
 Where it was first shown
 Wo es zuerst lief
+
+Where should SleekHub keep the list?
+Wo soll SleekHub die Liste ablegen?
 
 Which launchers
 Welche Launcher
@@ -5184,11 +6603,17 @@ Welche Launcher
 Which version do you play?
 Welche Version spielst du?
 
+While a game runs, SleekHub looks at the temperature every ten seconds and tells you when the graphics card or processor stays hot for a minute.
+Während ein Spiel läuft, schaut SleekHub alle zehn Sekunden auf die Temperatur und meldet, wenn Grafikkarte oder Prozessor eine Minute heiß bleiben.
+
 White
 Weiß
 
 Who is coming?
 Wer kommt?
+
+Whole Prism Launcher instances, with worlds, mods and settings.
+Ganze Prism-Launcher-Instanzen mit Welten, Mods und Einstellungen.
 
 Why did it crash?
 Warum ist es abgestürzt?
@@ -5199,6 +6624,9 @@ Warum ist es langsam?
 Why it is listed
 Warum es hier steht
 
+Why won't it start?
+Warum startet es nicht?
+
 Will it update?
 Klappt das Update?
 
@@ -5207,6 +6635,9 @@ Win + Alt + Druck macht einen mit der Xbox Game Bar.
 
 Window and startup
 Fenster und Start
+
+Windows could not put the program together
+Windows konnte das Programm nicht zusammensetzen
 
 Windows Debloater
 Windows aufräumen
@@ -5220,11 +6651,29 @@ Windows hat es nicht beendet.
 Windows did not hand out this list.
 Windows hat diese Liste nicht herausgegeben.
 
+Windows does not let SleekHub write to the folder it is in. Move SleekHub.exe to a folder of your own, or download the new version from the release page.
+Windows lässt SleekHub nicht in seinen Ordner schreiben. Verschiebe SleekHub.exe in einen eigenen Ordner oder lade die neue Version von der Release-Seite.
+
+Windows does not share CPU temperature with normal apps. If you run LibreHardwareMonitor with its web server on, SleekHub reads it from there. SleekHub never installs a driver.
+Windows gibt die CPU-Temperatur nicht an normale Apps weiter. Läuft LibreHardwareMonitor mit eingeschaltetem Webserver, liest SleekHub sie dort. SleekHub installiert nie einen Treiber.
+
 Windows features
 Windows-Features
 
+Windows gives apps no documented way to change these, so SleekHub takes you to the right page.
+Windows gibt Apps keinen dokumentierten Weg, das zu ändern, darum bringt dich SleekHub zur richtigen Seite.
+
+Windows itself, drivers, security software and running games are never listed.
+Windows selbst, Treiber, Sicherheitsprogramme und laufende Spiele stehen nie in der Liste.
+
 Windows lists no drives here.
 Windows führt hier keine Laufwerke.
+
+Windows marks the program as downloaded
+Windows markiert das Programm als heruntergeladen
+
+Windows Security stopped a file of this game
+Windows-Sicherheit hat eine Datei des Spiels gestoppt
 
 Windows Settings did not open
 Windows-Einstellungen haben sich nicht geöffnet
@@ -5238,6 +6687,18 @@ Windows-Systemwiederherstellung
 Windows updates
 Windows-Updates
 
+Windows was told to open {0} instead of the game. Tuning tools do that. Turn it off in the tool that set it.
+Windows soll statt des Spiels {0} öffnen. Tuning-Programme machen das. Schalte es in dem Programm aus, das es gesetzt hat.
+
+Windows will ask for administrator permission once, for these items only.
+Windows fragt einmal nach Administratorrechten, nur für diese Punkte.
+
+Windows' volume mixer did not open
+Der Lautstärkemixer von Windows ging nicht auf
+
+Windows’ mixer
+Lautstärkemixer von Windows
+
 Wine
 Wein
 
@@ -5247,8 +6708,14 @@ Gewinner
 Wishlist
 Wunschliste
 
+With a dynamic refresh rate, Windows slows the screen down by itself while nothing moves, and the number here can be lower for that reason. On a laptop, a lower rate also saves battery.
+Bei dynamischer Bildwiederholrate bremst Windows den Bildschirm von selbst, wenn sich nichts bewegt, darum kann die Zahl hier niedriger sein. Am Laptop spart eine niedrigere Rate auch Akku.
+
 With their settings
 Mit ihren Einstellungen
+
+Without it SleekHub does not know how long you played, so no limit can be reached.
+Ohne das weiß SleekHub nicht, wie lange du gespielt hast, also greift kein Limit.
 
 Working…
 In Arbeit…
@@ -5264,6 +6731,9 @@ Weltkarte
 
 World restored
 Welt wiederhergestellt
+
+World time machine
+Welt-Zeitmaschine
 
 Worlds
 Welten
@@ -5316,6 +6786,21 @@ Du hast alle.
 You own it, not installed
 Gehört dir, nicht installiert
 
+You play about {0} hours a week lately.
+Du spielst zurzeit etwa {0} Stunden pro Woche.
+
+You played the most
+Du hast am meisten gespielt
+
+You type the hours yourself, since no website lets other programs read theirs. Steam and SleekHub know how long you have played.
+Die Stunden tippst du selbst ein, denn keine Webseite lässt andere Programme ihre lesen. Wie lange du gespielt hast, wissen Steam und SleekHub.
+
+Your collection, on this PC. SleekHub never asks for your Minecraft account.
+Deine Sammlung, auf diesem PC. SleekHub fragt nie nach deinem Minecraft-Konto.
+
+Your Crunchyroll and Netflix shows in one list. Episodes play on the service itself, in your own browser.
+Deine Serien von Crunchyroll und Netflix in einer Liste. Folgen laufen beim Dienst selbst, in deinem Browser.
+
 Your data
 Deine Daten
 
@@ -5324,6 +6809,12 @@ Deine Laufwerke
 
 Your drives could not be read
 Deine Laufwerke konnten nicht gelesen werden
+
+Your friend's list has changed
+Die Liste deines Freundes hat sich geändert
+
+Your friends see it next to your numbers.
+Deine Freunde sehen ihn neben deinen Zahlen.
 
 Your game
 Dein Spiel
@@ -5334,8 +6825,20 @@ Deine Installation
 Your installations
 Deine Installationen
 
+Your launchers open when it suits you, so games are up to date before you want to play.
+Deine Launcher öffnen sich, wann es dir passt, damit Spiele aktuell sind, bevor du spielen willst.
+
 Your library is empty
 Deine Bibliothek ist leer
+
+Your library is here
+Deine Bibliothek ist da
+
+Your library with {0} to install again, {1} and {2}. Up to {3}.
+Deine Bibliothek mit {0} zum erneuten Installieren, {1} und {2}. Bis zu {3}.
+
+Your library, themes, saves and modpacks in one file. Games are listed, and installed again with a click.
+Bibliothek, Themes, Spielstände und Modpacks in einer Datei. Spiele stehen als Liste darin und sind mit einem Klick neu installiert.
 
 Your list is saved
 Deine Liste ist gespeichert
@@ -5345,6 +6848,9 @@ Deine Mods sind wieder wie vorher
 
 Your month
 Dein Monat
+
+Your month is saved
+Dein Monat ist gespeichert
 
 Your name
 Dein Name
@@ -5382,14 +6888,155 @@ Dein Router
 Your settings were not saved
 Deine Einstellungen wurden nicht gespeichert
 
+Your shows from every service in one list. Episodes play on the service itself, in your own browser.
+Deine Serien aus allen Diensten in einer Liste. Folgen laufen beim Dienst selbst, in deinem Browser.
+
 Your shows on Netflix and other services in one list.
 Deine Serien auf Netflix und anderen Diensten in einer Liste.
+
+Your world as it is
+Deine Welt, wie sie ist
 
 Your year
 Dein Jahr
 
+{0} / {1} in the Nether
+{0} / {1} im Nether
+
+{0} are left. Worlds, shaders and backups need room.
+Noch {0} frei. Welten, Shader und Sicherungen brauchen Platz.
+
 {0} can be cleaned
 {0} können aufgeräumt werden
+
+{0} cannot run on this PC.
+{0} läuft auf diesem PC nicht.
+
+{0} cannot start because the service is disabled in Windows. The game does not open without it. Its launcher sets it right when it checks the game's files.
+{0} kann nicht starten, weil der Dienst in Windows deaktiviert ist. Ohne ihn geht das Spiel nicht auf. Der Launcher richtet das, wenn er die Dateien prüft.
+
+{0} checked.
+{0} geprüft.
+
+{0} checked. Updates and old mods are missing here: {1}
+{0} geprüft. Updates und alte Mods fehlen hier: {1}
+
+{0} chunks changed since
+{0} Chunks seitdem geändert
+
+{0} did not come from a launcher that SleekHub can open.
+{0} kommt nicht von einem Launcher, den SleekHub öffnen kann.
+
+{0} does not exist any more. The game was moved or removed.
+{0} gibt es nicht mehr. Das Spiel wurde verschoben oder entfernt.
+
+{0} from the game's folder is running. If you see no window, end it in Task Manager and try again.
+{0} aus dem Ordner des Spiels läuft. Siehst du kein Fenster, beende es im Task-Manager und versuch es nochmal.
+
+{0} has {1} now
+{0} hat jetzt {1}
+
+{0} hours
+{0} Stunden
+
+{0} in {1}. Press See what is different to compare.
+{0} in {1}. Drücke Unterschiede ansehen zum Vergleichen.
+
+{0} is finished
+{0} ist durchgespielt
+
+{0} is not a complete Windows program. A download that broke off leaves files like this.
+{0} ist kein vollständiges Windows-Programm. Solche Dateien bleiben nach einem abgebrochenen Download.
+
+{0} is not complete in this file.
+{0} ist in dieser Datei nicht vollständig.
+
+{0} is not on this PC
+{0} ist nicht auf diesem PC
+
+{0} is not there. A cancelled update, a clean-up or a security program can cause that.
+{0} ist nicht da. Ein abgebrochenes Update, ein Aufräumen oder ein Sicherheitsprogramm kann das verursachen.
+
+{0} is off the list
+{0} ist von der Liste runter
+
+{0} is on
+{0} ist an
+
+{0} keys do more than one thing
+{0} Tasten tun mehr als eine Sache
+
+{0} left in {1}.
+Noch {0} in {1}.
+
+{0} left in {1}. At your pace that is done around {2}.
+Noch {0} in {1}. In deinem Tempo ist das um {2} geschafft.
+
+{0} left in {1}. At your pace that is done around {2}. {3} without a length yet.
+Noch {0} in {1}. In deinem Tempo ist das um {2} geschafft. {3} noch ohne Länge.
+
+{0} left in {1}. {2} without a length yet.
+Noch {0} in {1}. {2} noch ohne Länge.
+
+{0} left to do in your notes
+Noch {0} offen in deinen Notizen
+
+{0} mods are not known to the sites
+{0} Mods kennen die Seiten nicht
+
+{0} mods have an update
+{0} Mods haben ein Update
+
+{0} mods look abandoned
+{0} Mods wirken aufgegeben
+
+{0} needs something that is not on this PC: {1}.
+{0} braucht etwas, das nicht auf diesem PC ist: {1}.
+
+{0} no longer lists it on this PC.
+{0} führt es auf diesem PC nicht mehr.
+
+{0} played
+{0} gespielt
+
+{0} played the most
+{0} hat am meisten gespielt
+
+{0} played, so you may be through
+{0} gespielt, vielleicht bist du durch
+
+{0} save folders
+{0} Spielstand-Ordner
+
+{0} things
+{0} Sachen
+
+{0} things can stop it
+{0} Sachen können es verhindern
+
+{0} things can stop this pack
+{0} Sachen können dieses Paket stoppen
+
+{0} things left to do in your notes
+{0} Sachen offen in deinen Notizen
+
+{0} ticked, {1}. Uninstall them one by one, so each launcher can ask you.
+{0} angehakt, {1}. Deinstalliere sie einzeln, damit jeder Launcher dich fragen kann.
+
+{0} was not opened
+{0} wurde nicht geöffnet
+
+{0} with {1} you would get back
+{0} mit {1}, die du zurückbekämst
+
+{0} {1} free
+{0} {1} frei
+
+{0}. Copy it to the new PC, install SleekHub there and open this page.
+{0}. Kopiere sie auf den neuen PC, installiere dort SleekHub und öffne diese Seite.
+
+{0}: your friend changed the mods
+{0}: dein Freund hat die Mods geändert
 
 {d} free
 {d} frei
@@ -5435,4 +7082,22 @@ vor {n} Minuten
 
 {n}% of the processor and {d} of memory right now.
 Gerade {n} % des Prozessors und {d} Speicher.
+
+•  An invite holds your internet address, as every direct connection must. Send it only to people you trust. It stays valid until you choose New invite.
+•  Eine Einladung enthält deine Internetadresse, wie jede direkte Verbindung. Schick sie nur Leuten, denen du vertraust. Sie gilt, bis du New invite wählst.
+
+•  Everybody needs the same Minecraft version and usually the same mods. Match a friend, under Tools, compares them for you.
+•  Alle brauchen dieselbe Minecraft-Version und meist dieselben Mods. Der Mod-Vergleich mit Freunden unter Werkzeuge hilft dabei.
+
+•  Friends can play as long as your world is open. For a world that is always there, use the Server maker.
+•  Freunde können spielen, solange deine Welt offen ist. Für eine Welt, die immer da ist, nimm den Server-Ersteller.
+
+•  Friends who joined once can come back without codes. You still press Allow, and both of you need Sleek Host 1.2 or newer.
+•  Wer einmal da war, kommt ohne Codes zurück. Allow drückst du trotzdem, und beide brauchen Sleek Host 1.2 oder neuer.
+
+•  Phone hotspots and some providers block direct connections. Sleek Host warns you then, and there is no way around it without a server.
+•  Handy-Hotspots und manche Anbieter blockieren direkte Verbindungen. Sleek Host warnt dich dann, und ohne Server geht es nicht anders.
+
+•  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
+•  Sprachchat-Mods wie Simple Voice Chat gehen auch. Bei einer Einladung brauchen beide Sleek Host 1.1 oder neuer.
 
