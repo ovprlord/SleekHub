@@ -86,7 +86,7 @@ function Click([string]$name, [int]$wait = 1500, [switch]$Last) {
 }
 # Scrolls the page down.
 function Down { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)); 1..3 | ForEach-Object { [Mouse]::mouse_event(0x800, 0, 0, 4294967176, 0); Start-Sleep -Milliseconds 80 }; Start-Sleep -Milliseconds 400 }
-function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
+function Put([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
 function Shot([string]$name) {
     if ($proc.HasExited) { "CLOSED with code $($proc.ExitCode)"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 40 | Write-Host; throw "SleekHub closed before '$name'" }
     $r = $win.Current.BoundingRectangle; $w = [int]$r.Width; $h = [int]$r.Height
@@ -126,7 +126,7 @@ if ($Part -eq 'update') {
 }
 if ($Part -in 'all', 'pages') {
 foreach ($p in 'Game Library', 'Game Launcher', 'Tools', 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center', 'Settings') { Click $p $(if ($p -match 'Debloater|Monitor|Optimizer') { 9000 } else { 3000 }); Shot ($p -replace ' ', '-').ToLower() }
-Click 'Tools' 1500; Type 'Search' 'mod'; Start-Sleep 1; Shot 'tools-search'; Type 'Search' ''
+Click 'Tools' 1500; Put 'Search' 'mod'; Start-Sleep 1; Shot 'tools-search'; Put 'Search' ''
 Click 'Collapse or expand*' 800; Shot 'sidebar-small'; Click 'Collapse or expand*' 800
 Click 'Game Library' 1500; Click 'Team Fortress 2' 2500; Shot 'game-page'
 Click 'Game Launcher'; Click 'Fabric Sample' 2500; Click 'Get mods' 6000; Shot 'get-mods'; Click 'Logs' 2000; Shot 'logs'
