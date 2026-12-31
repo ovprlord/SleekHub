@@ -8403,8 +8403,26 @@ Kopya yapılmadı
 The copy was not renamed
 Kopyanın adı değişmedi
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+Çökme, görüntüyü çizen {0} içinde oldu. Genelde sebep sürücü, hız aşırtma veya az grafik belleğidir.
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+Çökme, oyuna ait olmayan {0} içinde oldu. Kaplamalar ve kayıt programları oyunlara böyle dosyalar koyar.
+
+The crash happened in {0}, which plays the sound.
+Çökme, sesi çalan {0} içinde oldu.
+
 The crash report has more.
 Çökme raporunda daha fazlası var.
+
+The current files are kept, so each installation can go back from its Mods tab.
+Şimdiki dosyalar saklanır, her kurulum kendi Modlar sekmesinden geri dönebilir.
+
+The current files are kept, so you can go back if something breaks.
+Şimdiki dosyalar saklanır, bir şey bozulursa dönebilirsin.
+
+The current files are kept, so you can go back.
+Şimdiki dosyalar saklanır, geri dönebilirsin.
 
 The demo was not deleted
 Demo silinmedi
@@ -8415,17 +8433,53 @@ Demonun adı değişmedi
 The disk is busy
 Disk meşgul
 
+The download address is not one of the official ones, so SleekHub did not use it.
+İndirme adresi resmî adreslerden değil, SleekHub onu kullanmadı.
+
+the download address is not one of the sites' own servers
+indirme adresi sitelerin kendi sunucularından değil
+
+The download arrived damaged. Try again.
+İndirme bozuk geldi. Tekrar dene.
+
+The download did not match its checksum, so it was thrown away. Try again.
+İndirme sağlama toplamına uymadı ve atıldı. Tekrar dene.
+
 the download failed (error {0})
 indirme başarısız (hata {0})
 
 The download failed (error {0}).
 İndirme başarısız (hata {0}).
 
+the download has an unexpected file name
+indirmenin dosya adı beklenmedik
+
+the download is far larger than expected
+indirme beklenenden çok büyük
+
+The download is far larger than expected.
+İndirme beklenenden çok büyük.
+
 The download took too long. Try again.
 İndirme çok uzun sürdü. Tekrar dene.
 
 the download was interrupted
 indirme yarıda kesildi
+
+The download was interrupted. Try again.
+İndirme yarıda kesildi. Tekrar dene.
+
+the download was redirected to an unknown server
+indirme bilinmeyen bir sunucuya yönlendirildi
+
+the downloaded file did not match its checksum, so it was discarded
+indirilen dosya sağlama toplamına uymadı ve atıldı
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+Sürücü oyunun istediğini vermedi. Bozulan bir sürücünün veya gevşek kablonun işareti olabilir.
+
+The drive has {0} free, and this backup may need {1}.
+Sürücüde {0} boş, bu yedek {1} isteyebilir.
 
 The drive is full
 Sürücü dolu
@@ -8460,6 +8514,9 @@ Dosya Geri Dönüşüm Kutusu'na gider.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 Dosyada oyunlarının adları ve yazdığın ad var. Süre veya PC'nle ilgili bir şey yok.
 
+the file is in use. Close the game and try again
+dosya kullanımda. Oyunu kapatıp tekrar dene
+
 The file is larger than it says.
 Dosya belirttiğinden büyük.
 
@@ -8472,11 +8529,23 @@ Dosya bu kurulumun dışında.
 the file is outside this instance
 dosya bu kurulumun dışında
 
+The file is written once the game is closed.
+Dosya, oyun kapanınca yazılır.
+
 The file itself is still there.
 Dosyanın kendisi hâlâ yerinde.
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+Bu satırdaki dosya düzgün inmedi veya kaydedilmedi. O modu yeniden kur.
+
+The file on the site is not the one your friend has.
+Sitedeki dosya arkadaşındaki dosya değil.
+
 The file on the website is too large.
 Sitedeki dosya çok büyük.
+
+The file was moved or deleted. Add it again from its new place.
+Dosya taşınmış veya silinmiş. Yeni yerinden yeniden ekle.
 
 The file was not made
 Dosya oluşturulmadı
@@ -8502,6 +8571,9 @@ oyun
 The game and the programs stay as they are. Only this session goes.
 Oyun ve programlar kalır. Yalnızca bu oturum silinir.
 
+The game asked for more memory than was left.
+Oyun kalandan fazla bellek istedi.
+
 The game closed unexpectedly
 Oyun beklenmedik şekilde kapandı
 
@@ -8526,6 +8598,9 @@ Oyun kurulu değil
 The game is still where it was.
 Oyun hâlâ eski yerinde.
 
+The game made a mistake it could not recover from
+Oyun toparlanamadığı bir hata yaptı
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 Oyun, bugünkünden birkaç yıl eski bir paketteki {0} dosyasını istiyor. Microsoft hâlâ sunuyor. {1} olanı al.
 
@@ -8535,11 +8610,29 @@ Oyun {0} istiyor. Microsoft'un ücretsiz bir paketinin parçası. {1} olanı kur
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 Oyun {0} istiyor. Windows bu dosyalarla gelmez. Microsoft'un Haziran 2010 tarihli ücretsiz DirectX paketi, sendeki DirectX'in yanına ekler.
 
+The game ran into an error of its own and closed
+Oyun kendi hatasına takılıp kapandı
+
+The game ran out of a small, special piece of memory
+Oyunun küçük, özel bir bellek alanı doldu
+
+The game stays installed and none of its files are touched. It only leaves this library.
+Oyun kurulu kalır, dosyalarına dokunulmaz. Yalnızca bu kütüphaneden çıkar.
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+Her mod sırayla çıkarılsa da oyun çöktü. Birden çok mod neden oluyor ya da az bellek gibi başka bir şey. Günlükler sekmesi söyleyebilir. Tüm modlar yine açık.
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+Oyun Windows'a yanıt vermeyi kesti. Genelde bir şeyi bekliyordur: sürücü, internet veya üstündeki bir program.
+
 The game stopped itself
 Oyun kendini durdurdu
 
 The game's cfg folder was not found.
 Oyunun cfg klasörü bulunamadı.
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+Oyunun dosyası yok: {0}. Taşınmış veya kaldırılmış olabilir.
 
 The game's files could not be read
 Oyunun dosyaları okunamadı
@@ -8553,14 +8646,29 @@ Oyunun programı bozuk
 The game's program is missing
 Oyunun programı eksik
 
+The game's settings folder is gone. Start the game once, then try again.
+Oyunun ayar klasörü yok. Oyunu bir kez açıp tekrar dene.
+
 The graphics card is at its limit
 Ekran kartı sınırında
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+SleekHub'ın bildiği bir oyun olmadan ekran kartı %{n} seviyesinde.
 
 The graphics card is very hot
 Ekran kartı çok sıcak
 
 The graphics card stopped answering
 Ekran kartı yanıt vermeyi kesti
+
+The graphics context could not be created
+Grafik bağlamı oluşturulamadı
+
+The graphics driver does not report a temperature to Windows.
+Grafik sürücüsü Windows'a sıcaklık bildirmiyor.
+
+The installed package does not match the request.
+Kurulu paket istekle uyuşmuyor.
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 İnternet tarafı iki açık sunucuya sorar: Cloudflare 1.1.1.1 ve Google 8.8.8.8. Oyunun sunucusu daha uzakta olabilir, sayısı genelde yüksektir. İndirme hızını ölçmez.
@@ -8580,11 +8688,17 @@ Arazi şimdikiyle aynı
 The last six months of 1 Steam game
 1 Steam oyununun son altı ayı
 
+The last six months of {0}, the ones you played most recently out of {n}.
+{n} içinden en son oynadığın {0} için son altı ay.
+
 The last six months of {0}.
 {0}, son altı ay.
 
 The last six months of {n} Steam games
 {n} Steam oyununun son altı ayı
+
+The latest release has no readable version number.
+Son sürümün okunabilir bir numarası yok.
 
 The launch link is not valid.
 Başlatma bağlantısı geçerli değil.
@@ -8595,11 +8709,17 @@ Başlatıcı açılmadı
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 Taşımayı başlatıcı yapmalı. Dosyaları başka bir şey taşırsa oyunu bulamaz.
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+Bu oyunun başlatıcısı kurulu değil ya da kurulumun bitmesi için bir kez açılmalı.
+
 The library was not taken over
 Kütüphane devralınmadı
 
 The limit was not saved
 Sınır kaydedilmedi
+
+The lines right after this name the error and often the mod involved.
+Hemen sonraki satırlar hatayı ve çoğu zaman ilgili modu yazar.
 
 The link could not be reached. Check your internet connection.
 Bağlantıya ulaşılamadı. İnternet bağlantını denetle.
@@ -8625,17 +8745,32 @@ Liste kaydedildi
 The list of themes could not be read.
 Tema listesi okunamadı.
 
+The list on the page says why, with a link for each.
+Sayfadaki liste nedenini söyler, her biri için bağlantıyla.
+
 The list was not copied
 Liste kopyalanmadı
 
 The list was not saved
 Liste kaydedilmedi
 
+The loader is setting up the server. This takes a minute or two
+Yükleyici sunucuyu kuruyor. Bir iki dakika sürer
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+Yükleyicinin kurucusu başarısız oldu (kod {0}). Son satırları SleekHub günlüğünde.
+
+The loader's site took too long to answer. Try again.
+Yükleyicinin sitesi çok geç yanıt verdi. Tekrar dene.
+
 The log did not open
 Kayıt açılmadı
 
 The log does not say which mod it was.
 Kayıt hangi mod olduğunu söylemiyor.
+
+The menu button opens the full-screen view; F11 does too.
+Menü düğmesi tam ekran görünümü açar; F11 de açar.
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Minecraft Launcher tüm sürümlerin modlarını tek klasörde tutar; SleekHub'ın hangisine uyacağını bilmesi gerekir.
@@ -8648,6 +8783,9 @@ Mod {0} desteklemiyor.
 
 The mod inside SleekHub is damaged.
 SleekHub içindeki mod bozuk.
+
+The mod needs Minecraft {0} or newer with {1}.
+Mod, {1} ile Minecraft {0} veya yenisini ister.
 
 The mod was not turned off
 Mod kapatılmadı
@@ -8676,11 +8814,20 @@ Modlar eşitlenmedi
 The mods were not put back
 Modlar geri konmadı
 
+The new instance appears here by itself once it is created.
+Yeni kurulum oluşturulunca burada kendiliğinden görünür.
+
 The new place is inside the old one.
 Yeni yer eskisinin içinde.
 
+the new version is already in the folder
+yeni sürüm zaten klasörde
+
 The newest 40 of {n}.
 {n} içinden en yeni 40.
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+Eski klasör Geri Dönüşüm Kutusu'nda. Yer açmak için boşalt.
 
 The old world is back
 Eski dünya geri geldi
@@ -8712,17 +8859,35 @@ Resim kaydedilmedi
 The picture was not used
 Resim kullanılmadı
 
+The power saver plan holds the processor back on purpose.
+Güç tasarrufu planı işlemciyi bilerek yavaşlatır.
+
 The practice file was not written
 Antrenman dosyası yazılmadı
 
 The previous folder is still at {0}.
 Önceki klasör hâlâ {0} konumunda.
 
+The processor does not know a command the game uses
+İşlemci oyunun kullandığı bir komutu bilmiyor
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+İşlemci %{n} seviyesinde, bunun %{n2} kadarını {1} kullanıyor.
+
 The processor is busy
 İşlemci meşgul
 
 The processor is very hot
 İşlemci çok sıcak
+
+The program in the download is far larger than expected.
+İndirmedeki program beklenenden çok büyük.
+
+The program in the download is not the version it says it is.
+İndirmedeki program belirtilen sürüm değil.
+
+The program it points to no longer exists.
+Gösterdiği program artık yok.
 
 The Recycle Bin did not open
 Geri Dönüşüm Kutusu açılmadı
@@ -8757,11 +8922,20 @@ Kayıtlı liste geçerli değil.
 The saved original value is damaged.
 Kayıtlı özgün değer bozuk.
 
+The saved shortcut is missing, so it cannot be put back.
+Kaydedilen kısayol yok, geri konulamaz.
+
+The saved start type is not one an ordinary service has.
+Kaydedilen başlatma türü sıradan bir hizmete ait değil.
+
 The saved startup entry is not valid.
 Kayıtlı başlangıç öğesi geçerli değil.
 
 The saves belong to games that this SleekHub does not know yet.
 Kayıtlar, bu SleekHub'ın henüz tanımadığı oyunlara ait.
+
+The saves of {0} are backed up from now on
+{0} kayıtları bundan sonra yedeklenir
 
 The saves of {0} were not backed up
 {0} kayıtları yedeklenmedi
@@ -8784,11 +8958,26 @@ Tarama durdu
 The screenshot was not deleted
 Ekran görüntüsü silinmedi
 
+The second level has to be higher than the first.
+İkinci düzey birinciden yüksek olmalı.
+
+The server could not be downloaded. Check your internet connection.
+Sunucu indirilemedi. İnternet bağlantını kontrol et.
+
+The server did not finish saving within a minute.
+Sunucu bir dakikada kaydetmeyi bitirmedi.
+
 The server did not start
 Sunucu başlamadı
 
 The server does not stop
 Sunucu durmuyor
+
+The server is starting or stopping. Back it up once it is done.
+Sunucu başlıyor veya duruyor. Bitince yedekle.
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+Sunucu kendiliğinden durdu (kod {0}). Neden genelde konsolun son satırlarında yazar.
 
 The server was not deleted
 Sunucu silinmedi
@@ -8823,14 +9012,26 @@ Kısayol artık yok.
 The show did not open
 Dizi açılmadı
 
+The signed-in user's settings are not loaded.
+Oturum açan kullanıcının ayarları yüklü değil.
+
+the site gave no checksum, so the file cannot be verified
+site sağlama toplamı vermedi, dosya doğrulanamıyor
+
 The site no longer lists it.
 Site artık listelemiyor.
+
+The skin could not be downloaded. Check your internet connection.
+Görünüm indirilemedi. İnternet bağlantını kontrol et.
 
 The skin was not deleted
 Skin silinmedi
 
 The skin was not renamed
 Skinin adı değişmedi
+
+The space in use stayed about the same or went down.
+Kullanılan yer aşağı yukarı aynı kaldı veya azaldı.
 
 The startup list could not be read:
 Başlangıç listesi okunamadı:
@@ -8844,6 +9045,9 @@ Store açılmadı
 The sums you would otherwise look up on the wiki.
 Normalde viki'de arayacağın hesaplar.
 
+The test copy is removed once you close it
+Deneme kopyası kapatınca kaldırılır
+
 The theme was not applied
 Tema uygulanmadı
 
@@ -8855,6 +9059,9 @@ Tema kaydedilmedi
 
 The trouble is inside your home
 Sorun evinin içinde
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+Sorun yönlendiricinden sonrasında. Onu yeniden başlat, değişmezse sağlayıcına sor.
 
 The two were not compared
 İkisi karşılaştırılmadı
@@ -8880,11 +9087,20 @@ Video kaydedilmedi
 The videos are back where they were
 Videolar eski yerlerinde
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+Sunucu dünyasıyla birlikte Geri Dönüşüm Kutusu'na gider. Yedekleri yanındaki klasörde kalır.
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+Açılan pencere katılmaya başladı bile. Yanıt kodu gösterirse arkadaşına geri gönder.
+
 The Windows desktop
 Windows masaüstü
 
 The Windows drive is almost full
 Windows sürücüsü neredeyse dolu
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+Dünya {0} tarihindeki hâline döner. Önce şimdiki dünya yedeklenir, ona dönebilirsin.
 
 The world was not backed up
 Dünya yedeklenmedi
@@ -8910,17 +9126,32 @@ Temalı
 Themes
 Temalar
 
+There already is something called SleekHub in {0}. Choose another folder.
+{0} içinde zaten SleekHub adlı bir şey var. Başka klasör seç.
+
 There are no mods to check
 Kontrol edilecek mod yok
 
 There are no mods to show
 Gösterilecek mod yok
 
+There are no Steam games in your library.
+Kütüphanende Steam oyunu yok.
+
 There are no videos in this folder.
 Bu klasörde video yok.
 
 There is already a demo called {n}.
 {n} adında bir demo zaten var.
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+SleekHub'ın yapmadığı {0} adlı bir dosya zaten var, ona dokunulmadı.
+
+There is more in this file than it should hold.
+Bu dosyada olması gerekenden fazlası var.
+
+There is no crosshair code to paste. Copy one first.
+Yapıştırılacak nişangah kodu yok. Önce bir tane kopyala.
 
 There is no file for episode {0}
 {0}. bölüm için dosya yok
@@ -8940,11 +9171,20 @@ Koyacak yer henüz yok
 There is no player called {0}.
 {0} adında oyuncu yok.
 
+There is no server for this combination of Minecraft and loader.
+Bu Minecraft ve yükleyici birleşimi için sunucu yok.
+
 There is no {0} in the download.
 İndirmede {0} yok.
 
 There is not enough room
 Yeterli yer yok
+
+There is not enough space for a copy. It needs {0}.
+Kopya için yer yetmiyor. {0} gerekiyor.
+
+There is not enough space. The game needs {0}.
+Yer yetmiyor. Oyun {0} istiyor.
 
 There is nothing behind this link any more.
 Bu bağlantının arkasında artık bir şey yok.
@@ -8958,6 +9198,9 @@ Henüz kaydedilecek bir şey yok
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 Bunlar olası nedenler, kesin değil. SleekHub yalnızca yazılanı okur, bir şey değiştirmez.
 
+These are promotions based on how you use the PC.
+Bunlar PC'yi nasıl kullandığına göre yapılan tanıtımlardır.
+
 These are promotions.
 Bunlar tanıtım.
 
@@ -8967,11 +9210,17 @@ Bu arka plan uygulamaları şu an çok kaynak kullanıyor. Gerekmeyenleri kapat.
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 Bu klasörler oyunun adını taşıyor. İçine bak, doğru olanı kullan. Seçmeden önce bir şey kopyalanmaz.
 
+These games posted nothing in the last six months.
+Bu oyunlar son altı ayda bir şey paylaşmadı.
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 Yalnızca senin kurduğun maçta çalışır. Valve ve başkalarının sunucuları yok sayar.
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 Başlangıcı, depolamayı ve uyarıları toparlar. Yavaş PC'yi hızlı yapmaz; SleekHub daha çok kare vaat etmez.
+
+They are deleted for good, not moved to the Recycle Bin.
+Geri Dönüşüm Kutusu'na gitmeden kalıcı silinirler.
 
 They are in your library now.
 Artık kütüphanendeler.
@@ -8988,6 +9237,9 @@ Oyunların aradığı yere giderler. Buradaki kayıtların yerine asla geçmezle
 They look for updates by themselves.
 Güncellemeleri kendileri arar.
 
+They need each other, so they cannot be told apart.
+Birbirlerine ihtiyaçları var, ayırt edilemezler.
+
 Thickness
 Kalınlık
 
@@ -9000,6 +9252,9 @@ Bu yedek açılamadı. {0}
 This backup could not be read.
 Bu yedek okunamadı.
 
+This backup holds things SleekHub never writes, so it was not used.
+Bu yedekte SleekHub'ın asla yazmadığı şeyler var, kullanılmadı.
+
 This backup is damaged.
 Bu yedek bozuk.
 
@@ -9011,6 +9266,9 @@ Bu SleekHub'dan geri alınamaz.
 
 This change cannot be undone.
 Bu değişiklik geri alınamaz.
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+{0} içinde bir satır değişir. Önce tüm dosya kopyalanır, bu sayfadan geri alabilirsin.
 
 This changes the memory setting in Prism's own file for this instance.
 Bu kurulum için Prism'in kendi dosyasındaki bellek ayarını değiştirir.
@@ -9027,6 +9285,12 @@ Bu kopya artık yok.
 This copy runs from a stick. Its data is in the folder beside it.
 Bu kopya bellekten çalışıyor. Verileri yanındaki klasörde.
 
+This copy was built from source, so it cannot update itself.
+Bu kopya kaynak koddan derlendi, kendini güncelleyemez.
+
+This downloads {0} from Modrinth and CurseForge.
+Modrinth ve CurseForge'dan {0} indirir.
+
 This drive does not report it.
 Bu sürücü bildirmiyor.
 
@@ -9042,6 +9306,9 @@ Bu dosya okunamadı: {t}
 This file is damaged.
 Bu dosya bozuk.
 
+This file is far too big for a mod list.
+Bu dosya mod listesi için çok büyük.
+
 This file is no longer there.
 Bu dosya artık yok.
 
@@ -9051,8 +9318,20 @@ Dosyayı daha yeni bir SleekHub yapmış. Önce bunu güncelle.
 This file was not made by SleekHub for moving to a new PC.
 Bu dosya, SleekHub'ın yeni PC'ye geçiş için yaptığı bir dosya değil.
 
+This folder has no level.dat, so it is not a complete world.
+Bu klasörde level.dat yok, tam bir dünya değil.
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+Bu klasör 20 GB'tan büyük, muhtemelen yalnızca kayıt değil. Daha küçüğünü seç.
+
+This folder is not there right now. If it is on another drive, connect it.
+Bu klasör şu an yok. Başka sürücüdeyse onu bağla.
+
 This game
 Bu oyun
+
+This game sits right on the drive, not in a folder of its own.
+Bu oyun kendi klasöründe değil, doğrudan sürücüde duruyor.
 
 This game starts through {0}. Install it, or open it once if you just did.
 Bu oyun {0} üzerinden açılır. Kur ya da yeni kurduysan bir kez aç.
@@ -9060,8 +9339,26 @@ Bu oyun {0} üzerinden açılır. Kur ya da yeni kurduysan bir kez aç.
 this installation
 bu kurulum
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+Bu kurulumda mod yükleyici yok, modlar yüklenmez. Kaynak paketleri yine çalışır.
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+Bu kurulum henüz kontrol kaydetmedi. Minecraft bunları ilk açılışta yazar.
+
+This instance does not say which Minecraft version it uses.
+Bu kurulum hangi Minecraft sürümünü kullandığını söylemiyor.
+
+This instance does not say which {0} version it uses.
+Bu kurulum hangi {0} sürümünü kullandığını söylemiyor.
+
 This instance has none
 Bu örnekte yok
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+Bu eski bir kod, Counter-Strike artık kabul etmiyor. SleekHub ondan yenisini yaptı. Eski tür farklı ölçerdi, boyutlar yakın ama tam değil: oyunda bak.
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+Bu eski bir kod, Counter-Strike artık kabul etmiyor. SleekHub aynı değerlerle yenisini yaptı.
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 Bu, dürbünsüz bakış içindir. Dürbünlerin çoğu oyunda kendi ayarı vardır, fare ivmesi kapalı olmalı. Bazı oyunlar yuvarlar; her birinde bir tur dönüp karşılaştır.
@@ -9078,20 +9375,41 @@ Bu bir SleekHub teması değil.
 This is not a test copy.
 Bu bir deneme kopyası değil.
 
+This is the middle one of your five times. Click to go again.
+Beş sürenin ortancası bu. Yeniden başlamak için tıkla.
+
 This is the new PC
 Bu, yeni PC
 
 This is the old PC
 Bu, eski PC
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+Bu ögenin bağımlılık zinciri alışılmadık uzun, SleekHub durdu.
+
 This language is not complete yet. What is missing shows in English.
 Bu dil henüz tamamlanmadı. Eksik olanlar İngilizce görünür.
+
+This line of options.txt could not be read.
+options.txt dosyasının bu satırı okunamadı.
+
+This list does not say which Minecraft it is for.
+Bu liste hangi Minecraft için olduğunu söylemiyor.
 
 This list names more than {n} mods.
 Bu listede {n} moddan fazlası var.
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+Bu liste daha yeni bir SleekHub ile yapılmış. Okumak için SleekHub'ı güncelle.
+
 This modpack is no longer on this PC.
 Bu mod paketi artık bu PC'de değil.
+
+This needs a mod loader and at least one mod that is turned on.
+Bir mod yükleyici ve en az bir açık mod gerekir.
+
+This needs at least two mods that are turned on.
+En az iki açık mod gerekir.
 
 This needs Java {0} or newer
 Java {0} veya yenisi gerekir
@@ -9102,26 +9420,74 @@ Bu paket Windows'un parçası.
 This PC
 Bu PC
 
+This PC has no other drive to move it to.
+Bu PC'de taşınacak başka sürücü yok.
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+Bu PC'de {0} var. Bunlar kaba kurallar: ağır gölgelendiriciler ve büyük doku paketleri biraz fazlasını isteyebilir.
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+İçindekiler kalıcı silinir: {0}. Geri alınamaz, önce hâlâ istediğin bir şey var mı bak.
+
 This picture could not be opened.
 Bu resim açılamadı.
 
 This picture has no strong colour
 Bu resimde güçlü bir renk yok
 
+This puts back the exact setting SleekHub saved before changing it.
+SleekHub'ın değiştirmeden önce kaydettiği ayarı aynen geri koyar.
+
 This puts back the files replaced {0}.
 {0} değiştirilen dosyaları geri koyar.
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+{0} için kayıtlı tuş, fare, ses, nişangah ve video ayarlarını geri koyar.
+
+This release has to be downloaded by hand.
+Bu sürümün elle indirilmesi gerekiyor.
+
+This round does not count. Click to try it again.
+Bu tur sayılmaz. Tekrar için tıkla.
+
+This server has no world yet. Start it once first.
+Bu sunucunun henüz dünyası yok. Önce bir kez başlat.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 Bu sunucu önceki seferden beri çalışıyor. SleekHub onu durdurmadan kapandı ve artık onunla konuşamıyor. Oyuncular kullanabilir ya da buradan bitirebilirsin.
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+Bu sunucu Java {0} ister, bu PC'de bulunamadı. Prism'de bir kez Minecraft {1} paketi aç, doğrusunu indirir.
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+Bu şekli oyunun kendisi çizer, önizleme yok. Kod yine de doğru.
+
+This SleekHub database was created by a newer version of the app.
+Bu SleekHub veritabanını uygulamanın daha yeni bir sürümü oluşturmuş.
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+Bu değer {0} olarak saklı, SleekHub yedekleyemediği için değiştirilmedi.
+
 This version is no longer offered.
 Bu sürüm artık sunulmuyor.
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+Bu sürüm Java {0} ister, bu PC'de bulunamadı. Prism'de bir kez Minecraft {1} paketi aç, doğrusunu indirir; sonra tekrar dene.
+
+This version of Minecraft does not know the key {0}.
+Bu Minecraft sürümü {0} tuşunu bilmiyor.
 
 This week
 Bu hafta
 
+This week began on {0}. Counting starts again on {1}.
+Bu hafta {0} günü başladı. Sayım {1} günü sıfırlanır.
+
 This world could not be opened.
 Bu dünya açılamadı.
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+Bu dünyada SleekHub'ın okuyabileceği kayıtlı arazi yok. Bedrock sürümü başka biçim kullanır.
 
 Three months
 Üç ay

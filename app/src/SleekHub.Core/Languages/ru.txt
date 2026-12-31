@@ -8403,8 +8403,26 @@ The copy was not made
 The copy was not renamed
 Копия не переименована
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+Вылет произошёл в {0}, который рисует картинку. Обычно виноваты драйвер, разгон или нехватка видеопамяти.
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+Вылет произошёл в {0}, который не относится к игре. Такие файлы в игры добавляют оверлеи и программы записи.
+
+The crash happened in {0}, which plays the sound.
+Вылет произошёл в {0}, который воспроизводит звук.
+
 The crash report has more.
 Подробнее в отчёте о сбое.
+
+The current files are kept, so each installation can go back from its Mods tab.
+Нынешние файлы сохраняются, поэтому любую установку можно вернуть назад на её вкладке «Моды».
+
+The current files are kept, so you can go back if something breaks.
+Нынешние файлы сохраняются, можно вернуться, если что-то сломается.
+
+The current files are kept, so you can go back.
+Нынешние файлы сохраняются, можно вернуться.
 
 The demo was not deleted
 Демо не удалено
@@ -8415,17 +8433,53 @@ The demo was not renamed
 The disk is busy
 Диск занят
 
+The download address is not one of the official ones, so SleekHub did not use it.
+Адрес загрузки не из числа официальных, поэтому SleekHub его не использовал.
+
+the download address is not one of the sites' own servers
+адрес загрузки не принадлежит серверам самих сайтов
+
+The download arrived damaged. Try again.
+Файл скачался повреждённым. Повторите попытку.
+
+The download did not match its checksum, so it was thrown away. Try again.
+Загрузка не совпала с контрольной суммой и удалена. Повторите попытку.
+
 the download failed (error {0})
 загрузка не удалась (ошибка {0})
 
 The download failed (error {0}).
 Загрузка не удалась (ошибка {0}).
 
+the download has an unexpected file name
+у загрузки неожиданное имя файла
+
+the download is far larger than expected
+загрузка намного больше ожидаемого
+
+The download is far larger than expected.
+Загрузка намного больше ожидаемого.
+
 The download took too long. Try again.
 Загрузка заняла слишком много времени. Попробуйте ещё раз.
 
 the download was interrupted
 загрузка прервана
+
+The download was interrupted. Try again.
+Загрузка прервалась. Повторите попытку.
+
+the download was redirected to an unknown server
+загрузку перенаправили на неизвестный сервер
+
+the downloaded file did not match its checksum, so it was discarded
+скачанный файл не совпал с контрольной суммой и удалён
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+Диск не отдал игре то, что она запросила. Это может говорить о сбоях диска или плохом контакте кабеля.
+
+The drive has {0} free, and this backup may need {1}.
+На диске свободно {0}, а этой копии может понадобиться {1}.
 
 The drive is full
 Диск заполнен
@@ -8460,6 +8514,9 @@ The file goes to the Recycle Bin.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 В файле названия игр и имя, которое вы введёте. Без времени и без сведений о ПК.
 
+the file is in use. Close the game and try again
+файл занят. Закройте игру и повторите
+
 The file is larger than it says.
 Файл больше, чем в нём указано.
 
@@ -8472,11 +8529,23 @@ The file is outside this installation.
 the file is outside this instance
 файл вне этого экземпляра
 
+The file is written once the game is closed.
+Файл будет записан, когда игра закроется.
+
 The file itself is still there.
 Сам файл остался на месте.
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+Файл из этой строки скачался или сохранился с ошибкой. Переустановите этот мод.
+
+The file on the site is not the one your friend has.
+Файл на сайте не тот, что у вашего друга.
+
 The file on the website is too large.
 Файл на сайте слишком большой.
+
+The file was moved or deleted. Add it again from its new place.
+Файл перемещён или удалён. Добавьте его снова из нового места.
 
 The file was not made
 Файл не создан
@@ -8502,6 +8571,9 @@ the game
 The game and the programs stay as they are. Only this session goes.
 Игра и программы останутся. Удаляется только этот сеанс.
 
+The game asked for more memory than was left.
+Игра запросила больше памяти, чем оставалось.
+
 The game closed unexpectedly
 Игра неожиданно закрылась
 
@@ -8526,6 +8598,9 @@ The game is not installed
 The game is still where it was.
 Игра осталась на прежнем месте.
 
+The game made a mistake it could not recover from
+В игре произошла ошибка, которую она не смогла исправить
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 Игре нужен {0} из пакета, который на несколько лет старше нынешнего. Microsoft его ещё предлагает. Берите {1}.
 
@@ -8535,11 +8610,29 @@ The game needs {0}. That is part of a free package from Microsoft. Install the {
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 Игре нужен {0}. В Windows этих файлов нет. Их добавляет бесплатный пакет DirectX от июня 2010 года, нынешний DirectX останется.
 
+The game ran into an error of its own and closed
+Игра столкнулась с собственной ошибкой и закрылась
+
+The game ran out of a small, special piece of memory
+Игре не хватило небольшой особой области памяти
+
+The game stays installed and none of its files are touched. It only leaves this library.
+Игра остаётся установленной, её файлы не затронуты. Она лишь исчезнет из этой библиотеки.
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+Игра вылетала, даже когда каждый мод по очереди убирали. Виноваты сразу несколько модов или что-то другое, например нехватка памяти. Подсказка может быть на вкладке «Журналы». Все моды снова включены.
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+Игра перестала отвечать Windows. Обычно она чего-то ждала: диска, интернета или программы поверх игры.
+
 The game stopped itself
 Игра остановилась сама
 
 The game's cfg folder was not found.
 Папка cfg игры не найдена.
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+Нет файла игры: {0}. Возможно, его переместили или удалили.
 
 The game's files could not be read
 Не удалось прочитать файлы игры
@@ -8553,14 +8646,29 @@ The game's program is damaged
 The game's program is missing
 Программы игры нет
 
+The game's settings folder is gone. Start the game once, then try again.
+Папка настроек игры исчезла. Запустите игру один раз и повторите.
+
 The graphics card is at its limit
 Видеокарта работает на пределе
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+Видеокарта загружена на {n}%, а игр, известных SleekHub, не запущено.
 
 The graphics card is very hot
 Видеокарта очень горячая
 
 The graphics card stopped answering
 Видеокарта перестала отвечать
+
+The graphics context could not be created
+Не удалось создать графический контекст
+
+The graphics driver does not report a temperature to Windows.
+Драйвер видеокарты не сообщает Windows температуру.
+
+The installed package does not match the request.
+Установленный пакет не совпадает с запрошенным.
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 Для интернета опрашиваются два открытых сервера: 1.1.1.1 (Cloudflare) и 8.8.8.8 (Google). Сервер игры может быть дальше, и число там обычно выше. Скорость загрузки не измеряется.
@@ -8580,11 +8688,17 @@ The land is the same as now
 The last six months of 1 Steam game
 Последние полгода 1 игры Steam
 
+The last six months of {0}, the ones you played most recently out of {n}.
+Последние полгода для игр: {0}, в которые вы играли недавно, из {n}.
+
 The last six months of {0}.
 Последние полгода: {0}.
 
 The last six months of {n} Steam games
 Последние полгода, игр Steam: {n}
+
+The latest release has no readable version number.
+У последнего выпуска нечитаемый номер версии.
 
 The launch link is not valid.
 Неверная ссылка запуска.
@@ -8595,11 +8709,17 @@ The launcher did not open
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 Переносить должен лаунчер. Если файлы перенесёт кто-то другой, он потеряет игру.
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+Лаунчер этой игры не установлен, или его нужно один раз открыть, чтобы завершить настройку.
+
 The library was not taken over
 Библиотека не перенесена
 
 The limit was not saved
 Лимит не сохранён
+
+The lines right after this name the error and often the mod involved.
+Строки сразу после этой называют ошибку и часто мод, из-за которого она возникла.
 
 The link could not be reached. Check your internet connection.
 Ссылка недоступна. Проверьте подключение к интернету.
@@ -8625,17 +8745,32 @@ The list is saved
 The list of themes could not be read.
 Не удалось прочитать список тем.
 
+The list on the page says why, with a link for each.
+Причина указана в списке на странице, со ссылкой для каждого.
+
 The list was not copied
 Список не скопирован
 
 The list was not saved
 Список не сохранён
 
+The loader is setting up the server. This takes a minute or two
+Загрузчик настраивает сервер. Это займёт минуту-две
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+Установщик загрузчика завершился с ошибкой (код {0}). Его последние строки есть в журнале SleekHub.
+
+The loader's site took too long to answer. Try again.
+Сайт загрузчика слишком долго не отвечал. Повторите попытку.
+
 The log did not open
 Лог не открылся
 
 The log does not say which mod it was.
 В логе не сказано, какой это был мод.
+
+The menu button opens the full-screen view; F11 does too.
+Кнопка меню открывает вид на весь экран, F11 тоже.
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Minecraft Launcher держит моды всех версий в одной папке, поэтому SleekHub нужно знать, какой версии соответствовать.
@@ -8648,6 +8783,9 @@ The mod does not support {0}.
 
 The mod inside SleekHub is damaged.
 Мод внутри SleekHub повреждён.
+
+The mod needs Minecraft {0} or newer with {1}.
+Моду нужен Minecraft {0} или новее с {1}.
 
 The mod was not turned off
 Мод не выключен
@@ -8676,11 +8814,20 @@ The mods were not matched
 The mods were not put back
 Моды не возвращены
 
+The new instance appears here by itself once it is created.
+Новый экземпляр появится здесь сам, когда будет создан.
+
 The new place is inside the old one.
 Новое место находится внутри старого.
 
+the new version is already in the folder
+новая версия уже есть в папке
+
 The newest 40 of {n}.
 Последние 40 из {n}.
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+Старая папка в Корзине. Очистите её, чтобы освободить место.
 
 The old world is back
 Старый мир вернулся
@@ -8712,17 +8859,35 @@ The picture was not saved
 The picture was not used
 Картинка не использована
 
+The power saver plan holds the processor back on purpose.
+План «Экономия энергии» намеренно сдерживает процессор.
+
 The practice file was not written
 Файл тренировки не записан
 
 The previous folder is still at {0}.
 Прежняя папка всё ещё в {0}.
 
+The processor does not know a command the game uses
+Процессор не знает команду, которую использует игра
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+Процессор загружен на {n}%, из них {n2}% занимает {1}.
+
 The processor is busy
 Процессор занят
 
 The processor is very hot
 Процессор очень горячий
+
+The program in the download is far larger than expected.
+Программа в загрузке намного больше ожидаемого.
+
+The program in the download is not the version it says it is.
+Программа в загрузке не той версии, что заявлена.
+
+The program it points to no longer exists.
+Программы, на которую он указывает, больше нет.
 
 The Recycle Bin did not open
 Корзина не открылась
@@ -8757,11 +8922,20 @@ The saved list is not valid.
 The saved original value is damaged.
 Сохранённое исходное значение повреждено.
 
+The saved shortcut is missing, so it cannot be put back.
+Сохранённого ярлыка нет, поэтому вернуть его нельзя.
+
+The saved start type is not one an ordinary service has.
+Сохранённый тип запуска не подходит обычной службе.
+
 The saved startup entry is not valid.
 Сохранённая запись автозагрузки неверна.
 
 The saves belong to games that this SleekHub does not know yet.
 Это сохранения игр, которых этот SleekHub ещё не знает.
+
+The saves of {0} are backed up from now on
+Сохранения {0} теперь копируются
 
 The saves of {0} were not backed up
 Копия сохранений {0} не сделана
@@ -8784,11 +8958,26 @@ The scan stopped
 The screenshot was not deleted
 Скриншот не удалён
 
+The second level has to be higher than the first.
+Второй уровень должен быть выше первого.
+
+The server could not be downloaded. Check your internet connection.
+Не удалось скачать сервер. Проверьте подключение к интернету.
+
+The server did not finish saving within a minute.
+Сервер не успел сохраниться за минуту.
+
 The server did not start
 Сервер не запустился
 
 The server does not stop
 Сервер не останавливается
+
+The server is starting or stopping. Back it up once it is done.
+Сервер запускается или останавливается. Сделайте копию, когда он закончит.
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+Сервер остановился сам (код {0}). Обычно причина в последних строках консоли.
 
 The server was not deleted
 Сервер не удалён
@@ -8823,14 +9012,26 @@ The shortcut is no longer there.
 The show did not open
 Сериал не открылся
 
+The signed-in user's settings are not loaded.
+Настройки вошедшего пользователя не загружены.
+
+the site gave no checksum, so the file cannot be verified
+сайт не дал контрольную сумму, файл нельзя проверить
+
 The site no longer lists it.
 Сайт его больше не показывает.
+
+The skin could not be downloaded. Check your internet connection.
+Не удалось скачать скин. Проверьте подключение к интернету.
 
 The skin was not deleted
 Скин не удалён
 
 The skin was not renamed
 Скин не переименован
+
+The space in use stayed about the same or went down.
+Занятое место почти не изменилось или уменьшилось.
 
 The startup list could not be read:
 Не удалось прочитать список автозагрузки:
@@ -8844,6 +9045,9 @@ Store не открылся
 The sums you would otherwise look up on the wiki.
 Расчёты, за которыми обычно идут в вики.
 
+The test copy is removed once you close it
+Пробная копия удалится, когда вы её закроете
+
 The theme was not applied
 Тема не применена
 
@@ -8855,6 +9059,9 @@ The theme was not saved
 
 The trouble is inside your home
 Проблема внутри вашего дома
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+Проблема за вашим роутером. Перезапустите его, а если не поможет, спросите провайдера.
 
 The two were not compared
 Сравнить не удалось
@@ -8880,11 +9087,20 @@ The video was not saved
 The videos are back where they were
 Видео вернулись на место
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+Весь сервер вместе с миром уйдёт в Корзину. Его копии останутся в папке рядом.
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+Открывшееся окно уже подключается. Если в нём есть код ответа, отправьте его другу.
+
 The Windows desktop
 Рабочий стол Windows
 
 The Windows drive is almost full
 Диск Windows почти заполнен
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+Мир станет таким, каким был {0}. Сначала сохранится копия нынешнего мира, к ней можно вернуться.
 
 The world was not backed up
 Копия мира не создана
@@ -8910,17 +9126,32 @@ Themed
 Themes
 Темы
 
+There already is something called SleekHub in {0}. Choose another folder.
+В {0} уже есть что-то с именем SleekHub. Выберите другую папку.
+
 There are no mods to check
 Нет модов для проверки
 
 There are no mods to show
 Нет модов для показа
 
+There are no Steam games in your library.
+В вашей библиотеке нет игр Steam.
+
 There are no videos in this folder.
 В этой папке нет видео.
 
 There is already a demo called {n}.
 Демо с именем {n} уже есть.
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+Уже есть файл {0}, созданный не SleekHub, поэтому он не тронут.
+
+There is more in this file than it should hold.
+В этом файле больше, чем должно быть.
+
+There is no crosshair code to paste. Copy one first.
+Нет кода прицела для вставки. Сначала скопируйте его.
 
 There is no file for episode {0}
 Нет файла для серии {0}
@@ -8940,11 +9171,20 @@ There is no place to put them yet
 There is no player called {0}.
 Игрока {0} не существует.
 
+There is no server for this combination of Minecraft and loader.
+Для этого сочетания Minecraft и загрузчика сервера нет.
+
 There is no {0} in the download.
 В загрузке нет {0}.
 
 There is not enough room
 Не хватает места
+
+There is not enough space for a copy. It needs {0}.
+Не хватает места для копии. Нужно {0}.
+
+There is not enough space. The game needs {0}.
+Не хватает места. Игре нужно {0}.
 
 There is nothing behind this link any more.
 По этой ссылке больше ничего нет.
@@ -8958,6 +9198,9 @@ There is nothing to save yet
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 Это вероятные причины, а не точные. SleekHub только читает записи и ничего не меняет.
 
+These are promotions based on how you use the PC.
+Это реклама, основанная на том, как вы пользуетесь ПК.
+
 These are promotions.
 Это реклама.
 
@@ -8967,11 +9210,17 @@ These background apps are using a lot right now. Close any you do not need. Slee
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 Папки с именем игры. Загляните внутрь и выберите верную. До выбора ничего не копируется.
 
+These games posted nothing in the last six months.
+Об этих играх полгода ничего не публиковали.
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 Работает только в матче, который создали вы. Серверы Valve и чужие серверы это игнорируют.
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 Приводит в порядок автозагрузку, место и подсказки. Медленный ПК это быстрым не сделает, и SleekHub не обещает больше кадров.
+
+They are deleted for good, not moved to the Recycle Bin.
+Они удаляются навсегда, минуя Корзину.
 
 They are in your library now.
 Теперь они в вашей библиотеке.
@@ -8988,6 +9237,9 @@ They go where the games look for them. Saves that are here already are never rep
 They look for updates by themselves.
 Они сами ищут обновления.
 
+They need each other, so they cannot be told apart.
+Они нужны друг другу, поэтому различить их нельзя.
+
 Thickness
 Толщина
 
@@ -9000,6 +9252,9 @@ This backup could not be opened. {0}
 This backup could not be read.
 Не удалось прочитать эту копию.
 
+This backup holds things SleekHub never writes, so it was not used.
+В этой копии есть то, чего SleekHub никогда не записывает, поэтому она не использована.
+
 This backup is damaged.
 Эта копия повреждена.
 
@@ -9011,6 +9266,9 @@ This cannot be undone from SleekHub.
 
 This change cannot be undone.
 Это изменение нельзя отменить.
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+Меняется одна строка в {0}. Сначала копируется весь файл, отменить можно на этой странице.
 
 This changes the memory setting in Prism's own file for this instance.
 Меняет настройку памяти в файле самого Prism для этого экземпляра.
@@ -9027,6 +9285,12 @@ This copy is gone.
 This copy runs from a stick. Its data is in the folder beside it.
 Эта копия работает с флешки. Её данные в папке рядом.
 
+This copy was built from source, so it cannot update itself.
+Эта копия собрана из исходного кода, поэтому не может обновляться сама.
+
+This downloads {0} from Modrinth and CurseForge.
+Скачает {0} с Modrinth и CurseForge.
+
 This drive does not report it.
 Этот диск не сообщает.
 
@@ -9042,6 +9306,9 @@ This file could not be read: {t}
 This file is damaged.
 Этот файл повреждён.
 
+This file is far too big for a mod list.
+Файл слишком велик для списка модов.
+
 This file is no longer there.
 Этого файла больше нет.
 
@@ -9051,8 +9318,20 @@ This file was made by a newer SleekHub. Update this one first.
 This file was not made by SleekHub for moving to a new PC.
 Этот файл не из SleekHub для переезда на новый ПК.
 
+This folder has no level.dat, so it is not a complete world.
+В этой папке нет level.dat, это не полный мир.
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+В этой папке больше 20 ГБ, вряд ли там только сохранения. Выберите папку поменьше.
+
+This folder is not there right now. If it is on another drive, connect it.
+Сейчас этой папки нет. Если она на другом диске, подключите его.
+
 This game
 Эта игра
+
+This game sits right on the drive, not in a folder of its own.
+Игра лежит прямо на диске, а не в своей папке.
 
 This game starts through {0}. Install it, or open it once if you just did.
 Игра запускается через {0}. Установите его или откройте один раз, если только что установили.
@@ -9060,8 +9339,26 @@ This game starts through {0}. Install it, or open it once if you just did.
 this installation
 эта установка
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+В этой установке нет загрузчика, моды не заработают. Наборы ресурсов работают и так.
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+В этой установке управление ещё не сохранено. Minecraft запишет его при первом запуске.
+
+This instance does not say which Minecraft version it uses.
+Этот экземпляр не указывает свою версию Minecraft.
+
+This instance does not say which {0} version it uses.
+Этот экземпляр не указывает свою версию {0}.
+
 This instance has none
 У этого экземпляра нет
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+Это старый код, Counter-Strike его больше не принимает. SleekHub сделал из него новый. Старые коды мерили иначе, размеры близки, но не точны: проверьте в игре.
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+Это старый код, Counter-Strike его больше не принимает. SleekHub сделал новый с теми же значениями.
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 Это для обзора без прицела. У прицелов обычно своя настройка, а ускорение мыши лучше выключить. Некоторые игры округляют число, поэтому повернитесь один раз в каждой и сравните.
@@ -9078,20 +9375,41 @@ This is not a SleekHub theme.
 This is not a test copy.
 Это не пробная копия.
 
+This is the middle one of your five times. Click to go again.
+Это среднее из ваших пяти результатов. Щёлкните, чтобы повторить.
+
 This is the new PC
 Это новый ПК
 
 This is the old PC
 Это старый ПК
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+У этого проекта необычно длинная цепочка зависимостей, поэтому SleekHub остановился.
+
 This language is not complete yet. What is missing shows in English.
 Этот язык ещё не готов полностью. Недостающее показано на английском.
+
+This line of options.txt could not be read.
+Не удалось прочитать эту строку options.txt.
+
+This list does not say which Minecraft it is for.
+В этом списке не указано, для какого он Minecraft.
 
 This list names more than {n} mods.
 В списке больше {n} модов.
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+Этот список создан в более новой версии SleekHub. Обновите SleekHub, чтобы прочитать его.
+
 This modpack is no longer on this PC.
 Этой сборки больше нет на ПК.
+
+This needs a mod loader and at least one mod that is turned on.
+Нужен загрузчик модов и хотя бы один включённый мод.
+
+This needs at least two mods that are turned on.
+Нужно хотя бы два включённых мода.
 
 This needs Java {0} or newer
 Нужна Java {0} или новее
@@ -9102,26 +9420,74 @@ This package is part of Windows.
 This PC
 Этот ПК
 
+This PC has no other drive to move it to.
+На этом ПК нет другого диска, куда её перенести.
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+На этом ПК {0}. Это примерные правила: тяжёлым шейдерам и большим наборам текстур может понадобиться чуть больше.
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+Содержимое будет удалено навсегда: {0}. Отменить нельзя, поэтому сначала проверьте, нет ли там нужного.
+
 This picture could not be opened.
 Не удалось открыть картинку.
 
 This picture has no strong colour
 В этой картинке нет яркого цвета
 
+This puts back the exact setting SleekHub saved before changing it.
+Возвращает ту настройку, которую SleekHub сохранил перед изменением.
+
 This puts back the files replaced {0}.
 Вернёт файлы, заменённые {0}.
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+Возвращает сохранённые клавиши, мышь, звук, прицел и видео для {0}.
+
+This release has to be downloaded by hand.
+Этот выпуск нужно скачать вручную.
+
+This round does not count. Click to try it again.
+Этот раунд не засчитан. Щёлкните, чтобы повторить.
+
+This server has no world yet. Start it once first.
+У этого сервера ещё нет мира. Сначала запустите его один раз.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 Этот сервер работает с прошлого раза. SleekHub закрылся, не остановив его, и больше не может с ним общаться. Играть можно, а завершить его можно здесь.
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+Серверу нужна Java {0}, а на этом ПК её нет. Запустите один раз сборку Minecraft {1} в Prism, он скачает нужную.
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+Эту форму рисует сама игра, поэтому предпросмотра нет. Код всё равно верный.
+
+This SleekHub database was created by a newer version of the app.
+Эта база данных SleekHub создана более новой версией приложения.
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+Это значение хранится как {0}, SleekHub не может его скопировать, поэтому оно не изменено.
+
 This version is no longer offered.
 Эту версию больше не предлагают.
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+Этой версии нужна Java {0}, а на этом ПК её нет. Запустите один раз сборку Minecraft {1} в Prism, он скачает нужную, и повторите.
+
+This version of Minecraft does not know the key {0}.
+Эта версия Minecraft не знает клавишу {0}.
 
 This week
 На этой неделе
 
+This week began on {0}. Counting starts again on {1}.
+Эта неделя началась {0}. Счёт начнётся заново {1}.
+
 This world could not be opened.
 Не удалось открыть этот мир.
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+В этом мире нет сохранённых земель, которые SleekHub может прочитать. Миры Bedrock хранятся в другом формате.
 
 Three months
 Три месяца

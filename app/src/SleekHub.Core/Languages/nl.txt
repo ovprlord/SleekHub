@@ -8403,8 +8403,26 @@ De kopie is niet gemaakt
 The copy was not renamed
 De kopie is niet hernoemd
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+De crash gebeurde in {0}, dat het beeld tekent. Meestal komt het door het stuurprogramma, een overklok of te weinig videogeheugen.
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+De crash gebeurde in {0}, dat niet bij de game hoort. Overlays en opnameprogramma's zetten zulke bestanden in games.
+
+The crash happened in {0}, which plays the sound.
+De crash gebeurde in {0}, dat het geluid afspeelt.
+
 The crash report has more.
 In het crashrapport staat meer.
+
+The current files are kept, so each installation can go back from its Mods tab.
+De huidige bestanden blijven bewaard, dus elke installatie kan terug via het tabblad Mods.
+
+The current files are kept, so you can go back if something breaks.
+De huidige bestanden blijven bewaard, dus je kunt terug als er iets stukgaat.
+
+The current files are kept, so you can go back.
+De huidige bestanden blijven bewaard, dus je kunt terug.
 
 The demo was not deleted
 De demo is niet verwijderd
@@ -8415,17 +8433,53 @@ De demo is niet hernoemd
 The disk is busy
 De schijf is druk
 
+The download address is not one of the official ones, so SleekHub did not use it.
+Het downloadadres is geen officieel adres, dus SleekHub heeft het niet gebruikt.
+
+the download address is not one of the sites' own servers
+het downloadadres is geen server van de sites zelf
+
+The download arrived damaged. Try again.
+De download kwam beschadigd aan. Probeer opnieuw.
+
+The download did not match its checksum, so it was thrown away. Try again.
+De download klopte niet met de controlesom en is weggegooid. Probeer opnieuw.
+
 the download failed (error {0})
 download mislukt (fout {0})
 
 The download failed (error {0}).
 De download is mislukt (fout {0}).
 
+the download has an unexpected file name
+de download heeft een onverwachte bestandsnaam
+
+the download is far larger than expected
+de download is veel groter dan verwacht
+
+The download is far larger than expected.
+De download is veel groter dan verwacht.
+
 The download took too long. Try again.
 De download duurde te lang. Probeer opnieuw.
 
 the download was interrupted
 de download is onderbroken
+
+The download was interrupted. Try again.
+De download werd onderbroken. Probeer opnieuw.
+
+the download was redirected to an unknown server
+de download werd omgeleid naar een onbekende server
+
+the downloaded file did not match its checksum, so it was discarded
+het bestand klopte niet met de controlesom en is weggegooid
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+De schijf gaf niet terug wat de game vroeg. Dat kan wijzen op een schijf die het begeeft of een losse kabel.
+
+The drive has {0} free, and this backup may need {1}.
+De schijf heeft {0} vrij en deze back-up heeft misschien {1} nodig.
 
 The drive is full
 De schijf is vol
@@ -8460,6 +8514,9 @@ Het bestand gaat naar de Prullenbak.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 Het bestand bevat de namen van je games en de naam die je typt. Geen speeltijd, niets over je pc.
 
+the file is in use. Close the game and try again
+het bestand is in gebruik. Sluit de game en probeer opnieuw
+
 The file is larger than it says.
 Het bestand is groter dan het aangeeft.
 
@@ -8472,11 +8529,23 @@ Het bestand staat buiten deze installatie.
 the file is outside this instance
 het bestand staat buiten deze instantie
 
+The file is written once the game is closed.
+Het bestand wordt geschreven zodra de game dicht is.
+
 The file itself is still there.
 Het bestand zelf is er nog.
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+Het bestand in deze regel is niet goed gedownload of opgeslagen. Installeer die mod opnieuw.
+
+The file on the site is not the one your friend has.
+Het bestand op de site is niet dat van je vriend.
+
 The file on the website is too large.
 Het bestand op de website is te groot.
+
+The file was moved or deleted. Add it again from its new place.
+Het bestand is verplaatst of verwijderd. Voeg het opnieuw toe vanaf de nieuwe plek.
 
 The file was not made
 Het bestand is niet gemaakt
@@ -8502,6 +8571,9 @@ de game
 The game and the programs stay as they are. Only this session goes.
 De game en programma's blijven. Alleen deze sessie verdwijnt.
 
+The game asked for more memory than was left.
+De game vroeg meer geheugen dan er over was.
+
 The game closed unexpectedly
 De game sloot onverwacht
 
@@ -8526,6 +8598,9 @@ De game is niet geïnstalleerd
 The game is still where it was.
 De game staat nog waar hij stond.
 
+The game made a mistake it could not recover from
+De game maakte een fout waar hij niet van herstelde
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 De game heeft {0} nodig, uit een pakket van een paar jaar terug. Microsoft biedt het nog aan. Neem de {1}-versie.
 
@@ -8535,11 +8610,29 @@ De game heeft {0} nodig. Dat zit in een gratis pakket van Microsoft. Installeer 
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 De game heeft {0} nodig. Windows levert die bestanden niet mee. Het gratis DirectX-pakket van juni 2010 voegt ze toe naast je huidige DirectX.
 
+The game ran into an error of its own and closed
+De game liep tegen een eigen fout aan en sloot
+
+The game ran out of a small, special piece of memory
+De game had geen ruimte meer in een klein, speciaal stuk geheugen
+
+The game stays installed and none of its files are touched. It only leaves this library.
+De game blijft geïnstalleerd en de bestanden blijven onaangeroerd. Hij verdwijnt alleen uit deze bibliotheek.
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+De game crashte nog steeds terwijl elke mod om de beurt werd weggelaten. Het komt door meer dan één mod, of iets anders, zoals te weinig geheugen. Misschien staat het op het tabblad Logs. Alle mods staan weer aan.
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+De game antwoordde Windows niet meer. Meestal wachtte hij ergens op: de schijf, internet of een programma over de game.
+
 The game stopped itself
 De game stopte zichzelf
 
 The game's cfg folder was not found.
 De cfg-map van de game is niet gevonden.
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+Het bestand van de game ontbreekt: {0}. Misschien is hij verplaatst of verwijderd.
 
 The game's files could not be read
 De bestanden van de game zijn niet te lezen
@@ -8553,14 +8646,29 @@ Het programma van de game is beschadigd
 The game's program is missing
 Het programma van de game ontbreekt
 
+The game's settings folder is gone. Start the game once, then try again.
+De instellingenmap van de game is weg. Start de game één keer en probeer opnieuw.
+
 The graphics card is at its limit
 De videokaart zit aan zijn limiet
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+De videokaart zit op {n}% zonder een game die SleekHub kent.
 
 The graphics card is very hot
 De videokaart is erg heet
 
 The graphics card stopped answering
 De videokaart reageerde niet meer
+
+The graphics context could not be created
+De grafische context kon niet worden gemaakt
+
+The graphics driver does not report a temperature to Windows.
+Het grafische stuurprogramma geeft Windows geen temperatuur door.
+
+The installed package does not match the request.
+Het geïnstalleerde pakket klopt niet met de aanvraag.
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 Voor internet worden twee openbare servers gevraagd: 1.1.1.1 van Cloudflare en 8.8.8.8 van Google. De server van een game kan verder weg zijn, dus dat getal is meestal hoger. Downloadsnelheid wordt niet gemeten.
@@ -8580,11 +8688,17 @@ Het land is hetzelfde als nu
 The last six months of 1 Steam game
 De laatste zes maanden van 1 Steam-game
 
+The last six months of {0}, the ones you played most recently out of {n}.
+De laatste zes maanden van {0}, de laatst gespeelde van de {n}.
+
 The last six months of {0}.
 De laatste zes maanden van {0}.
 
 The last six months of {n} Steam games
 De laatste zes maanden van {n} Steam-games
+
+The latest release has no readable version number.
+De nieuwste uitgave heeft geen leesbaar versienummer.
 
 The launch link is not valid.
 De startlink is niet geldig.
@@ -8595,11 +8709,17 @@ De launcher ging niet open
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 De launcher moet het verplaatsen doen. Doet iets anders het, dan raakt hij de game kwijt.
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+De launcher van deze game is niet geïnstalleerd, of moet één keer worden geopend om klaar te zijn.
+
 The library was not taken over
 De bibliotheek is niet overgenomen
 
 The limit was not saved
 De limiet is niet opgeslagen
+
+The lines right after this name the error and often the mod involved.
+De regels hierna noemen de fout en vaak de betrokken mod.
 
 The link could not be reached. Check your internet connection.
 De link was niet bereikbaar. Controleer je internetverbinding.
@@ -8625,17 +8745,32 @@ De lijst is opgeslagen
 The list of themes could not be read.
 De lijst met thema's kon niet worden gelezen.
 
+The list on the page says why, with a link for each.
+De lijst op de pagina zegt waarom, met een link voor elk.
+
 The list was not copied
 De lijst is niet gekopieerd
 
 The list was not saved
 De lijst is niet opgeslagen
 
+The loader is setting up the server. This takes a minute or two
+De loader zet de server klaar. Dat duurt een minuut of twee
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+De installatie van de loader mislukte (code {0}). De laatste regels staan in het log van SleekHub.
+
+The loader's site took too long to answer. Try again.
+De site van de loader deed er te lang over. Probeer opnieuw.
+
 The log did not open
 Het log ging niet open
 
 The log does not say which mod it was.
 Het log zegt niet welke mod het was.
+
+The menu button opens the full-screen view; F11 does too.
+De menuknop opent volledig scherm, F11 ook.
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 De Minecraft Launcher bewaart mods van alle versies in één map, dus SleekHub moet weten bij welke ze moeten passen.
@@ -8648,6 +8783,9 @@ De mod ondersteunt {0} niet.
 
 The mod inside SleekHub is damaged.
 De mod in SleekHub is beschadigd.
+
+The mod needs Minecraft {0} or newer with {1}.
+De mod heeft Minecraft {0} of nieuwer met {1} nodig.
 
 The mod was not turned off
 De mod is niet uitgezet
@@ -8676,11 +8814,20 @@ De mods zijn niet gelijkgemaakt
 The mods were not put back
 De mods zijn niet teruggezet
 
+The new instance appears here by itself once it is created.
+De nieuwe instantie verschijnt hier vanzelf zodra hij gemaakt is.
+
 The new place is inside the old one.
 De nieuwe plek ligt in de oude.
 
+the new version is already in the folder
+de nieuwe versie staat al in de map
+
 The newest 40 of {n}.
 De nieuwste 40 van {n}.
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+De oude map staat in de Prullenbak. Leeg die om de ruimte te krijgen.
 
 The old world is back
 De oude wereld is terug
@@ -8712,17 +8859,35 @@ De afbeelding is niet opgeslagen
 The picture was not used
 De afbeelding is niet gebruikt
 
+The power saver plan holds the processor back on purpose.
+Het energiebesparingsplan remt de processor met opzet.
+
 The practice file was not written
 Het oefenbestand is niet geschreven
 
 The previous folder is still at {0}.
 De vorige map staat nog in {0}.
 
+The processor does not know a command the game uses
+De processor kent een opdracht niet die de game gebruikt
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+De processor zit op {n}%, waarvan {1} {n2}% gebruikt.
+
 The processor is busy
 De processor is druk
 
 The processor is very hot
 De processor is erg heet
+
+The program in the download is far larger than expected.
+Het programma in de download is veel groter dan verwacht.
+
+The program in the download is not the version it says it is.
+Het programma in de download is niet de versie die het zegt te zijn.
+
+The program it points to no longer exists.
+Het programma waarnaar het verwijst bestaat niet meer.
 
 The Recycle Bin did not open
 De Prullenbak ging niet open
@@ -8757,11 +8922,20 @@ De opgeslagen lijst is niet geldig.
 The saved original value is damaged.
 De bewaarde oorspronkelijke waarde is beschadigd.
 
+The saved shortcut is missing, so it cannot be put back.
+De bewaarde snelkoppeling ontbreekt, dus die kan niet terug.
+
+The saved start type is not one an ordinary service has.
+Het bewaarde starttype hoort niet bij een gewone service.
+
 The saved startup entry is not valid.
 Het bewaarde opstartitem is niet geldig.
 
 The saves belong to games that this SleekHub does not know yet.
 De saves horen bij games die deze SleekHub nog niet kent.
+
+The saves of {0} are backed up from now on
+Van de saves van {0} wordt voortaan een back-up gemaakt
 
 The saves of {0} were not backed up
 Geen back-up van de saves van {0} gemaakt
@@ -8784,11 +8958,26 @@ De scan is gestopt
 The screenshot was not deleted
 De schermafbeelding is niet verwijderd
 
+The second level has to be higher than the first.
+Het tweede niveau moet hoger zijn dan het eerste.
+
+The server could not be downloaded. Check your internet connection.
+De server kon niet worden gedownload. Controleer je internetverbinding.
+
+The server did not finish saving within a minute.
+De server was na een minuut nog niet klaar met opslaan.
+
 The server did not start
 De server startte niet
 
 The server does not stop
 De server stopt niet
+
+The server is starting or stopping. Back it up once it is done.
+De server is aan het starten of stoppen. Maak een back-up als dat klaar is.
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+De server stopte vanzelf (code {0}). De laatste regels van de console zeggen meestal waarom.
 
 The server was not deleted
 De server is niet verwijderd
@@ -8823,14 +9012,26 @@ De snelkoppeling is er niet meer.
 The show did not open
 De serie ging niet open
 
+The signed-in user's settings are not loaded.
+De instellingen van de aangemelde gebruiker zijn niet geladen.
+
+the site gave no checksum, so the file cannot be verified
+de site gaf geen controlesom, dus het bestand is niet te controleren
+
 The site no longer lists it.
 De site toont het niet meer.
+
+The skin could not be downloaded. Check your internet connection.
+De skin kon niet worden gedownload. Controleer je internetverbinding.
 
 The skin was not deleted
 De skin is niet verwijderd
 
 The skin was not renamed
 De skin is niet hernoemd
+
+The space in use stayed about the same or went down.
+De gebruikte ruimte bleef ongeveer gelijk of werd minder.
 
 The startup list could not be read:
 De opstartlijst kon niet worden gelezen:
@@ -8844,6 +9045,9 @@ De Store ging niet open
 The sums you would otherwise look up on the wiki.
 De sommen die je anders op de wiki opzoekt.
 
+The test copy is removed once you close it
+De testkopie wordt verwijderd zodra je hem sluit
+
 The theme was not applied
 Het thema is niet toegepast
 
@@ -8855,6 +9059,9 @@ Het thema is niet opgeslagen
 
 The trouble is inside your home
 Het probleem zit bij jou thuis
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+Het probleem zit voorbij je router. Herstart hem, en vraag je provider als dat niets verandert.
 
 The two were not compared
 De twee zijn niet vergeleken
@@ -8880,11 +9087,20 @@ De video is niet opgeslagen
 The videos are back where they were
 De video's staan weer waar ze waren
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+De hele server met zijn wereld gaat naar de Prullenbak. De back-ups blijven in de map ernaast.
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+Het venster dat opent is al aan het meedoen. Toont het een antwoordcode, stuur die dan terug naar je vriend.
+
 The Windows desktop
 Het Windows-bureaublad
 
 The Windows drive is almost full
 De Windows-schijf is bijna vol
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+De wereld wordt zoals hij was op {0}. Van de huidige wordt eerst een back-up gemaakt, zodat je terug kunt.
 
 The world was not backed up
 Van de wereld is geen back-up gemaakt
@@ -8910,17 +9126,32 @@ Met een thema
 Themes
 Thema's
 
+There already is something called SleekHub in {0}. Choose another folder.
+In {0} staat al iets met de naam SleekHub. Kies een andere map.
+
 There are no mods to check
 Er zijn geen mods om te controleren
 
 There are no mods to show
 Er zijn geen mods om te tonen
 
+There are no Steam games in your library.
+Er staan geen Steam-games in je bibliotheek.
+
 There are no videos in this folder.
 Er staan geen video's in deze map.
 
 There is already a demo called {n}.
 Er is al een demo met de naam {n}.
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+Er is al een bestand {0} dat niet van SleekHub is, dus dat is met rust gelaten.
+
+There is more in this file than it should hold.
+In dit bestand zit meer dan erin hoort.
+
+There is no crosshair code to paste. Copy one first.
+Er is geen crosshaircode om te plakken. Kopieer er eerst een.
 
 There is no file for episode {0}
 Er is geen bestand voor aflevering {0}
@@ -8940,11 +9171,20 @@ Er is nog geen plek voor
 There is no player called {0}.
 Er is geen speler met de naam {0}.
 
+There is no server for this combination of Minecraft and loader.
+Er is geen server voor deze combinatie van Minecraft en loader.
+
 There is no {0} in the download.
 In de download zit geen {0}.
 
 There is not enough room
 Er is niet genoeg ruimte
+
+There is not enough space for a copy. It needs {0}.
+Er is te weinig ruimte voor een kopie. Nodig is {0}.
+
+There is not enough space. The game needs {0}.
+Er is te weinig ruimte. De game heeft {0} nodig.
 
 There is nothing behind this link any more.
 Achter deze link zit niets meer.
@@ -8958,6 +9198,9 @@ Er is nog niets om op te slaan
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 Dit zijn waarschijnlijke oorzaken, geen zekere. SleekHub leest alleen wat er is genoteerd en verandert niets.
 
+These are promotions based on how you use the PC.
+Dit zijn promoties op basis van hoe je de pc gebruikt.
+
 These are promotions.
 Dit is reclame.
 
@@ -8967,11 +9210,17 @@ Deze achtergrondapps gebruiken nu veel. Sluit wat je niet nodig hebt. SleekHub l
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 Deze mappen dragen de naam van de game. Kijk erin en kies de juiste. Voor je kiest wordt niets gekopieerd.
 
+These games posted nothing in the last six months.
+Deze games plaatsten de laatste zes maanden niets.
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 Werkt alleen in een match die je zelf host. Servers van Valve en anderen negeren het.
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 Dit ruimt opstarten, opslag en meldingen op. Een trage pc wordt er niet snel van, en SleekHub belooft niet meer frames.
+
+They are deleted for good, not moved to the Recycle Bin.
+Ze worden voorgoed verwijderd, niet naar de Prullenbak verplaatst.
 
 They are in your library now.
 Ze staan nu in je bibliotheek.
@@ -8988,6 +9237,9 @@ Ze gaan waar de games ze zoeken. Saves die er al zijn worden nooit vervangen.
 They look for updates by themselves.
 Ze zoeken zelf naar updates.
 
+They need each other, so they cannot be told apart.
+Ze hebben elkaar nodig, dus ze zijn niet uit elkaar te houden.
+
 Thickness
 Dikte
 
@@ -9000,6 +9252,9 @@ Deze back-up kon niet worden geopend. {0}
 This backup could not be read.
 Deze back-up kon niet worden gelezen.
 
+This backup holds things SleekHub never writes, so it was not used.
+In deze back-up staan dingen die SleekHub nooit schrijft, dus hij is niet gebruikt.
+
 This backup is damaged.
 Deze back-up is beschadigd.
 
@@ -9011,6 +9266,9 @@ Dit kan niet ongedaan vanuit SleekHub.
 
 This change cannot be undone.
 Deze wijziging kan niet ongedaan worden gemaakt.
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+Dit wijzigt één regel in {0}. Eerst wordt het hele bestand gekopieerd, en je kunt het op deze pagina ongedaan maken.
 
 This changes the memory setting in Prism's own file for this instance.
 Dit wijzigt de geheugeninstelling in Prisms eigen bestand voor deze instantie.
@@ -9027,6 +9285,12 @@ Deze kopie is weg.
 This copy runs from a stick. Its data is in the folder beside it.
 Deze kopie draait vanaf een stick. De gegevens staan in de map ernaast.
 
+This copy was built from source, so it cannot update itself.
+Deze kopie is uit broncode gebouwd en kan zichzelf dus niet bijwerken.
+
+This downloads {0} from Modrinth and CurseForge.
+Dit downloadt {0} van Modrinth en CurseForge.
+
 This drive does not report it.
 Deze schijf meldt het niet.
 
@@ -9042,6 +9306,9 @@ Dit bestand kon niet worden gelezen: {t}
 This file is damaged.
 Dit bestand is beschadigd.
 
+This file is far too big for a mod list.
+Dit bestand is veel te groot voor een modlijst.
+
 This file is no longer there.
 Dit bestand is er niet meer.
 
@@ -9051,8 +9318,20 @@ Dit bestand komt van een nieuwere SleekHub. Werk deze eerst bij.
 This file was not made by SleekHub for moving to a new PC.
 Dit bestand is niet door SleekHub gemaakt om te verhuizen.
 
+This folder has no level.dat, so it is not a complete world.
+Deze map heeft geen level.dat, dus het is geen volledige wereld.
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+Deze map is groter dan 20 GB, dus er zit vast meer in dan saves. Kies een kleinere.
+
+This folder is not there right now. If it is on another drive, connect it.
+Deze map is er nu niet. Staat hij op een andere schijf, sluit die dan aan.
+
 This game
 Deze game
+
+This game sits right on the drive, not in a folder of its own.
+Deze game staat los op de schijf, niet in een eigen map.
 
 This game starts through {0}. Install it, or open it once if you just did.
 Deze game start via {0}. Installeer die, of open hem één keer als je dat net deed.
@@ -9060,8 +9339,26 @@ Deze game start via {0}. Installeer die, of open hem één keer als je dat net d
 this installation
 deze installatie
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+Deze installatie heeft geen loader, dus mods laden niet. Resourcepacks werken wel.
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+Deze installatie heeft nog geen besturing opgeslagen. Minecraft schrijft die bij de eerste start.
+
+This instance does not say which Minecraft version it uses.
+Deze instantie zegt niet welke Minecraft-versie hij gebruikt.
+
+This instance does not say which {0} version it uses.
+Deze instantie zegt niet welke {0}-versie hij gebruikt.
+
 This instance has none
 Deze instantie heeft er geen
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+Dit is een oude code die Counter-Strike niet meer aanneemt. SleekHub maakte er een nieuwe van. De oude soort mat anders, dus de maten zijn ongeveer goed: controleer ze in de game.
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+Dit is een oudere code die Counter-Strike niet meer aanneemt. SleekHub maakte een nieuwe met dezelfde waarden.
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 Dit is voor rondkijken zonder scope. Scopes hebben meestal een eigen instelling, en muisversnelling hoort uit te staan. Sommige games ronden af, dus draai in beide één rondje en vergelijk.
@@ -9078,20 +9375,41 @@ Dit is geen thema van SleekHub.
 This is not a test copy.
 Dit is geen testkopie.
 
+This is the middle one of your five times. Click to go again.
+Dit is de middelste van je vijf tijden. Klik om opnieuw te gaan.
+
 This is the new PC
 Dit is de nieuwe pc
 
 This is the old PC
 Dit is de oude pc
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+Dit item heeft een ongewoon lange keten van afhankelijkheden, dus SleekHub is gestopt.
+
 This language is not complete yet. What is missing shows in English.
 Deze taal is nog niet compleet. Wat ontbreekt staat er in het Engels.
+
+This line of options.txt could not be read.
+Deze regel van options.txt kon niet worden gelezen.
+
+This list does not say which Minecraft it is for.
+Deze lijst zegt niet voor welke Minecraft hij is.
 
 This list names more than {n} mods.
 Deze lijst noemt meer dan {n} mods.
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+Deze lijst komt uit een nieuwere SleekHub. Werk SleekHub bij om hem te lezen.
+
 This modpack is no longer on this PC.
 Dit modpack staat niet meer op deze pc.
+
+This needs a mod loader and at least one mod that is turned on.
+Dit vraagt een modloader en minstens één mod die aanstaat.
+
+This needs at least two mods that are turned on.
+Dit vraagt minstens twee mods die aanstaan.
 
 This needs Java {0} or newer
 Heeft Java {0} of nieuwer nodig
@@ -9102,26 +9420,74 @@ Dit pakket hoort bij Windows.
 This PC
 Deze pc
 
+This PC has no other drive to move it to.
+Deze pc heeft geen andere schijf om hem naartoe te verplaatsen.
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+Deze pc heeft {0}. Dit zijn vuistregels: zware shaders en grote textuurpakketten willen soms iets meer.
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+Dit verwijdert de inhoud voorgoed: {0}. Het is niet terug te draaien, dus kijk eerst of je nog iets wilt bewaren.
+
 This picture could not be opened.
 Deze afbeelding kon niet worden geopend.
 
 This picture has no strong colour
 Deze afbeelding heeft geen sterke kleur
 
+This puts back the exact setting SleekHub saved before changing it.
+Zet precies de instelling terug die SleekHub bewaarde voor de wijziging.
+
 This puts back the files replaced {0}.
 Zet de bestanden terug die {0} zijn vervangen.
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+Zet de bewaarde toetsen, muis, geluid, crosshair en video-instellingen terug voor {0}.
+
+This release has to be downloaded by hand.
+Deze uitgave moet met de hand worden gedownload.
+
+This round does not count. Click to try it again.
+Deze ronde telt niet. Klik om het over te doen.
+
+This server has no world yet. Start it once first.
+Deze server heeft nog geen wereld. Start hem eerst één keer.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 Deze server draait nog van een eerdere keer. SleekHub sloot zonder hem te stoppen en kan er niet meer mee praten. Spelers kunnen erop, of je beëindigt hem hier.
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+Deze server heeft Java {0} nodig, en dat is niet gevonden. Start één keer een Minecraft {1}-pack in Prism, dat downloadt de juiste.
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+Deze vorm tekent de game zelf, dus er is geen voorbeeld. De code klopt wel.
+
+This SleekHub database was created by a newer version of the app.
+Deze SleekHub-database is door een nieuwere versie van de app gemaakt.
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+Deze waarde is opgeslagen als {0}, waarvan SleekHub geen back-up kan maken, dus hij is niet gewijzigd.
+
 This version is no longer offered.
 Deze versie wordt niet meer aangeboden.
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+Deze versie heeft Java {0} nodig, en dat is niet gevonden. Start één keer een Minecraft {1}-pack in Prism, dat downloadt de juiste, en probeer opnieuw.
+
+This version of Minecraft does not know the key {0}.
+Deze Minecraft-versie kent de toets {0} niet.
 
 This week
 Deze week
 
+This week began on {0}. Counting starts again on {1}.
+Deze week begon op {0}. Op {1} begint het tellen opnieuw.
+
 This world could not be opened.
 Deze wereld kon niet worden geopend.
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+Deze wereld heeft geen opgeslagen land dat SleekHub kan lezen. Werelden van de Bedrock-editie hebben een andere indeling.
 
 Three months
 Drie maanden

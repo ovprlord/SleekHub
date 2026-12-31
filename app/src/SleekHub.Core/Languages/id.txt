@@ -8403,8 +8403,26 @@ Salinan tidak dibuat
 The copy was not renamed
 Salinan tidak diganti namanya
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+Crash terjadi di {0}, yang menggambar tampilan. Biasanya karena driver, overclock, atau memori grafis kurang.
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+Crash terjadi di {0}, yang bukan bagian game. Overlay dan perekam memasukkan file seperti ini ke game.
+
+The crash happened in {0}, which plays the sound.
+Crash terjadi di {0}, yang memutar suara.
+
 The crash report has more.
 Laporan crash memuat lebih banyak.
+
+The current files are kept, so each installation can go back from its Mods tab.
+File saat ini disimpan, jadi tiap instalasi bisa kembali lewat tab Mod-nya.
+
+The current files are kept, so you can go back if something breaks.
+File saat ini disimpan, jadi kamu bisa kembali jika ada yang rusak.
+
+The current files are kept, so you can go back.
+File saat ini disimpan, jadi kamu bisa kembali.
 
 The demo was not deleted
 Demo tidak dihapus
@@ -8415,17 +8433,53 @@ Demo tidak diganti namanya
 The disk is busy
 Disk sedang sibuk
 
+The download address is not one of the official ones, so SleekHub did not use it.
+Alamat unduhan bukan alamat resmi, jadi SleekHub tidak memakainya.
+
+the download address is not one of the sites' own servers
+alamat unduhan bukan server milik situsnya sendiri
+
+The download arrived damaged. Try again.
+Unduhan tiba dalam keadaan rusak. Coba lagi.
+
+The download did not match its checksum, so it was thrown away. Try again.
+Unduhan tidak cocok dengan checksum-nya, jadi dibuang. Coba lagi.
+
 the download failed (error {0})
 unduhan gagal (error {0})
 
 The download failed (error {0}).
 Unduhan gagal (error {0}).
 
+the download has an unexpected file name
+unduhan punya nama file tak terduga
+
+the download is far larger than expected
+unduhan jauh lebih besar dari perkiraan
+
+The download is far larger than expected.
+Unduhan jauh lebih besar dari perkiraan.
+
 The download took too long. Try again.
 Unduhan terlalu lama. Coba lagi.
 
 the download was interrupted
 unduhan terputus
+
+The download was interrupted. Try again.
+Unduhan terputus. Coba lagi.
+
+the download was redirected to an unknown server
+unduhan dialihkan ke server tak dikenal
+
+the downloaded file did not match its checksum, so it was discarded
+file unduhan tidak cocok dengan checksum-nya, jadi dibuang
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+Drive tidak memberikan yang diminta game. Ini bisa tanda drive mulai rusak atau kabel longgar.
+
+The drive has {0} free, and this backup may need {1}.
+Drive punya {0} kosong, dan cadangan ini mungkin butuh {1}.
 
 The drive is full
 Drive penuh
@@ -8460,6 +8514,9 @@ File masuk ke Keranjang Sampah.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 File berisi nama game dan nama yang kamu ketik. Tanpa waktu main atau info PC.
 
+the file is in use. Close the game and try again
+file sedang dipakai. Tutup game lalu coba lagi
+
 The file is larger than it says.
 File lebih besar dari yang tertulis.
 
@@ -8472,11 +8529,23 @@ File berada di luar instalasi ini.
 the file is outside this instance
 file di luar instans ini
 
+The file is written once the game is closed.
+File ditulis setelah game ditutup.
+
 The file itself is still there.
 Filenya sendiri masih ada.
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+File di baris ini tidak terunduh atau tersimpan dengan benar. Pasang ulang mod itu.
+
+The file on the site is not the one your friend has.
+File di situs bukan yang dimiliki temanmu.
+
 The file on the website is too large.
 File di situs terlalu besar.
+
+The file was moved or deleted. Add it again from its new place.
+File dipindah atau dihapus. Tambahkan lagi dari tempat barunya.
 
 The file was not made
 File tidak dibuat
@@ -8502,6 +8571,9 @@ game itu
 The game and the programs stay as they are. Only this session goes.
 Game dan program tetap ada. Hanya sesi ini yang hilang.
 
+The game asked for more memory than was left.
+Game meminta memori lebih banyak dari yang tersisa.
+
 The game closed unexpectedly
 Game tertutup tiba-tiba
 
@@ -8526,6 +8598,9 @@ Game tidak terpasang
 The game is still where it was.
 Game tetap di tempat semula.
 
+The game made a mistake it could not recover from
+Game membuat kesalahan yang tidak bisa dipulihkan
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 Game butuh {0} dari paket beberapa tahun lebih lama. Microsoft masih menyediakannya. Ambil yang {1}.
 
@@ -8535,11 +8610,29 @@ Game butuh {0}. Itu bagian dari paket gratis Microsoft. Pasang yang {1}.
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 Game butuh {0}. Windows tidak menyertakan file ini. Paket DirectX gratis Microsoft dari Juni 2010 menambahkannya di samping DirectX yang ada.
 
+The game ran into an error of its own and closed
+Game mengalami error-nya sendiri lalu tertutup
+
+The game ran out of a small, special piece of memory
+Game kehabisan sebagian kecil memori khusus
+
+The game stays installed and none of its files are touched. It only leaves this library.
+Game tetap terpasang dan filenya tidak disentuh. Hanya keluar dari perpustakaan ini.
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+Game tetap crash walau tiap mod bergantian dilepas. Penyebabnya lebih dari satu mod, atau hal lain, seperti memori kurang. Tab Log mungkin memberi tahu. Semua mod aktif lagi.
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+Game berhenti merespons Windows. Biasanya ia menunggu sesuatu: drive, internet, atau program di atas game.
+
 The game stopped itself
 Game berhenti sendiri
 
 The game's cfg folder was not found.
 Folder cfg game tidak ditemukan.
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+File game tidak ada: {0}. Mungkin dipindah atau dicopot.
 
 The game's files could not be read
 File game tidak bisa dibaca
@@ -8553,14 +8646,29 @@ Program game rusak
 The game's program is missing
 Program game hilang
 
+The game's settings folder is gone. Start the game once, then try again.
+Folder pengaturan game hilang. Jalankan game sekali, lalu coba lagi.
+
 The graphics card is at its limit
 Kartu grafis di batasnya
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+Kartu grafis di {n}% tanpa game yang dikenal SleekHub.
 
 The graphics card is very hot
 Kartu grafis sangat panas
 
 The graphics card stopped answering
 Kartu grafis berhenti merespons
+
+The graphics context could not be created
+Konteks grafis tidak bisa dibuat
+
+The graphics driver does not report a temperature to Windows.
+Driver grafis tidak melaporkan suhu ke Windows.
+
+The installed package does not match the request.
+Paket yang terpasang tidak sesuai permintaan.
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 Sisi internet bertanya ke dua server publik: 1.1.1.1 milik Cloudflare dan 8.8.8.8 milik Google. Server game bisa lebih jauh, jadi angkanya biasanya lebih tinggi. Ini tidak mengukur kecepatan unduh.
@@ -8580,11 +8688,17 @@ Daratannya sama seperti sekarang
 The last six months of 1 Steam game
 Enam bulan terakhir 1 game Steam
 
+The last six months of {0}, the ones you played most recently out of {n}.
+Enam bulan terakhir dari {0}, yang terakhir kamu mainkan dari {n}.
+
 The last six months of {0}.
 Enam bulan terakhir {0}.
 
 The last six months of {n} Steam games
 Enam bulan terakhir {n} game Steam
+
+The latest release has no readable version number.
+Rilis terbaru tidak punya nomor versi yang terbaca.
 
 The launch link is not valid.
 Tautan peluncuran tidak valid.
@@ -8595,11 +8709,17 @@ Launcher tidak terbuka
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 Launcher yang harus memindahkannya. Kalau yang lain memindahkan file, ia kehilangan jejak game.
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+Launcher game ini tidak terpasang, atau perlu dibuka sekali untuk menyelesaikan penyiapan.
+
 The library was not taken over
 Perpustakaan tidak diambil alih
 
 The limit was not saved
 Batas tidak disimpan
+
+The lines right after this name the error and often the mod involved.
+Baris setelah ini menyebut error dan sering kali mod yang terlibat.
 
 The link could not be reached. Check your internet connection.
 Tautan tidak bisa dihubungi. Periksa koneksi internetmu.
@@ -8625,17 +8745,32 @@ Daftar tersimpan
 The list of themes could not be read.
 Daftar tema tidak bisa dibaca.
 
+The list on the page says why, with a link for each.
+Daftar di halaman menjelaskan alasannya, dengan tautan untuk masing-masing.
+
 The list was not copied
 Daftar tidak disalin
 
 The list was not saved
 Daftar tidak disimpan
 
+The loader is setting up the server. This takes a minute or two
+Loader sedang menyiapkan server. Butuh satu dua menit
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+Penginstal loader gagal (kode {0}). Baris terakhirnya ada di log SleekHub.
+
+The loader's site took too long to answer. Try again.
+Situs loader terlalu lama merespons. Coba lagi.
+
 The log did not open
 Log tidak terbuka
 
 The log does not say which mod it was.
 Log tidak menyebut mod mana.
+
+The menu button opens the full-screen view; F11 does too.
+Tombol menu membuka tampilan layar penuh, F11 juga.
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Minecraft Launcher menyimpan mod semua versi dalam satu folder, jadi SleekHub perlu tahu versi mana yang dipakai.
@@ -8648,6 +8783,9 @@ Mod tidak mendukung {0}.
 
 The mod inside SleekHub is damaged.
 Mod di dalam SleekHub rusak.
+
+The mod needs Minecraft {0} or newer with {1}.
+Mod ini butuh Minecraft {0} atau lebih baru dengan {1}.
 
 The mod was not turned off
 Mod tidak dimatikan
@@ -8676,11 +8814,20 @@ Mod tidak disamakan
 The mods were not put back
 Mod tidak dikembalikan
 
+The new instance appears here by itself once it is created.
+Instans baru muncul sendiri di sini setelah dibuat.
+
 The new place is inside the old one.
 Tempat baru ada di dalam yang lama.
 
+the new version is already in the folder
+versi baru sudah ada di folder
+
 The newest 40 of {n}.
 40 terbaru dari {n}.
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+Folder lama ada di Keranjang Sampah. Kosongkan untuk mendapat ruangnya.
 
 The old world is back
 Dunia lama sudah kembali
@@ -8712,17 +8859,35 @@ Gambar tidak disimpan
 The picture was not used
 Gambar tidak dipakai
 
+The power saver plan holds the processor back on purpose.
+Paket hemat daya sengaja menahan prosesor.
+
 The practice file was not written
 File latihan tidak ditulis
 
 The previous folder is still at {0}.
 Folder sebelumnya masih di {0}.
 
+The processor does not know a command the game uses
+Prosesor tidak mengenal perintah yang dipakai game
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+Prosesor di {n}%, dan {1} memakai {n2}%.
+
 The processor is busy
 Prosesor sedang sibuk
 
 The processor is very hot
 Prosesor sangat panas
+
+The program in the download is far larger than expected.
+Program dalam unduhan jauh lebih besar dari perkiraan.
+
+The program in the download is not the version it says it is.
+Program dalam unduhan bukan versi yang tertulis.
+
+The program it points to no longer exists.
+Program yang ditunjuknya sudah tidak ada.
 
 The Recycle Bin did not open
 Keranjang Sampah tidak terbuka
@@ -8757,11 +8922,20 @@ Daftar tersimpan tidak valid.
 The saved original value is damaged.
 Nilai asli yang disimpan rusak.
 
+The saved shortcut is missing, so it cannot be put back.
+Pintasan yang disimpan tidak ada, jadi tidak bisa dikembalikan.
+
+The saved start type is not one an ordinary service has.
+Jenis startup yang disimpan bukan milik layanan biasa.
+
 The saved startup entry is not valid.
 Entri startup tersimpan tidak valid.
 
 The saves belong to games that this SleekHub does not know yet.
 Save itu milik game yang belum dikenal SleekHub ini.
+
+The saves of {0} are backed up from now on
+Save {0} mulai sekarang dicadangkan
 
 The saves of {0} were not backed up
 Save {0} tidak dicadangkan
@@ -8784,11 +8958,26 @@ Pemindaian berhenti
 The screenshot was not deleted
 Tangkapan layar tidak dihapus
 
+The second level has to be higher than the first.
+Tingkat kedua harus lebih tinggi dari yang pertama.
+
+The server could not be downloaded. Check your internet connection.
+Server tidak bisa diunduh. Periksa koneksi internetmu.
+
+The server did not finish saving within a minute.
+Server tidak selesai menyimpan dalam satu menit.
+
 The server did not start
 Server tidak berjalan
 
 The server does not stop
 Server tidak mau berhenti
+
+The server is starting or stopping. Back it up once it is done.
+Server sedang mulai atau berhenti. Cadangkan setelah selesai.
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+Server berhenti sendiri (kode {0}). Baris terakhir konsol biasanya menjelaskan alasannya.
 
 The server was not deleted
 Server tidak dihapus
@@ -8823,14 +9012,26 @@ Pintasannya sudah tidak ada.
 The show did not open
 Serial tidak terbuka
 
+The signed-in user's settings are not loaded.
+Pengaturan pengguna yang masuk tidak dimuat.
+
+the site gave no checksum, so the file cannot be verified
+situs tidak memberi checksum, jadi file tidak bisa diverifikasi
+
 The site no longer lists it.
 Situsnya tidak mencantumkannya lagi.
+
+The skin could not be downloaded. Check your internet connection.
+Skin tidak bisa diunduh. Periksa koneksi internetmu.
 
 The skin was not deleted
 Skin tidak dihapus
 
 The skin was not renamed
 Skin tidak diganti namanya
+
+The space in use stayed about the same or went down.
+Ruang terpakai kira-kira tetap atau berkurang.
 
 The startup list could not be read:
 Daftar startup tidak bisa dibaca:
@@ -8844,6 +9045,9 @@ Store tidak terbuka
 The sums you would otherwise look up on the wiki.
 Hitungan yang biasanya kamu cari di wiki.
 
+The test copy is removed once you close it
+Salinan uji dihapus setelah kamu menutupnya
+
 The theme was not applied
 Tema tidak diterapkan
 
@@ -8855,6 +9059,9 @@ Tema tidak disimpan
 
 The trouble is inside your home
 Masalahnya ada di rumahmu
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+Masalahnya ada setelah router. Mulai ulang, dan jika tidak berubah, tanya penyedia internetmu.
 
 The two were not compared
 Keduanya tidak dibandingkan
@@ -8880,11 +9087,20 @@ Video tidak disimpan
 The videos are back where they were
 Video kembali ke tempat semula
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+Seluruh server beserta dunianya masuk ke Keranjang Sampah. Cadangannya tetap di folder sebelahnya.
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+Jendela yang terbuka sudah mulai bergabung. Jika muncul kode balasan, kirim kembali ke temanmu.
+
 The Windows desktop
 Desktop Windows
 
 The Windows drive is almost full
 Drive Windows hampir penuh
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+Dunia kembali seperti pada {0}. Dunia sekarang dicadangkan dulu, jadi kamu bisa kembali.
 
 The world was not backed up
 Dunia tidak dicadangkan
@@ -8910,17 +9126,32 @@ Bertema
 Themes
 Tema
 
+There already is something called SleekHub in {0}. Choose another folder.
+Sudah ada sesuatu bernama SleekHub di {0}. Pilih folder lain.
+
 There are no mods to check
 Tidak ada mod untuk diperiksa
 
 There are no mods to show
 Tidak ada mod untuk ditampilkan
 
+There are no Steam games in your library.
+Tidak ada game Steam di perpustakaanmu.
+
 There are no videos in this folder.
 Tidak ada video di folder ini.
 
 There is already a demo called {n}.
 Sudah ada demo bernama {n}.
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+Sudah ada file {0} yang bukan buatan SleekHub, jadi dibiarkan.
+
+There is more in this file than it should hold.
+Isi file ini lebih banyak dari seharusnya.
+
+There is no crosshair code to paste. Copy one first.
+Tidak ada kode crosshair untuk ditempel. Salin dulu.
 
 There is no file for episode {0}
 Tidak ada file untuk episode {0}
@@ -8940,11 +9171,20 @@ Belum ada tempat untuk menaruhnya
 There is no player called {0}.
 Tidak ada pemain bernama {0}.
 
+There is no server for this combination of Minecraft and loader.
+Tidak ada server untuk kombinasi Minecraft dan loader ini.
+
 There is no {0} in the download.
 Tidak ada {0} dalam unduhan.
 
 There is not enough room
 Ruang tidak cukup
+
+There is not enough space for a copy. It needs {0}.
+Ruang untuk salinan tidak cukup. Butuh {0}.
+
+There is not enough space. The game needs {0}.
+Ruang tidak cukup. Game ini butuh {0}.
 
 There is nothing behind this link any more.
 Tidak ada apa-apa lagi di tautan ini.
@@ -8958,6 +9198,9 @@ Belum ada yang disimpan
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 Ini penyebab yang mungkin, bukan pasti. SleekHub hanya membaca catatan dan tidak mengubah apa pun.
 
+These are promotions based on how you use the PC.
+Ini promosi berdasarkan cara kamu memakai PC.
+
 These are promotions.
 Ini promosi.
 
@@ -8967,11 +9210,17 @@ Aplikasi latar ini sedang memakai banyak. Tutup yang tidak perlu. SleekHub membi
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 Folder ini memakai nama game. Lihat isinya, lalu pilih yang benar. Tidak ada yang disalin sebelum kamu memilih.
 
+These games posted nothing in the last six months.
+Game ini tidak memposting apa pun dalam enam bulan terakhir.
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 Hanya berfungsi di pertandingan yang kamu buat. Server Valve dan orang lain mengabaikannya.
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 Ini merapikan startup, penyimpanan, dan saran. PC lambat tidak akan jadi kencang, dan SleekHub tidak menjanjikan FPS lebih.
+
+They are deleted for good, not moved to the Recycle Bin.
+Dihapus permanen, tidak masuk Keranjang Sampah.
 
 They are in your library now.
 Sekarang ada di perpustakaanmu.
@@ -8988,6 +9237,9 @@ Save masuk ke tempat yang dicari game. Yang sudah ada di sini tidak pernah digan
 They look for updates by themselves.
 Mereka mencari pembaruan sendiri.
 
+They need each other, so they cannot be told apart.
+Mereka saling membutuhkan, jadi tidak bisa dibedakan.
+
 Thickness
 Ketebalan
 
@@ -9000,6 +9252,9 @@ Cadangan ini tidak bisa dibuka. {0}
 This backup could not be read.
 Cadangan ini tidak bisa dibaca.
 
+This backup holds things SleekHub never writes, so it was not used.
+Cadangan ini berisi hal yang tidak pernah ditulis SleekHub, jadi tidak dipakai.
+
 This backup is damaged.
 Cadangan ini rusak.
 
@@ -9011,6 +9266,9 @@ Ini tidak bisa diurungkan dari SleekHub.
 
 This change cannot be undone.
 Perubahan ini tidak bisa dibatalkan.
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+Ini mengubah satu baris di {0}. Seluruh file disalin dulu, dan bisa dibatalkan di halaman ini.
 
 This changes the memory setting in Prism's own file for this instance.
 Mengubah pengaturan memori di file milik Prism untuk instans ini.
@@ -9027,6 +9285,12 @@ Salinan ini sudah tidak ada.
 This copy runs from a stick. Its data is in the folder beside it.
 Salinan ini berjalan dari flashdisk. Datanya di folder sebelahnya.
 
+This copy was built from source, so it cannot update itself.
+Salinan ini dibuat dari kode sumber, jadi tidak bisa memperbarui diri.
+
+This downloads {0} from Modrinth and CurseForge.
+Ini mengunduh {0} dari Modrinth dan CurseForge.
+
 This drive does not report it.
 Drive ini tidak melaporkannya.
 
@@ -9042,6 +9306,9 @@ File ini tidak bisa dibaca: {t}
 This file is damaged.
 File ini rusak.
 
+This file is far too big for a mod list.
+File ini terlalu besar untuk daftar mod.
+
 This file is no longer there.
 File ini tidak ada lagi.
 
@@ -9051,8 +9318,20 @@ File ini dibuat SleekHub yang lebih baru. Perbarui yang ini dulu.
 This file was not made by SleekHub for moving to a new PC.
 File ini bukan buatan SleekHub untuk pindah PC.
 
+This folder has no level.dat, so it is not a complete world.
+Folder ini tidak punya level.dat, jadi bukan dunia yang lengkap.
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+Folder ini lebih dari 20 GB, jadi mungkin bukan hanya save. Pilih folder yang lebih kecil.
+
+This folder is not there right now. If it is on another drive, connect it.
+Folder ini sedang tidak ada. Jika di drive lain, sambungkan.
+
 This game
 Game ini
+
+This game sits right on the drive, not in a folder of its own.
+Game ini langsung di drive, bukan di foldernya sendiri.
 
 This game starts through {0}. Install it, or open it once if you just did.
 Game ini dijalankan lewat {0}. Pasang, atau buka sekali jika baru dipasang.
@@ -9060,8 +9339,26 @@ Game ini dijalankan lewat {0}. Pasang, atau buka sekali jika baru dipasang.
 this installation
 instalasi ini
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+Instalasi ini tidak punya loader, jadi mod tidak akan dimuat. Paket sumber daya tetap bisa.
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+Instalasi ini belum menyimpan kontrol. Minecraft menulisnya saat pertama kali dijalankan.
+
+This instance does not say which Minecraft version it uses.
+Instans ini tidak menyebut versi Minecraft yang dipakai.
+
+This instance does not say which {0} version it uses.
+Instans ini tidak menyebut versi {0} yang dipakai.
+
 This instance has none
 Instance ini tidak punya
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+Ini kode lama yang tidak lagi diterima Counter-Strike. SleekHub membuat yang baru darinya. Jenis lama mengukur berbeda, jadi ukurannya mendekati, tidak persis: cek di game.
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+Ini kode lama yang tidak lagi diterima Counter-Strike. SleekHub membuat yang baru dengan nilai sama.
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 Ini untuk melihat sekitar tanpa scope. Scope biasanya punya pengaturan sendiri, dan akselerasi mouse sebaiknya mati. Beberapa game membulatkan angka, jadi berputarlah sekali di tiap game dan bandingkan.
@@ -9078,20 +9375,41 @@ Ini bukan tema SleekHub.
 This is not a test copy.
 Ini bukan salinan uji coba.
 
+This is the middle one of your five times. Click to go again.
+Ini nilai tengah dari lima waktumu. Klik untuk ulang.
+
 This is the new PC
 Ini PC baru
 
 This is the old PC
 Ini PC lama
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+Item ini punya rantai dependensi yang sangat panjang, jadi SleekHub berhenti.
+
 This language is not complete yet. What is missing shows in English.
 Bahasa ini belum lengkap. Yang kurang tampil dalam bahasa Inggris.
+
+This line of options.txt could not be read.
+Baris options.txt ini tidak bisa dibaca.
+
+This list does not say which Minecraft it is for.
+Daftar ini tidak menyebut untuk Minecraft versi mana.
 
 This list names more than {n} mods.
 Daftar ini memuat lebih dari {n} mod.
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+Daftar ini dibuat SleekHub yang lebih baru. Perbarui SleekHub untuk membacanya.
+
 This modpack is no longer on this PC.
 Modpack ini sudah tidak ada di PC ini.
+
+This needs a mod loader and at least one mod that is turned on.
+Ini butuh loader mod dan minimal satu mod aktif.
+
+This needs at least two mods that are turned on.
+Ini butuh minimal dua mod aktif.
 
 This needs Java {0} or newer
 Butuh Java {0} atau lebih baru
@@ -9102,26 +9420,74 @@ Paket ini bagian dari Windows.
 This PC
 PC ini
 
+This PC has no other drive to move it to.
+PC ini tidak punya drive lain untuk tujuan pindah.
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+PC ini punya {0}. Ini patokan kasar: shader berat dan paket tekstur besar mungkin butuh sedikit lebih.
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+Ini menghapus isinya secara permanen: {0}. Tidak bisa dibatalkan, jadi periksa dulu apakah ada yang masih kamu perlukan.
+
 This picture could not be opened.
 Gambar ini tidak bisa dibuka.
 
 This picture has no strong colour
 Gambar ini tidak punya warna kuat
 
+This puts back the exact setting SleekHub saved before changing it.
+Mengembalikan pengaturan persis seperti yang disimpan SleekHub sebelum mengubahnya.
+
 This puts back the files replaced {0}.
 Mengembalikan file yang diganti {0}.
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+Mengembalikan tombol, mouse, suara, crosshair, dan video tersimpan untuk {0}.
+
+This release has to be downloaded by hand.
+Rilis ini harus diunduh manual.
+
+This round does not count. Click to try it again.
+Ronde ini tidak dihitung. Klik untuk ulang.
+
+This server has no world yet. Start it once first.
+Server ini belum punya dunia. Jalankan dulu sekali.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 Server ini masih berjalan dari sebelumnya. SleekHub tertutup tanpa menghentikannya dan tidak bisa lagi berbicara dengannya. Pemain tetap bisa memakainya, atau akhiri di sini.
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+Server ini butuh Java {0}, dan tidak ditemukan di PC ini. Jalankan sekali paket Minecraft {1} di Prism, yang mengunduh versi yang tepat.
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+Bentuk ini digambar oleh game, jadi tidak ada pratinjau. Kodenya tetap benar.
+
+This SleekHub database was created by a newer version of the app.
+Database SleekHub ini dibuat oleh versi aplikasi yang lebih baru.
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+Nilai ini disimpan sebagai {0}, yang tidak bisa dicadangkan SleekHub, jadi tidak diubah.
+
 This version is no longer offered.
 Versi ini tidak lagi ditawarkan.
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+Versi ini butuh Java {0}, dan tidak ditemukan di PC ini. Jalankan sekali paket Minecraft {1} di Prism, yang mengunduh versi yang tepat, lalu coba lagi.
+
+This version of Minecraft does not know the key {0}.
+Versi Minecraft ini tidak mengenal tombol {0}.
 
 This week
 Minggu ini
 
+This week began on {0}. Counting starts again on {1}.
+Minggu ini dimulai {0}. Hitungan mulai lagi {1}.
+
 This world could not be opened.
 Dunia ini tidak bisa dibuka.
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+Dunia ini tidak punya daratan tersimpan yang bisa dibaca SleekHub. Dunia edisi Bedrock memakai format lain.
 
 Three months
 Tiga bulan

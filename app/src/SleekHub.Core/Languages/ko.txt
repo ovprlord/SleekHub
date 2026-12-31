@@ -8403,8 +8403,26 @@ The copy was not made
 The copy was not renamed
 복사본 이름을 바꾸지 못했습니다
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+화면을 그리는 {0}에서 충돌했습니다. 대개 드라이버, 오버클럭, 그래픽 메모리 부족 때문입니다.
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+게임에 속하지 않는 {0}에서 충돌했습니다. 오버레이나 녹화 프로그램이 이런 파일을 넣습니다.
+
+The crash happened in {0}, which plays the sound.
+소리를 재생하는 {0}에서 충돌했습니다.
+
 The crash report has more.
 충돌 보고서에 더 있습니다.
+
+The current files are kept, so each installation can go back from its Mods tab.
+지금 파일은 보관되므로 설치마다 모드 탭에서 되돌릴 수 있습니다.
+
+The current files are kept, so you can go back if something breaks.
+지금 파일은 보관되므로 문제가 생기면 되돌릴 수 있습니다.
+
+The current files are kept, so you can go back.
+지금 파일은 보관되므로 되돌릴 수 있습니다.
 
 The demo was not deleted
 데모를 삭제하지 못했습니다
@@ -8415,17 +8433,53 @@ The demo was not renamed
 The disk is busy
 디스크가 바쁨
 
+The download address is not one of the official ones, so SleekHub did not use it.
+공식 다운로드 주소가 아니어서 SleekHub가 쓰지 않았습니다.
+
+the download address is not one of the sites' own servers
+다운로드 주소가 사이트 자체 서버가 아님
+
+The download arrived damaged. Try again.
+받은 파일이 손상되었습니다. 다시 해 보세요.
+
+The download did not match its checksum, so it was thrown away. Try again.
+체크섬이 맞지 않아 버렸습니다. 다시 해 보세요.
+
 the download failed (error {0})
 다운로드 실패(오류 {0})
 
 The download failed (error {0}).
 다운로드하지 못했습니다(오류 {0}).
 
+the download has an unexpected file name
+받은 파일 이름이 예상과 다름
+
+the download is far larger than expected
+다운로드가 예상보다 훨씬 큼
+
+The download is far larger than expected.
+다운로드가 예상보다 훨씬 큽니다.
+
 The download took too long. Try again.
 다운로드가 너무 오래 걸렸습니다. 다시 해 보세요.
 
 the download was interrupted
 다운로드가 끊김
+
+The download was interrupted. Try again.
+다운로드가 끊겼습니다. 다시 해 보세요.
+
+the download was redirected to an unknown server
+다운로드가 알 수 없는 서버로 넘어감
+
+the downloaded file did not match its checksum, so it was discarded
+받은 파일의 체크섬이 맞지 않아 버림
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+드라이브가 게임이 요청한 것을 돌려주지 않았습니다. 드라이브 고장이나 헐거운 케이블의 신호일 수 있습니다.
+
+The drive has {0} free, and this backup may need {1}.
+드라이브에 {0} 남았는데 이 백업에는 {1} 필요할 수 있습니다.
 
 The drive is full
 드라이브가 가득 참
@@ -8460,6 +8514,9 @@ The file goes to the Recycle Bin.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 파일에는 게임 이름과 입력한 이름만 들어갑니다. 플레이 시간이나 PC 정보는 없습니다.
 
+the file is in use. Close the game and try again
+파일이 사용 중입니다. 게임을 닫고 다시 해 보세요
+
 The file is larger than it says.
 파일이 적힌 것보다 큽니다.
 
@@ -8472,11 +8529,23 @@ The file is outside this installation.
 the file is outside this instance
 이 인스턴스 밖의 파일임
 
+The file is written once the game is closed.
+게임이 닫히면 파일을 씁니다.
+
 The file itself is still there.
 파일 자체는 그대로 있습니다.
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+이 줄의 파일이 제대로 받아지거나 저장되지 않았습니다. 그 모드를 다시 설치하세요.
+
+The file on the site is not the one your friend has.
+사이트의 파일이 친구 것과 다릅니다.
+
 The file on the website is too large.
 웹사이트의 파일이 너무 큽니다.
+
+The file was moved or deleted. Add it again from its new place.
+파일이 옮겨졌거나 삭제되었습니다. 새 위치에서 다시 추가하세요.
 
 The file was not made
 파일을 만들지 못함
@@ -8502,6 +8571,9 @@ the game
 The game and the programs stay as they are. Only this session goes.
 게임과 프로그램은 그대로 두고 이 세션만 없앱니다.
 
+The game asked for more memory than was left.
+게임이 남은 것보다 많은 메모리를 요청했습니다.
+
 The game closed unexpectedly
 게임이 갑자기 닫힘
 
@@ -8526,6 +8598,9 @@ The game is not installed
 The game is still where it was.
 게임은 원래 자리에 있습니다.
 
+The game made a mistake it could not recover from
+게임에 복구할 수 없는 오류가 생김
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 게임에 {0}이(가) 필요합니다. 몇 년 전 패키지에 들어 있으며 Microsoft가 아직 제공합니다. {1}용을 받으세요.
 
@@ -8535,11 +8610,29 @@ The game needs {0}. That is part of a free package from Microsoft. Install the {
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 게임에 {0}이(가) 필요합니다. Windows에는 없는 파일입니다. Microsoft의 2010년 6월 무료 DirectX 패키지가 지금 DirectX 옆에 추가해 줍니다.
 
+The game ran into an error of its own and closed
+게임 자체 오류로 닫힘
+
+The game ran out of a small, special piece of memory
+게임이 작은 특수 메모리 영역을 다 씀
+
+The game stays installed and none of its files are touched. It only leaves this library.
+게임은 설치된 채로 남고 파일도 그대로입니다. 이 라이브러리에서만 빠집니다.
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+모드를 하나씩 빼도 계속 충돌했습니다. 여러 모드가 원인이거나 메모리 부족 같은 다른 문제입니다. 로그 탭에 나올 수 있습니다. 모든 모드를 다시 켰습니다.
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+게임이 Windows에 응답하지 않았습니다. 대개 드라이브, 인터넷, 게임 위에 뜬 프로그램을 기다리던 것입니다.
+
 The game stopped itself
 게임이 스스로 멈춤
 
 The game's cfg folder was not found.
 게임의 cfg 폴더를 찾지 못했습니다.
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+게임 파일이 없습니다: {0}. 옮겨졌거나 제거되었을 수 있습니다.
 
 The game's files could not be read
 게임 파일을 읽지 못함
@@ -8553,14 +8646,29 @@ The game's program is damaged
 The game's program is missing
 게임 프로그램이 없음
 
+The game's settings folder is gone. Start the game once, then try again.
+게임 설정 폴더가 없어졌습니다. 게임을 한 번 켜고 다시 해 보세요.
+
 The graphics card is at its limit
 그래픽 카드가 한계임
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+SleekHub가 아는 게임 없이 그래픽 카드가 {n}%입니다.
 
 The graphics card is very hot
 그래픽 카드가 매우 뜨거움
 
 The graphics card stopped answering
 그래픽 카드가 응답을 멈춤
+
+The graphics context could not be created
+그래픽 컨텍스트를 만들지 못함
+
+The graphics driver does not report a temperature to Windows.
+그래픽 드라이버가 Windows에 온도를 알려 주지 않습니다.
+
+The installed package does not match the request.
+설치된 패키지가 요청과 다릅니다.
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 인터넷 쪽은 Cloudflare의 1.1.1.1과 Google의 8.8.8.8에 물어봅니다. 게임 서버는 더 멀 수 있어 보통 더 높게 나옵니다. 다운로드 속도는 재지 않습니다.
@@ -8580,11 +8688,17 @@ The land is the same as now
 The last six months of 1 Steam game
 Steam 게임 1개의 지난 6개월
 
+The last six months of {0}, the ones you played most recently out of {n}.
+{n}개 중 최근에 한 {0}의 지난 6개월입니다.
+
 The last six months of {0}.
 {0}의 지난 6개월.
 
 The last six months of {n} Steam games
 Steam 게임 {n}개의 지난 6개월
+
+The latest release has no readable version number.
+최신 릴리스에 읽을 수 있는 버전 번호가 없습니다.
 
 The launch link is not valid.
 실행 링크가 올바르지 않습니다.
@@ -8595,11 +8709,17 @@ The launcher did not open
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 옮기는 일은 런처가 해야 합니다. 다른 것이 옮기면 런처가 게임을 찾지 못합니다.
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+이 게임의 런처가 없거나 한 번 열어 설정을 마쳐야 합니다.
+
 The library was not taken over
 라이브러리를 가져오지 못함
 
 The limit was not saved
 제한을 저장하지 못했습니다
+
+The lines right after this name the error and often the mod involved.
+바로 다음 줄에 오류와 대개 관련 모드가 나옵니다.
 
 The link could not be reached. Check your internet connection.
 링크에 연결하지 못했습니다. 인터넷 연결을 확인하세요.
@@ -8625,17 +8745,32 @@ The list is saved
 The list of themes could not be read.
 테마 목록을 읽지 못했습니다.
 
+The list on the page says why, with a link for each.
+페이지 목록에 이유와 각각의 링크가 있습니다.
+
 The list was not copied
 목록을 복사하지 못했습니다
 
 The list was not saved
 목록을 저장하지 못했습니다
 
+The loader is setting up the server. This takes a minute or two
+로더가 서버를 준비하는 중입니다. 1~2분 걸립니다
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+로더 설치 프로그램이 실패했습니다(코드 {0}). 마지막 출력은 SleekHub 로그에 있습니다.
+
+The loader's site took too long to answer. Try again.
+로더 사이트의 응답이 너무 늦었습니다. 다시 해 보세요.
+
 The log did not open
 로그가 열리지 않았습니다
 
 The log does not say which mod it was.
 로그에는 어느 모드인지 나오지 않습니다.
+
+The menu button opens the full-screen view; F11 does too.
+메뉴 단추로 전체 화면이 열립니다. F11도 됩니다.
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Minecraft Launcher는 모든 버전의 모드를 한 폴더에 두므로 어느 버전에 맞출지 알아야 합니다.
@@ -8648,6 +8783,9 @@ The mod does not support {0}.
 
 The mod inside SleekHub is damaged.
 SleekHub 안의 모드가 손상되었습니다.
+
+The mod needs Minecraft {0} or newer with {1}.
+이 모드에는 Minecraft {0} 이상과 {1}이(가) 필요합니다.
 
 The mod was not turned off
 모드를 끄지 못함
@@ -8676,11 +8814,20 @@ The mods were not matched
 The mods were not put back
 모드를 되돌리지 못했습니다
 
+The new instance appears here by itself once it is created.
+새 인스턴스는 만들어지면 저절로 여기에 나옵니다.
+
 The new place is inside the old one.
 새 위치가 옛 위치 안에 있습니다.
 
+the new version is already in the folder
+새 버전이 이미 폴더에 있음
+
 The newest 40 of {n}.
 {n}개 중 최신 40개.
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+옛 폴더는 휴지통에 있습니다. 비우면 공간이 생깁니다.
 
 The old world is back
 옛 월드가 돌아옴
@@ -8712,17 +8859,35 @@ The picture was not saved
 The picture was not used
 그림을 쓰지 못했습니다
 
+The power saver plan holds the processor back on purpose.
+절전 계획은 일부러 프로세서를 억누릅니다.
+
 The practice file was not written
 연습 파일을 쓰지 못했습니다
 
 The previous folder is still at {0}.
 이전 폴더는 아직 {0}에 있습니다.
 
+The processor does not know a command the game uses
+게임이 쓰는 명령을 프로세서가 모름
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+프로세서가 {n}%이고 그중 {1}이(가) {n2}%를 씁니다.
+
 The processor is busy
 프로세서가 바쁨
 
 The processor is very hot
 프로세서가 매우 뜨거움
+
+The program in the download is far larger than expected.
+받은 파일 안의 프로그램이 예상보다 훨씬 큽니다.
+
+The program in the download is not the version it says it is.
+받은 파일 안의 프로그램이 표시된 버전과 다릅니다.
+
+The program it points to no longer exists.
+가리키는 프로그램이 이제 없습니다.
 
 The Recycle Bin did not open
 휴지통이 열리지 않았습니다
@@ -8757,11 +8922,20 @@ The saved list is not valid.
 The saved original value is damaged.
 저장된 원래 값이 손상되었습니다.
 
+The saved shortcut is missing, so it cannot be put back.
+저장한 바로 가기가 없어 되돌릴 수 없습니다.
+
+The saved start type is not one an ordinary service has.
+저장된 시작 유형이 일반 서비스의 것이 아닙니다.
+
 The saved startup entry is not valid.
 저장된 시작 항목이 올바르지 않습니다.
 
 The saves belong to games that this SleekHub does not know yet.
 이 SleekHub가 아직 모르는 게임의 세이브입니다.
+
+The saves of {0} are backed up from now on
+이제부터 {0}의 세이브를 백업함
 
 The saves of {0} were not backed up
 {0} 세이브를 백업하지 못함
@@ -8784,11 +8958,26 @@ The scan stopped
 The screenshot was not deleted
 스크린샷을 삭제하지 못했습니다
 
+The second level has to be higher than the first.
+둘째 단계는 첫째보다 높아야 합니다.
+
+The server could not be downloaded. Check your internet connection.
+서버를 받지 못했습니다. 인터넷 연결을 확인하세요.
+
+The server did not finish saving within a minute.
+서버가 1분 안에 저장을 끝내지 못했습니다.
+
 The server did not start
 서버가 시작되지 않았습니다
 
 The server does not stop
 서버가 멈추지 않습니다
+
+The server is starting or stopping. Back it up once it is done.
+서버가 켜지거나 꺼지는 중입니다. 끝나면 백업하세요.
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+서버가 스스로 멈췄습니다(코드 {0}). 대개 콘솔 마지막 줄에 이유가 나옵니다.
 
 The server was not deleted
 서버를 삭제하지 못했습니다
@@ -8823,14 +9012,26 @@ The shortcut is no longer there.
 The show did not open
 작품이 열리지 않았습니다
 
+The signed-in user's settings are not loaded.
+로그인한 사용자의 설정이 로드되지 않았습니다.
+
+the site gave no checksum, so the file cannot be verified
+사이트가 체크섬을 주지 않아 파일을 확인할 수 없음
+
 The site no longer lists it.
 사이트에 더 이상 없습니다.
+
+The skin could not be downloaded. Check your internet connection.
+스킨을 받지 못했습니다. 인터넷 연결을 확인하세요.
 
 The skin was not deleted
 스킨을 삭제하지 못했습니다
 
 The skin was not renamed
 스킨 이름을 바꾸지 못했습니다
+
+The space in use stayed about the same or went down.
+사용 공간이 거의 그대로이거나 줄었습니다.
 
 The startup list could not be read:
 시작 목록을 읽지 못함:
@@ -8844,6 +9045,9 @@ The Store did not open
 The sums you would otherwise look up on the wiki.
 보통 위키에서 찾는 계산입니다.
 
+The test copy is removed once you close it
+닫으면 시험용 사본이 없어짐
+
 The theme was not applied
 테마를 적용하지 못함
 
@@ -8855,6 +9059,9 @@ The theme was not saved
 
 The trouble is inside your home
 문제는 집 안 네트워크에 있음
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+문제는 공유기 너머에 있습니다. 다시 켜 보고 그대로면 통신사에 물어보세요.
 
 The two were not compared
 둘을 비교하지 못했습니다
@@ -8880,11 +9087,20 @@ The video was not saved
 The videos are back where they were
 영상이 원래 자리로 돌아왔습니다
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+서버와 월드 전체를 휴지통으로 보냅니다. 백업은 옆 폴더에 남습니다.
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+열린 창이 이미 참가하는 중입니다. 답장 코드가 나오면 친구에게 돌려보내세요.
+
 The Windows desktop
 Windows 바탕 화면
 
 The Windows drive is almost full
 Windows 드라이브가 거의 참
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+월드가 {0} 때로 돌아갑니다. 지금 월드를 먼저 백업하므로 되돌아올 수 있습니다.
 
 The world was not backed up
 월드를 백업하지 못했습니다
@@ -8910,17 +9126,32 @@ Themed
 Themes
 테마
 
+There already is something called SleekHub in {0}. Choose another folder.
+{0}에 이미 SleekHub라는 것이 있습니다. 다른 폴더를 고르세요.
+
 There are no mods to check
 확인할 모드가 없습니다
 
 There are no mods to show
 보여 줄 모드가 없습니다
 
+There are no Steam games in your library.
+라이브러리에 Steam 게임이 없습니다.
+
 There are no videos in this folder.
 이 폴더에는 영상이 없습니다.
 
 There is already a demo called {n}.
 {n} 이름의 데모가 이미 있습니다.
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+SleekHub가 만들지 않은 {0} 파일이 이미 있어 그대로 두었습니다.
+
+There is more in this file than it should hold.
+이 파일에 있어야 할 것보다 많은 내용이 있습니다.
+
+There is no crosshair code to paste. Copy one first.
+붙여 넣을 조준선 코드가 없습니다. 먼저 복사하세요.
 
 There is no file for episode {0}
 {0}화 파일이 없음
@@ -8940,11 +9171,20 @@ There is no place to put them yet
 There is no player called {0}.
 {0}이라는 플레이어가 없습니다.
 
+There is no server for this combination of Minecraft and loader.
+이 Minecraft와 로더 조합에 맞는 서버가 없습니다.
+
 There is no {0} in the download.
 다운로드에 {0}이(가) 없습니다.
 
 There is not enough room
 공간이 부족함
+
+There is not enough space for a copy. It needs {0}.
+사본을 둘 공간이 부족합니다. {0} 필요합니다.
+
+There is not enough space. The game needs {0}.
+공간이 부족합니다. 게임에 {0} 필요합니다.
 
 There is nothing behind this link any more.
 이 링크에는 이제 아무것도 없습니다.
@@ -8958,6 +9198,9 @@ There is nothing to save yet
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 확실한 것이 아니라 가능성 있는 원인입니다. 기록만 읽고 아무것도 바꾸지 않습니다.
 
+These are promotions based on how you use the PC.
+PC 사용 방식에 따른 홍보입니다.
+
 These are promotions.
 홍보입니다.
 
@@ -8967,11 +9210,17 @@ These background apps are using a lot right now. Close any you do not need. Slee
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 게임 이름이 붙은 폴더입니다. 안을 확인하고 맞는 것을 고르세요. 고르기 전에는 아무것도 복사하지 않습니다.
 
+These games posted nothing in the last six months.
+지난 6개월 동안 소식이 없는 게임입니다.
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 내가 연 경기에서만 됩니다. Valve나 다른 사람 서버는 무시합니다.
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 시작 프로그램, 저장 공간, 알림을 정돈합니다. 느린 PC가 빨라지지는 않으며 프레임이 늘어난다고 약속하지 않습니다.
+
+They are deleted for good, not moved to the Recycle Bin.
+휴지통을 거치지 않고 완전히 삭제됩니다.
 
 They are in your library now.
 이제 라이브러리에 있습니다.
@@ -8988,6 +9237,9 @@ They go where the games look for them. Saves that are here already are never rep
 They look for updates by themselves.
 스스로 업데이트를 찾습니다.
 
+They need each other, so they cannot be told apart.
+서로 필요해서 어느 쪽인지 가릴 수 없습니다.
+
 Thickness
 두께
 
@@ -9000,6 +9252,9 @@ This backup could not be opened. {0}
 This backup could not be read.
 이 백업을 읽지 못했습니다.
 
+This backup holds things SleekHub never writes, so it was not used.
+SleekHub가 절대 쓰지 않는 내용이 있어 이 백업을 쓰지 않았습니다.
+
 This backup is damaged.
 이 백업은 손상되었습니다.
 
@@ -9011,6 +9266,9 @@ SleekHub에서 되돌릴 수 없습니다.
 
 This change cannot be undone.
 이 변경은 되돌릴 수 없습니다.
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+{0}의 한 줄을 바꿉니다. 먼저 파일 전체를 복사하며 이 페이지에서 되돌릴 수 있습니다.
 
 This changes the memory setting in Prism's own file for this instance.
 이 인스턴스의 메모리 설정을 Prism 파일에서 바꿉니다.
@@ -9027,6 +9285,12 @@ This copy is gone.
 This copy runs from a stick. Its data is in the folder beside it.
 이 사본은 USB에서 실행 중입니다. 데이터는 옆 폴더에 있습니다.
 
+This copy was built from source, so it cannot update itself.
+소스에서 빌드한 것이라 스스로 업데이트할 수 없습니다.
+
+This downloads {0} from Modrinth and CurseForge.
+Modrinth와 CurseForge에서 {0}을(를) 받습니다.
+
 This drive does not report it.
 이 드라이브는 보고하지 않습니다.
 
@@ -9042,6 +9306,9 @@ This file could not be read: {t}
 This file is damaged.
 이 파일은 손상되었습니다.
 
+This file is far too big for a mod list.
+모드 목록이라기에는 너무 큰 파일입니다.
+
 This file is no longer there.
 이 파일은 이제 없습니다.
 
@@ -9051,8 +9318,20 @@ This file was made by a newer SleekHub. Update this one first.
 This file was not made by SleekHub for moving to a new PC.
 SleekHub가 새 PC로 옮기려고 만든 파일이 아닙니다.
 
+This folder has no level.dat, so it is not a complete world.
+level.dat이 없어 온전한 월드가 아닙니다.
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+20GB가 넘어 세이브만 있는 것은 아닌 듯합니다. 더 작은 폴더를 고르세요.
+
+This folder is not there right now. If it is on another drive, connect it.
+지금 이 폴더가 없습니다. 다른 드라이브에 있으면 연결하세요.
+
 This game
 이 게임
+
+This game sits right on the drive, not in a folder of its own.
+이 게임은 자기 폴더가 아니라 드라이브 바로 아래에 있습니다.
 
 This game starts through {0}. Install it, or open it once if you just did.
 이 게임은 {0}(으)로 시작합니다. 설치하거나, 방금 설치했다면 한 번 여세요.
@@ -9060,8 +9339,26 @@ This game starts through {0}. Install it, or open it once if you just did.
 this installation
 이 설치
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+이 설치에는 로더가 없어 모드가 로드되지 않습니다. 리소스 팩은 됩니다.
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+이 설치에는 저장된 조작 설정이 아직 없습니다. Minecraft가 처음 켜질 때 씁니다.
+
+This instance does not say which Minecraft version it uses.
+이 인스턴스는 Minecraft 버전을 밝히지 않습니다.
+
+This instance does not say which {0} version it uses.
+이 인스턴스는 {0} 버전을 밝히지 않습니다.
+
 This instance has none
 이 인스턴스에는 없습니다
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+Counter-Strike가 더는 받지 않는 옛 코드입니다. SleekHub가 새 코드로 바꿨습니다. 옛 방식은 재는 법이 달라 크기가 비슷할 뿐이니 게임에서 확인하세요.
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+Counter-Strike가 더는 받지 않는 옛 코드입니다. SleekHub가 같은 값으로 새로 만들었습니다.
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 조준경 없이 둘러볼 때의 값입니다. 조준경은 대부분 따로 설정이 있고, 마우스 가속은 꺼야 합니다. 반올림하는 게임도 있으니 각각 한 바퀴 돌아 비교하세요.
@@ -9078,20 +9375,41 @@ SleekHub 테마가 아닙니다.
 This is not a test copy.
 시험용 사본이 아닙니다.
 
+This is the middle one of your five times. Click to go again.
+다섯 번 중 가운데 기록입니다. 누르면 다시 합니다.
+
 This is the new PC
 이것이 새 PC
 
 This is the old PC
 이것이 이전 PC
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+종속 항목이 이례적으로 길게 이어져 SleekHub가 멈췄습니다.
+
 This language is not complete yet. What is missing shows in English.
 이 언어는 아직 완성되지 않았습니다. 빠진 부분은 영어로 표시됩니다.
+
+This line of options.txt could not be read.
+options.txt의 이 줄을 읽지 못했습니다.
+
+This list does not say which Minecraft it is for.
+이 목록에는 어느 Minecraft용인지 나와 있지 않습니다.
 
 This list names more than {n} mods.
 목록에 모드가 {n}개 넘게 있습니다.
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+더 새로운 SleekHub로 만든 목록입니다. 읽으려면 SleekHub를 업데이트하세요.
+
 This modpack is no longer on this PC.
 이 모드팩은 이제 이 PC에 없습니다.
+
+This needs a mod loader and at least one mod that is turned on.
+모드 로더와 켜진 모드가 하나 이상 필요합니다.
+
+This needs at least two mods that are turned on.
+켜진 모드가 둘 이상 필요합니다.
 
 This needs Java {0} or newer
 Java {0} 이상 필요
@@ -9102,26 +9420,74 @@ Windows에 속한 패키지입니다.
 This PC
 이 PC
 
+This PC has no other drive to move it to.
+옮길 다른 드라이브가 이 PC에 없습니다.
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+이 PC에는 {0} 있습니다. 대략적인 기준이며 무거운 셰이더나 큰 텍스처 팩은 조금 더 필요할 수 있습니다.
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+안의 내용을 완전히 삭제합니다: {0}. 되돌릴 수 없으니 필요한 것이 없는지 먼저 확인하세요.
+
 This picture could not be opened.
 이 그림을 열지 못했습니다.
 
 This picture has no strong colour
 이 그림에는 강한 색이 없습니다
 
+This puts back the exact setting SleekHub saved before changing it.
+바꾸기 전에 SleekHub가 저장한 설정 그대로 되돌립니다.
+
 This puts back the files replaced {0}.
 {0}에 바뀐 파일을 되돌립니다.
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+{0}의 저장된 키, 마우스, 소리, 조준선, 비디오 설정을 되돌립니다.
+
+This release has to be downloaded by hand.
+이 릴리스는 직접 받아야 합니다.
+
+This round does not count. Click to try it again.
+이번은 빼겠습니다. 눌러서 다시 하세요.
+
+This server has no world yet. Start it once first.
+이 서버에는 아직 월드가 없습니다. 먼저 한 번 켜세요.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 이 서버는 이전부터 돌고 있습니다. SleekHub가 멈추지 않고 닫혀 더는 연결할 수 없습니다. 그대로 놀아도 되고 여기서 끝낼 수도 있습니다.
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+이 서버에는 Java {0}이(가) 필요한데 이 PC에 없습니다. Prism에서 Minecraft {1} 팩을 한 번 켜면 맞는 것을 받습니다.
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+이 모양은 게임이 직접 그려 미리 보기가 없습니다. 코드는 맞습니다.
+
+This SleekHub database was created by a newer version of the app.
+더 새로운 버전의 앱이 만든 SleekHub 데이터베이스입니다.
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+이 값은 {0}(으)로 저장되어 SleekHub가 백업할 수 없으므로 그대로 두었습니다.
+
 This version is no longer offered.
 이 버전은 이제 제공되지 않습니다.
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+이 버전에는 Java {0}이(가) 필요한데 이 PC에 없습니다. Prism에서 Minecraft {1} 팩을 한 번 켜서 맞는 것을 받은 뒤 다시 해 보세요.
+
+This version of Minecraft does not know the key {0}.
+이 Minecraft 버전은 {0} 키를 모릅니다.
 
 This week
 이번 주
 
+This week began on {0}. Counting starts again on {1}.
+이번 주는 {0}에 시작했고 {1}에 새로 셉니다.
+
 This world could not be opened.
 이 월드를 열지 못했습니다.
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+SleekHub가 읽을 수 있는 저장된 땅이 없습니다. 베드락 에디션 월드는 형식이 다릅니다.
 
 Three months
 3개월

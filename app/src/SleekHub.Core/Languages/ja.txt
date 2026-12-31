@@ -8403,8 +8403,26 @@ The copy was not made
 The copy was not renamed
 コピーの名前は変わりませんでした
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+映像を描く {0} でクラッシュしました。多くはドライバー、オーバークロック、ビデオメモリ不足が原因です。
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+ゲームの一部ではない {0} でクラッシュしました。オーバーレイや録画ソフトがこうしたファイルを入れます。
+
+The crash happened in {0}, which plays the sound.
+音を再生する {0} でクラッシュしました。
+
 The crash report has more.
 詳しくはクラッシュレポートにあります。
+
+The current files are kept, so each installation can go back from its Mods tab.
+今のファイルは残るので、各インストールの「Mod」タブで戻せます。
+
+The current files are kept, so you can go back if something breaks.
+今のファイルは残るので、問題が出たら戻せます。
+
+The current files are kept, so you can go back.
+今のファイルは残るので、戻せます。
 
 The demo was not deleted
 デモは削除されませんでした
@@ -8415,17 +8433,53 @@ The demo was not renamed
 The disk is busy
 ディスクが忙しい状態です
 
+The download address is not one of the official ones, so SleekHub did not use it.
+公式のアドレスではないため、使いませんでした。
+
+the download address is not one of the sites' own servers
+ダウンロード元がサイト自身のサーバーではありません
+
+The download arrived damaged. Try again.
+ダウンロードが壊れていました。もう一度試してください。
+
+The download did not match its checksum, so it was thrown away. Try again.
+チェックサムが合わないため破棄しました。もう一度試してください。
+
 the download failed (error {0})
 ダウンロード失敗（エラー {0}）
 
 The download failed (error {0}).
 ダウンロードに失敗しました（エラー {0}）。
 
+the download has an unexpected file name
+ダウンロードのファイル名が予想と違います
+
+the download is far larger than expected
+ダウンロードが予想よりずっと大きいです
+
+The download is far larger than expected.
+ダウンロードが予想よりずっと大きいです。
+
 The download took too long. Try again.
 ダウンロードに時間がかかりすぎました。もう一度試してください。
 
 the download was interrupted
 ダウンロードが中断されました
+
+The download was interrupted. Try again.
+ダウンロードが中断されました。もう一度試してください。
+
+the download was redirected to an unknown server
+不明なサーバーに転送されました
+
+the downloaded file did not match its checksum, so it was discarded
+チェックサムが合わないため破棄しました
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+ゲームが求めたデータをドライブが返しませんでした。故障の前触れかケーブルの緩みかもしれません。
+
+The drive has {0} free, and this backup may need {1}.
+空きは {0} ですが、このバックアップには {1} 必要かもしれません。
 
 The drive is full
 ドライブがいっぱいです
@@ -8460,6 +8514,9 @@ The file goes to the Recycle Bin.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 ファイルに入るのはゲーム名と入力した名前だけです。プレイ時間や PC の情報は含みません。
 
+the file is in use. Close the game and try again
+ファイルが使用中です。ゲームを閉じて試してください
+
 The file is larger than it says.
 ファイルが表記より大きいです。
 
@@ -8472,11 +8529,23 @@ The file is outside this installation.
 the file is outside this instance
 このインスタンスの外のファイルです
 
+The file is written once the game is closed.
+ゲームを閉じたあとに書き込みます。
+
 The file itself is still there.
 ファイル自体は残っています。
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+この行のファイルは正しくダウンロードか保存ができていません。その Mod を入れ直してください。
+
+The file on the site is not the one your friend has.
+サイトのファイルは友だちのものと違います。
+
 The file on the website is too large.
 サイトのファイルが大きすぎます。
+
+The file was moved or deleted. Add it again from its new place.
+ファイルが移動か削除されました。新しい場所から追加し直してください。
 
 The file was not made
 ファイルを作れませんでした
@@ -8502,6 +8571,9 @@ the game
 The game and the programs stay as they are. Only this session goes.
 ゲームとプログラムはそのままで、このセッションだけを消します。
 
+The game asked for more memory than was left.
+残りより多くのメモリをゲームが求めました。
+
 The game closed unexpectedly
 ゲームが突然終了しました
 
@@ -8526,6 +8598,9 @@ The game is not installed
 The game is still where it was.
 ゲームは元の場所のままです。
 
+The game made a mistake it could not recover from
+回復できないエラーがゲームで起きました
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 {0} が必要です。数年前のパッケージに含まれ、Microsoft が今も配布しています。{1} 版を選んでください。
 
@@ -8535,11 +8610,29 @@ The game needs {0}. That is part of a free package from Microsoft. Install the {
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 {0} が必要です。Windows には入っていません。Microsoft の無料 DirectX パッケージ（2010 年 6 月）で、今の DirectX に加えて入ります。
 
+The game ran into an error of its own and closed
+ゲーム自身のエラーで終了しました
+
+The game ran out of a small, special piece of memory
+小さな特別なメモリ領域が足りなくなりました
+
+The game stays installed and none of its files are touched. It only leaves this library.
+ゲームはインストールされたままで、ファイルにも触れません。このライブラリから外れるだけです。
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+Mod を 1 つずつ外してもクラッシュしました。複数の Mod か、メモリ不足など別の原因です。「ログ」タブで分かるかもしれません。Mod はすべてオンに戻しました。
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+ゲームが Windows に応答しなくなりました。多くはドライブ、インターネット、重なったプログラムを待っていたためです。
+
 The game stopped itself
 ゲームが自分で終了しました
 
 The game's cfg folder was not found.
 ゲームの cfg フォルダーが見つかりません。
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+ゲームのファイルがありません：{0}。移動かアンインストールされたのかもしれません。
 
 The game's files could not be read
 ゲームのファイルを読めませんでした
@@ -8553,14 +8646,29 @@ The game's program is damaged
 The game's program is missing
 ゲームのプログラムがありません
 
+The game's settings folder is gone. Start the game once, then try again.
+ゲームの設定フォルダーがありません。一度起動してから試してください。
+
 The graphics card is at its limit
 グラフィックボードが限界です
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+SleekHub が知るゲームなしで、グラフィックボードが {n}% です。
 
 The graphics card is very hot
 グラフィックボードがとても熱いです
 
 The graphics card stopped answering
 グラフィックボードが応答しなくなりました
+
+The graphics context could not be created
+グラフィックコンテキストを作れませんでした
+
+The graphics driver does not report a temperature to Windows.
+グラフィックドライバーが温度を Windows に伝えていません。
+
+The installed package does not match the request.
+インストール済みのパッケージが要求と一致しません。
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 インターネット側は Cloudflare の 1.1.1.1 と Google の 8.8.8.8 に問い合わせます。ゲームのサーバーはもっと遠いことがあり、数値はふつう高くなります。ダウンロード速度は測りません。
@@ -8580,11 +8688,17 @@ The land is the same as now
 The last six months of 1 Steam game
 Steam ゲーム 1 本の直近 6 か月
 
+The last six months of {0}, the ones you played most recently out of {n}.
+{n} 本のうち最近遊んだ {0} の、この 6 か月分です。
+
 The last six months of {0}.
 {0} の直近 6 か月。
 
 The last six months of {n} Steam games
 Steam ゲーム {n} 本の直近 6 か月
+
+The latest release has no readable version number.
+最新リリースのバージョン番号が読めません。
 
 The launch link is not valid.
 起動用リンクが正しくありません。
@@ -8595,11 +8709,17 @@ The launcher did not open
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 移動はランチャーが行う必要があります。ほかの方法で動かすとゲームを見失います。
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+このゲームのランチャーがないか、一度開いて初期設定を終える必要があります。
+
 The library was not taken over
 ライブラリを引き継げませんでした
 
 The limit was not saved
 上限は保存されませんでした
+
+The lines right after this name the error and often the mod involved.
+この直後の行に、エラーと、多くは関係する Mod が出ています。
 
 The link could not be reached. Check your internet connection.
 リンクに接続できません。インターネット接続を確認してください。
@@ -8625,17 +8745,32 @@ The list is saved
 The list of themes could not be read.
 テーマの一覧を読めませんでした。
 
+The list on the page says why, with a link for each.
+ページの一覧に理由とそれぞれのリンクがあります。
+
 The list was not copied
 リストはコピーされませんでした
 
 The list was not saved
 リストは保存されませんでした
 
+The loader is setting up the server. This takes a minute or two
+ローダーがサーバーを準備しています。1、2 分かかります
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+ローダーのインストーラーが失敗しました（コード {0}）。最後の出力は SleekHub のログにあります。
+
+The loader's site took too long to answer. Try again.
+ローダーのサイトの応答が遅すぎました。もう一度試してください。
+
 The log did not open
 ログが開きませんでした
 
 The log does not say which mod it was.
 ログからはどの MOD かわかりません。
+
+The menu button opens the full-screen view; F11 does too.
+メニューボタンで全画面表示になります。F11 でも同じです。
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Minecraft Launcher は全バージョンの Mod を 1 つのフォルダーに置くため、どれに合わせるか指定が必要です。
@@ -8648,6 +8783,9 @@ Mod が {0} に対応していません。
 
 The mod inside SleekHub is damaged.
 SleekHub 内の Mod が壊れています。
+
+The mod needs Minecraft {0} or newer with {1}.
+Minecraft {0} 以降と {1} が必要な Mod です。
 
 The mod was not turned off
 Mod をオフにできませんでした
@@ -8676,11 +8814,20 @@ MOD はそろいませんでした
 The mods were not put back
 MOD は戻りませんでした
 
+The new instance appears here by itself once it is created.
+新しいインスタンスは、できると自動でここに出ます。
+
 The new place is inside the old one.
 新しい場所が古い場所の中にあります。
 
+the new version is already in the folder
+新しいバージョンはすでにフォルダーにあります
+
 The newest 40 of {n}.
 {n} 件中の新しい 40 件。
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+古いフォルダーはごみ箱にあります。空にすると容量が戻ります。
 
 The old world is back
 古いワールドを戻しました
@@ -8712,17 +8859,35 @@ The picture was not saved
 The picture was not used
 画像は使われませんでした
 
+The power saver plan holds the processor back on purpose.
+省電力プランは CPU をわざと抑えます。
+
 The practice file was not written
 練習ファイルは書き込まれませんでした
 
 The previous folder is still at {0}.
 前のフォルダーは {0} に残っています。
 
+The processor does not know a command the game uses
+ゲームが使う命令に CPU が対応していません
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+CPU は {n}% で、そのうち {1} が {n2}% です。
+
 The processor is busy
 CPU が忙しい状態です
 
 The processor is very hot
 CPU がとても熱いです
+
+The program in the download is far larger than expected.
+ダウンロードに入っているプログラムが予想よりずっと大きいです。
+
+The program in the download is not the version it says it is.
+ダウンロードに入っているプログラムのバージョンが表記と違います。
+
+The program it points to no longer exists.
+指しているプログラムはもうありません。
 
 The Recycle Bin did not open
 ごみ箱が開きませんでした
@@ -8757,11 +8922,20 @@ The saved list is not valid.
 The saved original value is damaged.
 保存した元の値が壊れています。
 
+The saved shortcut is missing, so it cannot be put back.
+保存したショートカットがないため、戻せません。
+
+The saved start type is not one an ordinary service has.
+保存された開始の種類が通常のサービスのものではありません。
+
 The saved startup entry is not valid.
 保存したスタートアップ項目が正しくありません。
 
 The saves belong to games that this SleekHub does not know yet.
 この SleekHub がまだ知らないゲームのセーブです。
+
+The saves of {0} are backed up from now on
+これから {0} のセーブをバックアップします
 
 The saves of {0} were not backed up
 {0} のセーブをバックアップできませんでした
@@ -8784,11 +8958,26 @@ The scan stopped
 The screenshot was not deleted
 スクリーンショットは削除されませんでした
 
+The second level has to be higher than the first.
+2 つ目の値は 1 つ目より高くしてください。
+
+The server could not be downloaded. Check your internet connection.
+サーバーをダウンロードできませんでした。インターネット接続を確認してください。
+
+The server did not finish saving within a minute.
+1 分以内にサーバーの保存が終わりませんでした。
+
 The server did not start
 サーバーが起動しませんでした
 
 The server does not stop
 サーバーが止まりません
+
+The server is starting or stopping. Back it up once it is done.
+サーバーは起動中か停止中です。終わってからバックアップしてください。
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+サーバーが自分で止まりました（コード {0}）。理由は多くの場合コンソールの最後の行にあります。
 
 The server was not deleted
 サーバーは削除されませんでした
@@ -8823,14 +9012,26 @@ The shortcut is no longer there.
 The show did not open
 作品が開きませんでした
 
+The signed-in user's settings are not loaded.
+サインイン中のユーザーの設定が読み込まれていません。
+
+the site gave no checksum, so the file cannot be verified
+サイトにチェックサムがなく、ファイルを確認できません
+
 The site no longer lists it.
 サイトにはもう載っていません。
+
+The skin could not be downloaded. Check your internet connection.
+スキンをダウンロードできませんでした。インターネット接続を確認してください。
 
 The skin was not deleted
 スキンは削除されませんでした
 
 The skin was not renamed
 スキンの名前は変わりませんでした
+
+The space in use stayed about the same or went down.
+使用量はほぼ同じか、減りました。
 
 The startup list could not be read:
 スタートアップ一覧を読めませんでした：
@@ -8844,6 +9045,9 @@ The Store did not open
 The sums you would otherwise look up on the wiki.
 ふだん Wiki で調べる計算です。
 
+The test copy is removed once you close it
+閉じるとテスト用コピーは削除されます
+
 The theme was not applied
 テーマを適用できませんでした
 
@@ -8855,6 +9059,9 @@ The theme was not saved
 
 The trouble is inside your home
 原因は家の中のネットワークです
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+問題はルーターより先です。再起動しても変わらなければ、プロバイダーに聞いてください。
 
 The two were not compared
 2 つは比較されませんでした
@@ -8880,11 +9087,20 @@ The video was not saved
 The videos are back where they were
 動画を元の場所に戻しました
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+サーバーをワールドごとごみ箱に移します。バックアップは隣のフォルダーに残ります。
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+開いたウィンドウはもう参加を始めています。返信コードが出たら友だちに送り返してください。
+
 The Windows desktop
 Windows のデスクトップ
 
 The Windows drive is almost full
 Windows のドライブがほぼいっぱいです
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+ワールドが {0} の状態になります。先に今のワールドをバックアップするので、戻せます。
 
 The world was not backed up
 ワールドはバックアップされませんでした
@@ -8910,17 +9126,32 @@ Themed
 Themes
 テーマ
 
+There already is something called SleekHub in {0}. Choose another folder.
+{0} にはすでに SleekHub という名前のものがあります。別のフォルダーを選んでください。
+
 There are no mods to check
 確認する MOD がありません
 
 There are no mods to show
 表示する MOD がありません
 
+There are no Steam games in your library.
+ライブラリに Steam のゲームがありません。
+
 There are no videos in this folder.
 このフォルダーに動画はありません。
 
 There is already a demo called {n}.
 {n} という名前のデモはすでにあります。
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+SleekHub が作ったものではない {0} がすでにあるため、触れていません。
+
+There is more in this file than it should hold.
+このファイルには想定より多くのものが入っています。
+
+There is no crosshair code to paste. Copy one first.
+貼り付けるクロスヘアコードがありません。先にコピーしてください。
 
 There is no file for episode {0}
 第 {0} 話のファイルがありません
@@ -8940,11 +9171,20 @@ There is no place to put them yet
 There is no player called {0}.
 {0} というプレイヤーはいません。
 
+There is no server for this combination of Minecraft and loader.
+この Minecraft とローダーの組み合わせに合うサーバーはありません。
+
 There is no {0} in the download.
 ダウンロードに {0} が入っていません。
 
 There is not enough room
 空きが足りません
+
+There is not enough space for a copy. It needs {0}.
+コピーの空きが足りません。{0} 必要です。
+
+There is not enough space. The game needs {0}.
+空きが足りません。ゲームに {0} 必要です。
 
 There is nothing behind this link any more.
 このリンク先にはもう何もありません。
@@ -8958,6 +9198,9 @@ There is nothing to save yet
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 考えられる原因であり、確実ではありません。記録を読むだけで何も変えません。
 
+These are promotions based on how you use the PC.
+PC の使い方にもとづく宣伝です。
+
 These are promotions.
 宣伝です。
 
@@ -8967,11 +9210,17 @@ These background apps are using a lot right now. Close any you do not need. Slee
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 ゲーム名のついたフォルダーです。中を確かめて正しいものを選んでください。選ぶまで何もコピーしません。
 
+These games posted nothing in the last six months.
+この 6 か月に投稿がないゲームです。
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 自分がホストする試合だけで使えます。Valve や他の人のサーバーでは無視されます。
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 スタートアップ、容量、通知を整えます。遅い PC が速くなるわけではなく、フレームが増えるとも約束しません。
+
+They are deleted for good, not moved to the Recycle Bin.
+ごみ箱に入らず、完全に削除されます。
 
 They are in your library now.
 ライブラリに入りました。
@@ -8988,6 +9237,9 @@ They go where the games look for them. Saves that are here already are never rep
 They look for updates by themselves.
 自分で更新を探します。
 
+They need each other, so they cannot be told apart.
+互いに必要としているため、どちらか区別できません。
+
 Thickness
 太さ
 
@@ -9000,6 +9252,9 @@ This backup could not be opened. {0}
 This backup could not be read.
 このバックアップを読めませんでした。
 
+This backup holds things SleekHub never writes, so it was not used.
+SleekHub が書き込まない内容が入っているため、使いませんでした。
+
 This backup is damaged.
 このバックアップは壊れています。
 
@@ -9011,6 +9266,9 @@ SleekHub からは元に戻せません。
 
 This change cannot be undone.
 この変更は元に戻せません。
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+{0} の 1 行を変えます。先にファイル全体をコピーし、このページで元に戻せます。
 
 This changes the memory setting in Prism's own file for this instance.
 このインスタンスのメモリ設定を Prism のファイルで変えます。
@@ -9027,6 +9285,12 @@ This copy is gone.
 This copy runs from a stick. Its data is in the folder beside it.
 このコピーは USB メモリから動いています。データは隣のフォルダーです。
 
+This copy was built from source, so it cannot update itself.
+ソースからビルドしたものなので、自動更新できません。
+
+This downloads {0} from Modrinth and CurseForge.
+Modrinth と CurseForge から {0} をダウンロードします。
+
 This drive does not report it.
 このドライブは報告しません。
 
@@ -9042,6 +9306,9 @@ This file could not be read: {t}
 This file is damaged.
 このファイルは壊れています。
 
+This file is far too big for a mod list.
+Mod 一覧にしては大きすぎるファイルです。
+
 This file is no longer there.
 このファイルはもうありません。
 
@@ -9051,8 +9318,20 @@ This file was made by a newer SleekHub. Update this one first.
 This file was not made by SleekHub for moving to a new PC.
 SleekHub の引っ越し用ファイルではありません。
 
+This folder has no level.dat, so it is not a complete world.
+level.dat がないため、完全なワールドではありません。
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+20 GB を超えるため、セーブだけではなさそうです。もっと小さいフォルダーを選んでください。
+
+This folder is not there right now. If it is on another drive, connect it.
+このフォルダーは今ありません。別のドライブにあるなら接続してください。
+
 This game
 このゲーム
+
+This game sits right on the drive, not in a folder of its own.
+専用フォルダーではなく、ドライブの直下に置かれたゲームです。
 
 This game starts through {0}. Install it, or open it once if you just did.
 {0} から起動するゲームです。入れるか、入れたばかりなら一度開いてください。
@@ -9060,8 +9339,26 @@ This game starts through {0}. Install it, or open it once if you just did.
 this installation
 このインストール
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+ローダーがないため Mod は動きません。リソースパックは使えます。
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+操作設定がまだ保存されていません。Minecraft を最初に起動すると書き込まれます。
+
+This instance does not say which Minecraft version it uses.
+使っている Minecraft のバージョンが分からないインスタンスです。
+
+This instance does not say which {0} version it uses.
+使っている {0} のバージョンが分からないインスタンスです。
+
 This instance has none
 このインスタンスにはありません
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+Counter-Strike で使えなくなった古いコードなので、新しいものに変換しました。測り方が違うため大きさは近いだけです。ゲームで確認してください。
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+Counter-Strike で使えなくなった古いコードなので、同じ値で新しく作りました。
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 スコープなしの視点用です。スコープは多くのゲームで別設定です。マウス加速はオフにしてください。丸めるゲームもあるので、それぞれで 1 回転して比べましょう。
@@ -9078,20 +9375,41 @@ SleekHub のテーマではありません。
 This is not a test copy.
 お試し用のコピーではありません。
 
+This is the middle one of your five times. Click to go again.
+5 回の真ん中の記録です。クリックでもう一度。
+
 This is the new PC
 これは新しい PC
 
 This is the old PC
 これは古い PC
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+依存関係が異常に長いため、中止しました。
+
 This language is not complete yet. What is missing shows in English.
 この言語はまだ完成していません。足りない部分は英語で表示されます。
+
+This line of options.txt could not be read.
+options.txt のこの行を読めませんでした。
+
+This list does not say which Minecraft it is for.
+どの Minecraft 用か書かれていない一覧です。
 
 This list names more than {n} mods.
 一覧の Mod が {n} 個を超えています。
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+新しい SleekHub で作られた一覧です。読むには SleekHub を更新してください。
+
 This modpack is no longer on this PC.
 この Mod パックはもうこの PC にありません。
+
+This needs a mod loader and at least one mod that is turned on.
+Mod ローダーと、オンの Mod が 1 つ以上必要です。
+
+This needs at least two mods that are turned on.
+オンの Mod が 2 つ以上必要です。
 
 This needs Java {0} or newer
 Java {0} 以降が必要です
@@ -9102,26 +9420,74 @@ Windows の一部のパッケージです。
 This PC
 この PC
 
+This PC has no other drive to move it to.
+移動先になる別のドライブがありません。
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+この PC は {0} です。目安なので、重いシェーダーや大きなテクスチャパックではもう少し必要かもしれません。
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+中身を完全に削除します：{0}。元に戻せないので、必要なものがないか先に確認してください。
+
 This picture could not be opened.
 この画像を開けませんでした。
 
 This picture has no strong colour
 この画像には強い色がありません
 
+This puts back the exact setting SleekHub saved before changing it.
+変更前に保存した設定にそのまま戻します。
+
 This puts back the files replaced {0}.
 {0} に置き換えたファイルを戻します。
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+{0} の保存済みのキー、マウス、音、クロスヘア、映像の設定を戻します。
+
+This release has to be downloaded by hand.
+このリリースは手動でダウンロードしてください。
+
+This round does not count. Click to try it again.
+この回は数えません。クリックでやり直せます。
+
+This server has no world yet. Start it once first.
+まだワールドがありません。先に一度起動してください。
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 このサーバーは前回から動いたままです。止めずに SleekHub が閉じたため、もう操作できません。遊ぶことはでき、ここで終了もできます。
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+Java {0} が必要ですが、この PC にありません。Prism で Minecraft {1} のパックを一度起動すると、合うものが入ります。
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+ゲーム側で描く形なのでプレビューはありません。コードは正しいです。
+
+This SleekHub database was created by a newer version of the app.
+新しいバージョンの SleekHub が作ったデータベースです。
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+{0} 形式の値でバックアップできないため、変更していません。
+
 This version is no longer offered.
 このバージョンはもう配布されていません。
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+Java {0} が必要ですが、この PC にありません。Prism で Minecraft {1} のパックを一度起動すると入るので、もう一度試してください。
+
+This version of Minecraft does not know the key {0}.
+このバージョンの Minecraft は {0} キーに対応していません。
 
 This week
 今週
 
+This week began on {0}. Counting starts again on {1}.
+今週は {0} に始まり、{1} に数え直します。
+
 This world could not be opened.
 このワールドを開けませんでした。
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+読み取れる地形データがありません。統合版のワールドは別の形式です。
 
 Three months
 3 か月

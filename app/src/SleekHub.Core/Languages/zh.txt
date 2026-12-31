@@ -8403,8 +8403,26 @@ The copy was not made
 The copy was not renamed
 副本没有重命名
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+崩溃发生在负责绘制画面的 {0} 中。常见原因是驱动、超频或显存不足。
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+崩溃发生在 {0} 中，它不属于游戏。叠加层和录制软件会把这类文件放进游戏。
+
+The crash happened in {0}, which plays the sound.
+崩溃发生在播放声音的 {0} 中。
+
 The crash report has more.
 崩溃报告中有更多信息。
+
+The current files are kept, so each installation can go back from its Mods tab.
+当前文件会保留，因此每个安装都可从其“模组”标签页恢复。
+
+The current files are kept, so you can go back if something breaks.
+当前文件会保留，出问题时可以恢复。
+
+The current files are kept, so you can go back.
+当前文件会保留，可以恢复。
 
 The demo was not deleted
 演示没有删除
@@ -8415,17 +8433,53 @@ The demo was not renamed
 The disk is busy
 磁盘繁忙
 
+The download address is not one of the official ones, so SleekHub did not use it.
+下载地址不是官方地址，因此 SleekHub 没有使用。
+
+the download address is not one of the sites' own servers
+下载地址不属于这些网站自己的服务器
+
+The download arrived damaged. Try again.
+下载的文件已损坏。请重试。
+
+The download did not match its checksum, so it was thrown away. Try again.
+下载内容与校验和不符，已丢弃。请重试。
+
 the download failed (error {0})
 下载失败（错误 {0}）
 
 The download failed (error {0}).
 下载失败（错误 {0}）。
 
+the download has an unexpected file name
+下载的文件名不符合预期
+
+the download is far larger than expected
+下载内容远大于预期
+
+The download is far larger than expected.
+下载内容远大于预期。
+
 The download took too long. Try again.
 下载超时，请重试。
 
 the download was interrupted
 下载中断
+
+The download was interrupted. Try again.
+下载中断。请重试。
+
+the download was redirected to an unknown server
+下载被重定向到未知服务器
+
+the downloaded file did not match its checksum, so it was discarded
+下载的文件与校验和不符，已丢弃
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+驱动器没有返回游戏请求的数据。可能是驱动器即将损坏或线缆松动。
+
+The drive has {0} free, and this backup may need {1}.
+驱动器剩余 {0}，此备份可能需要 {1}。
 
 The drive is full
 驱动器已满
@@ -8460,6 +8514,9 @@ The file goes to the Recycle Bin.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 文件只包含游戏名称和你输入的名字，不含时长或电脑信息。
 
+the file is in use. Close the game and try again
+文件正在使用。请关闭游戏后重试
+
 The file is larger than it says.
 文件比其声明的更大。
 
@@ -8472,11 +8529,23 @@ The file is outside this installation.
 the file is outside this instance
 文件不在此实例中
 
+The file is written once the game is closed.
+游戏关闭后写入该文件。
+
 The file itself is still there.
 文件本身还在。
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+此行中的文件未正确下载或保存。请重新安装该模组。
+
+The file on the site is not the one your friend has.
+网站上的文件与你朋友的不同。
+
 The file on the website is too large.
 网站上的文件太大。
+
+The file was moved or deleted. Add it again from its new place.
+文件已移动或删除。请从新位置重新添加。
 
 The file was not made
 文件未生成
@@ -8502,6 +8571,9 @@ the game
 The game and the programs stay as they are. Only this session goes.
 游戏和程序保持不变，只删除此场景。
 
+The game asked for more memory than was left.
+游戏请求的内存超过了剩余量。
+
 The game closed unexpectedly
 游戏意外关闭
 
@@ -8526,6 +8598,9 @@ The game is not installed
 The game is still where it was.
 游戏仍在原处。
 
+The game made a mistake it could not recover from
+游戏出现了无法恢复的错误
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 游戏需要 {0}，来自比现在早几年的组件包。Microsoft 仍提供下载，请选 {1} 版本。
 
@@ -8535,11 +8610,29 @@ The game needs {0}. That is part of a free package from Microsoft. Install the {
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 游戏需要 {0}。Windows 不自带这些文件。Microsoft 2010 年 6 月的免费 DirectX 包会在现有 DirectX 之外添加它们。
 
+The game ran into an error of its own and closed
+游戏自身出错并关闭
+
+The game ran out of a small, special piece of memory
+游戏耗尽了一小块特殊内存
+
+The game stays installed and none of its files are touched. It only leaves this library.
+游戏仍保持安装，文件不受影响，只是从此库中移除。
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+依次去掉每个模组后游戏仍会崩溃。可能是多个模组共同造成，或其他原因，如内存不足。“日志”标签页可能有线索。所有模组已重新开启。
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+游戏停止响应 Windows。通常是在等待什么：驱动器、网络或覆盖在游戏上的程序。
+
 The game stopped itself
 游戏自行停止
 
 The game's cfg folder was not found.
 找不到游戏的 cfg 文件夹。
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+缺少游戏文件：{0}。可能已移动或卸载。
 
 The game's files could not be read
 无法读取游戏文件
@@ -8553,14 +8646,29 @@ The game's program is damaged
 The game's program is missing
 游戏程序缺失
 
+The game's settings folder is gone. Start the game once, then try again.
+游戏的设置文件夹不见了。启动一次游戏后重试。
+
 The graphics card is at its limit
 显卡已达极限
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+没有 SleekHub 已知的游戏运行，但显卡占用为 {n}%。
 
 The graphics card is very hot
 显卡温度很高
 
 The graphics card stopped answering
 显卡停止响应
+
+The graphics context could not be created
+无法创建图形上下文
+
+The graphics driver does not report a temperature to Windows.
+显卡驱动不向 Windows 报告温度。
+
+The installed package does not match the request.
+已安装的软件包与请求不符。
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 互联网部分询问两个公共服务器：Cloudflare 的 1.1.1.1 和 Google 的 8.8.8.8。游戏服务器可能更远，数值通常更高。不测量下载速度。
@@ -8580,11 +8688,17 @@ The land is the same as now
 The last six months of 1 Steam game
 1 款 Steam 游戏的最近六个月
 
+The last six months of {0}, the ones you played most recently out of {n}.
+{n} 个中你最近玩的 {0} 在过去六个月的消息。
+
 The last six months of {0}.
 {0} 的最近六个月。
 
 The last six months of {n} Steam games
 {n} 款 Steam 游戏的最近六个月
+
+The latest release has no readable version number.
+最新发布没有可读的版本号。
 
 The launch link is not valid.
 启动链接无效。
@@ -8595,11 +8709,17 @@ The launcher did not open
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 必须由启动器来移动。若由其他程序移动文件，启动器会找不到游戏。
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+此游戏的启动器未安装，或需要打开一次以完成设置。
+
 The library was not taken over
 游戏库未接收
 
 The limit was not saved
 上限没有保存
+
+The lines right after this name the error and often the mod involved.
+紧接其后的几行会指出错误，通常还有相关模组。
 
 The link could not be reached. Check your internet connection.
 无法访问链接。请检查网络连接。
@@ -8625,17 +8745,32 @@ The list is saved
 The list of themes could not be read.
 无法读取主题列表。
 
+The list on the page says why, with a link for each.
+页面上的列表说明了原因，并附有各自的链接。
+
 The list was not copied
 列表没有复制
 
 The list was not saved
 列表没有保存
 
+The loader is setting up the server. This takes a minute or two
+加载器正在设置服务器，需要一两分钟
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+加载器的安装程序失败（代码 {0}）。其最后输出在 SleekHub 日志中。
+
+The loader's site took too long to answer. Try again.
+加载器网站响应超时。请重试。
+
 The log did not open
 日志没有打开
 
 The log does not say which mod it was.
 日志没有说明是哪个模组。
+
+The menu button opens the full-screen view; F11 does too.
+菜单键可打开全屏视图，F11 也可以。
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Minecraft Launcher 把所有版本的模组放在同一文件夹，因此 SleekHub 需要知道以哪个版本为准。
@@ -8648,6 +8783,9 @@ The mod does not support {0}.
 
 The mod inside SleekHub is damaged.
 SleekHub 内的模组已损坏。
+
+The mod needs Minecraft {0} or newer with {1}.
+该模组需要 Minecraft {0} 或更高版本并搭配 {1}。
 
 The mod was not turned off
 模组未关闭
@@ -8676,11 +8814,20 @@ The mods were not matched
 The mods were not put back
 模组没有恢复
 
+The new instance appears here by itself once it is created.
+新实例创建后会自动出现在这里。
+
 The new place is inside the old one.
 新位置在旧位置内。
 
+the new version is already in the folder
+新版本已在文件夹中
+
 The newest 40 of {n}.
 {n} 个中最新的 40 个。
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+旧文件夹在回收站中。清空后即可释放空间。
 
 The old world is back
 旧世界已恢复
@@ -8712,17 +8859,35 @@ The picture was not saved
 The picture was not used
 图片没有使用
 
+The power saver plan holds the processor back on purpose.
+节能计划会有意限制处理器。
+
 The practice file was not written
 练习文件没有写入
 
 The previous folder is still at {0}.
 之前的文件夹仍在 {0}。
 
+The processor does not know a command the game uses
+处理器不支持游戏使用的某条指令
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+处理器占用 {n}%，其中 {1} 占 {n2}%。
+
 The processor is busy
 处理器繁忙
 
 The processor is very hot
 处理器温度很高
+
+The program in the download is far larger than expected.
+下载中的程序远大于预期。
+
+The program in the download is not the version it says it is.
+下载中的程序与所标版本不符。
+
+The program it points to no longer exists.
+它指向的程序已不存在。
 
 The Recycle Bin did not open
 回收站没有打开
@@ -8757,11 +8922,20 @@ The saved list is not valid.
 The saved original value is damaged.
 保存的原始值已损坏。
 
+The saved shortcut is missing, so it cannot be put back.
+保存的快捷方式不见了，无法恢复。
+
+The saved start type is not one an ordinary service has.
+保存的启动类型不是普通服务所具有的。
+
 The saved startup entry is not valid.
 保存的启动项无效。
 
 The saves belong to games that this SleekHub does not know yet.
 这些存档属于此 SleekHub 尚不认识的游戏。
+
+The saves of {0} are backed up from now on
+从现在起会备份 {0} 的存档
 
 The saves of {0} were not backed up
 {0} 的存档未备份
@@ -8784,11 +8958,26 @@ The scan stopped
 The screenshot was not deleted
 截图没有删除
 
+The second level has to be higher than the first.
+第二级必须高于第一级。
+
+The server could not be downloaded. Check your internet connection.
+无法下载服务器。请检查网络连接。
+
+The server did not finish saving within a minute.
+服务器未能在一分钟内完成保存。
+
 The server did not start
 服务器没有启动
 
 The server does not stop
 服务器停不下来
+
+The server is starting or stopping. Back it up once it is done.
+服务器正在启动或停止。请完成后再备份。
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+服务器自行停止（代码 {0}）。控制台最后几行通常会说明原因。
 
 The server was not deleted
 服务器没有删除
@@ -8823,14 +9012,26 @@ The shortcut is no longer there.
 The show did not open
 剧集没有打开
 
+The signed-in user's settings are not loaded.
+未加载已登录用户的设置。
+
+the site gave no checksum, so the file cannot be verified
+网站未提供校验和，无法验证文件
+
 The site no longer lists it.
 网站已不再列出它。
+
+The skin could not be downloaded. Check your internet connection.
+无法下载皮肤。请检查网络连接。
 
 The skin was not deleted
 皮肤没有删除
 
 The skin was not renamed
 皮肤没有重命名
+
+The space in use stayed about the same or went down.
+已用空间基本不变或有所减少。
 
 The startup list could not be read:
 无法读取启动列表：
@@ -8844,6 +9045,9 @@ The Store did not open
 The sums you would otherwise look up on the wiki.
 平时要上维基查的计算。
 
+The test copy is removed once you close it
+关闭后会移除测试副本
+
 The theme was not applied
 主题未应用
 
@@ -8855,6 +9059,9 @@ The theme was not saved
 
 The trouble is inside your home
 问题出在你家网络内
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+问题出在路由器之外。请重启路由器，若无改善请联系运营商。
 
 The two were not compared
 两者没有比较
@@ -8880,11 +9087,20 @@ The video was not saved
 The videos are back where they were
 视频已回到原处
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+整个服务器及其世界会移到回收站。其备份保留在旁边的文件夹中。
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+打开的窗口已在加入。若显示回复代码，请发回给朋友。
+
 The Windows desktop
 Windows 桌面
 
 The Windows drive is almost full
 Windows 驱动器快满了
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+世界会变回 {0} 时的样子。会先备份现在的世界，以便你返回。
 
 The world was not backed up
 世界没有备份
@@ -8910,17 +9126,32 @@ Themed
 Themes
 主题
 
+There already is something called SleekHub in {0}. Choose another folder.
+{0} 中已有名为 SleekHub 的内容。请选择其他文件夹。
+
 There are no mods to check
 没有可检查的模组
 
 There are no mods to show
 没有可显示的模组
 
+There are no Steam games in your library.
+你的库中没有 Steam 游戏。
+
 There are no videos in this folder.
 这个文件夹里没有视频。
 
 There is already a demo called {n}.
 已有名为 {n} 的录像。
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+已有一个非 SleekHub 创建的 {0} 文件，因此未作改动。
+
+There is more in this file than it should hold.
+此文件包含的内容超出应有范围。
+
+There is no crosshair code to paste. Copy one first.
+没有可粘贴的准星代码。请先复制一个。
 
 There is no file for episode {0}
 没有第 {0} 集的文件
@@ -8940,11 +9171,20 @@ There is no place to put them yet
 There is no player called {0}.
 没有名为 {0} 的玩家。
 
+There is no server for this combination of Minecraft and loader.
+没有适用于此 Minecraft 与加载器组合的服务器。
+
 There is no {0} in the download.
 下载内容中没有 {0}。
 
 There is not enough room
 空间不足
+
+There is not enough space for a copy. It needs {0}.
+空间不足以创建副本。需要 {0}。
+
+There is not enough space. The game needs {0}.
+空间不足。游戏需要 {0}。
 
 There is nothing behind this link any more.
 此链接已无内容。
@@ -8958,6 +9198,9 @@ There is nothing to save yet
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 这些是可能的原因，并不确定。SleekHub 只读取记录，不做更改。
 
+These are promotions based on how you use the PC.
+这些是基于你使用电脑方式的推广。
+
 These are promotions.
 这些是推广内容。
 
@@ -8967,11 +9210,17 @@ These background apps are using a lot right now. Close any you do not need. Slee
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 这些文件夹带有游戏名称。请查看内容后选择正确的。选择之前不会复制任何内容。
 
+These games posted nothing in the last six months.
+这些游戏最近六个月没有发布消息。
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 只在你自己主持的比赛中有效。Valve 和他人的服务器会忽略。
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 这些可整理启动项、存储和提示。不会让慢电脑变快，SleekHub 也不承诺提高帧数。
+
+They are deleted for good, not moved to the Recycle Bin.
+将永久删除，不会移到回收站。
 
 They are in your library now.
 它们已在你的游戏库中。
@@ -8988,6 +9237,9 @@ They go where the games look for them. Saves that are here already are never rep
 They look for updates by themselves.
 它们会自己查找更新。
 
+They need each other, so they cannot be told apart.
+它们互相依赖，因此无法区分。
+
 Thickness
 粗细
 
@@ -9000,6 +9252,9 @@ This backup could not be opened. {0}
 This backup could not be read.
 无法读取此备份。
 
+This backup holds things SleekHub never writes, so it was not used.
+此备份包含 SleekHub 从不写入的内容，因此未使用。
+
 This backup is damaged.
 此备份已损坏。
 
@@ -9011,6 +9266,9 @@ This cannot be undone from SleekHub.
 
 This change cannot be undone.
 此更改无法撤销。
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+这会更改 {0} 中的一行。会先复制整个文件，你可以在此页撤销。
 
 This changes the memory setting in Prism's own file for this instance.
 更改 Prism 自身文件中此实例的内存设置。
@@ -9027,6 +9285,12 @@ This copy is gone.
 This copy runs from a stick. Its data is in the folder beside it.
 此副本从 U 盘运行，数据在旁边的文件夹中。
 
+This copy was built from source, so it cannot update itself.
+此副本由源代码构建，无法自动更新。
+
+This downloads {0} from Modrinth and CurseForge.
+将从 Modrinth 和 CurseForge 下载 {0}。
+
 This drive does not report it.
 这个磁盘不报告它。
 
@@ -9042,6 +9306,9 @@ This file could not be read: {t}
 This file is damaged.
 此文件已损坏。
 
+This file is far too big for a mod list.
+此文件对模组列表来说太大了。
+
 This file is no longer there.
 这个文件已经不在了。
 
@@ -9051,8 +9318,20 @@ This file was made by a newer SleekHub. Update this one first.
 This file was not made by SleekHub for moving to a new PC.
 此文件不是 SleekHub 为换新电脑生成的。
 
+This folder has no level.dat, so it is not a complete world.
+此文件夹没有 level.dat，不是完整的世界。
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+此文件夹超过 20 GB，可能不只是存档。请选择更小的文件夹。
+
+This folder is not there right now. If it is on another drive, connect it.
+此文件夹当前不可用。若在其他驱动器上，请连接它。
+
 This game
 此游戏
+
+This game sits right on the drive, not in a folder of its own.
+此游戏直接位于驱动器根目录，没有自己的文件夹。
 
 This game starts through {0}. Install it, or open it once if you just did.
 此游戏通过 {0} 启动。请安装它；若刚装好，请先打开一次。
@@ -9060,8 +9339,26 @@ This game starts through {0}. Install it, or open it once if you just did.
 this installation
 这个安装
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+此安装没有模组加载器，模组无法加载。资源包仍可使用。
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+此安装尚未保存控制设置。首次启动时 Minecraft 会写入。
+
+This instance does not say which Minecraft version it uses.
+此实例未说明使用的 Minecraft 版本。
+
+This instance does not say which {0} version it uses.
+此实例未说明使用的 {0} 版本。
+
 This instance has none
 这个实例没有
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+这是 Counter-Strike 不再接受的旧代码。SleekHub 已据此生成新代码。旧格式的度量不同，因此大小接近但不精确：请在游戏中确认。
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+这是 Counter-Strike 不再接受的旧代码。SleekHub 已用相同数值生成新代码。
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 这适用于不开镜时的视角。瞄准镜在多数游戏中有单独设置，且应关闭鼠标加速。有些游戏会取整，请在每个游戏中转一圈比较。
@@ -9078,20 +9375,41 @@ This is not a SleekHub theme.
 This is not a test copy.
 这不是测试副本。
 
+This is the middle one of your five times. Click to go again.
+这是你五次成绩的中间值。点击再来一次。
+
 This is the new PC
 这是新电脑
 
 This is the old PC
 这是旧电脑
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+此项目的依赖链异常长，因此 SleekHub 已停止。
+
 This language is not complete yet. What is missing shows in English.
 这种语言尚未全部完成。缺少的部分显示为英语。
+
+This line of options.txt could not be read.
+无法读取 options.txt 的这一行。
+
+This list does not say which Minecraft it is for.
+此列表未说明适用于哪个 Minecraft。
 
 This list names more than {n} mods.
 此列表包含超过 {n} 个模组。
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+此列表由更新版本的 SleekHub 创建。请更新 SleekHub 后读取。
+
 This modpack is no longer on this PC.
 此整合包已不在此电脑上。
+
+This needs a mod loader and at least one mod that is turned on.
+需要模组加载器和至少一个已开启的模组。
+
+This needs at least two mods that are turned on.
+需要至少两个已开启的模组。
 
 This needs Java {0} or newer
 需要 Java {0} 或更高版本
@@ -9102,26 +9420,74 @@ This package is part of Windows.
 This PC
 这台电脑
 
+This PC has no other drive to move it to.
+此电脑没有其他可移动到的驱动器。
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+此电脑有 {0}。这些是经验值：重度光影和大型材质包可能需要更多。
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+这会永久删除其中的内容：{0}。无法撤销，请先检查是否还有需要的东西。
+
 This picture could not be opened.
 无法打开此图片。
 
 This picture has no strong colour
 这张图片没有鲜明的颜色
 
+This puts back the exact setting SleekHub saved before changing it.
+恢复 SleekHub 更改前保存的原设置。
+
 This puts back the files replaced {0}.
 恢复于 {0} 被替换的文件。
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+恢复 {0} 已保存的按键、鼠标、声音、准星和视频设置。
+
+This release has to be downloaded by hand.
+此发布需要手动下载。
+
+This round does not count. Click to try it again.
+本轮不计。点击重试。
+
+This server has no world yet. Start it once first.
+此服务器还没有世界。请先启动一次。
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 此服务器仍在上次的状态下运行。SleekHub 关闭时没有停止它，现在无法与之通信。玩家可继续使用，也可在此结束。
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+此服务器需要 Java {0}，此电脑上未找到。在 Prism 中启动一次 Minecraft {1} 整合包，它会下载正确的版本。
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+此形状由游戏自身绘制，因此没有预览。代码仍是正确的。
+
+This SleekHub database was created by a newer version of the app.
+此 SleekHub 数据库由更新版本的应用创建。
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+该值以 {0} 形式存储，SleekHub 无法备份，因此未更改。
+
 This version is no longer offered.
 此版本已不再提供。
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+此版本需要 Java {0}，此电脑上未找到。在 Prism 中启动一次 Minecraft {1} 整合包以下载正确版本，然后重试。
+
+This version of Minecraft does not know the key {0}.
+此版本的 Minecraft 不认识按键 {0}。
 
 This week
 本周
 
+This week began on {0}. Counting starts again on {1}.
+本周从 {0} 开始，{1} 重新计算。
+
 This world could not be opened.
 无法打开此世界。
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+此世界没有 SleekHub 能读取的已保存地形。基岩版世界使用另一种格式。
 
 Three months
 三个月

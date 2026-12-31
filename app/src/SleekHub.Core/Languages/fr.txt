@@ -8403,8 +8403,26 @@ La copie n'a pas été faite
 The copy was not renamed
 La copie n'a pas été renommée
 
+The crash happened in {0}, which draws the picture. The driver, an overclock or too little graphics memory are the usual causes.
+Le plantage a eu lieu dans {0}, qui dessine l'image. En cause d'habitude : le pilote, un overclocking ou trop peu de mémoire graphique.
+
+The crash happened in {0}, which is not part of the game. Overlays and recorders put files like this into games.
+Le plantage a eu lieu dans {0}, qui ne fait pas partie du jeu. Les overlays et enregistreurs ajoutent ce genre de fichier.
+
+The crash happened in {0}, which plays the sound.
+Le plantage a eu lieu dans {0}, qui joue le son.
+
 The crash report has more.
 Le rapport de plantage en dit plus.
+
+The current files are kept, so each installation can go back from its Mods tab.
+Les fichiers actuels sont gardés, chaque installation peut donc revenir en arrière depuis son onglet Mods.
+
+The current files are kept, so you can go back if something breaks.
+Les fichiers actuels sont gardés, vous pouvez revenir en arrière en cas de problème.
+
+The current files are kept, so you can go back.
+Les fichiers actuels sont gardés, vous pouvez revenir en arrière.
 
 The demo was not deleted
 La démo n'a pas été supprimée
@@ -8415,17 +8433,53 @@ La démo n'a pas été renommée
 The disk is busy
 Le disque est occupé
 
+The download address is not one of the official ones, so SleekHub did not use it.
+L'adresse de téléchargement n'est pas officielle, SleekHub ne l'a donc pas utilisée.
+
+the download address is not one of the sites' own servers
+l'adresse de téléchargement n'est pas un serveur des sites eux-mêmes
+
+The download arrived damaged. Try again.
+Le téléchargement est arrivé abîmé. Réessayez.
+
+The download did not match its checksum, so it was thrown away. Try again.
+Le téléchargement ne correspondait pas à sa somme de contrôle, il a été jeté. Réessayez.
+
 the download failed (error {0})
 le téléchargement a échoué (erreur {0})
 
 The download failed (error {0}).
 Le téléchargement a échoué (erreur {0}).
 
+the download has an unexpected file name
+le téléchargement a un nom de fichier inattendu
+
+the download is far larger than expected
+le téléchargement est bien plus gros que prévu
+
+The download is far larger than expected.
+Le téléchargement est bien plus gros que prévu.
+
 The download took too long. Try again.
 Le téléchargement a pris trop de temps. Réessayez.
 
 the download was interrupted
 le téléchargement a été interrompu
+
+The download was interrupted. Try again.
+Le téléchargement a été interrompu. Réessayez.
+
+the download was redirected to an unknown server
+le téléchargement a été redirigé vers un serveur inconnu
+
+the downloaded file did not match its checksum, so it was discarded
+le fichier téléchargé ne correspondait pas à sa somme de contrôle, il a été jeté
+
+The drive did not give back what the game asked for. This can be a sign of a failing drive or a loose cable.
+Le disque n'a pas rendu ce que le jeu demandait. Cela peut signaler un disque en fin de vie ou un câble mal branché.
+
+The drive has {0} free, and this backup may need {1}.
+Le disque a {0} libres, et cette sauvegarde peut demander {1}.
 
 The drive is full
 Le disque est plein
@@ -8460,6 +8514,9 @@ Le fichier va dans la corbeille.
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 Le fichier contient les noms de vos jeux et le nom que vous tapez. Ni temps de jeu, ni rien sur votre PC.
 
+the file is in use. Close the game and try again
+le fichier est utilisé. Fermez le jeu et réessayez
+
 The file is larger than it says.
 Le fichier est plus gros qu'annoncé.
 
@@ -8472,11 +8529,23 @@ Le fichier est hors de cette installation.
 the file is outside this instance
 le fichier est hors de cette instance
 
+The file is written once the game is closed.
+Le fichier est écrit une fois le jeu fermé.
+
 The file itself is still there.
 Le fichier lui-même est toujours là.
 
+The file named in this line did not download or save correctly. Reinstall that mod.
+Le fichier nommé ici s'est mal téléchargé ou enregistré. Réinstallez ce mod.
+
+The file on the site is not the one your friend has.
+Le fichier du site n'est pas celui de votre ami.
+
 The file on the website is too large.
 Le fichier du site est trop gros.
+
+The file was moved or deleted. Add it again from its new place.
+Le fichier a été déplacé ou supprimé. Rajoutez-le depuis son nouvel emplacement.
 
 The file was not made
 Le fichier n'a pas été créé
@@ -8502,6 +8571,9 @@ le jeu
 The game and the programs stay as they are. Only this session goes.
 Le jeu et les programmes restent. Seule cette session disparaît.
 
+The game asked for more memory than was left.
+Le jeu a demandé plus de mémoire qu'il n'en restait.
+
 The game closed unexpectedly
 Le jeu s'est fermé tout seul
 
@@ -8526,6 +8598,9 @@ Le jeu n'est pas installé
 The game is still where it was.
 Le jeu est toujours à sa place.
 
+The game made a mistake it could not recover from
+Le jeu a fait une erreur dont il n'a pas pu se remettre
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 Le jeu a besoin de {0}, d'un paquet plus ancien de quelques années. Microsoft le propose encore. Prenez la version {1}.
 
@@ -8535,11 +8610,29 @@ Le jeu a besoin de {0}, d'un paquet gratuit de Microsoft. Installez la version {
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 Le jeu a besoin de {0}. Windows n'inclut pas ces fichiers. Le paquet DirectX gratuit de juin 2010 les ajoute à côté du DirectX présent.
 
+The game ran into an error of its own and closed
+Le jeu a rencontré sa propre erreur et s'est fermé
+
+The game ran out of a small, special piece of memory
+Le jeu a manqué d'une petite zone spéciale de mémoire
+
+The game stays installed and none of its files are touched. It only leaves this library.
+Le jeu reste installé et aucun de ses fichiers n'est touché. Il quitte seulement cette bibliothèque.
+
+The game still crashed with each mod in turn left out. More than one mod is causing it, or it is something else, such as too little memory. The Logs tab may say. All mods are back on.
+Le jeu plante encore, chaque mod retiré tour à tour. Plusieurs mods sont en cause, ou autre chose, comme trop peu de mémoire. L'onglet Journaux peut aider. Tous les mods sont réactivés.
+
+The game stopped answering Windows. That is usually something it waited for: the drive, the internet, or a program over the game.
+Le jeu ne répondait plus à Windows. Il attendait souvent quelque chose : le disque, internet ou un programme par-dessus.
+
 The game stopped itself
 Le jeu s'est arrêté lui-même
 
 The game's cfg folder was not found.
 Le dossier cfg du jeu est introuvable.
+
+The game's file is missing: {0}. It may have been moved or uninstalled.
+Le fichier du jeu manque : {0}. Il a peut-être été déplacé ou désinstallé.
 
 The game's files could not be read
 Les fichiers du jeu sont illisibles
@@ -8553,14 +8646,29 @@ Le programme du jeu est abîmé
 The game's program is missing
 Le programme du jeu est introuvable
 
+The game's settings folder is gone. Start the game once, then try again.
+Le dossier de réglages du jeu a disparu. Lancez le jeu une fois, puis réessayez.
+
 The graphics card is at its limit
 La carte graphique est à sa limite
+
+The graphics card is at {n}% without a game that SleekHub knows of.
+La carte graphique est à {n} % sans jeu connu de SleekHub.
 
 The graphics card is very hot
 La carte graphique est très chaude
 
 The graphics card stopped answering
 La carte graphique ne répondait plus
+
+The graphics context could not be created
+Le contexte graphique n'a pas pu être créé
+
+The graphics driver does not report a temperature to Windows.
+Le pilote graphique ne donne pas de température à Windows.
+
+The installed package does not match the request.
+Le paquet installé ne correspond pas à la demande.
 
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 Côté internet, deux serveurs publics sont interrogés : 1.1.1.1 de Cloudflare et 8.8.8.8 de Google. Le serveur d'un jeu peut être plus loin, donc plus lent. Le débit n'est pas mesuré.
@@ -8580,11 +8688,17 @@ Le terrain est le même qu'aujourd'hui
 The last six months of 1 Steam game
 Les six derniers mois de 1 jeu Steam
 
+The last six months of {0}, the ones you played most recently out of {n}.
+Les six derniers mois de {0}, ceux joués le plus récemment sur {n}.
+
 The last six months of {0}.
 Les six derniers mois de {0}.
 
 The last six months of {n} Steam games
 Les six derniers mois de {n} jeux Steam
+
+The latest release has no readable version number.
+La dernière version n'a pas de numéro lisible.
 
 The launch link is not valid.
 Le lien de lancement n'est pas valide.
@@ -8595,11 +8709,17 @@ Le launcher ne s'est pas ouvert
 The launcher has to do the moving. If anything else moves the files, it loses track of the game.
 C'est au launcher de déplacer. Si autre chose déplace les fichiers, il perd le jeu de vue.
 
+The launcher this game belongs to is not installed, or needs to be opened once to finish setting up.
+Le launcher de ce jeu n'est pas installé, ou doit être ouvert une fois pour finir sa configuration.
+
 The library was not taken over
 La bibliothèque n'a pas été reprise
 
 The limit was not saved
 La limite n'a pas été enregistrée
+
+The lines right after this name the error and often the mod involved.
+Les lignes juste après nomment l'erreur et souvent le mod en cause.
 
 The link could not be reached. Check your internet connection.
 Le lien est injoignable. Vérifiez votre connexion.
@@ -8625,17 +8745,32 @@ La liste est enregistrée
 The list of themes could not be read.
 La liste des thèmes n'a pas pu être lue.
 
+The list on the page says why, with a link for each.
+La liste de la page dit pourquoi, avec un lien pour chacun.
+
 The list was not copied
 La liste n'a pas été copiée
 
 The list was not saved
 La liste n'a pas été enregistrée
 
+The loader is setting up the server. This takes a minute or two
+Le chargeur prépare le serveur. Cela prend une minute ou deux
+
+The loader's own installer failed (code {0}). Its last words are in SleekHub's log.
+L'installateur du chargeur a échoué (code {0}). Ses derniers mots sont dans le journal de SleekHub.
+
+The loader's site took too long to answer. Try again.
+Le site du chargeur a mis trop de temps à répondre. Réessayez.
+
 The log did not open
 Le journal ne s'est pas ouvert
 
 The log does not say which mod it was.
 Le journal ne dit pas de quel mod il s'agit.
+
+The menu button opens the full-screen view; F11 does too.
+Le bouton menu ouvre l'affichage plein écran, F11 aussi.
 
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 Le Minecraft Launcher garde les mods de toutes les versions dans un seul dossier : SleekHub doit savoir laquelle viser.
@@ -8648,6 +8783,9 @@ Le mod ne prend pas en charge {0}.
 
 The mod inside SleekHub is damaged.
 Le mod inclus dans SleekHub est abîmé.
+
+The mod needs Minecraft {0} or newer with {1}.
+Le mod demande Minecraft {0} ou plus récent avec {1}.
 
 The mod was not turned off
 Le mod n'a pas été désactivé
@@ -8676,11 +8814,20 @@ Les mods n'ont pas été alignés
 The mods were not put back
 Les mods n'ont pas été remis
 
+The new instance appears here by itself once it is created.
+La nouvelle instance apparaît ici d'elle-même une fois créée.
+
 The new place is inside the old one.
 Le nouvel endroit est dans l'ancien.
 
+the new version is already in the folder
+la nouvelle version est déjà dans le dossier
+
 The newest 40 of {n}.
 Les 40 plus récents sur {n}.
+
+The old folder is in the Recycle Bin. Empty it to get the space.
+L'ancien dossier est dans la Corbeille. Videz-la pour récupérer l'espace.
 
 The old world is back
 L'ancien monde est de retour
@@ -8712,17 +8859,35 @@ L'image n'a pas été enregistrée
 The picture was not used
 L'image n'a pas été utilisée
 
+The power saver plan holds the processor back on purpose.
+Le mode Économies d'énergie bride exprès le processeur.
+
 The practice file was not written
 Le fichier d'entraînement n'a pas été écrit
 
 The previous folder is still at {0}.
 L'ancien dossier est toujours dans {0}.
 
+The processor does not know a command the game uses
+Le processeur ne connaît pas une commande utilisée par le jeu
+
+The processor is at {n}%, and {1} uses {n2}% of it.
+Le processeur est à {n} %, dont {n2} % pour {1}.
+
 The processor is busy
 Le processeur est occupé
 
 The processor is very hot
 Le processeur est très chaud
+
+The program in the download is far larger than expected.
+Le programme téléchargé est bien plus gros que prévu.
+
+The program in the download is not the version it says it is.
+Le programme téléchargé n'est pas la version annoncée.
+
+The program it points to no longer exists.
+Le programme visé n'existe plus.
 
 The Recycle Bin did not open
 La corbeille ne s'est pas ouverte
@@ -8757,11 +8922,20 @@ La liste enregistrée n'est pas valide.
 The saved original value is damaged.
 La valeur d'origine enregistrée est abîmée.
 
+The saved shortcut is missing, so it cannot be put back.
+Le raccourci sauvegardé manque, il ne peut donc pas être remis.
+
+The saved start type is not one an ordinary service has.
+Le type de démarrage sauvegardé n'est pas celui d'un service ordinaire.
+
 The saved startup entry is not valid.
 L'entrée de démarrage enregistrée n'est pas valide.
 
 The saves belong to games that this SleekHub does not know yet.
 Ces sauvegardes sont de jeux que ce SleekHub ne connaît pas encore.
+
+The saves of {0} are backed up from now on
+Les sauvegardes de {0} sont copiées à partir de maintenant
 
 The saves of {0} were not backed up
 Les sauvegardes de {0} n'ont pas été copiées
@@ -8784,11 +8958,26 @@ L'analyse s'est arrêtée
 The screenshot was not deleted
 La capture n'a pas été supprimée
 
+The second level has to be higher than the first.
+Le second niveau doit être plus haut que le premier.
+
+The server could not be downloaded. Check your internet connection.
+Le serveur n'a pas pu être téléchargé. Vérifiez votre connexion internet.
+
+The server did not finish saving within a minute.
+Le serveur n'a pas fini d'enregistrer en une minute.
+
 The server did not start
 Le serveur n'a pas démarré
 
 The server does not stop
 Le serveur ne s'arrête pas
+
+The server is starting or stopping. Back it up once it is done.
+Le serveur démarre ou s'arrête. Sauvegardez-le ensuite.
+
+The server stopped by itself (code {0}). The last lines of the console usually say why.
+Le serveur s'est arrêté tout seul (code {0}). Les dernières lignes de la console disent souvent pourquoi.
 
 The server was not deleted
 Le serveur n'a pas été supprimé
@@ -8823,14 +9012,26 @@ Le raccourci n'existe plus.
 The show did not open
 La série ne s'est pas ouverte
 
+The signed-in user's settings are not loaded.
+Les réglages de l'utilisateur connecté ne sont pas chargés.
+
+the site gave no checksum, so the file cannot be verified
+le site n'a pas donné de somme de contrôle, le fichier est invérifiable
+
 The site no longer lists it.
 Le site ne la liste plus.
+
+The skin could not be downloaded. Check your internet connection.
+Le skin n'a pas pu être téléchargé. Vérifiez votre connexion internet.
 
 The skin was not deleted
 Le skin n'a pas été supprimé
 
 The skin was not renamed
 Le skin n'a pas été renommé
+
+The space in use stayed about the same or went down.
+L'espace utilisé est resté à peu près le même ou a baissé.
 
 The startup list could not be read:
 La liste de démarrage est illisible :
@@ -8844,6 +9045,9 @@ Le Store ne s'est pas ouvert
 The sums you would otherwise look up on the wiki.
 Les calculs que vous chercheriez sur le wiki.
 
+The test copy is removed once you close it
+La copie d'essai est supprimée quand vous la fermez
+
 The theme was not applied
 Le thème n'a pas été appliqué
 
@@ -8855,6 +9059,9 @@ Le thème n'a pas été enregistré
 
 The trouble is inside your home
 Le souci est chez vous
+
+The trouble is past your router. Restart it, and if that changes nothing, ask your provider.
+Le problème est au-delà de votre box. Redémarrez-la, et si rien ne change, demandez à votre opérateur.
 
 The two were not compared
 Les deux n'ont pas été comparés
@@ -8880,11 +9087,20 @@ La vidéo n'a pas été enregistrée
 The videos are back where they were
 Les vidéos sont revenues à leur place
 
+The whole server with its world goes to the Recycle Bin. Its backups stay in the folder next to it.
+Tout le serveur et son monde vont à la Corbeille. Ses sauvegardes restent dans le dossier d'à côté.
+
+The window that opens is joining already. If it shows a reply code, send that back to your friend.
+La fenêtre ouverte rejoint déjà la partie. Si elle montre un code de réponse, renvoyez-le à votre ami.
+
 The Windows desktop
 Le bureau de Windows
 
 The Windows drive is almost full
 Le disque de Windows est presque plein
+
+The world becomes what it was on {0}. The world of now is backed up first, so you can return to it.
+Le monde redevient ce qu'il était le {0}. Celui de maintenant est d'abord sauvegardé, vous pourrez y revenir.
 
 The world was not backed up
 Le monde n'a pas été sauvegardé
@@ -8910,17 +9126,32 @@ Thématique
 Themes
 Thèmes
 
+There already is something called SleekHub in {0}. Choose another folder.
+Il y a déjà quelque chose nommé SleekHub dans {0}. Choisissez un autre dossier.
+
 There are no mods to check
 Il n'y a pas de mods à vérifier
 
 There are no mods to show
 Il n'y a pas de mods à montrer
 
+There are no Steam games in your library.
+Il n'y a pas de jeux Steam dans votre bibliothèque.
+
 There are no videos in this folder.
 Il n'y a pas de vidéos dans ce dossier.
 
 There is already a demo called {n}.
 Une démo s'appelle déjà {n}.
+
+There is already a file called {0} that SleekHub did not make, so it was left alone.
+Un fichier {0} que SleekHub n'a pas créé existe déjà, il n'a donc pas été touché.
+
+There is more in this file than it should hold.
+Ce fichier contient plus qu'il ne devrait.
+
+There is no crosshair code to paste. Copy one first.
+Aucun code de viseur à coller. Copiez-en un d'abord.
 
 There is no file for episode {0}
 Aucun fichier pour l'épisode {0}
@@ -8940,11 +9171,20 @@ Il n'y a pas encore d'endroit où les mettre
 There is no player called {0}.
 Aucun joueur ne s'appelle {0}.
 
+There is no server for this combination of Minecraft and loader.
+Il n'y a pas de serveur pour ce couple Minecraft et chargeur.
+
 There is no {0} in the download.
 Il n'y a pas de {0} dans le téléchargement.
 
 There is not enough room
 Il n'y a pas assez de place
+
+There is not enough space for a copy. It needs {0}.
+Pas assez de place pour une copie. Il faut {0}.
+
+There is not enough space. The game needs {0}.
+Pas assez de place. Le jeu demande {0}.
 
 There is nothing behind this link any more.
 Il n'y a plus rien derrière ce lien.
@@ -8958,6 +9198,9 @@ Il n'y a encore rien à enregistrer
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 Ce sont des causes probables, pas certaines. SleekHub lit seulement ce qui a été noté et ne change rien.
 
+These are promotions based on how you use the PC.
+Ce sont des promotions basées sur votre usage du PC.
+
 These are promotions.
 Ce sont des promotions.
 
@@ -8967,11 +9210,17 @@ Ces applis en arrière-plan consomment beaucoup. Fermez celles dont vous n'avez 
 These folders carry the game's name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
 Ces dossiers portent le nom du jeu. Regardez dedans, puis prenez le bon. Rien n'est copié avant votre choix.
 
+These games posted nothing in the last six months.
+Ces jeux n'ont rien publié ces six derniers mois.
+
 These only work in a match you host. Valve's servers and other people's ignore them.
 Ne marchent que dans une partie que vous hébergez. Les serveurs de Valve et des autres les ignorent.
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 Remet de l'ordre au démarrage, sur le disque et dans les suggestions. Un PC lent ne deviendra pas rapide, et SleekHub ne promet pas plus d'images par seconde.
+
+They are deleted for good, not moved to the Recycle Bin.
+Ils sont supprimés définitivement, sans passer par la Corbeille.
 
 They are in your library now.
 Ils sont maintenant dans votre bibliothèque.
@@ -8988,6 +9237,9 @@ Elles vont là où les jeux les cherchent. Celles déjà ici ne sont jamais remp
 They look for updates by themselves.
 Elles cherchent leurs mises à jour toutes seules.
 
+They need each other, so they cannot be told apart.
+Ils ont besoin l'un de l'autre, impossible donc de les départager.
+
 Thickness
 Épaisseur
 
@@ -9000,6 +9252,9 @@ Cette sauvegarde n'a pas pu être ouverte. {0}
 This backup could not be read.
 Cette sauvegarde est illisible.
 
+This backup holds things SleekHub never writes, so it was not used.
+Cette sauvegarde contient des choses que SleekHub n'écrit jamais, elle n'a donc pas été utilisée.
+
 This backup is damaged.
 Cette sauvegarde est abîmée.
 
@@ -9011,6 +9266,9 @@ Ceci ne peut pas être annulé depuis SleekHub.
 
 This change cannot be undone.
 Ce changement est irréversible.
+
+This changes one line in {0}. The whole file is copied first, and you can undo it on this page.
+Une ligne de {0} change. Le fichier entier est d'abord copié, et vous pouvez annuler sur cette page.
 
 This changes the memory setting in Prism's own file for this instance.
 Change la mémoire dans le fichier de Prism pour cette instance.
@@ -9027,6 +9285,12 @@ Cette copie n'existe plus.
 This copy runs from a stick. Its data is in the folder beside it.
 Cette copie tourne depuis une clé. Ses données sont dans le dossier à côté.
 
+This copy was built from source, so it cannot update itself.
+Cette copie a été compilée depuis le code source, elle ne peut donc pas se mettre à jour.
+
+This downloads {0} from Modrinth and CurseForge.
+Cela télécharge {0} depuis Modrinth et CurseForge.
+
 This drive does not report it.
 Ce disque ne l'indique pas.
 
@@ -9042,6 +9306,9 @@ Ce fichier est illisible : {t}
 This file is damaged.
 Ce fichier est abîmé.
 
+This file is far too big for a mod list.
+Ce fichier est bien trop gros pour une liste de mods.
+
 This file is no longer there.
 Ce fichier n'est plus là.
 
@@ -9051,8 +9318,20 @@ Ce fichier vient d'un SleekHub plus récent. Mettez d'abord celui-ci à jour.
 This file was not made by SleekHub for moving to a new PC.
 Ce fichier n'a pas été fait par SleekHub pour passer à un nouveau PC.
 
+This folder has no level.dat, so it is not a complete world.
+Ce dossier n'a pas de level.dat, ce n'est donc pas un monde complet.
+
+This folder holds more than 20 GB, so it is probably not just saves. Choose a smaller folder.
+Ce dossier dépasse 20 Go, il ne contient sans doute pas que des sauvegardes. Choisissez-en un plus petit.
+
+This folder is not there right now. If it is on another drive, connect it.
+Ce dossier est absent pour l'instant. S'il est sur un autre disque, branchez-le.
+
 This game
 Ce jeu
+
+This game sits right on the drive, not in a folder of its own.
+Ce jeu est à la racine du disque, pas dans son propre dossier.
 
 This game starts through {0}. Install it, or open it once if you just did.
 Ce jeu démarre via {0}. Installez-le, ou ouvrez-le une fois si vous venez de le faire.
@@ -9060,8 +9339,26 @@ Ce jeu démarre via {0}. Installez-le, ou ouvrez-le une fois si vous venez de le
 this installation
 cette installation
 
+This installation has no mod loader, so mods would not load. Resource packs still work.
+Cette installation n'a pas de chargeur, les mods ne marcheraient pas. Les packs de ressources, si.
+
+This installation has not saved any controls yet. Minecraft writes them the first time you start it.
+Cette installation n'a pas encore de commandes enregistrées. Minecraft les écrit au premier lancement.
+
+This instance does not say which Minecraft version it uses.
+Cette instance n'indique pas sa version de Minecraft.
+
+This instance does not say which {0} version it uses.
+Cette instance n'indique pas sa version de {0}.
+
 This instance has none
 Cette instance n'en a pas
+
+This is an old code, which Counter-Strike no longer takes. SleekHub made a new one from it. The old kind measured differently, so sizes are close, not exact: check them in the game.
+C'est un vieux code, que Counter-Strike n'accepte plus. SleekHub en a fait un nouveau. L'ancien mesurait autrement, les tailles sont donc proches, pas exactes : vérifiez en jeu.
+
+This is an older code, which Counter-Strike no longer takes. SleekHub made a new one with the same values.
+C'est un ancien code, que Counter-Strike n'accepte plus. SleekHub en a fait un nouveau avec les mêmes valeurs.
 
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 C'est pour regarder sans lunette. Les lunettes ont en général leur propre réglage, et l'accélération de la souris doit être désactivée. Certains jeux arrondissent : faites un tour complet dans chacun et comparez.
@@ -9078,20 +9375,41 @@ Ce n'est pas un thème SleekHub.
 This is not a test copy.
 Ce n'est pas une copie de test.
 
+This is the middle one of your five times. Click to go again.
+C'est le temps médian de vos cinq essais. Cliquez pour recommencer.
+
 This is the new PC
 C'est le nouveau PC
 
 This is the old PC
 C'est l'ancien PC
 
+This item has an unusually long dependency chain, so SleekHub stopped.
+Cet élément a une chaîne de dépendances inhabituellement longue, SleekHub s'est donc arrêté.
+
 This language is not complete yet. What is missing shows in English.
 Cette langue n'est pas encore complète. Ce qui manque s'affiche en anglais.
+
+This line of options.txt could not be read.
+Cette ligne d'options.txt est illisible.
+
+This list does not say which Minecraft it is for.
+Cette liste ne dit pas pour quel Minecraft elle est faite.
 
 This list names more than {n} mods.
 Cette liste contient plus de {n} mods.
 
+This list was made by a newer SleekHub. Update SleekHub to read it.
+Cette liste vient d'un SleekHub plus récent. Mettez SleekHub à jour pour la lire.
+
 This modpack is no longer on this PC.
 Ce modpack n'est plus sur ce PC.
+
+This needs a mod loader and at least one mod that is turned on.
+Il faut un chargeur de mods et au moins un mod activé.
+
+This needs at least two mods that are turned on.
+Il faut au moins deux mods activés.
 
 This needs Java {0} or newer
 Nécessite Java {0} ou plus récent
@@ -9102,26 +9420,74 @@ Ce paquet fait partie de Windows.
 This PC
 Ce PC
 
+This PC has no other drive to move it to.
+Ce PC n'a pas d'autre disque où le déplacer.
+
+This PC has {0}. These are rules of thumb: heavy shaders and big texture packs can want a little more.
+Ce PC a {0}. Ce sont des repères : des shaders lourds et de gros packs de textures peuvent en vouloir un peu plus.
+
+This permanently deletes what is in it: {0}. It cannot be undone, so check for anything you still want first.
+Cela supprime définitivement le contenu : {0}. C'est irréversible, vérifiez d'abord que rien ne vous manquera.
+
 This picture could not be opened.
 Cette image n'a pas pu être ouverte.
 
 This picture has no strong colour
 Cette image n'a pas de couleur forte
 
+This puts back the exact setting SleekHub saved before changing it.
+Remet le réglage exact que SleekHub avait enregistré avant de le changer.
+
 This puts back the files replaced {0}.
 Remet les fichiers remplacés {0}.
+
+This puts the saved keys, mouse, sound, crosshair and video settings back for {0}.
+Remet les touches, souris, son, viseur et vidéo enregistrés pour {0}.
+
+This release has to be downloaded by hand.
+Cette version doit être téléchargée à la main.
+
+This round does not count. Click to try it again.
+Cette manche ne compte pas. Cliquez pour la refaire.
+
+This server has no world yet. Start it once first.
+Ce serveur n'a pas encore de monde. Démarrez-le une fois d'abord.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 Ce serveur tourne encore d'une session précédente. SleekHub s'est fermé sans l'arrêter et ne peut plus lui parler. On peut y jouer, ou vous pouvez l'arrêter ici.
 
+This server needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one.
+Ce serveur demande Java {0}, introuvable sur ce PC. Lancez une fois un pack Minecraft {1} dans Prism, qui télécharge le bon.
+
+This shape is drawn by the game itself, so there is no preview. The code is right all the same.
+C'est le jeu qui dessine cette forme, il n'y a donc pas d'aperçu. Le code est bon quand même.
+
+This SleekHub database was created by a newer version of the app.
+Cette base de données vient d'une version plus récente de SleekHub.
+
+This value is stored as {0}, which SleekHub cannot back up, so it was left unchanged.
+Cette valeur est stockée en {0}, que SleekHub ne sait pas sauvegarder, elle n'a donc pas changé.
+
 This version is no longer offered.
 Cette version n'est plus proposée.
+
+This version needs Java {0}, and none was found on this PC. Start a Minecraft {1} pack once in Prism, which downloads the right one, and try again.
+Cette version demande Java {0}, introuvable sur ce PC. Lancez une fois un pack Minecraft {1} dans Prism, qui télécharge le bon, et réessayez.
+
+This version of Minecraft does not know the key {0}.
+Cette version de Minecraft ne connaît pas la touche {0}.
 
 This week
 Cette semaine
 
+This week began on {0}. Counting starts again on {1}.
+Cette semaine a commencé le {0}. Le compte repart le {1}.
+
 This world could not be opened.
 Ce monde n'a pas pu être ouvert.
+
+This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
+Ce monde n'a pas de terrain que SleekHub puisse lire. Les mondes de l'édition Bedrock ont un autre format.
 
 Three months
 Trois mois
