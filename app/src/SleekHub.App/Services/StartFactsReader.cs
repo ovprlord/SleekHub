@@ -34,6 +34,7 @@ public static class StartFactsReader
             ServicesOff = dir is null ? [] : Try(() => AntiCheat(dir), []),
             SideBySide = exe is null ? null : SideBySide(exe),
             Crash = crash,
+            SearchPath = Environment.GetEnvironmentVariable("PATH") ?? "",
             Meddlers = [.. Meddlers.Where(m => open.Any(o => Path.GetFileNameWithoutExtension(o.Name).Equals(m.Process, StringComparison.OrdinalIgnoreCase))).Select(m => m.Name).Distinct()],
             Arm = System.Runtime.InteropServices.RuntimeInformation.OSArchitecture == System.Runtime.InteropServices.Architecture.Arm64,
         };

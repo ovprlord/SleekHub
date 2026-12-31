@@ -1,16 +1,115 @@
 # Indonesian. English, then the translation, then an empty line. Texts that are not here show in English.
 
+(from {0})
+(dari {0})
+
+(Prism's default)
+(bawaan Prism)
+
+(value removed)
+(nilai dihapus)
+
+, 1 update ready
+, 1 pembaruan siap
+
+.  Run this while it feels slow, since it can only see what happens during those seconds.
+.  Jalankan saat terasa lambat, karena hanya melihat yang terjadi pada detik-detik itu.
+
+. A CurseForge key in Settings may recognise more
+. Kunci CurseForge di Pengaturan bisa mengenali lebih banyak
+
+1 action
+1 aksi
+
+1 app
+1 aplikasi
+
 1 app starts with Windows
 1 aplikasi mulai bersama Windows
+
+1 app using {1} of memory together.
+1 aplikasi memakai {1} memori.
+
+1 area
+1 area
+
+1 change
+1 perubahan
+
+1 chunk changed since
+1 chunk berubah sejak itu
 
 1 day
 1 hari
 
+1 entry
+1 entri
+
+1 entry, {n1} can be undone
+1 entri, {n1} bisa dibatalkan
+
+1 Epic manifest
+1 manifes Epic
+
+1 Epic manifest could not be read.
+1 manifes Epic tidak bisa dibaca.
+
+1 episode
+1 episode
+
+1 episode watched
+1 episode ditonton
+
+1 error line
+1 baris error
+
+1 error line, 1 warning
+1 baris error, 1 peringatan
+
+1 error line, {n1} warnings
+1 baris error, {n1} peringatan
+
 1 file
 1 file
 
+1 file moved to the Recycle Bin
+1 file dipindahkan ke Keranjang Sampah
+
+1 file not recognised
+1 file tidak dikenali
+
+1 file not recognised, so not checked.
+1 file tidak dikenali, jadi tidak dicek.
+
+1 file not recognised, so not checked. A CurseForge key in Settings may recognise more.
+1 file tidak dikenali, jadi tidak dicek. Kunci CurseForge di Pengaturan bisa mengenali lebih banyak.
+
+1 file skipped because they are in use or changed.
+1 file dilewati karena sedang dipakai atau berubah.
+
+1 file with extra copies, {d} in all.
+1 file dengan salinan lebih, total {d}.
+
+1 full chest or shulker box
+1 peti atau kotak shulker penuh
+
 1 game
 1 game
+
+1 game back in the library
+1 game kembali ke perpustakaan
+
+1 game could not be asked. {1}
+1 game tidak bisa ditanyakan. {1}
+
+1 game, list from {1}
+1 game, daftar dari {1}
+
+1 game, {1} in all.
+1 game, total {1}.
+
+1 game, {1} to download
+1 game, {1} untuk diunduh
 
 1 hour
 1 jam
@@ -18,8 +117,17 @@
 1 hour ago
 1 jam lalu
 
+1 installation
+1 instalasi
+
 1 item
 1 item
+
+1 item finished.
+1 item selesai.
+
+1 key does two things
+1 tombol melakukan dua hal
 
 1 layer
 1 lapisan
@@ -27,8 +135,149 @@
 1 mod
 1 mod
 
+1 mod added
+1 mod ditambahkan
+
+1 mod added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+1 mod ditambahkan. Salin ke instans lain di halaman Mod yang lama membawa paket dan pengaturan.
+
+1 mod could not be found and are listed on the page.
+1 mod tidak ditemukan dan tercantum di halaman.
+
+1 mod could not be found and is listed on the page.
+1 mod tidak ditemukan dan tercantum di halaman.
+
+1 mod could not be looked up, so your friend has to get it by hand.
+1 mod tidak ditemukan, jadi temanmu harus mengambilnya sendiri.
+
+1 mod could not be looked up, so your friend has to get them by hand.
+1 mod tidak ditemukan, jadi temanmu harus mengambilnya sendiri.
+
+1 mod has an update
+1 mod punya pembaruan
+
+1 mod is not known to the sites
+1 mod tidak dikenal situs
+
+1 mod looks abandoned
+1 mod tampak terbengkalai
+
+1 mod matched
+1 mod cocok
+
+1 mod on
+1 mod aktif
+
+1 mod updated
+1 mod diperbarui
+
+1 mod will be copied.
+1 mod akan disalin.
+
+1 older version
+1 versi lama
+
+1 older version in between not shown.
+1 versi di antaranya tidak ditampilkan.
+
+1 picture
+1 gambar
+
+1 pin
+1 sematan
+
+1 play session
+1 sesi main
+
+1 player
+1 pemain
+
+1 protected folder
+1 folder terlindungi
+
+1 save folder
+1 folder save
+
+1 season
+1 musim
+
+1 session
+1 sesi
+
+1 shared key
+1 tombol bersama
+
+1 shared key that are fine
+1 tombol bersama yang aman
+
+1 shared key that is fine
+1 tombol bersama yang aman
+
+1 stack
+1 tumpuk
+
+1 Steam game
+1 game Steam
+
+1 suggestion
+1 saran
+
+1 suggestion. Pick what you want. Nothing changes until you confirm.
+1 saran. Pilih yang kamu mau. Tidak ada yang berubah sampai kamu konfirmasi.
+
+1 thing
+1 hal
+
+1 thing left to do in your notes
+1 hal tersisa di catatanmu
+
+1 thing worth a look.
+1 hal layak dilihat.
+
+1 try
+1 percobaan
+
 1 update
 1 pembaruan
+
+1 update for Minecraft {1}.
+1 pembaruan untuk Minecraft {1}.
+
+1 update in 1 installation.
+1 pembaruan di 1 instalasi.
+
+1 update in {n1} installations.
+1 pembaruan di {n1} instalasi.
+
+1 video
+1 video
+
+1 video in the Recycle Bin
+1 video di Keranjang Sampah
+
+1 video selected, {1}
+1 video dipilih, {1}
+
+1 video, {1} in {2}
+1 video, {1} di {2}
+
+1 warning
+1 peringatan
+
+1 week
+1 minggu
+
+1.  Each friend with SleekHub presses Share my list and sends you the file, for example over Discord.
+1.  Setiap teman yang punya SleekHub menekan Bagikan daftar saya lalu mengirim filenya, misalnya lewat Discord.
+
+1.  In Counter-Strike, start a match of your own under Play › Practice.\n2.  Open the console. If it does not open, turn it on under Settings › Game.\n3.  Paste the commands and press Enter.
+1.  Di Counter-Strike, mulai pertandinganmu sendiri lewat Play › Practice.\n2.  Buka konsol. Kalau tidak terbuka, aktifkan di Settings › Game.\n3.  Tempel perintahnya lalu tekan Enter.
+
+1.  Your modpacks have Sleek Host already. Anything else gets it below.
+1.  Modpack-mu sudah punya Sleek Host. Untuk yang lain ada di bawah.
+
+1. Library
+1. Perpustakaan
 
 1.5 hours
 1,5 jam
@@ -39,11 +288,20 @@
 2 hours
 2 jam
 
+2.  In your world, press Esc, Open to LAN, Start LAN World. A window asks whether to share it.
+2.  Di duniamu, tekan Esc, Buka ke LAN, Mulai Dunia LAN. Sebuah jendela bertanya apakah mau dibagikan.
+
 2.  You add the files here.
 2.  Tambahkan filenya di sini.
 
+2. Saves
+2. Save
+
 3 hours
 3 jam
+
+3.  Send your friend what it shows. An address goes into their server list, and they need no mod. For an invite code they need Sleek Host too, and they send you a reply to paste.
+3.  Kirim yang ditampilkan ke temanmu. Alamat dimasukkan ke daftar servernya, tanpa mod. Untuk kode undangan dia juga butuh Sleek Host dan mengirim balasan untuk kamu tempel.
 
 3.  Tick who is coming, and you see what you can all play.
 3.  Centang siapa yang ikut, lalu lihat apa yang bisa kalian mainkan.
@@ -57,8 +315,20 @@
 30 minutes more
 Tambah 30 menit
 
+3D Builder
+3D Builder
+
+3D Viewer
+Penampil 3D
+
 4 hours
 4 jam
+
+4.  Press Allow when you see their name. Nobody gets in before that.
+4.  Tekan Allow saat melihat namanya. Sebelum itu tidak ada yang bisa masuk.
+
+4. Games to install again
+4. Game untuk dipasang lagi
 
 45 minutes
 45 menit
@@ -75,8 +345,35 @@ Tambah 30 menit
 90 days
 90 hari
 
+A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
+Cadangan adalah salinan zip di folder SleekHub. Memulihkan menambahkannya sebagai dunia baru, jadi tidak ada yang tertimpa.
+
+A cable would help more than anything else.
+Kabel akan paling membantu.
+
 A colour code such as #4F9BFF
 Kode warna seperti #4F9BFF
+
+A copy of what is here now is kept, so you can go back under Settings, Updates and data.
+Salinan yang ada sekarang disimpan, jadi kamu bisa kembali lewat Pengaturan, Pembaruan dan data.
+
+A copy of {0}
+Salinan {0}
+
+A crash report was written during this try.
+Laporan crash ditulis saat percobaan ini.
+
+A file is damaged
+Ada file rusak
+
+A file like this can be changed by hand, so this is for fun between friends.
+File seperti ini bisa diubah manual, jadi ini hanya seru-seruan antar teman.
+
+A file of the game is missing
+Ada file game yang hilang
+
+A file with the old name is already there.
+File dengan nama lama sudah ada.
 
 A folder opens with the skin selected
 Folder terbuka dengan skin terpilih
@@ -84,20 +381,68 @@ Folder terbuka dengan skin terpilih
 A friend invited you
 Teman mengundangmu
 
+A friend makes the pack
+Teman yang membuat paketnya
+
 A game no longer in the library
 Game yang tidak ada lagi di pustaka
 
 A key is saved
 Kunci sudah tersimpan
 
+A legacy, unencrypted remote terminal.
+Terminal jarak jauh lama tanpa enkripsi.
+
+A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
+Mod yang hilang atau ganda menghentikan Minecraft sebelum jendelanya terbuka. Cek paket akan menemukannya.
+
+A mod failed to load: {0}
+Mod gagal dimuat: {0}
+
+A mod or the server needs a newer Java.
+Mod atau server butuh Java yang lebih baru.
+
 A mod that others here need is missing.
 Ada mod kurang yang dibutuhkan mod lain di sini.
+
+a modpack
+modpack
 
 A name for it, such as Before or After cleaning up
 Nama, misalnya Sebelum atau Setelah bersih-bersih
 
+A new instance with the mods that are ready. This one stays as it is.
+Instans baru dengan mod yang sudah siap. Yang ini tetap apa adanya.
+
 A new world
 Dunia baru
+
+A newer shortcut is left alone.
+Pintasan yang lebih baru dibiarkan.
+
+A notification for each new free game and one on its last day. Asks both shops twice a day while SleekHub runs.
+Notifikasi untuk tiap game gratis baru dan satu di hari terakhir. Mengecek kedua toko dua kali sehari selama SleekHub berjalan.
+
+A notification when a game reaches your price, or goes on sale if you set none. Asks Steam twice a day while SleekHub runs.
+Notifikasi saat game mencapai hargamu, atau sedang diskon bila kamu tidak menetapkannya. Mengecek Steam dua kali sehari selama SleekHub berjalan.
+
+A OneDrive link leads to a web page and not to the file, so friends cannot follow it. Dropbox, Google Drive and GitHub links work.
+Tautan OneDrive menuju halaman web, bukan filenya, jadi teman tidak bisa mengikutinya. Tautan Dropbox, Google Drive, dan GitHub bisa.
+
+A pack with 1 mod
+Paket dengan 1 mod
+
+A pack with {n} mods
+Paket dengan {n} mod
+
+a part of the program was not found.
+sebagian program tidak ditemukan.
+
+A part the game needs is missing
+Bagian yang dibutuhkan game hilang
+
+A quiet notification while a game is running. Windows may hold it back in full screen.
+Notifikasi senyap saat game berjalan. Windows mungkin menahannya di layar penuh.
 
 A reasonable number.
 Jumlah yang wajar.
@@ -105,8 +450,20 @@ Jumlah yang wajar.
 A removed game
 Game yang dihapus
 
+A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
+Set mengingat mod mana yang aktif. Berganti hanya menyalakan dan mematikan mod; tidak ada yang diunduh atau dihapus.
+
+A small file for your friend: names, versions and checksums of your mods
+File kecil untuk temanmu: nama, versi, dan checksum mod-mu
+
 A touch of colour in the page and the cards.
 Sedikit warna di halaman dan kartu.
+
+A web address
+Alamat web
+
+A word about last month when a new one begins.
+Sedikit kabar tentang bulan lalu saat bulan baru dimulai.
 
 About
 Tentang
@@ -159,8 +516,17 @@ Tambah game
 Add a game by hand
 Tambah game manual
 
+Add a game to the plan
+Tambah game ke rencana
+
 Add a mod file
 Tambah file mod
+
+Add a note
+Tambah catatan
+
+Add a program
+Tambah program
 
 Add as a file
 Tambah sebagai file
@@ -183,6 +549,18 @@ Tambah kunci
 Add mod files
 Tambah file mod
 
+Add MP3, WAV or other sound files from this PC. They stay where they are.
+Tambahkan MP3, WAV, atau suara lain dari PC ini. Filenya tetap di tempatnya.
+
+Add one of your pins
+Tambah dari sematanmu
+
+Add place
+Tambah tempat
+
+Add skin files you downloaded or drew, or type your own player name to save the skin you wear now.
+Tambahkan skin yang kamu unduh atau gambar, atau ketik nama pemainmu untuk menyimpan skin sekarang.
+
 Add skins
 Tambah skin
 
@@ -192,8 +570,17 @@ Tambah suara
 Add the practice file?
 Tambah file latihan?
 
+Add the ticked ones
+Tambah yang dicentang
+
+Add the web address
+Tambah alamat web
+
 Add them with the command: whitelist add NAME
 Tambahkan dengan perintah: whitelist add NAME
+
+Add to do
+Tambah tugas
 
 Add to favourites
 Tambah ke favorit
@@ -206,6 +593,9 @@ Ditambahkan
 
 Added by you or your PC's maker.
 Ditambahkan olehmu atau pembuat PC.
+
+Added to Prism Launcher next to what is there.
+Ditambahkan ke Prism Launcher di samping yang sudah ada.
 
 Added, but turned off
 Ditambahkan, tapi dimatikan
@@ -225,8 +615,14 @@ Iklan dan saran, tidak ada yang dihapus
 After
 Sesudah
 
+After a game closes, show how long you played.
+Setelah game ditutup, tampilkan lama bermain.
+
 After a time
 Setelah beberapa waktu
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Setelah game ditutup, SleekHub mencari folder tempat save berubah dan menyimpan salinannya. Bisa saja keliru, jadi tab Save menunjukkan temuannya. Pilihanmu sendiri tetap dipakai.
 
 Airing
 Sedang tayang
@@ -273,6 +669,12 @@ Semua uang, beli di mana saja
 Also show games that are no longer installed
 Tampilkan juga game yang sudah dihapus
 
+Always this loud
+Selalu sekeras ini
+
+An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
+Instans Prism kosong untuk diisi mod. SleekHub hanya menawarkan mod yang cocok dan menambahkan yang dibutuhkan.
+
 An hour
 Satu jam
 
@@ -291,8 +693,14 @@ Font apa pun di PC ini.
 Any sale
 Diskon apa pun
 
+App
+Aplikasi
+
 App on this PC
 Aplikasi di PC ini
+
+App volume
+Volume aplikasi
 
 Appearance
 Tampilan
@@ -324,11 +732,20 @@ Menerapkan perubahan…
 Apps
 Aplikasi
 
+As long as this file is here, SleekHub keeps its data in the folder beside it.
+Selama file ini ada di sini, SleekHub menyimpan datanya di folder sebelahnya.
+
 Asked to close…
 Diminta menutup…
 
 Asking GitHub…
 Bertanya ke GitHub…
+
+Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
+Bertanya ke GitHub saat dibuka dan sekali sehari. Tidak ada yang diunduh sampai kamu menekan Perbarui.
+
+Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
+Bertanya ke Steam, Epic, GOG, dan situs yang disematkan. Jika mati, hanya gambar di PC ini yang dipakai.
 
 Average on days played
 Rata-rata pada hari bermain
@@ -369,6 +786,9 @@ Mencadangkan
 Backing up…
 Mencadangkan…
 
+Backlog planner
+Rencana game tertunda
+
 Backup
 Cadangan
 
@@ -390,6 +810,12 @@ Sebelum
 Before and after
 Sebelum dan sesudah
 
+Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
+Sebelum perubahan yang butuh izin administrator. Windows mengizinkan satu tiap 24 jam dan hanya jika Perlindungan Sistem aktif.
+
+Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
+Selain lima terbaru, satu otomatis per hari selama seminggu dan satu per minggu selama dua bulan. Perlu lebih banyak ruang.
+
 Best match
 Paling cocok
 
@@ -401,6 +827,9 @@ Hanya beta
 
 Big covers, made for a controller (F11)
 Sampul besar, dibuat untuk controller (F11)
+
+Big games you have not touched for months.
+Game besar yang berbulan-bulan tidak kamu sentuh.
 
 Biggest
 Terbesar
@@ -425,6 +854,9 @@ Bot yang diam
 
 Break reminder
 Pengingat istirahat
+
+Bring this one back
+Kembalikan yang ini
 
 Brings back games you removed from SleekHub.
 Mengembalikan game yang kamu hapus dari SleekHub.
@@ -453,8 +885,17 @@ Buat sendiri
 Busy
 Sibuk
 
+Buttons and backgrounds follow its cover. A cover without a strong colour keeps yours.
+Tombol dan latar mengikuti sampulnya. Sampul tanpa warna kuat memakai warnamu.
+
 Buttons, switches and charts.
 Tombol, sakelar, dan grafik.
+
+By cable
+Lewat kabel
+
+By time of day
+Menurut waktu
 
 Can be undone
 Bisa diurungkan
@@ -489,11 +930,17 @@ Ubah
 Change it
 Ubah
 
+Change the pack once, and your friends are asked if they want the same mods.
+Ubah paketnya sekali, dan teman-temanmu ditanya apakah mau mod yang sama.
+
 Change the power plan
 Ubah paket daya
 
 Change the refresh rate
 Ubah refresh rate
+
+Change your pack, and friends are asked if they want the same.
+Ubah paketmu, dan teman ditanya apakah mau yang sama.
 
 Check again
 Cek lagi
@@ -551,6 +998,9 @@ Pilih cadangan
 
 Choose a cover
 Pilih sampul
+
+Choose a drive or folder and scan it. Scanning only reads sizes and changes nothing.
+Pilih drive atau folder lalu pindai. Pemindaian hanya membaca ukuran.
 
 Choose a folder
 Pilih folder
@@ -612,8 +1062,14 @@ Pilih game
 Choose the game's program.
 Pilih program gamenya.
 
+Choose the game. SleekHub looks for the usual reasons and changes nothing by itself.
+Pilih gamenya. SleekHub mencari penyebab umum dan tidak mengubah apa pun sendiri.
+
 Choose the other installation first.
 Pilih instalasi yang lain dulu.
+
+Choose where to keep the list
+Pilih tempat daftar
 
 Choose your USB stick or a folder
 Pilih flashdisk atau folder
@@ -635,6 +1091,12 @@ Bersihkan
 
 Clear filters
 Hapus filter
+
+Click a picture to open it. Right-click to copy, find or delete it.
+Klik gambar untuk membukanya. Klik kanan untuk menyalin, mencari, atau menghapus.
+
+Click a sound, or give it keys that work during a game. Playing it again stops it.
+Klik suara, atau beri tombol yang berfungsi saat bermain. Memutarnya lagi menghentikannya.
 
 Click here and press the keys
 Klik di sini lalu tekan tombolnya
@@ -666,6 +1128,9 @@ Tutup
 Close Counter-Strike first
 Tutup Counter-Strike dulu
 
+Close it afterwards
+Tutup setelahnya
+
 Close Prism Launcher first
 Tutup Prism Launcher dulu
 
@@ -677,6 +1142,9 @@ Tutup gamenya dulu.
 
 Close your game first
 Tutup gamemu dulu
+
+Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
+Menutup jendela menyembunyikan SleekHub, bukan keluar, jadi waktu main tetap dihitung.
 
 Co-op, Story, Finished
 Co-op, Cerita, Tamat
@@ -705,6 +1173,9 @@ Kode warna
 Colours and background
 Warna dan latar
 
+Colours of the game I played last
+Warna game yang terakhir dimainkan
+
 Coming next
 Segera hadir
 
@@ -717,14 +1188,29 @@ Perintah disalin
 Commands copied
 Perintah disalin
 
+Common rates are 125, 500 and 1000. The number is what arrives in SleekHub, so a busy PC can make it a little lower than what the mouse sends.
+Nilai umum adalah 125, 500, dan 1000. Angkanya adalah yang sampai di SleekHub, jadi PC yang sibuk bisa menurunkannya sedikit.
+
 Compare
 Bandingkan
 
 Compare it with
 Bandingkan dengan
 
+Compare your month with friends by swapping a small file.
+Bandingkan bulanmu dengan teman lewat file kecil.
+
 Compare your pack with a friend's and get what is missing.
 Bandingkan paketmu dengan milik teman dan ambil yang kurang.
+
+Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
+Membandingkan isi, bukan nama, untuk file di atas 1 MB. Windows, aplikasi, datanya, dan game dilewati karena sengaja menyimpan salinan.
+
+Compares programs, Store apps, startup, the Windows version and the graphics driver's version number once a day. It only looks, and the list stays on this PC.
+Sekali sehari membandingkan program, aplikasi Store, startup, versi Windows, dan nomor versi driver grafis. Hanya melihat, dan daftarnya tetap di PC ini.
+
+Compares the way to your router with the way to the internet, so you know which one to blame.
+Membandingkan jalur ke router dan jalur ke internet, supaya tahu mana yang bermasalah.
 
 Comparing again…
 Membandingkan lagi…
@@ -741,11 +1227,20 @@ Konsol
 Continue
 Lanjutkan
 
+Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
+Lanjutkan membuka episode yang tepat di Crunchyroll jika tautannya diketahui. Netflix tidak punya tautan publik ke episode, jadi membuka serialnya.
+
+Continue opens the show on the service you choose. SleekHub cannot tell whether it is included in your plan or your country.
+Lanjutkan membuka serial di layanan pilihanmu. SleekHub tidak tahu apakah termasuk dalam paket atau negaramu.
+
 Continue playing
 Lanjut bermain
 
 Controller
 Kontroler
+
+Coordinates, codes or anything you want to find again.
+Koordinat, kode, atau apa pun yang ingin kamu temukan lagi.
 
 Copied
 Disalin
@@ -764,6 +1259,9 @@ Salin kode
 
 Copy for Discord
 Salin untuk Discord
+
+Copy it here first, for example with a USB drive. Then go through it from top to bottom.
+Salin dulu ke sini, misalnya dengan flashdisk. Lalu ikuti dari atas ke bawah.
 
 Copy its code
 Salin kodenya
@@ -807,6 +1305,12 @@ Tidak bisa diurungkan
 Could not check everything
 Tidak semua bisa diperiksa
 
+Counted by SleekHub while it was running.
+Dihitung SleekHub selama berjalan.
+
+Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
+Counter-Strike 2 tidak ditemukan di PC ini. Crosshair, perintah latihan, dan opsi peluncuran tetap berfungsi. Pengaturan dan demo muncul setelah dipasang lewat Steam.
+
 CPU temperature
 Suhu prosesor
 
@@ -834,8 +1338,17 @@ Crosshair
 Crosshairs, practice setups, settings and demos.
 Crosshair, latihan, pengaturan, dan demo.
 
+Crunchyroll and Netflix do not share what you watched with other apps, so press Watched after an episode. Your own files are marked by themselves.
+Crunchyroll dan Netflix tidak membagikan tontonanmu ke aplikasi lain, jadi tekan Sudah ditonton setelah satu episode. File milikmu ditandai sendiri.
+
 CurseForge accepted the key.
 CurseForge menerima kuncinya.
+
+CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
+CurseForge memberi kunci gratis kepada orang, bukan aplikasi. Masuk ke konsolnya, salin kunci API, lalu tempel di sini. Kunci dienkripsi untuk akun Windows-mu dan hanya dikirim ke CurseForge.
+
+CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
+CurseForge hanya menjawab aplikasi yang punya kunci. Punyamu gratis dan cuma semenit. Modrinth berfungsi tanpa kunci.
 
 Cut or shrink
 Potong atau kecilkan
@@ -851,6 +1364,9 @@ Gelap
 
 Dark background
 Latar gelap
+
+Dark from
+Gelap mulai
 
 Dashboard and monitoring
 Beranda dan pemantauan
@@ -869,6 +1385,9 @@ Hari bermain
 
 Debloater
 Debloater
+
+Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
+Tentukan berapa lama kamu mau main seminggu. SleekHub memberi tahu sekali dan tidak pernah menutup game.
 
 Delete
 Hapus
@@ -939,6 +1458,9 @@ Jangan matikan
 Done
 Selesai
 
+Done. Your library is here.
+Selesai. Perpustakaanmu sudah di sini.
+
 Dot in the middle
 Titik di tengah
 
@@ -956,6 +1478,15 @@ Unduh dari halamannya
 
 Downloads
 Unduhan
+
+Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
+Mengunduh file server dari Mojang dan situs mod loader. Butuh satu sampai beberapa menit.
+
+Drag to move the map, scroll to zoom.
+Seret untuk menggeser peta, gulir untuk zoom.
+
+Draw fast circles for the report rate, turn the wheel both ways, and press every button.
+Buat lingkaran cepat untuk laju laporan, putar roda ke dua arah, dan tekan semua tombol.
 
 Drive health
 Kesehatan drive
@@ -977,6 +1508,9 @@ Dinamis
 
 Dynamic quadrant
 Kuadran dinamis
+
+Each launcher asks you where to put the game.
+Setiap launcher menanyakan lokasi game.
 
 Each one uses memory from the moment you sign in.
 Masing-masing memakai memori sejak kamu masuk.
@@ -1007,6 +1541,9 @@ Akhiri
 
 End it anyway
 Tetap akhiri
+
+End it now
+Akhiri sekarang
 
 End it, losing unsaved work
 Akhiri, pekerjaan yang belum disimpan hilang
@@ -1059,6 +1596,12 @@ Setiap 5 detik
 Every 90 minutes
 Setiap 90 menit
 
+Every change SleekHub makes is listed here with its original setting, so you can put it back.
+Setiap perubahan SleekHub tercatat di sini beserta pengaturan aslinya, jadi bisa dikembalikan.
+
+Every file is copied and compared. The old folder stays until you have started the game from its new place.
+Setiap file disalin dan dibandingkan. Folder lama tetap ada sampai kamu menjalankan game dari tempat baru.
+
 Every hour
 Setiap jam
 
@@ -1083,14 +1626,23 @@ Semua punya ini
 Everything
 Semuanya
 
+Everything changes as you move it. Nothing here makes text hard to read.
+Semua berubah saat kamu menggesernya. Teks tetap mudah dibaca.
+
 Everything checked looks fine.
 Semua yang dicek baik-baik saja.
+
+Everything here was played in that time, or is a favourite.
+Semua di sini dimainkan dalam waktu itu, atau favorit.
 
 Everything is listed in the Restore Center.
 Semuanya tercatat di Pusat Pemulihan.
 
 Everything is sorted
 Semua sudah rapi
+
+Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
+Semua tetap di PC ini. SleekHub tanpa iklan, akun, dan pelacakan.
 
 Exact change
 Perubahan persisnya
@@ -1121,6 +1673,9 @@ Favorit
 
 Favourites
 Favorit
+
+Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
+Favorit tidak pernah disarankan. SleekHub tidak menghapus apa pun: launcher atau Windows yang mencopotnya.
 
 Files in this folder
 File di folder ini
@@ -1197,6 +1752,9 @@ Mencari tahu yang dibutuhkan…
 Finding out what they need…
 Mencari tahu yang mereka butuhkan…
 
+Finds missing files and packages when a game does not open.
+Menemukan file dan paket yang hilang saat game tidak terbuka.
+
 Finish finding the bad mod first
 Selesaikan dulu pencarian mod bermasalah
 
@@ -1205,6 +1763,9 @@ Selesaikan di Prism Launcher
 
 Finish the search first
 Selesaikan pencarian dulu
+
+Finish this one first
+Selesaikan ini dulu
 
 Finished
 Selesai
@@ -1218,11 +1779,20 @@ Selesai, dengan masalah
 Folder
 Folder
 
+Follow
+Ikuti
+
 Follow recoil
 Ikuti recoil
 
 Font
 Font
+
+For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
+Untuk serial di Lanjutkan, selama SleekHub berjalan. Menanyakan jadwal ke AniList dua kali sehari.
+
+For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates twice a day.
+Untuk serial di Lanjutkan, selama SleekHub berjalan. Menanyakan tanggal baru ke TVmaze dua kali sehari.
 
 For when the game crashes and nothing says why
 Saat game crash dan tidak ada alasannya
@@ -1260,14 +1830,29 @@ Ruang kosong
 Free up space
 Kosongkan ruang
 
+Friend challenge
+Tantangan teman
+
+Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
+Teman hanya mendengar suaranya di obrolan suara jika kamu punya kabel audio virtual: putar ke sana dan pilih sebagai mikrofon di Discord. SleekHub tidak memasangnya.
+
 Friends see the names and addresses
 Teman melihat nama dan alamatnya
 
 From level
 Dari level
 
+From SleekHub’s website. Pick one and it is on. You can change every part of it afterwards.
+Dari situs SleekHub. Pilih satu dan langsung aktif. Setelah itu semuanya bisa diubah.
+
 From Steam's own files on this PC
 Dari file Steam sendiri di PC ini
+
+From your installed games: what fits the time, what you started and what you wanted to play.
+Dari game terpasangmu: yang cocok waktunya, yang sudah dimulai, dan yang ingin kamu mainkan.
+
+from your pins
+dari sematanmu
 
 Full beacon
 Beacon penuh

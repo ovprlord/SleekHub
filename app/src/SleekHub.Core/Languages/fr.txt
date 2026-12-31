@@ -1,16 +1,115 @@
 # French. English, then the translation, then an empty line. Texts that are not here show in English.
 
+(from {0})
+(de {0})
+
+(Prism's default)
+(valeur par défaut de Prism)
+
+(value removed)
+(valeur supprimée)
+
+, 1 update ready
+, 1 mise à jour prête
+
+.  Run this while it feels slow, since it can only see what happens during those seconds.
+.  Lancez-le pendant le ralentissement : il ne voit que ce qui se passe durant ces secondes.
+
+. A CurseForge key in Settings may recognise more
+. Une clé CurseForge dans les Paramètres peut en reconnaître plus
+
+1 action
+1 action
+
+1 app
+1 appli
+
 1 app starts with Windows
 1 appli démarre avec Windows
+
+1 app using {1} of memory together.
+1 appli utilise {1} de mémoire.
+
+1 area
+1 zone
+
+1 change
+1 changement
+
+1 chunk changed since
+1 chunk modifié depuis
 
 1 day
 1 jour
 
+1 entry
+1 entrée
+
+1 entry, {n1} can be undone
+1 entrée, {n1} annulable(s)
+
+1 Epic manifest
+1 manifeste Epic
+
+1 Epic manifest could not be read.
+1 manifeste Epic illisible.
+
+1 episode
+1 épisode
+
+1 episode watched
+1 épisode vu
+
+1 error line
+1 ligne d'erreur
+
+1 error line, 1 warning
+1 ligne d'erreur, 1 avertissement
+
+1 error line, {n1} warnings
+1 ligne d'erreur, {n1} avertissements
+
 1 file
 1 fichier
 
+1 file moved to the Recycle Bin
+1 fichier mis à la Corbeille
+
+1 file not recognised
+1 fichier non reconnu
+
+1 file not recognised, so not checked.
+1 fichier non reconnu, donc non vérifié.
+
+1 file not recognised, so not checked. A CurseForge key in Settings may recognise more.
+1 fichier non reconnu, donc non vérifié. Une clé CurseForge dans les Paramètres peut en reconnaître plus.
+
+1 file skipped because they are in use or changed.
+1 fichier ignoré, car utilisé ou modifié.
+
+1 file with extra copies, {d} in all.
+1 fichier en double, {d} en tout.
+
+1 full chest or shulker box
+1 coffre ou boîte de Shulker plein
+
 1 game
 1 jeu
+
+1 game back in the library
+1 jeu de retour dans la bibliothèque
+
+1 game could not be asked. {1}
+1 jeu n'a pas pu être vérifié. {1}
+
+1 game, list from {1}
+1 jeu, liste de {1}
+
+1 game, {1} in all.
+1 jeu, {1} en tout.
+
+1 game, {1} to download
+1 jeu, {1} à télécharger
 
 1 hour
 1 heure
@@ -18,8 +117,17 @@
 1 hour ago
 il y a 1 heure
 
+1 installation
+1 installation
+
 1 item
 1 élément
+
+1 item finished.
+1 élément terminé.
+
+1 key does two things
+1 touche fait deux choses
 
 1 layer
 1 couche
@@ -27,8 +135,149 @@ il y a 1 heure
 1 mod
 1 mod
 
+1 mod added
+1 mod ajouté
+
+1 mod added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+1 mod ajouté. Copier vers une autre instance, sur la page Mods de l'ancienne, transfère les packs et réglages.
+
+1 mod could not be found and are listed on the page.
+1 mod introuvable, indiqué sur la page.
+
+1 mod could not be found and is listed on the page.
+1 mod introuvable, indiqué sur la page.
+
+1 mod could not be looked up, so your friend has to get it by hand.
+1 mod introuvable, ton ami devra l'obtenir à la main.
+
+1 mod could not be looked up, so your friend has to get them by hand.
+1 mod introuvable, ton ami devra l'obtenir à la main.
+
+1 mod has an update
+1 mod a une mise à jour
+
+1 mod is not known to the sites
+1 mod est inconnu des sites
+
+1 mod looks abandoned
+1 mod semble abandonné
+
+1 mod matched
+1 mod trouvé
+
+1 mod on
+1 mod activé
+
+1 mod updated
+1 mod mis à jour
+
+1 mod will be copied.
+1 mod sera copié.
+
+1 older version
+1 version plus ancienne
+
+1 older version in between not shown.
+1 version intermédiaire non affichée.
+
+1 picture
+1 image
+
+1 pin
+1 épingle
+
+1 play session
+1 session de jeu
+
+1 player
+1 joueur
+
+1 protected folder
+1 dossier protégé
+
+1 save folder
+1 dossier de sauvegardes
+
+1 season
+1 saison
+
+1 session
+1 session
+
+1 shared key
+1 touche partagée
+
+1 shared key that are fine
+1 touche partagée sans souci
+
+1 shared key that is fine
+1 touche partagée sans souci
+
+1 stack
+1 pile
+
+1 Steam game
+1 jeu Steam
+
+1 suggestion
+1 suggestion
+
+1 suggestion. Pick what you want. Nothing changes until you confirm.
+1 suggestion. Choisissez ce que vous voulez. Rien ne change avant votre confirmation.
+
+1 thing
+1 chose
+
+1 thing left to do in your notes
+1 chose à faire dans vos notes
+
+1 thing worth a look.
+1 chose mérite un coup d'œil.
+
+1 try
+1 essai
+
 1 update
 1 mise à jour
+
+1 update for Minecraft {1}.
+1 mise à jour pour Minecraft {1}.
+
+1 update in 1 installation.
+1 mise à jour dans 1 installation.
+
+1 update in {n1} installations.
+1 mise à jour dans {n1} installations.
+
+1 video
+1 vidéo
+
+1 video in the Recycle Bin
+1 vidéo dans la Corbeille
+
+1 video selected, {1}
+1 vidéo choisie, {1}
+
+1 video, {1} in {2}
+1 vidéo, {1} dans {2}
+
+1 warning
+1 avertissement
+
+1 week
+1 semaine
+
+1.  Each friend with SleekHub presses Share my list and sends you the file, for example over Discord.
+1.  Chaque ami qui a SleekHub appuie sur Partager ma liste et vous envoie le fichier, par exemple sur Discord.
+
+1.  In Counter-Strike, start a match of your own under Play › Practice.\n2.  Open the console. If it does not open, turn it on under Settings › Game.\n3.  Paste the commands and press Enter.
+1.  Dans Counter-Strike, lancez votre propre partie dans Play › Practice.\n2.  Ouvrez la console. Si elle ne s'ouvre pas, activez-la dans Settings › Game.\n3.  Collez les commandes et appuyez sur Entrée.
+
+1.  Your modpacks have Sleek Host already. Anything else gets it below.
+1.  Vos modpacks ont déjà Sleek Host. Pour le reste, il est ci-dessous.
+
+1. Library
+1. Bibliothèque
 
 1.5 hours
 1,5 heure
@@ -39,11 +288,20 @@ il y a 1 heure
 2 hours
 2 heures
 
+2.  In your world, press Esc, Open to LAN, Start LAN World. A window asks whether to share it.
+2.  Dans votre monde, appuyez sur Échap, Ouvrir au LAN, Lancer un monde en LAN. Une fenêtre demande s'il faut le partager.
+
 2.  You add the files here.
 2.  Vous ajoutez les fichiers ici.
 
+2. Saves
+2. Sauvegardes de jeu
+
 3 hours
 3 heures
+
+3.  Send your friend what it shows. An address goes into their server list, and they need no mod. For an invite code they need Sleek Host too, and they send you a reply to paste.
+3.  Envoyez à votre ami ce qui s'affiche. Une adresse va dans sa liste de serveurs, sans mod. Pour un code d'invitation, il lui faut aussi Sleek Host et il vous renvoie une réponse à coller.
 
 3.  Tick who is coming, and you see what you can all play.
 3.  Cochez qui vient et vous voyez à quoi vous pouvez tous jouer.
@@ -57,8 +315,20 @@ il y a 1 heure
 30 minutes more
 30 minutes de plus
 
+3D Builder
+3D Builder
+
+3D Viewer
+Visionneuse 3D
+
 4 hours
 4 heures
+
+4.  Press Allow when you see their name. Nobody gets in before that.
+4.  Appuyez sur Allow quand vous voyez son nom. Personne n'entre avant.
+
+4. Games to install again
+4. Jeux à réinstaller
 
 45 minutes
 45 minutes
@@ -75,8 +345,35 @@ il y a 1 heure
 90 days
 90 jours
 
+A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
+Une sauvegarde est une copie zip dans le dossier de SleekHub. La restaurer l'ajoute comme nouveau monde, donc rien n'est écrasé.
+
+A cable would help more than anything else.
+Un câble aiderait plus que tout le reste.
+
 A colour code such as #4F9BFF
 Un code couleur comme #4F9BFF
+
+A copy of what is here now is kept, so you can go back under Settings, Updates and data.
+Une copie de l'état actuel est gardée : vous pouvez revenir en arrière dans Paramètres, Mises à jour et données.
+
+A copy of {0}
+Une copie de {0}
+
+A crash report was written during this try.
+Un rapport de plantage a été écrit pendant cet essai.
+
+A file is damaged
+Un fichier est abîmé
+
+A file like this can be changed by hand, so this is for fun between friends.
+Un tel fichier peut être modifié à la main : c'est juste pour s'amuser entre amis.
+
+A file of the game is missing
+Il manque un fichier du jeu
+
+A file with the old name is already there.
+Un fichier portant l'ancien nom existe déjà.
 
 A folder opens with the skin selected
 Un dossier s'ouvre avec le skin sélectionné
@@ -84,20 +381,68 @@ Un dossier s'ouvre avec le skin sélectionné
 A friend invited you
 Un ami vous a invité
 
+A friend makes the pack
+Un ami fait le pack
+
 A game no longer in the library
 Un jeu qui n'est plus dans la bibliothèque
 
 A key is saved
 Une clé est enregistrée
 
+A legacy, unencrypted remote terminal.
+Un ancien terminal distant non chiffré.
+
+A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
+Un mod manquant ou en double arrête Minecraft avant l'ouverture de sa fenêtre. La vérification du pack le trouve.
+
+A mod failed to load: {0}
+Un mod n'a pas pu se charger : {0}
+
+A mod or the server needs a newer Java.
+Un mod ou le serveur demande une Java plus récente.
+
 A mod that others here need is missing.
 Il manque un mod dont d'autres ont besoin.
+
+a modpack
+un modpack
 
 A name for it, such as Before or After cleaning up
 Un nom, par exemple Avant ou Après le nettoyage
 
+A new instance with the mods that are ready. This one stays as it is.
+Une nouvelle instance avec les mods prêts. Celle-ci ne change pas.
+
 A new world
 Un nouveau monde
+
+A newer shortcut is left alone.
+Un raccourci plus récent n'est pas touché.
+
+A notification for each new free game and one on its last day. Asks both shops twice a day while SleekHub runs.
+Une notification pour chaque nouveau jeu gratuit et une le dernier jour. Consulte les deux boutiques deux fois par jour quand SleekHub tourne.
+
+A notification when a game reaches your price, or goes on sale if you set none. Asks Steam twice a day while SleekHub runs.
+Une notification quand un jeu atteint votre prix, ou est en promo si vous n'en avez pas fixé. Consulte Steam deux fois par jour quand SleekHub tourne.
+
+A OneDrive link leads to a web page and not to the file, so friends cannot follow it. Dropbox, Google Drive and GitHub links work.
+Un lien OneDrive mène à une page web et non au fichier : vos amis ne peuvent pas le suivre. Les liens Dropbox, Google Drive et GitHub fonctionnent.
+
+A pack with 1 mod
+Un pack avec 1 mod
+
+A pack with {n} mods
+Un pack avec {n} mods
+
+a part of the program was not found.
+une partie du programme est introuvable.
+
+A part the game needs is missing
+Il manque un élément nécessaire au jeu
+
+A quiet notification while a game is running. Windows may hold it back in full screen.
+Une notification discrète pendant le jeu. Windows peut la retenir en plein écran.
 
 A reasonable number.
 Un nombre raisonnable.
@@ -105,8 +450,20 @@ Un nombre raisonnable.
 A removed game
 Un jeu retiré
 
+A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
+Un ensemble retient quels mods sont activés. En changer ne fait qu'activer et désactiver des mods ; rien n'est téléchargé ni supprimé.
+
+A small file for your friend: names, versions and checksums of your mods
+Un petit fichier pour votre ami : noms, versions et sommes de contrôle de vos mods
+
 A touch of colour in the page and the cards.
 Une touche de couleur sur la page et les cartes.
+
+A web address
+Une adresse web
+
+A word about last month when a new one begins.
+Un mot sur le mois passé quand un nouveau commence.
 
 About
 À propos
@@ -159,8 +516,17 @@ Ajouter un jeu
 Add a game by hand
 Ajouter un jeu à la main
 
+Add a game to the plan
+Ajouter un jeu au plan
+
 Add a mod file
 Ajouter un fichier de mod
+
+Add a note
+Ajouter une note
+
+Add a program
+Ajouter un programme
 
 Add as a file
 Ajouter en fichier
@@ -183,6 +549,18 @@ Ajouter une clé
 Add mod files
 Ajouter des fichiers de mods
 
+Add MP3, WAV or other sound files from this PC. They stay where they are.
+Ajoutez des MP3, WAV ou autres sons de ce PC. Ils restent où ils sont.
+
+Add one of your pins
+Ajouter une de vos épingles
+
+Add place
+Ajouter un lieu
+
+Add skin files you downloaded or drew, or type your own player name to save the skin you wear now.
+Ajoutez des skins téléchargés ou dessinés, ou tapez votre pseudo pour enregistrer le skin que vous portez.
+
 Add skins
 Ajouter des skins
 
@@ -192,8 +570,17 @@ Ajouter des sons
 Add the practice file?
 Ajouter le fichier d'entraînement ?
 
+Add the ticked ones
+Ajouter les cochés
+
+Add the web address
+Ajouter l'adresse web
+
 Add them with the command: whitelist add NAME
 Ajoutez-les avec la commande : whitelist add NAME
+
+Add to do
+Ajouter une tâche
 
 Add to favourites
 Ajouter aux favoris
@@ -206,6 +593,9 @@ Ajouté
 
 Added by you or your PC's maker.
 Ajouté par vous ou le fabricant du PC.
+
+Added to Prism Launcher next to what is there.
+Ajoutés à Prism Launcher à côté de l'existant.
 
 Added, but turned off
 Ajouté, mais désactivé
@@ -225,8 +615,14 @@ Publicités et suggestions, rien n'est supprimé
 After
 Après
 
+After a game closes, show how long you played.
+Après un jeu, afficher votre temps de jeu.
+
 After a time
 Après un délai
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Après un jeu, SleekHub cherche le dossier où ses sauvegardes ont changé et en garde une copie. Il peut se tromper : l'onglet Sauvegardes montre ce qu'il a trouvé. Vos propres choix sont gardés.
 
 Airing
 En diffusion
@@ -273,6 +669,12 @@ Tout l'argent, achat partout
 Also show games that are no longer installed
 Montrer aussi les jeux désinstallés
 
+Always this loud
+Toujours à ce volume
+
+An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
+Une instance Prism vide à remplir de mods. SleekHub ne propose ensuite que ceux qui vont, et ajoute ce qu'il leur faut.
+
 An hour
 Une heure
 
@@ -291,8 +693,14 @@ Toute police installée sur ce PC.
 Any sale
 Toute promo
 
+App
+Appli
+
 App on this PC
 Application sur ce PC
+
+App volume
+Volume par appli
 
 Appearance
 Apparence
@@ -324,11 +732,20 @@ Application des changements…
 Apps
 Applis
 
+As long as this file is here, SleekHub keeps its data in the folder beside it.
+Tant que ce fichier est ici, SleekHub garde ses données dans le dossier à côté.
+
 Asked to close…
 Fermeture demandée…
 
 Asking GitHub…
 Question à GitHub…
+
+Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
+Demande à GitHub à l'ouverture et une fois par jour. Rien n'est téléchargé avant que vous n'appuyiez sur Mettre à jour.
+
+Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
+Interroge Steam, Epic, GOG et les sites épinglés. Désactivé, SleekHub n'utilise que les images déjà sur ce PC.
 
 Average on days played
 Moyenne des jours joués
@@ -369,6 +786,9 @@ Sauvegarde
 Backing up…
 Sauvegarde…
 
+Backlog planner
+Planning des jeux à finir
+
 Backup
 Sauvegarde
 
@@ -390,6 +810,12 @@ Avant
 Before and after
 Avant et après
 
+Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
+Avant les changements qui demandent les droits d'administrateur. Windows en permet un toutes les 24 heures, si la Protection du système est active.
+
+Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
+En plus des cinq plus récentes, une automatique par jour pendant une semaine et une par semaine pendant deux mois. Il faut plus de place.
+
 Best match
 Meilleurs résultats
 
@@ -401,6 +827,9 @@ Bêta seulement
 
 Big covers, made for a controller (F11)
 Grandes jaquettes, pensées pour la manette (F11)
+
+Big games you have not touched for months.
+Les gros jeux auxquels vous n'avez pas touché depuis des mois.
 
 Biggest
 Plus gros
@@ -425,6 +854,9 @@ Bots immobiles
 
 Break reminder
 Rappel de pause
+
+Bring this one back
+Reprendre celle-ci
 
 Brings back games you removed from SleekHub.
 Fait revenir les jeux que vous avez retirés de SleekHub.
@@ -453,8 +885,17 @@ Créer la vôtre
 Busy
 Occupé
 
+Buttons and backgrounds follow its cover. A cover without a strong colour keeps yours.
+Boutons et fonds suivent sa jaquette. Sans couleur forte, les vôtres restent.
+
 Buttons, switches and charts.
 Boutons, interrupteurs et graphiques.
+
+By cable
+Par câble
+
+By time of day
+Selon l'heure
 
 Can be undone
 Peut être annulé
@@ -489,11 +930,17 @@ Modifier
 Change it
 La changer
 
+Change the pack once, and your friends are asked if they want the same mods.
+Changez le pack une fois, et vos amis choisissent s'ils veulent les mêmes mods.
+
 Change the power plan
 Changer le mode d'alimentation
 
 Change the refresh rate
 Changer la fréquence
+
+Change your pack, and friends are asked if they want the same.
+Changez votre pack, et vos amis choisissent s'ils veulent pareil.
 
 Check again
 Revérifier
@@ -551,6 +998,9 @@ Choisir une sauvegarde
 
 Choose a cover
 Choisir une jaquette
+
+Choose a drive or folder and scan it. Scanning only reads sizes and changes nothing.
+Choisissez un disque ou un dossier et analysez-le. L'analyse lit seulement les tailles.
 
 Choose a folder
 Choisir un dossier
@@ -612,8 +1062,14 @@ Choisir le jeu
 Choose the game's program.
 Choisissez le programme du jeu.
 
+Choose the game. SleekHub looks for the usual reasons and changes nothing by itself.
+Choisissez le jeu. SleekHub cherche les causes habituelles et ne change rien de lui-même.
+
 Choose the other installation first.
 Choisissez d'abord l'autre installation.
+
+Choose where to keep the list
+Choisir où garder la liste
 
 Choose your USB stick or a folder
 Choisissez votre clé USB ou un dossier
@@ -635,6 +1091,12 @@ Effacer
 
 Clear filters
 Effacer les filtres
+
+Click a picture to open it. Right-click to copy, find or delete it.
+Cliquez sur une image pour l'ouvrir. Clic droit pour la copier, la retrouver ou la supprimer.
+
+Click a sound, or give it keys that work during a game. Playing it again stops it.
+Cliquez sur un son, ou donnez-lui des touches qui marchent en jeu. Le relancer l'arrête.
 
 Click here and press the keys
 Cliquez ici et appuyez sur les touches
@@ -666,6 +1128,9 @@ Fermer
 Close Counter-Strike first
 Fermez d'abord Counter-Strike
 
+Close it afterwards
+Fermer ensuite
+
 Close Prism Launcher first
 Fermez d'abord Prism Launcher
 
@@ -677,6 +1142,9 @@ Fermez d'abord le jeu.
 
 Close your game first
 Fermez d'abord votre jeu
+
+Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
+Fermer la fenêtre cache SleekHub au lieu de le quitter : le temps de jeu reste compté.
 
 Co-op, Story, Finished
 Coop, Histoire, Terminé
@@ -705,6 +1173,9 @@ Code couleur
 Colours and background
 Couleurs et fond
 
+Colours of the game I played last
+Couleurs du dernier jeu joué
+
 Coming next
 Bientôt
 
@@ -717,14 +1188,29 @@ Commande copiée
 Commands copied
 Commandes copiées
 
+Common rates are 125, 500 and 1000. The number is what arrives in SleekHub, so a busy PC can make it a little lower than what the mouse sends.
+Les fréquences courantes sont 125, 500 et 1000. Le nombre est ce qui arrive à SleekHub : un PC occupé peut le baisser un peu.
+
 Compare
 Comparer
 
 Compare it with
 Comparer avec
 
+Compare your month with friends by swapping a small file.
+Comparez votre mois avec vos amis en échangeant un petit fichier.
+
 Compare your pack with a friend's and get what is missing.
 Comparez votre pack à celui d'un ami et obtenez ce qui manque.
+
+Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
+Compare le contenu, pas les noms, des fichiers de plus de 1 Mo. Windows, applis, leurs données et jeux sont exclus car leurs copies sont voulues.
+
+Compares programs, Store apps, startup, the Windows version and the graphics driver's version number once a day. It only looks, and the list stays on this PC.
+Compare une fois par jour programmes, applis du Store, démarrage, version de Windows et numéro du pilote graphique. Il ne fait que regarder, et la liste reste sur ce PC.
+
+Compares the way to your router with the way to the internet, so you know which one to blame.
+Compare le trajet jusqu'à votre routeur et celui jusqu'à internet, pour savoir lequel est en cause.
 
 Comparing again…
 Nouvelle comparaison…
@@ -741,11 +1227,20 @@ Console
 Continue
 Continuer
 
+Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
+Continuer ouvre l'épisode exact sur Crunchyroll si son lien est connu. Netflix n'a pas de liens publics par épisode : c'est la série qui s'ouvre.
+
+Continue opens the show on the service you choose. SleekHub cannot tell whether it is included in your plan or your country.
+Continuer ouvre la série sur le service choisi. SleekHub ne sait pas si elle est incluse dans votre offre ou votre pays.
+
 Continue playing
 Continuer à jouer
 
 Controller
 Manette
+
+Coordinates, codes or anything you want to find again.
+Coordonnées, codes ou tout ce que vous voulez retrouver.
 
 Copied
 Copié
@@ -764,6 +1259,9 @@ Copier le code
 
 Copy for Discord
 Copier pour Discord
+
+Copy it here first, for example with a USB drive. Then go through it from top to bottom.
+Copiez-le d'abord ici, par exemple avec une clé USB. Puis suivez de haut en bas.
 
 Copy its code
 Copier son code
@@ -807,6 +1305,12 @@ Impossible d'annuler
 Could not check everything
 Tout n'a pas pu être vérifié
 
+Counted by SleekHub while it was running.
+Compté par SleekHub pendant qu'il tournait.
+
+Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
+Counter-Strike 2 est introuvable sur ce PC. Viseurs, commandes d'entraînement et options de lancement marchent sans. Réglages et démos apparaissent une fois installé via Steam.
+
 CPU temperature
 Température du processeur
 
@@ -834,8 +1338,17 @@ Viseurs
 Crosshairs, practice setups, settings and demos.
 Viseurs, entraînement, réglages et démos.
 
+Crunchyroll and Netflix do not share what you watched with other apps, so press Watched after an episode. Your own files are marked by themselves.
+Crunchyroll et Netflix ne disent pas aux autres applis ce que vous avez vu : appuyez sur Vu après un épisode. Vos propres fichiers sont marqués tout seuls.
+
 CurseForge accepted the key.
 CurseForge a accepté la clé.
+
+CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
+CurseForge donne des clés gratuites aux personnes, pas aux applis. Connectez-vous à sa console, copiez la clé API et collez-la ici. Elle est chiffrée pour votre compte Windows et envoyée seulement à CurseForge.
+
+CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
+CurseForge ne répond qu'aux applis avec une clé. La vôtre est gratuite et prend une minute. Modrinth marche sans.
 
 Cut or shrink
 Couper ou réduire
@@ -851,6 +1364,9 @@ Sombre
 
 Dark background
 Fond sombre
+
+Dark from
+Sombre à partir de
 
 Dashboard and monitoring
 Accueil et surveillance
@@ -869,6 +1385,9 @@ Jours avec un jeu
 
 Debloater
 Debloater
+
+Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
+Décidez combien vous voulez jouer par semaine. SleekHub vous prévient une fois et ne ferme jamais un jeu.
 
 Delete
 Supprimer
@@ -939,6 +1458,9 @@ Ne pas éteindre
 Done
 Terminé
 
+Done. Your library is here.
+Terminé. Votre bibliothèque est là.
+
 Dot in the middle
 Point au milieu
 
@@ -956,6 +1478,15 @@ Le télécharger depuis sa page
 
 Downloads
 Téléchargements
+
+Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
+Télécharge les fichiers du serveur chez Mojang et sur le site du chargeur de mods. Cela prend une à quelques minutes.
+
+Drag to move the map, scroll to zoom.
+Glissez pour déplacer la carte, molette pour zoomer.
+
+Draw fast circles for the report rate, turn the wheel both ways, and press every button.
+Faites des cercles rapides pour la fréquence, tournez la molette dans les deux sens et appuyez sur chaque bouton.
 
 Drive health
 État des disques
@@ -977,6 +1508,9 @@ Dynamique
 
 Dynamic quadrant
 Quadrant dynamique
+
+Each launcher asks you where to put the game.
+Chaque launcher vous demande où mettre le jeu.
 
 Each one uses memory from the moment you sign in.
 Chacune utilise de la mémoire dès la connexion.
@@ -1007,6 +1541,9 @@ Y mettre fin
 
 End it anyway
 Y mettre fin quand même
+
+End it now
+Terminer maintenant
 
 End it, losing unsaved work
 Y mettre fin, en perdant le travail non enregistré
@@ -1059,6 +1596,12 @@ Toutes les 5 secondes
 Every 90 minutes
 Toutes les 90 minutes
 
+Every change SleekHub makes is listed here with its original setting, so you can put it back.
+Chaque changement fait par SleekHub est listé ici avec le réglage d'origine, pour pouvoir le remettre.
+
+Every file is copied and compared. The old folder stays until you have started the game from its new place.
+Chaque fichier est copié et comparé. L'ancien dossier reste jusqu'à ce que vous ayez lancé le jeu depuis son nouvel emplacement.
+
 Every hour
 Toutes les heures
 
@@ -1083,14 +1626,23 @@ Tout le monde les a
 Everything
 Tout
 
+Everything changes as you move it. Nothing here makes text hard to read.
+Tout change en direct. Rien ici ne rend le texte difficile à lire.
+
 Everything checked looks fine.
 Tout ce qui a été vérifié va bien.
+
+Everything here was played in that time, or is a favourite.
+Tout ici a été joué pendant cette période ou est en favori.
 
 Everything is listed in the Restore Center.
 Tout figure dans le Centre de restauration.
 
 Everything is sorted
 Tout est rangé
+
+Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
+Tout reste sur ce PC. SleekHub n'a ni publicité, ni compte, ni suivi.
 
 Exact change
 Changement exact
@@ -1121,6 +1673,9 @@ Favori
 
 Favourites
 Favoris
+
+Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
+Les favoris ne sont jamais proposés. SleekHub ne supprime rien lui-même : c'est le launcher ou Windows qui désinstalle.
 
 Files in this folder
 Fichiers de ce dossier
@@ -1197,6 +1752,9 @@ Recherche de ce qu'il faut…
 Finding out what they need…
 Recherche de ce dont ils ont besoin…
 
+Finds missing files and packages when a game does not open.
+Trouve les fichiers et composants manquants quand un jeu ne s'ouvre pas.
+
 Finish finding the bad mod first
 Finissez d'abord la recherche du mod
 
@@ -1205,6 +1763,9 @@ Terminer dans Prism Launcher
 
 Finish the search first
 Finissez d'abord la recherche
+
+Finish this one first
+À finir en premier
 
 Finished
 Terminé
@@ -1218,11 +1779,20 @@ Terminé, avec des problèmes
 Folder
 Dossier
 
+Follow
+Suivre
+
 Follow recoil
 Suivre le recul
 
 Font
 Police
+
+For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
+Pour les séries sous Continuer, quand SleekHub tourne. Demande les horaires à AniList deux fois par jour.
+
+For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates twice a day.
+Pour les séries sous Continuer, quand SleekHub tourne. Demande les nouvelles dates à TVmaze deux fois par jour.
 
 For when the game crashes and nothing says why
 Quand le jeu plante et que rien ne dit pourquoi
@@ -1260,14 +1830,29 @@ Espace libre
 Free up space
 Libérer de l'espace
 
+Friend challenge
+Défi entre amis
+
+Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
+Vos amis n'entendent les sons en vocal qu'avec un câble audio virtuel : jouez dedans ici et choisissez-le comme micro dans Discord. SleekHub n'en installe pas.
+
 Friends see the names and addresses
 Les amis voient les noms et adresses
 
 From level
 Du niveau
 
+From SleekHub’s website. Pick one and it is on. You can change every part of it afterwards.
+Depuis le site de SleekHub. Choisissez-en un et il s'applique. Tout reste modifiable ensuite.
+
 From Steam's own files on this PC
 D'après les fichiers de Steam sur ce PC
+
+From your installed games: what fits the time, what you started and what you wanted to play.
+Parmi vos jeux installés : ce qui tient dans le temps, ce que vous avez commencé et ce que vous vouliez jouer.
+
+from your pins
+parmi vos épingles
 
 Full beacon
 Balise complète

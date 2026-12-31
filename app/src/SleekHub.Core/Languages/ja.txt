@@ -1,16 +1,115 @@
 # Japanese. English, then the translation, then an empty line. Texts that are not here show in English.
 
+(from {0})
+（{0} から）
+
+(Prism's default)
+（Prism の既定値）
+
+(value removed)
+（値を削除）
+
+, 1 update ready
+、更新 1 件あり
+
+.  Run this while it feels slow, since it can only see what happens during those seconds.
+。  遅いと感じるときに実行してください。その数秒間のことしか分かりません。
+
+. A CurseForge key in Settings may recognise more
+。設定に CurseForge のキーを入れると、もっと認識できることがあります
+
+1 action
+操作 1 件
+
+1 app
+アプリ 1 個
+
 1 app starts with Windows
 1 個のアプリが Windows と一緒に起動
+
+1 app using {1} of memory together.
+アプリ 1 個がメモリを {1} 使用中。
+
+1 area
+1 エリア
+
+1 change
+変更 1 件
+
+1 chunk changed since
+それから 1 チャンク変化
 
 1 day
 1 日
 
+1 entry
+1 件
+
+1 entry, {n1} can be undone
+1 件、うち {n1} 件は元に戻せます
+
+1 Epic manifest
+Epic マニフェスト 1 件
+
+1 Epic manifest could not be read.
+Epic マニフェスト 1 件を読めませんでした。
+
+1 episode
+1 話
+
+1 episode watched
+1 話視聴済み
+
+1 error line
+エラー 1 行
+
+1 error line, 1 warning
+エラー 1 行、警告 1 件
+
+1 error line, {n1} warnings
+エラー 1 行、警告 {n1} 件
+
 1 file
 1 ファイル
 
+1 file moved to the Recycle Bin
+1 個のファイルをごみ箱に移しました
+
+1 file not recognised
+認識できないファイル 1 個
+
+1 file not recognised, so not checked.
+認識できないファイルが 1 個あり、確認していません。
+
+1 file not recognised, so not checked. A CurseForge key in Settings may recognise more.
+認識できないファイルが 1 個あり、確認していません。設定に CurseForge のキーを入れると、もっと認識できることがあります。
+
+1 file skipped because they are in use or changed.
+使用中か変更されたため、1 個のファイルを飛ばしました。
+
+1 file with extra copies, {d} in all.
+余分なコピーのあるファイル 1 個、合計 {d}。
+
+1 full chest or shulker box
+満杯のチェストまたはシュルカーボックス 1 個
+
 1 game
 ゲーム 1 本
+
+1 game back in the library
+ゲーム 1 本をライブラリに戻しました
+
+1 game could not be asked. {1}
+ゲーム 1 本を確認できませんでした。{1}
+
+1 game, list from {1}
+ゲーム 1 本、{1} の一覧
+
+1 game, {1} in all.
+ゲーム 1 本、合計 {1}。
+
+1 game, {1} to download
+ゲーム 1 本、ダウンロード {1}
 
 1 hour
 1 時間
@@ -18,8 +117,17 @@
 1 hour ago
 1 時間前
 
+1 installation
+インストール 1 件
+
 1 item
 1 項目
+
+1 item finished.
+1 件完了しました。
+
+1 key does two things
+1 つのキーが 2 つの働きをします
 
 1 layer
 1 層
@@ -27,8 +135,149 @@
 1 mod
 Mod 1 個
 
+1 mod added
+Mod 1 個を追加
+
+1 mod added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+Mod 1 個を追加しました。古い方の Mod ページの「別のインスタンスにコピー」でパックと設定も移せます。
+
+1 mod could not be found and are listed on the page.
+Mod 1 個が見つからず、ページに載せています。
+
+1 mod could not be found and is listed on the page.
+Mod 1 個が見つからず、ページに載せています。
+
+1 mod could not be looked up, so your friend has to get it by hand.
+Mod 1 個が見つからず、友だちが自分で入手する必要があります。
+
+1 mod could not be looked up, so your friend has to get them by hand.
+Mod 1 個が見つからず、友だちが自分で入手する必要があります。
+
+1 mod has an update
+Mod 1 個に更新があります
+
+1 mod is not known to the sites
+サイトにない Mod が 1 個あります
+
+1 mod looks abandoned
+更新が止まった Mod が 1 個あります
+
+1 mod matched
+Mod 1 個が一致
+
+1 mod on
+オンの Mod 1 個
+
+1 mod updated
+Mod 1 個を更新
+
+1 mod will be copied.
+Mod 1 個をコピーします。
+
+1 older version
+古いバージョン 1 件
+
+1 older version in between not shown.
+間の古いバージョン 1 件は表示していません。
+
+1 picture
+画像 1 枚
+
+1 pin
+ピン 1 個
+
+1 play session
+プレイ 1 回
+
+1 player
+プレイヤー 1 人
+
+1 protected folder
+保護されたフォルダー 1 個
+
+1 save folder
+セーブフォルダー 1 個
+
+1 season
+1 シーズン
+
+1 session
+1 回
+
+1 shared key
+共有キー 1 個
+
+1 shared key that are fine
+問題のない共有キー 1 個
+
+1 shared key that is fine
+問題のない共有キー 1 個
+
+1 stack
+1 スタック
+
+1 Steam game
+Steam のゲーム 1 本
+
+1 suggestion
+提案 1 件
+
+1 suggestion. Pick what you want. Nothing changes until you confirm.
+提案 1 件。必要なものを選んでください。確認するまで何も変わりません。
+
+1 thing
+1 件
+
+1 thing left to do in your notes
+メモにやることが 1 件あります
+
+1 thing worth a look.
+見ておきたい点が 1 つあります。
+
+1 try
+1 回
+
 1 update
 更新 1 件
+
+1 update for Minecraft {1}.
+Minecraft {1} 用の更新 1 件。
+
+1 update in 1 installation.
+インストール 1 件に更新 1 件。
+
+1 update in {n1} installations.
+インストール {n1} 件に更新 1 件。
+
+1 video
+動画 1 本
+
+1 video in the Recycle Bin
+ごみ箱に動画 1 本
+
+1 video selected, {1}
+動画 1 本を選択、{1}
+
+1 video, {1} in {2}
+動画 1 本、{1}、{2}
+
+1 warning
+警告 1 件
+
+1 week
+1 週間
+
+1.  Each friend with SleekHub presses Share my list and sends you the file, for example over Discord.
+1.  SleekHub を使う友だちが「自分の一覧を共有」を押し、Discord などでファイルを送ります。
+
+1.  In Counter-Strike, start a match of your own under Play › Practice.\n2.  Open the console. If it does not open, turn it on under Settings › Game.\n3.  Paste the commands and press Enter.
+1.  Counter-Strike の Play › Practice で自分の試合を始めます。\n2.  コンソールを開きます。開かないときは Settings › Game でオンにします。\n3.  コマンドを貼り付けて Enter を押します。
+
+1.  Your modpacks have Sleek Host already. Anything else gets it below.
+1.  お使いの Mod パックには Sleek Host が入っています。それ以外は下から入手できます。
+
+1. Library
+1. ライブラリ
 
 1.5 hours
 1.5 時間
@@ -39,11 +288,20 @@ Mod 1 個
 2 hours
 2 時間
 
+2.  In your world, press Esc, Open to LAN, Start LAN World. A window asks whether to share it.
+2.  ワールドで Esc を押し、「LAN に公開」から開始します。共有するか確認するウィンドウが出ます。
+
 2.  You add the files here.
 2.  ここにファイルを追加します。
 
+2. Saves
+2. セーブ
+
 3 hours
 3 時間
+
+3.  Send your friend what it shows. An address goes into their server list, and they need no mod. For an invite code they need Sleek Host too, and they send you a reply to paste.
+3.  表示された内容を友だちに送ります。アドレスならサーバー一覧に入れるだけで Mod は不要です。招待コードなら相手にも Sleek Host が必要で、返信を貼り付けます。
 
 3.  Tick who is coming, and you see what you can all play.
 3.  来る人にチェックを入れると、全員で遊べるゲームがわかります。
@@ -57,8 +315,20 @@ Mod 1 個
 30 minutes more
 30 分延長
 
+3D Builder
+3D Builder
+
+3D Viewer
+3D ビューアー
+
 4 hours
 4 時間
+
+4.  Press Allow when you see their name. Nobody gets in before that.
+4.  相手の名前が出たら Allow を押します。それまでは誰も入れません。
+
+4. Games to install again
+4. もう一度インストールするゲーム
 
 45 minutes
 45 分
@@ -75,8 +345,35 @@ Mod 1 個
 90 days
 90 日
 
+A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
+バックアップは SleekHub のフォルダーにある zip コピーです。復元すると新しいワールドとして追加され、今あるものは上書きされません。
+
+A cable would help more than anything else.
+ケーブル接続がいちばん効きます。
+
 A colour code such as #4F9BFF
 #4F9BFF のような色コード
+
+A copy of what is here now is kept, so you can go back under Settings, Updates and data.
+今の内容のコピーは残るので、設定の「更新とデータ」から戻せます。
+
+A copy of {0}
+{0} のコピー
+
+A crash report was written during this try.
+この回でクラッシュレポートが書かれました。
+
+A file is damaged
+ファイルが壊れています
+
+A file like this can be changed by hand, so this is for fun between friends.
+こうしたファイルは手で書き換えられるので、友だち同士の遊びです。
+
+A file of the game is missing
+ゲームのファイルが足りません
+
+A file with the old name is already there.
+元の名前のファイルがすでにあります。
 
 A folder opens with the skin selected
 スキンが選択された状態でフォルダーが開きます
@@ -84,20 +381,68 @@ A folder opens with the skin selected
 A friend invited you
 友達に招待された
 
+A friend makes the pack
+友だちがパックを作る
+
 A game no longer in the library
 もうライブラリにないゲーム
 
 A key is saved
 キーは保存済みです
 
+A legacy, unencrypted remote terminal.
+暗号化されない古いリモート端末。
+
+A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
+Mod の不足や重複があると、Minecraft はウィンドウが開く前に止まります。パックの診断で見つかります。
+
+A mod failed to load: {0}
+読み込めなかった Mod：{0}
+
+A mod or the server needs a newer Java.
+Mod かサーバーに新しい Java が必要です。
+
 A mod that others here need is missing.
 ほかの MOD に必要な MOD がありません。
+
+a modpack
+Mod パック
 
 A name for it, such as Before or After cleaning up
 名前（例：掃除の前、掃除の後）
 
+A new instance with the mods that are ready. This one stays as it is.
+対応済みの Mod で新しいインスタンスを作ります。今のものはそのままです。
+
 A new world
 新しいワールド
+
+A newer shortcut is left alone.
+新しいショートカットには触れません。
+
+A notification for each new free game and one on its last day. Asks both shops twice a day while SleekHub runs.
+新しい無料ゲームごとに通知し、最終日にもう一度知らせます。SleekHub の起動中、両ストアを 1 日 2 回確認します。
+
+A notification when a game reaches your price, or goes on sale if you set none. Asks Steam twice a day while SleekHub runs.
+希望価格になったとき、設定がなければセール時に通知します。SleekHub の起動中、Steam を 1 日 2 回確認します。
+
+A OneDrive link leads to a web page and not to the file, so friends cannot follow it. Dropbox, Google Drive and GitHub links work.
+OneDrive のリンクはファイルではなくページにつながるため、友だちはフォローできません。Dropbox、Google Drive、GitHub のリンクは使えます。
+
+A pack with 1 mod
+Mod 1 個のパック
+
+A pack with {n} mods
+Mod {n} 個のパック
+
+a part of the program was not found.
+プログラムの一部が見つかりませんでした。
+
+A part the game needs is missing
+ゲームに必要な部品がありません
+
+A quiet notification while a game is running. Windows may hold it back in full screen.
+ゲーム中の静かな通知です。全画面では Windows が後回しにすることがあります。
 
 A reasonable number.
 適切な数です。
@@ -105,8 +450,20 @@ A reasonable number.
 A removed game
 外したゲーム
 
+A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
+セットはどの Mod がオンかを記憶します。切り替えてもオン・オフが変わるだけで、ダウンロードや削除はしません。
+
+A small file for your friend: names, versions and checksums of your mods
+友だちに渡す小さなファイル：Mod の名前、バージョン、チェックサム
+
 A touch of colour in the page and the cards.
 ページとカードにほんのり色を付けます。
+
+A web address
+Web アドレス
+
+A word about last month when a new one begins.
+新しい月が始まったら、先月のことを知らせます。
 
 About
 概要
@@ -159,8 +516,17 @@ Add a game
 Add a game by hand
 ゲームを手動で追加
 
+Add a game to the plan
+計画にゲームを追加
+
 Add a mod file
 Mod ファイルを追加
+
+Add a note
+メモを追加
+
+Add a program
+プログラムを追加
 
 Add as a file
 ファイルとして追加
@@ -183,6 +549,18 @@ Add key
 Add mod files
 MOD ファイルを追加
 
+Add MP3, WAV or other sound files from this PC. They stay where they are.
+この PC の MP3 や WAV などを追加します。ファイルは元の場所のままです。
+
+Add one of your pins
+ピンから追加
+
+Add place
+場所を追加
+
+Add skin files you downloaded or drew, or type your own player name to save the skin you wear now.
+ダウンロードしたり描いたりしたスキンを追加するか、プレイヤー名を入れて今のスキンを保存します。
+
 Add skins
 スキンを追加
 
@@ -192,8 +570,17 @@ Add sounds
 Add the practice file?
 練習ファイルを追加しますか？
 
+Add the ticked ones
+選んだものを追加
+
+Add the web address
+Web アドレスを追加
+
 Add them with the command: whitelist add NAME
 次のコマンドで追加します：whitelist add NAME
+
+Add to do
+やることを追加
 
 Add to favourites
 お気に入りに追加
@@ -206,6 +593,9 @@ Added
 
 Added by you or your PC's maker.
 自分または PC メーカーが追加したもの。
+
+Added to Prism Launcher next to what is there.
+Prism Launcher の今あるものと並べて追加します。
 
 Added, but turned off
 追加済み、ただしオフ
@@ -225,8 +615,14 @@ Adverts and suggestions, nothing removed
 After
 後
 
+After a game closes, show how long you played.
+ゲームを閉じたら、遊んだ時間を表示します。
+
 After a time
 一定時間後
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+ゲームを閉じると、セーブが変わったフォルダーを探してコピーします。外れることもあるので、結果はゲームの「セーブ」タブで確認できます。自分で設定したものはそのままです。
 
 Airing
 放送中
@@ -273,6 +669,12 @@ All the money, buy anywhere
 Also show games that are no longer installed
 アンインストール済みのゲームも表示
 
+Always this loud
+いつもこの音量
+
+An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
+Mod を入れるための空の Prism インスタンスです。合う Mod だけを表示し、必要なものも追加します。
+
 An hour
 1 時間
 
@@ -291,8 +693,14 @@ Any font installed on this PC.
 Any sale
 どのセールでも
 
+App
+アプリ
+
 App on this PC
 この PC のアプリ
+
+App volume
+アプリの音量
 
 Appearance
 外観
@@ -324,11 +732,20 @@ Applying changes…
 Apps
 アプリ
 
+As long as this file is here, SleekHub keeps its data in the folder beside it.
+このファイルがある間、SleekHub はデータを隣のフォルダーに保存します。
+
 Asked to close…
 終了を依頼しました…
 
 Asking GitHub…
 GitHub に確認中…
+
+Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
+起動時と 1 日 1 回、GitHub に確認します。「更新」を押すまで何もダウンロードしません。
+
+Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
+Steam、Epic、GOG、ピンしたサイトに問い合わせます。オフにすると、この PC にある画像だけを使います。
 
 Average on days played
 遊んだ日の平均
@@ -369,6 +786,9 @@ Backing up
 Backing up…
 バックアップ中…
 
+Backlog planner
+積みゲー計画
+
 Backup
 バックアップ
 
@@ -390,6 +810,12 @@ Before
 Before and after
 前と後
 
+Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
+管理者権限が必要な変更の前に作成します。Windows では 24 時間に 1 回、システムの保護がオンのときだけです。
+
+Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
+最新 5 件に加えて、自動分を 1 週間は 1 日 1 件、2 か月は週 1 件残します。容量が増えます。
+
 Best match
 最も近い一致
 
@@ -401,6 +827,9 @@ Beta only
 
 Big covers, made for a controller (F11)
 大きなカバー、コントローラー向け（F11）
+
+Big games you have not touched for months.
+何か月も触っていない大きなゲーム。
 
 Biggest
 大きい順
@@ -425,6 +854,9 @@ Bots that stand still
 
 Break reminder
 休憩のお知らせ
+
+Bring this one back
+これを戻す
 
 Brings back games you removed from SleekHub.
 SleekHub から外したゲームを戻します。
@@ -453,8 +885,17 @@ Build your own
 Busy
 使用中
 
+Buttons and backgrounds follow its cover. A cover without a strong colour keeps yours.
+ボタンと背景がカバーの色になります。強い色がなければ今の色のままです。
+
 Buttons, switches and charts.
 ボタン、スイッチ、グラフ。
+
+By cable
+有線接続
+
+By time of day
+時間帯で切り替え
 
 Can be undone
 元に戻せます
@@ -489,11 +930,17 @@ Change
 Change it
 変更
 
+Change the pack once, and your friends are asked if they want the same mods.
+パックを一度変えると、友だちに同じ Mod にするか確認が届きます。
+
 Change the power plan
 電源プランを変更
 
 Change the refresh rate
 リフレッシュレートを変更
+
+Change your pack, and friends are asked if they want the same.
+パックを変えると、友だちに同じにするか確認が届きます。
 
 Check again
 再確認
@@ -551,6 +998,9 @@ Choose a backup
 
 Choose a cover
 カバーを選ぶ
+
+Choose a drive or folder and scan it. Scanning only reads sizes and changes nothing.
+ドライブかフォルダーを選んでスキャンします。サイズを読むだけで何も変えません。
 
 Choose a folder
 フォルダーを選ぶ
@@ -612,8 +1062,14 @@ Choose the game
 Choose the game's program.
 ゲームのプログラムを選んでください。
 
+Choose the game. SleekHub looks for the usual reasons and changes nothing by itself.
+ゲームを選んでください。よくある原因を調べ、勝手に変更はしません。
+
 Choose the other installation first.
 先にもう一方のインストールを選んでください。
+
+Choose where to keep the list
+一覧の保存先を選ぶ
 
 Choose your USB stick or a folder
 USB メモリまたはフォルダーを選ぶ
@@ -635,6 +1091,12 @@ Clear
 
 Clear filters
 絞り込みを解除
+
+Click a picture to open it. Right-click to copy, find or delete it.
+画像をクリックで開きます。右クリックでコピー、場所の表示、削除ができます。
+
+Click a sound, or give it keys that work during a game. Playing it again stops it.
+音をクリックするか、ゲーム中に使えるキーを割り当てます。もう一度鳴らすと止まります。
 
 Click here and press the keys
 ここをクリックしてキーを押す
@@ -666,6 +1128,9 @@ Close
 Close Counter-Strike first
 先に Counter-Strike を閉じてください
 
+Close it afterwards
+終わったら閉じる
+
 Close Prism Launcher first
 先に Prism Launcher を閉じてください
 
@@ -677,6 +1142,9 @@ Close the game first.
 
 Close your game first
 先にゲームを閉じてください
+
+Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
+ウィンドウを閉じても終了せずに隠れるので、プレイ時間は記録され続けます。
 
 Co-op, Story, Finished
 協力、ストーリー、クリア済み
@@ -705,6 +1173,9 @@ Colour code
 Colours and background
 色と背景
 
+Colours of the game I played last
+最後に遊んだゲームの色
+
 Coming next
 近日
 
@@ -717,14 +1188,29 @@ Command copied
 Commands copied
 コマンドをコピーしました
 
+Common rates are 125, 500 and 1000. The number is what arrives in SleekHub, so a busy PC can make it a little lower than what the mouse sends.
+一般的な値は 125、500、1000 です。SleekHub に届いた数なので、PC が忙しいと少し低くなります。
+
 Compare
 比較
 
 Compare it with
 比較する相手
 
+Compare your month with friends by swapping a small file.
+小さなファイルを交換して、友だちと今月を比べます。
+
 Compare your pack with a friend's and get what is missing.
 友達のパックと比べて、足りないものを入手します。
+
+Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
+1 MB を超えるファイルを名前ではなく中身で比べます。Windows、アプリとそのデータ、ゲームは意図的にコピーを持つため除きます。
+
+Compares programs, Store apps, startup, the Windows version and the graphics driver's version number once a day. It only looks, and the list stays on this PC.
+プログラム、ストアアプリ、スタートアップ、Windows とグラフィックドライバーの版を 1 日 1 回比べます。見るだけで、一覧はこの PC に残ります。
+
+Compares the way to your router with the way to the internet, so you know which one to blame.
+ルーターまでとインターネットまでを比べ、原因がどちらか分かるようにします。
 
 Comparing again…
 もう一度比較中…
@@ -741,11 +1227,20 @@ Console
 Continue
 続ける
 
+Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
+リンクが分かれば「続き」で Crunchyroll の該当話を開きます。Netflix には話ごとの公開リンクがないため、作品ページを開きます。
+
+Continue opens the show on the service you choose. SleekHub cannot tell whether it is included in your plan or your country.
+「続き」で選んだサービスの作品ページを開きます。プランや国で見られるかは SleekHub には分かりません。
+
 Continue playing
 続きをプレイ
 
 Controller
 コントローラー
+
+Coordinates, codes or anything you want to find again.
+座標、コードなど、あとで見つけたいもの。
 
 Copied
 コピーしました
@@ -764,6 +1259,9 @@ Copy code
 
 Copy for Discord
 Discord 用にコピー
+
+Copy it here first, for example with a USB drive. Then go through it from top to bottom.
+まず USB メモリなどでここにコピーします。そのあと上から順に進めてください。
 
 Copy its code
 コードをコピー
@@ -807,6 +1305,12 @@ Could not be undone
 Could not check everything
 一部を確認できませんでした
 
+Counted by SleekHub while it was running.
+SleekHub の起動中に数えたものです。
+
+Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
+この PC に Counter-Strike 2 が見つかりません。クロスヘア、練習コマンド、起動オプションは使えます。設定とデモは Steam で入れると表示されます。
+
 CPU temperature
 プロセッサの温度
 
@@ -834,8 +1338,17 @@ Crosshairs
 Crosshairs, practice setups, settings and demos.
 クロスヘア、練習、設定、デモ。
 
+Crunchyroll and Netflix do not share what you watched with other apps, so press Watched after an episode. Your own files are marked by themselves.
+Crunchyroll と Netflix は視聴履歴を他のアプリに渡さないので、見終えたら「視聴済み」を押してください。自分のファイルは自動で付きます。
+
 CurseForge accepted the key.
 CurseForge がキーを受け付けました。
+
+CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
+CurseForge の無料キーはアプリではなく個人に発行されます。コンソールにログインし、API キーをコピーして貼り付けてください。Windows アカウント用に暗号化され、CurseForge にだけ送られます。
+
+CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
+CurseForge はキーのあるアプリにしか答えません。無料で 1 分ほどで取れます。Modrinth はキー不要です。
 
 Cut or shrink
 切り取り/縮小
@@ -851,6 +1364,9 @@ Dark
 
 Dark background
 暗い背景
+
+Dark from
+ダークの開始
 
 Dashboard and monitoring
 ホームと監視
@@ -869,6 +1385,9 @@ Days with a game
 
 Debloater
 Debloater
+
+Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
+週に遊ぶ時間を決めます。達したら一度だけ知らせ、ゲームを閉じることはありません。
 
 Delete
 削除
@@ -939,6 +1458,9 @@ Do not turn off
 Done
 完了
 
+Done. Your library is here.
+完了しました。ライブラリが移りました。
+
 Dot in the middle
 中央の点
 
@@ -956,6 +1478,15 @@ Download it from its page
 
 Downloads
 ダウンロード
+
+Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
+Mojang と Mod ローダーのサイトからサーバーのファイルをダウンロードします。1 分から数分かかります。
+
+Drag to move the map, scroll to zoom.
+ドラッグで移動、スクロールで拡大縮小。
+
+Draw fast circles for the report rate, turn the wheel both ways, and press every button.
+素早く円を描いてレポートレートを測り、ホイールを両方向に回し、すべてのボタンを押します。
 
 Drive health
 ドライブの状態
@@ -977,6 +1508,9 @@ Dynamic
 
 Dynamic quadrant
 ダイナミック 4 分の 1
+
+Each launcher asks you where to put the game.
+各ランチャーが保存先をたずねます。
 
 Each one uses memory from the moment you sign in.
 どれもサインインした時からメモリを使います。
@@ -1007,6 +1541,9 @@ End it
 
 End it anyway
 それでも終了
+
+End it now
+今すぐ終了
 
 End it, losing unsaved work
 終了（保存していない作業は失われます）
@@ -1059,6 +1596,12 @@ Every 5 seconds
 Every 90 minutes
 90 分ごと
 
+Every change SleekHub makes is listed here with its original setting, so you can put it back.
+SleekHub の変更はすべて元の設定と一緒に記録され、元に戻せます。
+
+Every file is copied and compared. The old folder stays until you have started the game from its new place.
+すべてのファイルをコピーして照合します。新しい場所からゲームを起動するまで古いフォルダーは残ります。
+
 Every hour
 1 時間ごと
 
@@ -1083,14 +1626,23 @@ Everyone has these
 Everything
 すべて
 
+Everything changes as you move it. Nothing here makes text hard to read.
+動かすとすぐに変わります。文字が読みにくくなることはありません。
+
 Everything checked looks fine.
 確認した項目はすべて問題ありません。
+
+Everything here was played in that time, or is a favourite.
+どれもその期間に遊んだか、お気に入りです。
 
 Everything is listed in the Restore Center.
 すべて復元センターに記録されます。
 
 Everything is sorted
 すべて整理済み
+
+Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
+すべてこの PC に残ります。広告もアカウントも利用状況の追跡もありません。
 
 Exact change
 正確な変更内容
@@ -1121,6 +1673,9 @@ Favourite
 
 Favourites
 お気に入り
+
+Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
+お気に入りは提案しません。SleekHub は何も削除せず、ランチャーか Windows がアンインストールします。
 
 Files in this folder
 このフォルダーのファイル
@@ -1197,6 +1752,9 @@ Finding out what is needed…
 Finding out what they need…
 それぞれに必要なものを調べています…
 
+Finds missing files and packages when a game does not open.
+ゲームが開かないとき、足りないファイルや部品を探します。
+
 Finish finding the bad mod first
 先に問題の MOD 探しを終えてください
 
@@ -1205,6 +1763,9 @@ Prism Launcher で仕上げる
 
 Finish the search first
 先に検索を終えてください
+
+Finish this one first
+まずこれをクリア
 
 Finished
 完了
@@ -1218,11 +1779,20 @@ Finished, with problems
 Folder
 フォルダー
 
+Follow
+フォロー
+
 Follow recoil
 リコイルに追従
 
 Font
 フォント
+
+For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
+「続き」にある作品が対象です。SleekHub の起動中、放送時刻を 1 日 2 回 AniList に確認します。
+
+For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates twice a day.
+「続き」にある作品が対象です。SleekHub の起動中、新しい日程を 1 日 2 回 TVmaze に確認します。
 
 For when the game crashes and nothing says why
 ゲームが落ちて理由がわからないとき
@@ -1260,14 +1830,29 @@ Free space
 Free up space
 空き容量を増やす
 
+Friend challenge
+友だちチャレンジ
+
+Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
+ボイスチャットで友だちに聞かせるには仮想オーディオケーブルが必要です。そこへ再生し、Discord でマイクに選びます。SleekHub は入れません。
+
 Friends see the names and addresses
 友達に名前とアドレスが見えます
 
 From level
 開始レベル
 
+From SleekHub’s website. Pick one and it is on. You can change every part of it afterwards.
+SleekHub のサイトから。選ぶとすぐ適用され、あとからどこでも変えられます。
+
 From Steam's own files on this PC
 この PC にある Steam のファイルから
+
+From your installed games: what fits the time, what you started and what you wanted to play.
+インストール済みのゲームから、時間に合うもの、途中のもの、遊びたいものを選びます。
+
+from your pins
+ピンから
 
 Full beacon
 最大のビーコン

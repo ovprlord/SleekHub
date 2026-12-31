@@ -87,6 +87,11 @@ public sealed class TwentyTwoTests : IDisposable
         Assert.Contains("physx.dll", Assert.Single(Check(Shooter(Exe(PeParts.X64, "KERNEL32.dll", "engine.dll")))).Text);
         _box.File("x", "Games", "Shooter", "bin", "physx.dll");
         Assert.Empty(Check(Shooter(Exe(PeParts.X64, "KERNEL32.dll", "engine.dll"))));
+        // PATH counts only when the file there is of the right kind.
+        _box.Bytes(Exe(PeParts.X64, "KERNEL32.dll"), "Tools", "MSVCP140.dll");
+        var on = new StartFacts { SearchPath = Path.GetDirectoryName(_box.Bytes(Exe(PeParts.X64, "KERNEL32.dll"), "Tools", "MSVCP140.dll"))! };
+        Assert.Empty(Check(Shooter(Exe(PeParts.X64, "KERNEL32.dll", "MSVCP140.dll")), on));
+        Assert.Equal("x86", Assert.Single(Check(Shooter(Exe(PeParts.X86, "KERNEL32.dll", "MSVCP140.dll")), on)).Target);
     }
 
     [Theory]

@@ -1,16 +1,115 @@
 # Korean. English, then the translation, then an empty line. Texts that are not here show in English.
 
+(from {0})
+({0}에서)
+
+(Prism's default)
+(Prism 기본값)
+
+(value removed)
+(값 삭제됨)
+
+, 1 update ready
+, 업데이트 1개 준비됨
+
+.  Run this while it feels slow, since it can only see what happens during those seconds.
+.  느리게 느껴질 때 실행하세요. 그 몇 초 동안 일어난 일만 볼 수 있습니다.
+
+. A CurseForge key in Settings may recognise more
+. 설정에 CurseForge 키를 넣으면 더 알아볼 수 있습니다
+
+1 action
+동작 1개
+
+1 app
+앱 1개
+
 1 app starts with Windows
 Windows와 함께 시작하는 앱 1개
+
+1 app using {1} of memory together.
+앱 1개가 메모리 {1}를 사용 중입니다.
+
+1 area
+구역 1개
+
+1 change
+변경 1개
+
+1 chunk changed since
+그 뒤로 청크 1개 바뀜
 
 1 day
 1일
 
+1 entry
+항목 1개
+
+1 entry, {n1} can be undone
+항목 1개, {n1}개는 되돌릴 수 있음
+
+1 Epic manifest
+Epic 매니페스트 1개
+
+1 Epic manifest could not be read.
+Epic 매니페스트 1개를 읽지 못했습니다.
+
+1 episode
+에피소드 1개
+
+1 episode watched
+1화 시청함
+
+1 error line
+오류 1줄
+
+1 error line, 1 warning
+오류 1줄, 경고 1개
+
+1 error line, {n1} warnings
+오류 1줄, 경고 {n1}개
+
 1 file
 파일 1개
 
+1 file moved to the Recycle Bin
+파일 1개를 휴지통으로 옮김
+
+1 file not recognised
+알 수 없는 파일 1개
+
+1 file not recognised, so not checked.
+파일 1개는 알 수 없어 확인하지 않았습니다.
+
+1 file not recognised, so not checked. A CurseForge key in Settings may recognise more.
+파일 1개는 알 수 없어 확인하지 않았습니다. 설정에 CurseForge 키를 넣으면 더 알아볼 수 있습니다.
+
+1 file skipped because they are in use or changed.
+사용 중이거나 바뀌어서 파일 1개를 건너뛰었습니다.
+
+1 file with extra copies, {d} in all.
+사본이 더 있는 파일 1개, 모두 {d}.
+
+1 full chest or shulker box
+가득 찬 상자나 셜커 상자 1개
+
 1 game
 게임 1개
+
+1 game back in the library
+게임 1개가 라이브러리로 돌아옴
+
+1 game could not be asked. {1}
+게임 1개를 확인하지 못했습니다. {1}
+
+1 game, list from {1}
+게임 1개, {1}의 목록
+
+1 game, {1} in all.
+게임 1개, 모두 {1}.
+
+1 game, {1} to download
+게임 1개, 내려받을 크기 {1}
 
 1 hour
 1시간
@@ -18,8 +117,17 @@ Windows와 함께 시작하는 앱 1개
 1 hour ago
 1시간 전
 
+1 installation
+설치 1개
+
 1 item
 항목 1개
+
+1 item finished.
+항목 1개를 마쳤습니다.
+
+1 key does two things
+키 1개가 두 가지 일을 함
 
 1 layer
 1겹
@@ -27,8 +135,149 @@ Windows와 함께 시작하는 앱 1개
 1 mod
 모드 1개
 
+1 mod added
+모드 1개 추가됨
+
+1 mod added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+모드 1개를 추가했습니다. 이전 인스턴스의 모드 페이지에서 다른 인스턴스로 복사를 쓰면 팩과 설정도 옮겨집니다.
+
+1 mod could not be found and are listed on the page.
+모드 1개를 찾지 못해 페이지에 적어 두었습니다.
+
+1 mod could not be found and is listed on the page.
+모드 1개를 찾지 못해 페이지에 적어 두었습니다.
+
+1 mod could not be looked up, so your friend has to get it by hand.
+모드 1개를 찾지 못해 친구가 직접 구해야 합니다.
+
+1 mod could not be looked up, so your friend has to get them by hand.
+모드 1개를 찾지 못해 친구가 직접 구해야 합니다.
+
+1 mod has an update
+모드 1개에 업데이트가 있음
+
+1 mod is not known to the sites
+사이트에 없는 모드 1개
+
+1 mod looks abandoned
+방치된 듯한 모드 1개
+
+1 mod matched
+모드 1개 일치
+
+1 mod on
+켜진 모드 1개
+
+1 mod updated
+모드 1개 업데이트됨
+
+1 mod will be copied.
+모드 1개를 복사합니다.
+
+1 older version
+이전 버전 1개
+
+1 older version in between not shown.
+그 사이 이전 버전 1개는 표시하지 않았습니다.
+
+1 picture
+그림 1장
+
+1 pin
+고정 1개
+
+1 play session
+플레이 1회
+
+1 player
+플레이어 1명
+
+1 protected folder
+보호된 폴더 1개
+
+1 save folder
+세이브 폴더 1개
+
+1 season
+시즌 1개
+
+1 session
+세션 1개
+
+1 shared key
+겹치는 키 1개
+
+1 shared key that are fine
+문제없는 겹친 키 1개
+
+1 shared key that is fine
+문제없는 겹친 키 1개
+
+1 stack
+1세트
+
+1 Steam game
+Steam 게임 1개
+
+1 suggestion
+제안 1개
+
+1 suggestion. Pick what you want. Nothing changes until you confirm.
+제안 1개. 원하는 것을 고르세요. 확인하기 전에는 아무것도 바뀌지 않습니다.
+
+1 thing
+1가지
+
+1 thing left to do in your notes
+메모에 할 일 1개 남음
+
+1 thing worth a look.
+살펴볼 것이 1가지 있습니다.
+
+1 try
+1번 시도
+
 1 update
 업데이트 1개
+
+1 update for Minecraft {1}.
+Minecraft {1}용 업데이트 1개.
+
+1 update in 1 installation.
+설치 1개에 업데이트 1개.
+
+1 update in {n1} installations.
+설치 {n1}개에 업데이트 1개.
+
+1 video
+동영상 1개
+
+1 video in the Recycle Bin
+휴지통에 동영상 1개
+
+1 video selected, {1}
+동영상 1개 선택, {1}
+
+1 video, {1} in {2}
+동영상 1개, {1}, {2}
+
+1 warning
+경고 1개
+
+1 week
+1주
+
+1.  Each friend with SleekHub presses Share my list and sends you the file, for example over Discord.
+1.  SleekHub를 쓰는 친구가 내 목록 공유를 누르고 Discord 등으로 파일을 보냅니다.
+
+1.  In Counter-Strike, start a match of your own under Play › Practice.\n2.  Open the console. If it does not open, turn it on under Settings › Game.\n3.  Paste the commands and press Enter.
+1.  Counter-Strike에서 Play › Practice로 직접 경기를 시작합니다.\n2.  콘솔을 엽니다. 열리지 않으면 Settings › Game에서 켭니다.\n3.  명령을 붙여 넣고 Enter를 누릅니다.
+
+1.  Your modpacks have Sleek Host already. Anything else gets it below.
+1.  모드팩에는 이미 Sleek Host가 있습니다. 나머지는 아래에서 받으세요.
+
+1. Library
+1. 라이브러리
 
 1.5 hours
 1.5시간
@@ -39,11 +288,20 @@ Windows와 함께 시작하는 앱 1개
 2 hours
 2시간
 
+2.  In your world, press Esc, Open to LAN, Start LAN World. A window asks whether to share it.
+2.  월드에서 Esc, LAN 서버 열기를 누릅니다. 공유할지 묻는 창이 나옵니다.
+
 2.  You add the files here.
 2.  여기에 파일을 추가하세요.
 
+2. Saves
+2. 세이브
+
 3 hours
 3시간
+
+3.  Send your friend what it shows. An address goes into their server list, and they need no mod. For an invite code they need Sleek Host too, and they send you a reply to paste.
+3.  표시된 내용을 친구에게 보내세요. 주소는 서버 목록에 넣으면 되고 모드가 필요 없습니다. 초대 코드는 친구도 Sleek Host가 있어야 하며, 받은 답장을 붙여 넣습니다.
 
 3.  Tick who is coming, and you see what you can all play.
 3.  올 사람을 체크하면 모두 함께 할 수 있는 게임이 보입니다.
@@ -57,8 +315,20 @@ Windows와 함께 시작하는 앱 1개
 30 minutes more
 30분 더
 
+3D Builder
+3D Builder
+
+3D Viewer
+3D 뷰어
+
 4 hours
 4시간
+
+4.  Press Allow when you see their name. Nobody gets in before that.
+4.  친구 이름이 보이면 Allow를 누르세요. 그 전에는 아무도 들어오지 못합니다.
+
+4. Games to install again
+4. 다시 설치할 게임
 
 45 minutes
 45분
@@ -75,8 +345,35 @@ Windows와 함께 시작하는 앱 1개
 90 days
 90일
 
+A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
+백업은 SleekHub 폴더에 보관하는 zip 사본입니다. 복원하면 새 월드로 추가되어 지금 것은 덮어쓰지 않습니다.
+
+A cable would help more than anything else.
+케이블 연결이 가장 도움이 됩니다.
+
 A colour code such as #4F9BFF
 #4F9BFF 같은 색상 코드
+
+A copy of what is here now is kept, so you can go back under Settings, Updates and data.
+지금 내용의 사본이 남으므로 설정, 업데이트와 데이터에서 되돌릴 수 있습니다.
+
+A copy of {0}
+{0}의 사본
+
+A crash report was written during this try.
+이번 시도에서 충돌 보고서가 생겼습니다.
+
+A file is damaged
+파일이 손상됨
+
+A file like this can be changed by hand, so this is for fun between friends.
+이런 파일은 손으로 바꿀 수 있으니 친구끼리 재미로만 하세요.
+
+A file of the game is missing
+게임 파일이 없음
+
+A file with the old name is already there.
+이전 이름의 파일이 이미 있습니다.
 
 A folder opens with the skin selected
 스킨이 선택된 폴더가 열립니다
@@ -84,20 +381,68 @@ A folder opens with the skin selected
 A friend invited you
 친구가 초대했어요
 
+A friend makes the pack
+친구가 팩을 만듦
+
 A game no longer in the library
 더 이상 라이브러리에 없는 게임
 
 A key is saved
 키가 저장되어 있습니다
 
+A legacy, unencrypted remote terminal.
+암호화되지 않는 오래된 원격 터미널.
+
+A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
+모드가 없거나 겹치면 Minecraft가 창이 열리기 전에 멈춥니다. 팩 점검이 찾아냅니다.
+
+A mod failed to load: {0}
+불러오지 못한 모드: {0}
+
+A mod or the server needs a newer Java.
+모드나 서버에 더 새로운 Java가 필요합니다.
+
 A mod that others here need is missing.
 다른 모드에 필요한 모드가 없습니다.
+
+a modpack
+모드팩
 
 A name for it, such as Before or After cleaning up
 이름, 예: 정리 전 또는 정리 후
 
+A new instance with the mods that are ready. This one stays as it is.
+준비된 모드로 새 인스턴스를 만듭니다. 이 인스턴스는 그대로 둡니다.
+
 A new world
 새 월드
+
+A newer shortcut is left alone.
+더 새로운 바로가기는 그대로 둡니다.
+
+A notification for each new free game and one on its last day. Asks both shops twice a day while SleekHub runs.
+새 무료 게임마다 한 번, 마지막 날에 한 번 알립니다. SleekHub가 켜져 있는 동안 두 상점을 하루 두 번 확인합니다.
+
+A notification when a game reaches your price, or goes on sale if you set none. Asks Steam twice a day while SleekHub runs.
+게임이 원하는 가격이 되면, 가격을 안 정했으면 할인할 때 알립니다. SleekHub가 켜져 있는 동안 Steam을 하루 두 번 확인합니다.
+
+A OneDrive link leads to a web page and not to the file, so friends cannot follow it. Dropbox, Google Drive and GitHub links work.
+OneDrive 링크는 파일이 아니라 웹 페이지로 가므로 친구가 따라올 수 없습니다. Dropbox, Google Drive, GitHub 링크는 됩니다.
+
+A pack with 1 mod
+모드 1개짜리 팩
+
+A pack with {n} mods
+모드 {n}개짜리 팩
+
+a part of the program was not found.
+프로그램의 일부를 찾지 못했습니다.
+
+A part the game needs is missing
+게임에 필요한 부분이 없음
+
+A quiet notification while a game is running. Windows may hold it back in full screen.
+게임 중에 조용히 알립니다. 전체 화면에서는 Windows가 미룰 수 있습니다.
 
 A reasonable number.
 적당한 수입니다.
@@ -105,8 +450,20 @@ A reasonable number.
 A removed game
 뺀 게임
 
+A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
+세트는 어떤 모드가 켜져 있는지 기억합니다. 바꿔도 모드를 켜고 끌 뿐, 내려받거나 지우지 않습니다.
+
+A small file for your friend: names, versions and checksums of your mods
+친구에게 줄 작은 파일: 내 모드의 이름, 버전, 체크섬
+
 A touch of colour in the page and the cards.
 페이지와 카드에 색을 살짝 더합니다.
+
+A web address
+웹 주소
+
+A word about last month when a new one begins.
+새 달이 시작되면 지난달 소식을 짧게 알려 줍니다.
 
 About
 정보
@@ -159,8 +516,17 @@ Add a game
 Add a game by hand
 게임 직접 추가
 
+Add a game to the plan
+계획에 게임 추가
+
 Add a mod file
 모드 파일 추가
+
+Add a note
+메모 추가
+
+Add a program
+프로그램 추가
 
 Add as a file
 파일로 추가
@@ -183,6 +549,18 @@ Add key
 Add mod files
 모드 파일 추가
 
+Add MP3, WAV or other sound files from this PC. They stay where they are.
+이 PC의 MP3, WAV 등 소리 파일을 추가하세요. 파일은 제자리에 있습니다.
+
+Add one of your pins
+고정한 항목 추가
+
+Add place
+장소 추가
+
+Add skin files you downloaded or drew, or type your own player name to save the skin you wear now.
+내려받거나 그린 스킨을 추가하거나, 플레이어 이름을 입력해 지금 스킨을 저장하세요.
+
 Add skins
 스킨 추가
 
@@ -192,8 +570,17 @@ Add sounds
 Add the practice file?
 연습 파일을 추가할까요?
 
+Add the ticked ones
+선택한 항목 추가
+
+Add the web address
+웹 주소 추가
+
 Add them with the command: whitelist add NAME
 다음 명령으로 추가하세요: whitelist add NAME
+
+Add to do
+할 일 추가
 
 Add to favourites
 즐겨찾기에 추가
@@ -206,6 +593,9 @@ Added
 
 Added by you or your PC's maker.
 나 또는 PC 제조사가 추가함.
+
+Added to Prism Launcher next to what is there.
+Prism Launcher의 기존 항목 옆에 추가됩니다.
 
 Added, but turned off
 추가됨, 꺼져 있음
@@ -225,8 +615,14 @@ Adverts and suggestions, nothing removed
 After
 이후
 
+After a game closes, show how long you played.
+게임이 끝나면 얼마나 했는지 보여 줍니다.
+
 After a time
 일정 시간 후
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+게임을 닫으면 세이브가 바뀐 폴더를 찾아 사본을 보관합니다. 틀릴 수 있으니 게임의 세이브 탭에서 확인하세요. 직접 정한 설정은 유지됩니다.
 
 Airing
 방영 중
@@ -273,6 +669,12 @@ All the money, buy anywhere
 Also show games that are no longer installed
 제거한 게임도 표시
 
+Always this loud
+항상 이 크기로
+
+An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
+모드로 채울 빈 Prism 인스턴스입니다. SleekHub는 맞는 모드만 보여 주고 필요한 모드도 추가합니다.
+
 An hour
 한 시간
 
@@ -291,8 +693,14 @@ Any font installed on this PC.
 Any sale
 모든 할인
 
+App
+앱
+
 App on this PC
 이 PC의 앱
+
+App volume
+앱 볼륨
 
 Appearance
 모양
@@ -324,11 +732,20 @@ Applying changes…
 Apps
 앱
 
+As long as this file is here, SleekHub keeps its data in the folder beside it.
+이 파일이 여기 있는 동안 SleekHub는 데이터를 옆 폴더에 둡니다.
+
 Asked to close…
 종료 요청함…
 
 Asking GitHub…
 GitHub에 묻는 중…
+
+Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
+열 때와 하루 한 번 GitHub에 확인합니다. 업데이트를 누르기 전에는 아무것도 내려받지 않습니다.
+
+Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
+Steam, Epic, GOG와 고정한 사이트에 물어봅니다. 끄면 이 PC에 있는 그림만 씁니다.
 
 Average on days played
 플레이한 날 평균
@@ -369,6 +786,9 @@ Backing up
 Backing up…
 백업 중…
 
+Backlog planner
+밀린 게임 계획
+
 Backup
 백업
 
@@ -390,6 +810,12 @@ Before
 Before and after
 전과 후
 
+Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
+관리자 권한이 필요한 변경 전에 만듭니다. Windows는 24시간에 하나만, 시스템 보호가 켜져 있을 때만 허용합니다.
+
+Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
+최신 5개 외에 자동 백업을 일주일은 하루 1개, 두 달은 매주 1개 남깁니다. 공간이 더 필요합니다.
+
 Best match
 가장 알맞은 결과
 
@@ -401,6 +827,9 @@ Beta only
 
 Big covers, made for a controller (F11)
 큰 표지, 컨트롤러용 (F11)
+
+Big games you have not touched for months.
+몇 달째 하지 않은 큰 게임들.
 
 Biggest
 큰 순
@@ -425,6 +854,9 @@ Bots that stand still
 
 Break reminder
 휴식 알림
+
+Bring this one back
+이 백업 되돌리기
 
 Brings back games you removed from SleekHub.
 SleekHub에서 뺀 게임을 되돌립니다.
@@ -453,8 +885,17 @@ Build your own
 Busy
 사용 중
 
+Buttons and backgrounds follow its cover. A cover without a strong colour keeps yours.
+버튼과 배경이 표지 색을 따릅니다. 뚜렷한 색이 없으면 내 색을 유지합니다.
+
 Buttons, switches and charts.
 버튼, 스위치, 그래프.
+
+By cable
+유선 연결
+
+By time of day
+시간에 따라
 
 Can be undone
 되돌릴 수 있음
@@ -489,11 +930,17 @@ Change
 Change it
 변경
 
+Change the pack once, and your friends are asked if they want the same mods.
+팩을 한 번 바꾸면 친구들에게 같은 모드를 원하는지 묻습니다.
+
 Change the power plan
 전원 계획 변경
 
 Change the refresh rate
 주사율 변경
+
+Change your pack, and friends are asked if they want the same.
+팩을 바꾸면 친구들에게 똑같이 할지 묻습니다.
 
 Check again
 다시 확인
@@ -551,6 +998,9 @@ Choose a backup
 
 Choose a cover
 표지 선택
+
+Choose a drive or folder and scan it. Scanning only reads sizes and changes nothing.
+드라이브나 폴더를 골라 검사하세요. 크기만 읽고 아무것도 바꾸지 않습니다.
 
 Choose a folder
 폴더 선택
@@ -612,8 +1062,14 @@ Choose the game
 Choose the game's program.
 게임의 프로그램을 고르세요.
 
+Choose the game. SleekHub looks for the usual reasons and changes nothing by itself.
+게임을 고르세요. 흔한 원인을 찾아보며 스스로 바꾸는 것은 없습니다.
+
 Choose the other installation first.
 먼저 다른 설치를 고르세요.
+
+Choose where to keep the list
+목록 저장 위치 선택
 
 Choose your USB stick or a folder
 USB 또는 폴더 선택
@@ -635,6 +1091,12 @@ Clear
 
 Clear filters
 필터 지우기
+
+Click a picture to open it. Right-click to copy, find or delete it.
+그림을 클릭하면 열립니다. 오른쪽 클릭으로 복사, 찾기, 삭제할 수 있습니다.
+
+Click a sound, or give it keys that work during a game. Playing it again stops it.
+소리를 클릭하거나 게임 중에도 되는 키를 지정하세요. 다시 재생하면 멈춥니다.
 
 Click here and press the keys
 여기를 클릭하고 키를 누르세요
@@ -666,6 +1128,9 @@ Close
 Close Counter-Strike first
 먼저 Counter-Strike를 닫으세요
 
+Close it afterwards
+끝나면 닫기
+
 Close Prism Launcher first
 먼저 Prism Launcher를 닫으세요
 
@@ -677,6 +1142,9 @@ Close the game first.
 
 Close your game first
 먼저 게임을 닫으세요
+
+Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
+창을 닫아도 종료되지 않고 숨어서 플레이 시간을 계속 기록합니다.
 
 Co-op, Story, Finished
 협동, 스토리, 클리어
@@ -705,6 +1173,9 @@ Colour code
 Colours and background
 색과 배경
 
+Colours of the game I played last
+마지막으로 한 게임의 색
+
 Coming next
 다음 무료
 
@@ -717,14 +1188,29 @@ Command copied
 Commands copied
 명령을 복사했습니다
 
+Common rates are 125, 500 and 1000. The number is what arrives in SleekHub, so a busy PC can make it a little lower than what the mouse sends.
+흔한 값은 125, 500, 1000입니다. SleekHub에 도착한 수라서 PC가 바쁘면 조금 낮을 수 있습니다.
+
 Compare
 비교
 
 Compare it with
 비교 대상
 
+Compare your month with friends by swapping a small file.
+작은 파일을 주고받아 친구와 이번 달을 비교합니다.
+
 Compare your pack with a friend's and get what is missing.
 친구의 팩과 비교하고 빠진 것을 받으세요.
+
+Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
+1 MB가 넘는 파일을 이름이 아닌 내용으로 비교합니다. Windows, 앱, 앱 데이터, 게임은 일부러 사본을 두므로 제외합니다.
+
+Compares programs, Store apps, startup, the Windows version and the graphics driver's version number once a day. It only looks, and the list stays on this PC.
+하루 한 번 프로그램, 스토어 앱, 시작 프로그램, Windows 버전과 그래픽 드라이버 버전 번호를 비교합니다. 보기만 하며 목록은 이 PC에 남습니다.
+
+Compares the way to your router with the way to the internet, so you know which one to blame.
+공유기까지와 인터넷까지의 경로를 비교해 어느 쪽 문제인지 알려 줍니다.
 
 Comparing again…
 다시 비교 중…
@@ -741,11 +1227,20 @@ Console
 Continue
 계속
 
+Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
+링크를 알면 계속하기가 Crunchyroll의 해당 화를 엽니다. Netflix는 화별 공개 링크가 없어 작품 페이지를 엽니다.
+
+Continue opens the show on the service you choose. SleekHub cannot tell whether it is included in your plan or your country.
+계속하기는 고른 서비스에서 작품을 엽니다. 내 요금제나 국가에 포함되는지는 SleekHub가 알 수 없습니다.
+
 Continue playing
 이어서 플레이
 
 Controller
 컨트롤러
+
+Coordinates, codes or anything you want to find again.
+좌표, 코드 등 다시 찾고 싶은 것.
 
 Copied
 복사됨
@@ -764,6 +1259,9 @@ Copy code
 
 Copy for Discord
 Discord용으로 복사
+
+Copy it here first, for example with a USB drive. Then go through it from top to bottom.
+먼저 USB 등으로 여기에 복사하세요. 그런 다음 위에서 아래로 진행합니다.
 
 Copy its code
 코드 복사
@@ -807,6 +1305,12 @@ Could not be undone
 Could not check everything
 모두 확인하지는 못했습니다
 
+Counted by SleekHub while it was running.
+SleekHub가 켜져 있는 동안 센 것입니다.
+
+Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
+이 PC에서 Counter-Strike 2를 찾지 못했습니다. 조준선, 연습 명령, 실행 옵션은 그래도 됩니다. 설정과 데모는 Steam으로 설치하면 나타납니다.
+
 CPU temperature
 프로세서 온도
 
@@ -834,8 +1338,17 @@ Crosshairs
 Crosshairs, practice setups, settings and demos.
 조준선, 연습, 설정, 데모.
 
+Crunchyroll and Netflix do not share what you watched with other apps, so press Watched after an episode. Your own files are marked by themselves.
+Crunchyroll와 Netflix는 시청 기록을 다른 앱에 주지 않으니 한 화를 보면 시청함을 누르세요. 내 파일은 자동으로 표시됩니다.
+
 CurseForge accepted the key.
 CurseForge가 키를 받아들였습니다.
+
+CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
+CurseForge는 무료 키를 앱이 아닌 사람에게 줍니다. 콘솔에 로그인해 API 키를 복사하고 여기에 붙여 넣으세요. Windows 계정용으로 암호화되며 CurseForge에만 보냅니다.
+
+CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
+CurseForge는 키가 있는 앱에만 답합니다. 키는 무료이고 1분이면 받습니다. Modrinth는 키 없이 됩니다.
 
 Cut or shrink
 자르기 또는 줄이기
@@ -851,6 +1364,9 @@ Dark
 
 Dark background
 어두운 배경
+
+Dark from
+어둡게 시작
 
 Dashboard and monitoring
 홈과 모니터링
@@ -869,6 +1385,9 @@ Days with a game
 
 Debloater
 Debloater
+
+Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
+한 주에 얼마나 할지 정하세요. 다 되면 한 번 알려 줄 뿐, 게임을 닫지 않습니다.
 
 Delete
 삭제
@@ -939,6 +1458,9 @@ Do not turn off
 Done
 완료
 
+Done. Your library is here.
+완료. 라이브러리가 여기 있습니다.
+
 Dot in the middle
 가운데 점
 
@@ -956,6 +1478,15 @@ Download it from its page
 
 Downloads
 다운로드
+
+Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
+Mojang과 모드 로더 사이트에서 서버 파일을 내려받습니다. 1분에서 몇 분 걸립니다.
+
+Drag to move the map, scroll to zoom.
+끌어서 지도를 옮기고, 스크롤로 확대합니다.
+
+Draw fast circles for the report rate, turn the wheel both ways, and press every button.
+빠르게 원을 그려 폴링 레이트를 재고, 휠을 양쪽으로 돌리고, 모든 버튼을 누르세요.
 
 Drive health
 드라이브 상태
@@ -977,6 +1508,9 @@ Dynamic
 
 Dynamic quadrant
 동적 4분의 1
+
+Each launcher asks you where to put the game.
+각 런처가 게임을 어디에 둘지 묻습니다.
 
 Each one uses memory from the moment you sign in.
 로그인할 때부터 각각 메모리를 사용합니다.
@@ -1007,6 +1541,9 @@ End it
 
 End it anyway
 그래도 끝내기
+
+End it now
+지금 끝내기
 
 End it, losing unsaved work
 끝내기, 저장 안 한 작업은 사라집니다
@@ -1059,6 +1596,12 @@ Every 5 seconds
 Every 90 minutes
 90분마다
 
+Every change SleekHub makes is listed here with its original setting, so you can put it back.
+SleekHub가 바꾼 모든 것이 원래 설정과 함께 여기 있어 되돌릴 수 있습니다.
+
+Every file is copied and compared. The old folder stays until you have started the game from its new place.
+모든 파일을 복사하고 비교합니다. 새 위치에서 게임을 시작할 때까지 이전 폴더는 남습니다.
+
 Every hour
 1시간마다
 
@@ -1083,14 +1626,23 @@ Everyone has these
 Everything
 모두
 
+Everything changes as you move it. Nothing here makes text hard to read.
+움직이는 대로 바뀝니다. 글자는 늘 읽기 쉽습니다.
+
 Everything checked looks fine.
 확인한 항목은 모두 정상입니다.
+
+Everything here was played in that time, or is a favourite.
+모두 그 기간에 했거나 즐겨찾기입니다.
 
 Everything is listed in the Restore Center.
 모두 복원 센터에 기록됩니다.
 
 Everything is sorted
 모두 정리됨
+
+Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
+모든 것이 이 PC에 남습니다. SleekHub에는 광고도, 계정도, 사용 추적도 없습니다.
 
 Exact change
 정확한 변경 내용
@@ -1121,6 +1673,9 @@ Favourite
 
 Favourites
 즐겨찾기
+
+Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
+즐겨찾기는 권하지 않습니다. SleekHub는 직접 지우지 않으며, 런처나 Windows가 제거합니다.
 
 Files in this folder
 이 폴더의 파일
@@ -1197,6 +1752,9 @@ Finding out what is needed…
 Finding out what they need…
 각각 무엇이 필요한지 알아보는 중…
 
+Finds missing files and packages when a game does not open.
+게임이 열리지 않을 때 빠진 파일과 패키지를 찾습니다.
+
 Finish finding the bad mod first
 먼저 문제 모드 찾기를 끝내세요
 
@@ -1205,6 +1763,9 @@ Prism Launcher에서 마무리
 
 Finish the search first
 먼저 찾기를 끝내세요
+
+Finish this one first
+이것부터 끝내기
 
 Finished
 완료
@@ -1218,11 +1779,20 @@ Finished, with problems
 Folder
 폴더
 
+Follow
+따르기
+
 Follow recoil
 반동 따라가기
 
 Font
 글꼴
+
+For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
+계속하기에 있는 작품용입니다. SleekHub가 켜져 있는 동안 AniList에 하루 두 번 방영 시간을 확인합니다.
+
+For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates twice a day.
+계속하기에 있는 작품용입니다. SleekHub가 켜져 있는 동안 TVmaze에 하루 두 번 새 날짜를 확인합니다.
 
 For when the game crashes and nothing says why
 게임이 튕기는데 이유를 모를 때
@@ -1260,14 +1830,29 @@ Free space
 Free up space
 공간 확보
 
+Friend challenge
+친구 대결
+
+Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
+친구가 음성 채팅에서 들으려면 가상 오디오 케이블이 필요합니다. 그쪽으로 재생하고 Discord에서 마이크로 고르세요. SleekHub는 설치하지 않습니다.
+
 Friends see the names and addresses
 친구에게 이름과 주소가 보입니다
 
 From level
 시작 레벨
 
+From SleekHub’s website. Pick one and it is on. You can change every part of it afterwards.
+SleekHub 웹사이트에서 가져옵니다. 고르면 바로 적용되고, 나중에 모두 바꿀 수 있습니다.
+
 From Steam's own files on this PC
 이 PC에 있는 Steam 파일에서
+
+From your installed games: what fits the time, what you started and what you wanted to play.
+설치한 게임 중에서 시간에 맞는 것, 시작한 것, 하고 싶던 것을 고릅니다.
+
+from your pins
+고정한 항목에서
 
 Full beacon
 완전한 신호기

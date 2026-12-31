@@ -1,16 +1,115 @@
 # Ukrainian. English, then the translation, then an empty line. Texts that are not here show in English.
 
+(from {0})
+(з {0})
+
+(Prism's default)
+(типово в Prism)
+
+(value removed)
+(значення видалено)
+
+, 1 update ready
+, готове 1 оновлення
+
+.  Run this while it feels slow, since it can only see what happens during those seconds.
+.  Запускайте, коли все гальмує: видно лише те, що відбувається в ці секунди.
+
+. A CurseForge key in Settings may recognise more
+. З ключем CurseForge в налаштуваннях можна розпізнати більше
+
+1 action
+1 дія
+
+1 app
+1 застосунок
+
 1 app starts with Windows
 1 програма запускається з Windows
+
+1 app using {1} of memory together.
+1 застосунок займає {1} пам'яті.
+
+1 area
+1 область
+
+1 change
+1 зміна
+
+1 chunk changed since
+відтоді змінився 1 чанк
 
 1 day
 1 день
 
+1 entry
+1 запис
+
+1 entry, {n1} can be undone
+1 запис, можна скасувати: {n1}
+
+1 Epic manifest
+1 маніфест Epic
+
+1 Epic manifest could not be read.
+1 маніфест Epic не вдалося прочитати.
+
+1 episode
+1 серія
+
+1 episode watched
+переглянуто 1 серію
+
+1 error line
+1 рядок з помилкою
+
+1 error line, 1 warning
+1 рядок з помилкою, 1 попередження
+
+1 error line, {n1} warnings
+1 рядок з помилкою, попереджень: {n1}
+
 1 file
 1 файл
 
+1 file moved to the Recycle Bin
+1 файл переміщено в Кошик
+
+1 file not recognised
+1 файл не розпізнано
+
+1 file not recognised, so not checked.
+1 файл не розпізнано, тому не перевірено.
+
+1 file not recognised, so not checked. A CurseForge key in Settings may recognise more.
+1 файл не розпізнано, тому не перевірено. З ключем CurseForge в налаштуваннях можна розпізнати більше.
+
+1 file skipped because they are in use or changed.
+1 файл пропущено: він використовується або змінився.
+
+1 file with extra copies, {d} in all.
+1 файл із зайвими копіями, разом {d}.
+
+1 full chest or shulker box
+1 повна скриня або шалкер
+
 1 game
 1 гра
+
+1 game back in the library
+1 гра знову в бібліотеці
+
+1 game could not be asked. {1}
+Не вдалося дізнатися про 1 гру. {1}
+
+1 game, list from {1}
+1 гра, список від {1}
+
+1 game, {1} in all.
+1 гра, разом {1}.
+
+1 game, {1} to download
+1 гра, завантажити {1}
 
 1 hour
 1 година
@@ -18,8 +117,17 @@
 1 hour ago
 1 годину тому
 
+1 installation
+1 встановлення
+
 1 item
 1 елемент
+
+1 item finished.
+1 пункт виконано.
+
+1 key does two things
+1 клавіша робить дві речі
 
 1 layer
 1 шар
@@ -27,8 +135,149 @@
 1 mod
 1 мод
 
+1 mod added
+додано 1 мод
+
+1 mod added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+Додано 1 мод. «Копіювати в інше встановлення» на сторінці модів старого перенесе набори й налаштування.
+
+1 mod could not be found and are listed on the page.
+1 мод не знайдено, його вказано на сторінці.
+
+1 mod could not be found and is listed on the page.
+1 мод не знайдено, його вказано на сторінці.
+
+1 mod could not be looked up, so your friend has to get it by hand.
+1 мод не вдалося знайти, другові доведеться взяти його вручну.
+
+1 mod could not be looked up, so your friend has to get them by hand.
+1 мод не вдалося знайти, другові доведеться взяти його вручну.
+
+1 mod has an update
+Для 1 мода є оновлення
+
+1 mod is not known to the sites
+1 мод невідомий сайтам
+
+1 mod looks abandoned
+1 мод схожий на покинутий
+
+1 mod matched
+знайдено 1 мод
+
+1 mod on
+увімкнено 1 мод
+
+1 mod updated
+оновлено 1 мод
+
+1 mod will be copied.
+Буде скопійовано 1 мод.
+
+1 older version
+1 старіша версія
+
+1 older version in between not shown.
+Ще 1 версію між ними не показано.
+
+1 picture
+1 зображення
+
+1 pin
+1 закріплений
+
+1 play session
+1 сеанс гри
+
+1 player
+1 гравець
+
+1 protected folder
+1 захищена тека
+
+1 save folder
+1 тека збережень
+
+1 season
+1 сезон
+
+1 session
+1 сеанс
+
+1 shared key
+1 спільна клавіша
+
+1 shared key that are fine
+1 спільна клавіша без проблем
+
+1 shared key that is fine
+1 спільна клавіша без проблем
+
+1 stack
+1 стак
+
+1 Steam game
+1 гра Steam
+
+1 suggestion
+1 порада
+
+1 suggestion. Pick what you want. Nothing changes until you confirm.
+1 порада. Виберіть потрібне. Нічого не зміниться, доки ви не підтвердите.
+
+1 thing
+1 справа
+
+1 thing left to do in your notes
+У нотатках залишилася 1 справа
+
+1 thing worth a look.
+Варто глянути на 1 річ.
+
+1 try
+1 спроба
+
 1 update
 1 оновлення
+
+1 update for Minecraft {1}.
+1 оновлення для Minecraft {1}.
+
+1 update in 1 installation.
+1 оновлення в 1 встановленні.
+
+1 update in {n1} installations.
+1 оновлення, встановлень: {n1}.
+
+1 video
+1 відео
+
+1 video in the Recycle Bin
+1 відео в Кошику
+
+1 video selected, {1}
+вибрано 1 відео, {1}
+
+1 video, {1} in {2}
+1 відео, {1} у {2}
+
+1 warning
+1 попередження
+
+1 week
+1 тиждень
+
+1.  Each friend with SleekHub presses Share my list and sends you the file, for example over Discord.
+1.  Кожен друг зі SleekHub натискає «Поділитися списком» і надсилає вам файл, наприклад у Discord.
+
+1.  In Counter-Strike, start a match of your own under Play › Practice.\n2.  Open the console. If it does not open, turn it on under Settings › Game.\n3.  Paste the commands and press Enter.
+1.  У Counter-Strike почніть свій матч: Play › Practice.\n2.  Відкрийте консоль. Якщо не відкривається, увімкніть її: Settings › Game.\n3.  Вставте команди й натисніть Enter.
+
+1.  Your modpacks have Sleek Host already. Anything else gets it below.
+1.  У ваших збірках Sleek Host уже є. Для решти він нижче.
+
+1. Library
+1. Бібліотека
 
 1.5 hours
 1,5 години
@@ -39,11 +288,20 @@
 2 hours
 2 години
 
+2.  In your world, press Esc, Open to LAN, Start LAN World. A window asks whether to share it.
+2.  У своєму світі натисніть Esc, «Відкрити для мережі». Вікно запитає, чи поділитися світом.
+
 2.  You add the files here.
 2.  Додайте файли тут.
 
+2. Saves
+2. Збереження
+
 3 hours
 3 години
+
+3.  Send your friend what it shows. An address goes into their server list, and they need no mod. For an invite code they need Sleek Host too, and they send you a reply to paste.
+3.  Надішліть другові те, що показано. Адресу він додає до списку серверів, мод йому не потрібен. Для коду запрошення Sleek Host потрібен і йому, а ви вставите його відповідь.
 
 3.  Tick who is coming, and you see what you can all play.
 3.  Позначте, хто буде, і побачите, у що можете грати всі.
@@ -57,8 +315,20 @@
 30 minutes more
 Ще 30 хвилин
 
+3D Builder
+3D Builder
+
+3D Viewer
+Засіб 3D-перегляду
+
 4 hours
 4 години
+
+4.  Press Allow when you see their name. Nobody gets in before that.
+4.  Натисніть Allow, коли побачите ім'я друга. Раніше ніхто не зайде.
+
+4. Games to install again
+4. Ігри для повторного встановлення
 
 45 minutes
 45 хвилин
@@ -75,8 +345,35 @@
 90 days
 90 днів
 
+A backup is a zip copy kept in SleekHub's own folder. Restoring adds it as a new world, so nothing you have now is overwritten.
+Резервна копія — це zip-файл у теці SleekHub. Після відновлення вона додається як новий світ, і нічого не перезаписується.
+
+A cable would help more than anything else.
+Кабель допоміг би найбільше.
+
 A colour code such as #4F9BFF
 Код кольору, наприклад #4F9BFF
+
+A copy of what is here now is kept, so you can go back under Settings, Updates and data.
+Копія теперішнього стану зберігається, її можна повернути в розділі Налаштування, Оновлення й дані.
+
+A copy of {0}
+Копія {0}
+
+A crash report was written during this try.
+Під час цієї спроби з'явився звіт про збій.
+
+A file is damaged
+Файл пошкоджено
+
+A file like this can be changed by hand, so this is for fun between friends.
+Такий файл можна змінити вручну, тож це просто розвага між друзями.
+
+A file of the game is missing
+Бракує файлу гри
+
+A file with the old name is already there.
+Файл зі старою назвою вже є.
 
 A folder opens with the skin selected
 Відкриється тека з вибраним скіном
@@ -84,20 +381,68 @@ A folder opens with the skin selected
 A friend invited you
 Вас запросив друг
 
+A friend makes the pack
+Збірку робить друг
+
 A game no longer in the library
 Гра, якої більше немає в бібліотеці
 
 A key is saved
 Ключ збережено
 
+A legacy, unencrypted remote terminal.
+Застарілий віддалений термінал без шифрування.
+
+A missing or doubled mod stops Minecraft before its window opens. The health check finds that.
+Через відсутній або подвійний мод Minecraft зупиняється ще до вікна. Перевірка збірки це знайде.
+
+A mod failed to load: {0}
+Мод не завантажився: {0}
+
+A mod or the server needs a newer Java.
+Моду або серверу потрібна новіша Java.
+
 A mod that others here need is missing.
 Бракує мода, який потрібен іншим.
+
+a modpack
+збірка
 
 A name for it, such as Before or After cleaning up
 Назва, наприклад До або Після очищення
 
+A new instance with the mods that are ready. This one stays as it is.
+Новий екземпляр з готовими модами. Цей залишиться як є.
+
 A new world
 Новий світ
+
+A newer shortcut is left alone.
+Новіший ярлик не чіпається.
+
+A notification for each new free game and one on its last day. Asks both shops twice a day while SleekHub runs.
+Сповіщення про кожну нову безкоштовну гру і ще одне в останній день. Поки SleekHub працює, він двічі на день перевіряє обидва магазини.
+
+A notification when a game reaches your price, or goes on sale if you set none. Asks Steam twice a day while SleekHub runs.
+Сповіщення, коли гра досягла вашої ціни, а без неї — за будь-якої знижки. Поки SleekHub працює, він двічі на день перевіряє Steam.
+
+A OneDrive link leads to a web page and not to the file, so friends cannot follow it. Dropbox, Google Drive and GitHub links work.
+Посилання OneDrive веде на вебсторінку, а не на файл, тож друзям воно не підійде. Посилання Dropbox, Google Диска й GitHub працюють.
+
+A pack with 1 mod
+Набір з 1 модом
+
+A pack with {n} mods
+Набір, модів: {n}
+
+a part of the program was not found.
+частину програми не знайдено.
+
+A part the game needs is missing
+Бракує частини, потрібної грі
+
+A quiet notification while a game is running. Windows may hold it back in full screen.
+Тихе сповіщення під час гри. У повноекранному режимі Windows може його притримати.
 
 A reasonable number.
 Це нормально.
@@ -105,8 +450,20 @@ A reasonable number.
 A removed game
 Видалена гра
 
+A set remembers which mods are on. Switching only turns mods on and off; nothing is downloaded or deleted.
+Набір пам'ятає, які моди ввімкнено. Перемикання лише вмикає та вимикає моди: нічого не завантажується й не видаляється.
+
+A small file for your friend: names, versions and checksums of your mods
+Невеликий файл для друга: назви, версії та контрольні суми ваших модів
+
 A touch of colour in the page and the cards.
 Трохи кольору на сторінці й картках.
+
+A web address
+Вебадреса
+
+A word about last month when a new one begins.
+Кілька слів про минулий місяць, коли починається новий.
 
 About
 Про мод
@@ -159,8 +516,17 @@ Add a game
 Add a game by hand
 Додати гру вручну
 
+Add a game to the plan
+Додати гру до плану
+
 Add a mod file
 Додати файл мода
+
+Add a note
+Додати нотатку
+
+Add a program
+Додати програму
 
 Add as a file
 Додати файлом
@@ -183,6 +549,18 @@ Add key
 Add mod files
 Додати файли модів
 
+Add MP3, WAV or other sound files from this PC. They stay where they are.
+Додайте MP3, WAV чи інші звуки з цього ПК. Вони залишаться на місці.
+
+Add one of your pins
+Додати закріплене
+
+Add place
+Додати місце
+
+Add skin files you downloaded or drew, or type your own player name to save the skin you wear now.
+Додайте завантажені чи намальовані скіни або введіть свій нік, щоб зберегти теперішній скін.
+
 Add skins
 Додати скіни
 
@@ -192,8 +570,17 @@ Add sounds
 Add the practice file?
 Додати файл тренування?
 
+Add the ticked ones
+Додати позначені
+
+Add the web address
+Додати вебадресу
+
 Add them with the command: whitelist add NAME
 Додайте їх командою: whitelist add NAME
+
+Add to do
+Додати справу
 
 Add to favourites
 До вибраного
@@ -206,6 +593,9 @@ Added
 
 Added by you or your PC's maker.
 Додано вами або виробником ПК.
+
+Added to Prism Launcher next to what is there.
+Додаються в Prism Launcher поруч із наявними.
 
 Added, but turned off
 Додано, але вимкнено
@@ -225,8 +615,14 @@ Adverts and suggestions, nothing removed
 After
 Після
 
+After a game closes, show how long you played.
+Показувати після гри, скільки ви грали.
+
 After a time
 Через певний час
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Коли гру закрито, SleekHub шукає теку, де змінилися збереження, і робить копію. Він може помилитися, тому знайдене видно на вкладці «Збереження». Ваш власний вибір залишається.
 
 Airing
 Виходить
@@ -273,6 +669,12 @@ All the money, buy anywhere
 Also show games that are no longer installed
 Показувати й видалені ігри
 
+Always this loud
+Завжди така гучність
+
+An empty Prism instance to fill with mods. SleekHub then only offers mods that fit, and adds the ones they need.
+Порожній екземпляр Prism для модів. SleekHub пропонує лише відповідні й додає потрібне їм.
+
 An hour
 Година
 
@@ -291,8 +693,14 @@ Any font installed on this PC.
 Any sale
 Будь-яка знижка
 
+App
+Застосунок
+
 App on this PC
 Програма на цьому ПК
+
+App volume
+Гучність програм
 
 Appearance
 Вигляд
@@ -324,11 +732,20 @@ Applying changes…
 Apps
 Програми
 
+As long as this file is here, SleekHub keeps its data in the folder beside it.
+Поки цей файл тут, SleekHub зберігає дані в теці поруч.
+
 Asked to close…
 Попросили закритися…
 
 Asking GitHub…
 Питаємо GitHub…
+
+Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
+Питає GitHub під час запуску й раз на день. Нічого не завантажується, доки ви не натиснете «Оновити».
+
+Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
+Питає Steam, Epic, GOG і самі закріплені сайти. Якщо вимкнути, використовуються лише зображення з цього ПК.
 
 Average on days played
 У середньому за ігровий день
@@ -369,6 +786,9 @@ Backing up
 Backing up…
 Створюємо копію…
 
+Backlog planner
+Планувальник ігор
+
 Backup
 Резервна копія
 
@@ -390,6 +810,12 @@ Before
 Before and after
 До і після
 
+Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
+Перед змінами, для яких потрібні права адміністратора. Windows дозволяє одну точку на добу й лише з увімкненим захистом системи.
+
+Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
+Крім п'яти найновіших: одна автоматична копія на день за тиждень і одна на тиждень за два місяці. Потрібно більше місця.
+
 Best match
 Найкращий збіг
 
@@ -401,6 +827,9 @@ Beta only
 
 Big covers, made for a controller (F11)
 Великі обкладинки, зручно з геймпадом (F11)
+
+Big games you have not touched for months.
+Великі ігри, яких ви давно не торкалися.
 
 Biggest
 Найбільші
@@ -425,6 +854,9 @@ Bots that stand still
 
 Break reminder
 Нагадування про перерву
+
+Bring this one back
+Повернути цю копію
 
 Brings back games you removed from SleekHub.
 Повертає ігри, які ви прибрали зі SleekHub.
@@ -453,8 +885,17 @@ Build your own
 Busy
 Зайнято
 
+Buttons and backgrounds follow its cover. A cover without a strong colour keeps yours.
+Кнопки й тло беруть колір з обкладинки. Якщо яскравого кольору немає, залишаються ваші.
+
 Buttons, switches and charts.
 Кнопки, перемикачі та графіки.
+
+By cable
+Кабелем
+
+By time of day
+За часом доби
 
 Can be undone
 Можна скасувати
@@ -489,11 +930,17 @@ Change
 Change it
 Змінити
 
+Change the pack once, and your friends are asked if they want the same mods.
+Змініть збірку один раз, і друзів запитають, чи хочуть вони ті самі моди.
+
 Change the power plan
 Змінити схему живлення
 
 Change the refresh rate
 Змінити частоту оновлення
+
+Change your pack, and friends are asked if they want the same.
+Змініть збірку, і друзів запитають, чи хочуть вони так само.
 
 Check again
 Перевірити ще раз
@@ -551,6 +998,9 @@ Choose a backup
 
 Choose a cover
 Виберіть обкладинку
+
+Choose a drive or folder and scan it. Scanning only reads sizes and changes nothing.
+Виберіть диск або теку й почніть перевірку. Вона лише читає розміри й нічого не змінює.
 
 Choose a folder
 Вибрати теку
@@ -612,8 +1062,14 @@ Choose the game
 Choose the game's program.
 Виберіть програму гри.
 
+Choose the game. SleekHub looks for the usual reasons and changes nothing by itself.
+Виберіть гру. SleekHub перевірить звичайні причини й сам нічого не змінює.
+
 Choose the other installation first.
 Спершу виберіть іншу інсталяцію.
+
+Choose where to keep the list
+Вибрати місце для списку
 
 Choose your USB stick or a folder
 Виберіть флешку або теку
@@ -635,6 +1091,12 @@ Clear
 
 Clear filters
 Скинути фільтри
+
+Click a picture to open it. Right-click to copy, find or delete it.
+Клацніть зображення, щоб відкрити. Правою кнопкою можна скопіювати, знайти чи видалити.
+
+Click a sound, or give it keys that work during a game. Playing it again stops it.
+Клацніть звук або призначте йому клавіші для гри. Повторне натискання зупиняє.
 
 Click here and press the keys
 Натисніть сюди, потім клавіші
@@ -666,6 +1128,9 @@ Close
 Close Counter-Strike first
 Спершу закрийте Counter-Strike
 
+Close it afterwards
+Закрити потім
+
 Close Prism Launcher first
 Спершу закрийте Prism Launcher
 
@@ -677,6 +1142,9 @@ Close the game first.
 
 Close your game first
 Спершу закрийте свою гру
+
+Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
+Після закриття вікна SleekHub ховається, а не завершується, тож облік часу триває.
 
 Co-op, Story, Finished
 Кооператив, Сюжет, Пройдено
@@ -705,6 +1173,9 @@ Colour code
 Colours and background
 Кольори й тло
 
+Colours of the game I played last
+Кольори останньої гри
+
 Coming next
 Незабаром
 
@@ -717,14 +1188,29 @@ Command copied
 Commands copied
 Команди скопійовано
 
+Common rates are 125, 500 and 1000. The number is what arrives in SleekHub, so a busy PC can make it a little lower than what the mouse sends.
+Звичайні частоти: 125, 500 і 1000. Показано те, що дійшло до SleekHub, тому на зайнятому ПК число трохи нижче.
+
 Compare
 Порівняти
 
 Compare it with
 Порівняти з
 
+Compare your month with friends by swapping a small file.
+Порівняйте свій місяць із друзями, обмінявшись маленьким файлом.
+
 Compare your pack with a friend's and get what is missing.
 Порівняйте свою збірку зі збіркою друга й отримайте те, чого бракує.
+
+Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
+Порівнює вміст, а не назви, у файлів понад 1 МБ. Windows, програми, їхні дані та ігри пропускаються: там копії потрібні.
+
+Compares programs, Store apps, startup, the Windows version and the graphics driver's version number once a day. It only looks, and the list stays on this PC.
+Раз на день порівнює програми, застосунки Магазину, автозавантаження, версію Windows і номер версії відеодрайвера. Він лише дивиться, список залишається на ПК.
+
+Compares the way to your router with the way to the internet, so you know which one to blame.
+Порівнює шлях до роутера і шлях в інтернет, щоб було ясно, де проблема.
 
 Comparing again…
 Порівнюємо знову…
@@ -741,11 +1227,20 @@ Console
 Continue
 Продовжити
 
+Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
+Якщо посилання відоме, «Продовжити» відкриває точну серію на Crunchyroll. У Netflix немає відкритих посилань на серії, тож там відкривається серіал.
+
+Continue opens the show on the service you choose. SleekHub cannot tell whether it is included in your plan or your country.
+«Продовжити» відкриває серіал у вибраному сервісі. SleekHub не знає, чи входить він до вашого тарифу або доступний у вашій країні.
+
 Continue playing
 Продовжити гру
 
 Controller
 Контролер
+
+Coordinates, codes or anything you want to find again.
+Координати, коди й усе, що потрібно потім знайти.
 
 Copied
 Скопійовано
@@ -764,6 +1259,9 @@ Copy code
 
 Copy for Discord
 Копіювати для Discord
+
+Copy it here first, for example with a USB drive. Then go through it from top to bottom.
+Спочатку скопіюйте його сюди, наприклад на флешці. Потім ідіть згори донизу.
 
 Copy its code
 Копіювати код
@@ -807,6 +1305,12 @@ Could not be undone
 Could not check everything
 Перевірити вдалося не все
 
+Counted by SleekHub while it was running.
+Пораховано SleekHub, поки він працював.
+
+Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
+Counter-Strike 2 на цьому ПК не знайдено. Приціли, команди тренування й параметри запуску працюють і без неї. Налаштування й демо з'являться після встановлення через Steam.
+
 CPU temperature
 Температура процесора
 
@@ -834,8 +1338,17 @@ Crosshairs
 Crosshairs, practice setups, settings and demos.
 Приціли, тренування, налаштування й демо.
 
+Crunchyroll and Netflix do not share what you watched with other apps, so press Watched after an episode. Your own files are marked by themselves.
+Crunchyroll і Netflix не повідомляють, що ви переглянули, тож натискайте «Переглянуто» після серії. Ваші файли позначаються самі.
+
 CurseForge accepted the key.
 CurseForge прийняв ключ.
+
+CurseForge gives out free keys to people, not to apps. Sign in to its console, copy the API key and paste it here. It is encrypted for your Windows account and sent only to CurseForge.
+CurseForge безкоштовно видає ключі людям, а не програмам. Увійдіть у його консоль, скопіюйте ключ API і вставте сюди. Він шифрується для вашого облікового запису Windows і надсилається лише CurseForge.
+
+CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
+CurseForge відповідає лише програмам із ключем. Ваш безкоштовний, отримати його — хвилина. Modrinth працює й без нього.
 
 Cut or shrink
 Обрізати або стиснути
@@ -851,6 +1364,9 @@ Dark
 
 Dark background
 Темне тло
+
+Dark from
+Темна з
 
 Dashboard and monitoring
 Головна й моніторинг
@@ -869,6 +1385,9 @@ Days with a game
 
 Debloater
 Очищення Windows
+
+Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
+Вирішіть, скільки хочете грати на тиждень. SleekHub скаже один раз і ніколи не закриває гру.
 
 Delete
 Видалити
@@ -939,6 +1458,9 @@ Do not turn off
 Done
 Готово
 
+Done. Your library is here.
+Готово. Ваша бібліотека тут.
+
 Dot in the middle
 Крапка в центрі
 
@@ -956,6 +1478,15 @@ Download it from its page
 
 Downloads
 Завантаження
+
+Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
+Завантажує файли сервера із сайту Mojang і завантажувача модів. Це займе від хвилини до кількох.
+
+Drag to move the map, scroll to zoom.
+Перетягніть, щоб зсунути карту, коліщатком — масштаб.
+
+Draw fast circles for the report rate, turn the wheel both ways, and press every button.
+Швидко водіть мишею по колу для частоти, покрутіть коліщатко в обидва боки й натисніть кожну кнопку.
 
 Drive health
 Стан дисків
@@ -977,6 +1508,9 @@ Dynamic
 
 Dynamic quadrant
 Динамічний квадрант
+
+Each launcher asks you where to put the game.
+Кожен лаунчер запитає, куди поставити гру.
 
 Each one uses memory from the moment you sign in.
 Кожна займає пам'ять від моменту входу.
@@ -1007,6 +1541,9 @@ End it
 
 End it anyway
 Усе одно завершити
+
+End it now
+Завершити зараз
 
 End it, losing unsaved work
 Завершити, незбережене зникне
@@ -1059,6 +1596,12 @@ Every 5 seconds
 Every 90 minutes
 Кожні 90 хвилин
 
+Every change SleekHub makes is listed here with its original setting, so you can put it back.
+Тут записано кожну зміну SleekHub з початковим значенням, щоб ви могли її повернути.
+
+Every file is copied and compared. The old folder stays until you have started the game from its new place.
+Кожен файл копіюється і звіряється. Стара тека залишається, доки ви не запустите гру з нового місця.
+
 Every hour
 Щогодини
 
@@ -1083,14 +1626,23 @@ Everyone has these
 Everything
 Усе
 
+Everything changes as you move it. Nothing here makes text hard to read.
+Усе змінюється одразу. Текст завжди залишається читабельним.
+
 Everything checked looks fine.
 Усе перевірене в порядку.
+
+Everything here was played in that time, or is a favourite.
+Усе тут ви запускали за цей час, або воно в обраному.
 
 Everything is listed in the Restore Center.
 Усе записано в Центрі відновлення.
 
 Everything is sorted
 Усе розкладено
+
+Everything stays on this PC. SleekHub has no adverts, no account and no usage tracking.
+Усе залишається на цьому ПК. У SleekHub немає реклами, акаунтів і стеження.
 
 Exact change
 Точна зміна
@@ -1121,6 +1673,9 @@ Favourite
 
 Favourites
 Улюблені
+
+Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
+Обране ніколи не пропонується. SleekHub сам нічого не видаляє: гру видаляє лаунчер або Windows.
 
 Files in this folder
 Файли в цій теці
@@ -1197,6 +1752,9 @@ Finding out what is needed…
 Finding out what they need…
 З'ясовуємо, що їм потрібно…
 
+Finds missing files and packages when a game does not open.
+Знаходить відсутні файли й пакети, коли гра не відкривається.
+
 Finish finding the bad mod first
 Спершу закінчіть пошук поганого мода
 
@@ -1205,6 +1763,9 @@ Finish in Prism Launcher
 
 Finish the search first
 Спершу закінчіть пошук
+
+Finish this one first
+Спочатку пройдіть цю
 
 Finished
 Завершено
@@ -1218,11 +1779,20 @@ Finished, with problems
 Folder
 Тека
 
+Follow
+Стежити
+
 Follow recoil
 Іти за віддачею
 
 Font
 Шрифт
+
+For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
+Для серіалів із «Продовжити», поки SleekHub працює. Двічі на день дізнається час виходу в AniList.
+
+For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates twice a day.
+Для серіалів із «Продовжити», поки SleekHub працює. Двічі на день дізнається нові дати в TVmaze.
 
 For when the game crashes and nothing says why
 Коли гра вилітає і причини не видно
@@ -1260,14 +1830,29 @@ Free space
 Free up space
 Звільнити місце
 
+Friend challenge
+Виклик друзям
+
+Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
+Друзі почують звуки в голосовому чаті, лише якщо є віртуальний аудіокабель: виводьте звук у нього й виберіть його мікрофоном у Discord. SleekHub його не встановлює.
+
 Friends see the names and addresses
 Друзі бачать імена й адреси
 
 From level
 З рівня
 
+From SleekHub’s website. Pick one and it is on. You can change every part of it afterwards.
+Із сайту SleekHub. Виберіть тему — і її ввімкнено. Потім можна змінити будь-яку її частину.
+
 From Steam's own files on this PC
 З файлів самого Steam на цьому ПК
+
+From your installed games: what fits the time, what you started and what you wanted to play.
+Із встановлених ігор: що підходить за часом, що розпочато й у що хотілося пограти.
+
+from your pins
+із закріпленого
 
 Full beacon
 Повний маяк

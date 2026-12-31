@@ -11,6 +11,8 @@ public sealed record StartFacts
     public IReadOnlyList<string> Running { get; init; } = [];
     /// <summary>The launcher's name when the game needs one that is not on this PC.</summary>
     public string? NoLauncher { get; init; }
+    /// <summary>The folders of PATH, where Windows looks last for a file.</summary>
+    public string SearchPath { get; init; } = "";
     /// <summary>Another program Windows was told to open instead of the game.</summary>
     public string? Hijacked { get; init; }
     /// <summary>Compatibility settings someone made for the game's program.</summary>
@@ -74,7 +76,7 @@ public static class StartCheck
 
         void Parts(string exe, PeParts pe)
         {
-            var lost = Missing(exe, pe, dir, paths, ct);
+            var lost = Missing(exe, pe, dir, paths, facts.SearchPath, ct);
             List<string> cpp = [.. lost.Where(IsVisualCpp)], old = [.. lost.Where(d => !IsVisualCpp(d) && IsOldVisualCpp(d))], dx = [.. lost.Where(IsDirectX)];
             var rest = lost.Except(cpp).Except(old).Except(dx).ToList();
             var bits = pe.Machine == PeParts.X86 ? "32-bit" : "64-bit";
@@ -104,7 +106,7 @@ public static class StartCheck
     }
 
     /// <summary>Files the program, or a file beside it that it loads at once, asks for and that are nowhere Windows would look.</summary>
-    public static IReadOnlyList<string> Missing(string exe, PeParts pe, string? gameDir, KnownPaths paths, CancellationToken ct = default)
+    public static IReadOnlyList<string> Missing(string exe, PeParts pe, string? gameDir, KnownPaths paths, string searchPath = "", CancellationToken ct = default)
     {
         var beside = Path.GetDirectoryName(exe)!;
         // On 64-bit Windows, 32-bit programs get their files from another folder.
@@ -120,7 +122,7 @@ public static class StartCheck
             {
                 if (!seen.Add(d) || ByWindows.Any(w => d.StartsWith(w, StringComparison.OrdinalIgnoreCase)) || d.IndexOfAny(['/', '\\', ':']) >= 0) continue;
                 if (Path.Combine(beside, d) is var here && File.Exists(here)) { if (PeParts.Read(here) is { } p && p.Machine == pe.Machine) next.Enqueue(p); continue; }
-                if (File.Exists(Path.Combine(system, d)) || File.Exists(Path.Combine(paths.WindowsDir, d)) || OnPath(d)) continue;
+                if (File.Exists(Path.Combine(system, d)) || File.Exists(Path.Combine(paths.WindowsDir, d)) || OnPath(searchPath, d, pe.Machine)) continue;
                 // Old Visual C++ files live in a store of their own, and the program says so itself.
                 if (IsOldVisualCpp(d) && (d.Contains("80", StringComparison.Ordinal) || d.Contains("90", StringComparison.Ordinal))) continue;
                 // Some games load a file from another of their folders before anything asks for it.
@@ -130,7 +132,12 @@ public static class StartCheck
         }
         return lost;
     }
-    private static bool OnPath(string dll) => (Environment.GetEnvironmentVariable("PATH") ?? "").Split(Path.PathSeparator, StringSplitOptions.RemoveEmptyEntries).Any(p => { try { return File.Exists(Path.Combine(p.Trim('"'), dll)); } catch (Exception e) when (SafeIo.IsExpected(e)) { return false; } });
+    // The kind of program has to fit: PATH holds System32, and what lies there is no use to a 32-bit game.
+    private static bool OnPath(string path, string dll, ushort machine) => path.Split(Path.PathSeparator, StringSplitOptions.RemoveEmptyEntries).Any(p =>
+    {
+        try { return Path.Combine(p.Trim('"'), dll) is var f && File.Exists(f) && PeParts.Read(f)?.Machine == machine; }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { return false; }
+    });
     private static bool Somewhere(string dir, string dll)
     {
         try { return Directory.EnumerateFiles(dir, dll, new EnumerationOptions { RecurseSubdirectories = true, IgnoreInaccessible = true, MaxRecursionDepth = 6 }).Any(); }
