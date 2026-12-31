@@ -131,6 +131,16 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
         return new SaveBackup(name, now, new FileInfo(name).Length, automatic);
     }
 
+    /// <summary>Takes in a backup made on another PC, so that it stands in the game's list like any other.</summary>
+    public SaveBackup Adopt(long game, string zip, DateTime madeUtc)
+    {
+        var folder = Folder(game)?.Path ?? throw new IOException("Choose the save folder first.");
+        var to = Path.Combine(Dir(folder), madeUtc.ToString(Stamp, CultureInfo.InvariantCulture) + ".zip");
+        Directory.CreateDirectory(Path.GetDirectoryName(to)!);
+        if (!File.Exists(to)) File.Copy(zip, to);
+        return new SaveBackup(to, madeUtc, new FileInfo(to).Length, false);
+    }
+
     /// <summary>Puts a backup in place of the current saves. Those are backed up first, and moved aside whole rather than deleted.</summary>
     /// <returns>Where the previous folder went, or null when there was none.</returns>
     public string? Restore(long game, SaveBackup b, IProgress<string>? progress = null, CancellationToken ct = default)

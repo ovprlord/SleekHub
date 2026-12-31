@@ -30,7 +30,7 @@ public sealed class GameActions(ShellViewModel shell)
             S.Toasts.Show($"Starting {g.Title}", g.Platform is GamePlatform.Steam or GamePlatform.Epic or GamePlatform.Prism ? $"Through {PlatformInfo.Name(g.Platform)}" : null);
             if (profile.MinimizeOnLaunch) { await Task.Delay(900); shell.RequestMinimize(); }
         }
-        catch (LaunchException e) { _last = default; S.Toasts.Error($"{g.Title} did not start", e); }
+        catch (LaunchException e) { _last = default; S.Toasts.Show($"{g.Title} did not start", e.Message, ToastKind.Error, "Find out why", () => shell.Open(new StartCheckViewModel(shell, g))); }
     }
 
     public void Start(LaunchSpec spec, string name)

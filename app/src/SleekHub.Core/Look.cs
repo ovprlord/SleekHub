@@ -9,6 +9,8 @@ public sealed class Look
     public string Tint { get; set; } = "";
     /// <summary>0 to 100: how much of the tint shows.</summary>
     public int TintStrength { get; set; } = 50;
+    /// <summary>Buttons and backgrounds take the strongest colour of the game played last. The two colours above come back when it is off.</summary>
+    public bool GameColors { get; set; }
     /// <summary>"None", "File" or "Game", which shows the cover of the game played last.</summary>
     public string Picture { get; set; } = "None";
     /// <summary>The copy in SleekHub's own folder, by name alone, so it still fits when that folder moves.</summary>
@@ -23,6 +25,8 @@ public sealed class Look
     public int Scale { get; set; } = 100;
     /// <summary>A font on this PC. Empty is the usual one.</summary>
     public string Font { get; set; } = "";
+    /// <summary>Only in theme files: "Dark" or "Light", when the theme was made for one of them.</summary>
+    public string? Mode { get; set; }
 
     public void Tidy()
     {
@@ -33,6 +37,21 @@ public sealed class Look
         if (Picture is not ("File" or "Game")) Picture = "None";
         if (File is not null && File != Path.GetFileName(File)) File = null;
         if (Font.Length > 60) Font = "";
+        if (Mode is not ("Dark" or "Light")) Mode = null;
+    }
+}
+
+/// <summary>Light by day, dark at night.</summary>
+public static class ThemeClock
+{
+    private const int Day = 24 * 60;
+    /// <param name="now">Minutes after midnight, as are the other two.</param>
+    public static bool IsDark(int now, int lightFrom, int darkFrom) => lightFrom == darkFrom || (lightFrom < darkFrom ? now < lightFrom || now >= darkFrom : now >= darkFrom && now < lightFrom);
+    /// <summary>How long until it changes, so that nothing has to look at the clock in between.</summary>
+    public static TimeSpan Next(TimeSpan now, int lightFrom, int darkFrom)
+    {
+        double Until(int at) { var d = at - now.TotalMinutes; return d <= 0 ? d + Day : d; }
+        return TimeSpan.FromMinutes(Math.Min(Until(lightFrom), Until(darkFrom)));
     }
 }
 
@@ -212,14 +231,20 @@ public static class LookFile
     public const string Extension = ".sleektheme";
     private const int Largest = 30_000_000;
 
-    public static void Save(string to, Look look, string? picture)
+    /// <param name="mode">"Dark" or "Light": what it looks right in.</param>
+    public static void Save(string to, Look look, string? picture, string? mode = null)
     {
         var tmp = to + ".part";
         try
         {
             using (var z = System.IO.Compression.ZipFile.Open(tmp, System.IO.Compression.ZipArchiveMode.Create))
             {
-                using (var w = new StreamWriter(z.CreateEntry("theme.json").Open())) w.Write(System.Text.Json.JsonSerializer.Serialize(look, Data.Json.Default.Look));
+                using (var w = new StreamWriter(z.CreateEntry("theme.json").Open())) 
+                {
+                    var o = System.Text.Json.JsonSerializer.SerializeToNode(look, Data.Json.Default.Look)!.AsObject();
+                    o["Mode"] = mode;
+                    w.Write(o.ToJsonString());
+                }
                 if (picture is not null && look.Picture == "File")
                 {
                     using var i = System.IO.File.OpenRead(picture);
@@ -254,5 +279,70 @@ public static class LookFile
         l.File = $"background-{Guid.NewGuid():N}{Path.GetExtension(p.FullName)}";
         System.IO.File.WriteAllBytes(Path.Combine(folder, l.File), b);
         return l;
+    }
+}
+
+/// <summary>A theme from SleekHub's own page, as the list there describes it.</summary>
+public sealed record GalleryTheme(string Id, string Name, string By, bool Dark, string Accent, string Tint, int Strength, bool Picture, int Bytes);
+
+public static class ThemeGallery
+{
+    public const string Site = "https://ovprlord.github.io/SleekHub/themes/", SendIn = "https://github.com/ovprlord/SleekHub/issues/new?title=Theme%3A%20&body=";
+    public static string FileOf(string id) => $"{Site}{id}{LookFile.Extension}";
+    public static string PreviewOf(string id) => $"{Site}{id}.jpg";
+
+    /// <summary>Anything in the list that is not as it should be is left out.</summary>
+    /// <exception cref="InvalidDataException">Not the list at all.</exception>
+    public static IReadOnlyList<GalleryTheme> Parse(string json)
+    {
+        try
+        {
+            using var d = System.Text.Json.JsonDocument.Parse(json, new() { MaxDepth = 8 });
+            if (d.RootElement.ValueKind != System.Text.Json.JsonValueKind.Array) throw new InvalidDataException("The list of themes could not be read.");
+            var l = new List<GalleryTheme>();
+            foreach (var e in d.RootElement.EnumerateArray().Take(500))
+            {
+                if (e.ValueKind != System.Text.Json.JsonValueKind.Object) continue;
+                string S(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == System.Text.Json.JsonValueKind.String ? v.GetString()! : "";
+                int N(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == System.Text.Json.JsonValueKind.Number && v.TryGetInt32(out var i) ? i : 0;
+                bool B(string n) => e.TryGetProperty(n, out var v) && v.ValueKind == System.Text.Json.JsonValueKind.True;
+                var (id, name) = (S("id"), S("name"));
+                if (id.Length is 0 or > 60 || !id.All(c => char.IsAsciiLetterLower(c) || char.IsAsciiDigit(c) || c == '-') || name.Length is 0 or > 60) continue;
+                if ((S("accent") is { Length: > 0 } a && Rgb.Parse(a) is null) || (S("tint") is { Length: > 0 } t && Rgb.Parse(t) is null)) continue;
+                l.Add(new(id, name, S("by") is { Length: > 0 and <= 60 } by ? by : "", B("dark"), S("accent"), S("tint"), Math.Clamp(N("strength"), 0, 100), B("picture"), Math.Max(0, N("bytes"))));
+            }
+            return [.. l.DistinctBy(x => x.Id)];
+        }
+        catch (System.Text.Json.JsonException e) { throw new InvalidDataException("The list of themes could not be read.", e); }
+    }
+
+    private static async Task<byte[]> GetAsync(HttpClient http, string url, int max, CancellationToken ct)
+    {
+        try
+        {
+            using var r = await http.GetAsync(url, HttpCompletionOption.ResponseHeadersRead, ct);
+            if (!r.IsSuccessStatusCode) throw new IOException($"SleekHub's website did not answer as expected (error {(int)r.StatusCode}). Try again later.");
+            using var ms = new MemoryStream();
+            if (!await Mods.Http.CopyAsync(r.Content, ms, max, null, ct)) throw new IOException("The file on the website is too large.");
+            return ms.ToArray();
+        }
+        catch (HttpRequestException e) { throw new IOException("SleekHub's website could not be reached. Check your internet connection.", e); }
+        catch (OperationCanceledException e) when (!ct.IsCancellationRequested) { throw new IOException("SleekHub's website took too long to answer.", e); }
+    }
+    public static async Task<IReadOnlyList<GalleryTheme>> ListAsync(HttpClient http, CancellationToken ct) => Parse(System.Text.Encoding.UTF8.GetString(await GetAsync(http, Site + "index.json", 1 << 20, ct)));
+
+    /// <summary>Fetches one theme. Its picture goes into the user's own folder, as with a theme from a friend.</summary>
+    public static async Task<Look> FetchAsync(HttpClient http, GalleryTheme t, string folder, CancellationToken ct)
+    {
+        var bytes = await GetAsync(http, FileOf(t.Id), 32 << 20, ct);
+        var tmp = Path.Combine(Path.GetTempPath(), $"sleekhub-{Guid.NewGuid():N}{LookFile.Extension}");
+        try
+        {
+            await System.IO.File.WriteAllBytesAsync(tmp, bytes, ct);
+            var l = await Task.Run(() => LookFile.Open(tmp, folder), ct);
+            l.Mode ??= t.Dark ? "Dark" : "Light";
+            return l;
+        }
+        finally { System.IO.File.Delete(tmp); }
     }
 }

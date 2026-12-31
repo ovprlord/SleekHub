@@ -137,7 +137,8 @@ public partial class App : Application
         WatchOff();
         WatchSeries();
         WatchChanges();
-        lib.Changed += () => { if (_s.Settings.Current.Look.Picture == "Game") Dispatcher.InvokeAsync(Paint, DispatcherPriority.Background); };
+        WatchSharedPacks();
+        lib.Changed += () => { if (_s.Settings.Current.Look is { Picture: "Game" } or { GameColors: true }) Dispatcher.InvokeAsync(Paint, DispatcherPriority.Background); };
         lib.BreakDue += (g, t) => Notify("Time for a short break?", $"You have been playing {g.Title} for {Format.Playtime(t)}.");
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyGameSessions && t > TimeSpan.FromMinutes(1)) Notify(g.Title, $"You played for {Format.Playtime(t)}."); };
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.BackUpWorldsAfterPlaying && g.Platform is GamePlatform.Prism or GamePlatform.Minecraft) _ = BackUpWorldsAsync(g, t); };
@@ -320,6 +321,35 @@ public partial class App : Application
         catch (Exception e) { _s.Log.Error("What changed", e); } // nothing may escape a timer
     }, null, TimeSpan.FromMinutes(3), TimeSpan.FromHours(1));
 
+    private Timer? _packTimer;
+    /// <summary>Shared mod lists: writes the user's own, and asks every six hours whether a friend's has changed. It does nothing without such a list.</summary>
+    private void WatchSharedPacks()
+    {
+        _packTimer = new Timer(async _ =>
+        {
+            try
+            {
+                foreach (var l in await _s.PackSync.RunAsync(null, _stop.Token)) Notify($"{l.Name}: your friend changed the mods", "Tools, Shared modpack shows what is different. Nothing changes until you say so.");
+            }
+            catch (OperationCanceledException) { }
+            catch (Exception e) { _s.Log.Error("Shared modpacks", e); } // nothing may escape a timer
+        }, null, TimeSpan.FromSeconds(110), TimeSpan.FromMinutes(10));
+        _ = Task.Run(async () => { await Task.Delay(TimeSpan.FromSeconds(8)); try { _s.Sessions.Resume(); } catch (Exception e) { _s.Log.Error("Game session", e); } });
+    }
+
+    private DispatcherTimer? _themeTimer;
+    /// <summary>Sleeps until the next change between day and night. It looks every hour at least, since the clock can be changed and the PC can sleep.</summary>
+    private AppTheme ByClock(AppSettings s)
+    {
+        _themeTimer?.Stop();
+        if (s.Theme != AppTheme.Time) return s.Theme;
+        if (_themeTimer is null) { _themeTimer = new DispatcherTimer(DispatcherPriority.Background); _themeTimer.Tick += (_, _) => ApplySettings(); }
+        var next = ThemeClock.Next(DateTime.Now.TimeOfDay, s.LightFrom, s.DarkFrom) + TimeSpan.FromSeconds(1);
+        _themeTimer.Interval = next < TimeSpan.FromHours(1) ? next : TimeSpan.FromHours(1);
+        _themeTimer.Start();
+        return ThemeClock.IsDark((int)DateTime.Now.TimeOfDay.TotalMinutes, s.LightFrom, s.DarkFrom) ? AppTheme.Dark : AppTheme.Light;
+    }
+
     private void Notify(string title, string text) => Dispatcher.InvokeAsync(() =>
     {
         if (_window is { IsActive: true }) _s.Toasts.Show(title, text); else _tray?.Notify(Words.Say(title), Words.Say(text));
@@ -428,6 +458,8 @@ public partial class App : Application
         Add("Open SleekHub", "app-window", ShowWindow);
         foreach (var g in _s.Library.Games.Where(g => g is { Hidden: false, Installed: true, LastPlayedUtc: not null }).OrderByDescending(g => g.LastPlayedUtc).Take(4))
             Add($"Play {g.Title}", "play", () => PlayFromOutside(g.Id));
+        if (_s.Sessions.On) Add("End the game session", "circle-check", () => Task.Run(() => _s.Sessions.End(true)));
+        else foreach (var p in _s.Setups.All().Take(3)) Add($"Start {p.Name}", "circle-play", () => _ = SetupsViewModel.StartAsync(_shell, p));
         if (_s.Off.On) Add("Do not turn off the PC", "circle-x", _s.Off.Stop);
         Add("Quit", "power", Quit);
         m.IsOpen = true;
@@ -560,7 +592,7 @@ public partial class App : Application
         if (Words.Use(s.Language) && _window is not null) Words.Refresh(_window);
         ImageLoader.KeepBytes = (s.SaveResources ? 4L : 16) << 20;
         Ui.ReduceMotion = s.ReduceMotion || s.SaveResources || !SystemParameters.ClientAreaAnimation;
-        var want = s.Theme == AppTheme.System ? SystemIsLight() ? AppTheme.Light : AppTheme.Dark : s.Theme;
+        var want = s.Theme == AppTheme.System ? SystemIsLight() ? AppTheme.Light : AppTheme.Dark : ByClock(s);
         if (SystemParameters.HighContrast) want = AppTheme.Dark;
         if (want != _applied)
         {
@@ -634,6 +666,7 @@ public partial class App : Application
             _toolTimer?.Dispose();
             _animeTimer?.Dispose();
             _changeTimer?.Dispose();
+            _packTimer?.Dispose();
             _seriesTimer?.Dispose();
             _offTimer?.Dispose();
             _limitTimer?.Dispose();

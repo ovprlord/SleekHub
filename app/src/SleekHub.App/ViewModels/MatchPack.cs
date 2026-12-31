@@ -32,7 +32,7 @@ public sealed partial class LostMod(string name, string why, string url, ShellVi
 }
 
 /// <summary>Shows how the mods of two installations differ and makes the user's one like the other. Nothing is sent anywhere: lists travel as a small file.</summary>
-public sealed partial class MatchPackViewModel(ShellViewModel shell) : PageViewModel(shell)
+public sealed partial class MatchPackViewModel(ShellViewModel shell, string? gameDir = null, PackList? list = null) : PageViewModel(shell)
 {
     public override string Title => "Match a friend";
     public override string Section { get; } = shell.Page?.Section ?? "Tools";
@@ -68,7 +68,8 @@ public sealed partial class MatchPackViewModel(ShellViewModel shell) : PageViewM
         var games = S.Library.Games.Where(g => g is { Hidden: false, Installed: true, Platform: GamePlatform.Prism or GamePlatform.Minecraft }).OrderByDescending(g => g.LastPlayedUtc ?? DateTime.MinValue).ToList();
         Installs = await Task.Run(() => games.Select(g => (Game: g, Target: S.Minecraft.Resolve(g))).Where(x => x.Target is { LoaderId: not null, MinecraftVersion: not null }).DistinctBy(x => x.Target!.GameDir, StringComparer.OrdinalIgnoreCase).Select(x => new MatchInstall(x.Game, x.Target!)).ToList());
         Nothing = Installs.Count == 0;
-        Mine = Installs.FirstOrDefault();
+        Mine = Installs.FirstOrDefault(i => gameDir is not null && i.Target.GameDir.Equals(gameDir, StringComparison.OrdinalIgnoreCase)) ?? Installs.FirstOrDefault();
+        if (list is not null && Mine is not null) await CompareAsync(_ => Task.FromResult(list));
     }
     partial void OnMineChanged(MatchInstall? value) { Clear(); if (Other == value) Other = null; }
     private void Clear() { (_mine, _theirs, Groups, Verdict, Detail, WhyNot, Problem, Lost, Picked, Equal) = (null, null, [], null, null, null, null, [], 0, false); }

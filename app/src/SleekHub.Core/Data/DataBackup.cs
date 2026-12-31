@@ -11,12 +11,13 @@ namespace SleekHub.Core.Data;
 public sealed class DataBackup(Database db)
 {
     private static readonly string[] Tables = ["games", "sessions", "game_categories", "profiles", "pins", "mod_sets", "game_saves", "play_limits", "pictures_liked",
-        "wishlist", "game_status", "crosshairs", "anime", "anime_spots", "series", "sounds"]; // parents before children
+        "wishlist", "game_status", "crosshairs", "anime", "anime_spots", "series", "sounds",
+        "game_notes", "game_lengths", "setups", "volumes", "pack_links", "friend_months"]; // parents before children
     /// <summary>Describes this one PC, so it is neither written to the file nor replaced by one.</summary>
     internal static readonly string[] OfThisPc = ["changes", "measurements", "pc_state", "pc_log", "drive_log"];
     /// <summary>Every table must be in one of the two lists; a test holds new ones to it.</summary>
     public static IEnumerable<string> Known => [.. Tables, .. OfThisPc, "settings"];
-    private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore)];
+    private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.SessionToEnd)];
 
     public void Save(string file)
     {

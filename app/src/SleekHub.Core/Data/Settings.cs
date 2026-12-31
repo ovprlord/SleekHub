@@ -2,12 +2,15 @@ using System.Text.Json;
 
 namespace SleekHub.Core.Data;
 
-public enum AppTheme { Dark, Light, System }
+public enum AppTheme { Dark, Light, System, Time }
 
 public sealed class AppSettings
 {
     public AppTheme Theme { get; set; } = AppTheme.Dark;
     public Look Look { get; set; } = new();
+    /// <summary>With <see cref="AppTheme.Time"/>: when it turns light and when dark, in minutes after midnight.</summary>
+    public int LightFrom { get; set; } = 7 * 60;
+    public int DarkFrom { get; set; } = 19 * 60;
     /// <summary>A code such as "pt". Empty follows Windows.</summary>
     public string Language { get; set; } = "";
     /// <summary>The Anime page. Null, before anyone chose: only there for someone who already follows a show in it.</summary>
@@ -79,6 +82,8 @@ public sealed class AppSettings
     public string? CurseForgeKeyProtected { get; set; }
     public bool AllowBetaMods { get; set; }
     public bool BackUpWorldsAfterPlaying { get; set; }
+    /// <summary>Besides the last five automatic backups of a world, one for each of the last seven days and one for each of the last eight weeks.</summary>
+    public bool KeepOlderWorlds { get; set; }
     /// <summary>Off until the user turns it on: finds the save folder of every game that is played and backs it up afterwards.</summary>
     public bool BackUpAllSaves { get; set; }
     /// <summary>Off until the user turns it on: a word about last month when a new one begins.</summary>
@@ -97,6 +102,11 @@ public sealed class AppSettings
     public bool SleekHostInPacks { get; set; } = true;
     /// <summary>Folders of the packs already seen to, and the mod's version at that time.</summary>
     public Dictionary<string, string> SleekHostPacks { get; set; } = [];
+
+    /// <summary>The name the user gives to friends in small files, such as a month to compare.</summary>
+    public string? FriendName { get; set; }
+    /// <summary>What a game session changed and still has to put back, so that a crash cannot leave the PC loud or quiet.</summary>
+    public Games.SessionTrace? SessionToEnd { get; set; }
 
     public bool CreateRestorePoints { get; set; } = true;
     public bool LookForUpdates { get; set; } = true;

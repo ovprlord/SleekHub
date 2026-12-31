@@ -25,6 +25,8 @@ public sealed partial class GameDetailViewModel : PageViewModel
     public bool HasNews => Game.Platform == GamePlatform.Steam;
     public SavesViewModel Saves { get; }
     public NewsViewModel News { get; }
+    public NotesViewModel MyNotes { get; }
+    [RelayCommand] private void WhyNot() => Shell.Open(new StartCheckViewModel(Shell, Game));
     [ObservableProperty] public partial IReadOnlyList<ShotItem> Captures { get; private set; } = [];
     [ObservableProperty] public partial bool NoCaptures { get; private set; }
     private async Task OpenTabAsync(string tab)
@@ -50,7 +52,8 @@ public sealed partial class GameDetailViewModel : PageViewModel
     {
         Section = shell.Page?.Section ?? "Library";
         Item = new GameItem(shell, g);
-        (Saves, News) = (new SavesViewModel(shell, g), new NewsViewModel(shell, g));
+        (Saves, News, MyNotes) = (new SavesViewModel(shell, g), new NewsViewModel(shell, g), new NotesViewModel(shell, g));
+        OnPropertyChanged(nameof(TodoText));
         var p = S.Games.Profile(g.Id);
         (MinimizeOnLaunch, CheckBackgroundApps, _scheme) = (p.MinimizeOnLaunch, p.CheckBackgroundApps, p.PowerScheme);
         _filled = true;
@@ -82,7 +85,10 @@ public sealed partial class GameDetailViewModel : PageViewModel
         OnPropertyChanged(string.Empty);
     });
 
-    partial void OnTabChanged(string value) { if (Minecraft is { } m) _ = m.OpenTabAsync(value); else _ = OpenTabAsync(value); }
+    /// <summary>What is still to do, for the first page.</summary>
+    public string? TodoText => S.Notes.Open().GetValueOrDefault(Game.Id) is > 0 and var n ? $"{Format.Count(n, "thing")} left to do in your notes" : null;
+    [RelayCommand] private void OpenNotes() => Tab = "Notes";
+    partial void OnTabChanged(string value) { if (value == "Notes") { MyNotes.Load(); return; } OnPropertyChanged(nameof(TodoText)); if (Minecraft is { } m) _ = m.OpenTabAsync(value); else _ = OpenTabAsync(value); }
 
     partial void OnPlanChanged(PlanChoice? value) { if (_loading || value is null) return; _scheme = value.Id; SaveProfile(); }
     partial void OnMinimizeOnLaunchChanged(bool value) => SaveProfile();

@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -109,7 +109,7 @@ if ($Part -eq 'update') {
     $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
     Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; 
     # The newest public release can be older than this code and would rightly refuse newer data, which cannot happen in a real update.
-    "DATA AS BEFORE $([Db]::Run("$data\sleekhub.db", 'DROP TABLE IF EXISTS sounds; PRAGMA user_version=5;'))"; Click 'Update' 1500 -Last; Shot 'update-loading'
+    "DATA AS BEFORE $([Db]::Run("$data\sleekhub.db", 'DROP TABLE IF EXISTS game_notes; DROP TABLE IF EXISTS game_lengths; DROP TABLE IF EXISTS setups; DROP TABLE IF EXISTS volumes; DROP TABLE IF EXISTS pack_links; DROP TABLE IF EXISTS friend_months; DROP TABLE IF EXISTS sounds; PRAGMA user_version=5;'))"; Click 'Update' 1500 -Last; Shot 'update-loading'
     if (-not $proc.WaitForExit(120000)) { Shot 'update-stuck'; $failed += 'the old version did not close'; Stop-Process -Id $proc.Id } else { "OLD CLOSED with code $($proc.ExitCode)" }
     for ($i = 0; $i -lt 40 -and -not (Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }); $i++) { Start-Sleep 1 }
     Start-Sleep 6; "WAITED $i s"
@@ -198,9 +198,9 @@ Tool 'Reaction test' 1200; Click 'Reaction field' 300; Shot 'reaction-wait'; Cli
 Click 'Settings' 1500; Down; Click 'Anime page' 1500; Shot 'anime-turned-off'
 if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Discover')))) { $failed += 'Anime still there' }
 }
-if ($Part -in 'all', 'more') {
 function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
 function File([string]$path) { Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait("$path{ENTER}"); Start-Sleep 3 }
+if ($Part -in 'all', 'more') {
 $inst = "$env:APPDATA\PrismLauncher\instances"; New-Item -ItemType Directory -Force C:\check | Out-Null # typed into dialogs, and a ~ in a path would count as Enter
 # Two months of play, written the way SleekHub writes it.
 $sql = 0..45 | Where-Object { $_ % 3 } | ForEach-Object { "INSERT INTO sessions(game_id, start_utc, seconds) SELECT id, '$([DateTime]::UtcNow.AddDays(-$_).AddHours(-3).ToString('o'))', $(1500 + 700 * ($_ % 7)) FROM games ORDER BY id LIMIT 1 OFFSET $($_ % 2);" }
@@ -257,6 +257,48 @@ Click 'Take its colours' 2000; Down; Shot 'themes-below'; Click 'Home' 2500; Sho
 $theme = "C:\check\mine.sleektheme"; Click 'Save this theme' 500; File $theme; if (Test-Path $theme) { "THEME $((Get-Item $theme).Length)" } else { $failed += 'theme file' }
 Click 'Light' 2500; Shot 'themes-light'; Click 'Home' 2000; Shot 'home-light-picture'
 Click 'Settings' 1500; Click 'Make it yours' 2000; Click 'Plain look' 1000; Click 'Go back' 1500 -Last; Shot 'themes-plain'; Click 'Open a theme' 500; File $theme; Shot 'themes-opened'
+}
+if ($Part -in 'all', 'plans') {
+$inst = "$env:APPDATA\PrismLauncher\instances"; $mc = "$inst\Sample\minecraft"; New-Item -ItemType Directory -Force C:\check | Out-Null
+$sql = 0..45 | Where-Object { $_ % 3 } | ForEach-Object { "INSERT INTO sessions(game_id, start_utc, seconds) SELECT id, '$([DateTime]::UtcNow.AddDays(-$_).AddHours(-3).ToString('o'))', $(1500 + 700 * ($_ % 7)) FROM games ORDER BY id LIMIT 1 OFFSET $($_ % 2);" }
+"SESSIONS $([Db]::Run("$data\sleekhub.db", ($sql -join "`n")))"
+# A game whose program needs a file that is not there.
+New-Item -ItemType Directory -Force 'C:\Broken' | Out-Null
+$b = [IO.File]::ReadAllBytes("$env:WINDIR\System32\PING.EXE"); $t = [Text.Encoding]::GetEncoding(28591).GetString($b); $k = $t.IndexOf('IPHLPAPI.DLL', [StringComparison]::OrdinalIgnoreCase); "IMPORT AT $k"; [Text.Encoding]::ASCII.GetBytes('MSVCP140.dll').CopyTo($b, $k); [IO.File]::WriteAllBytes('C:\Broken\broken.exe', $b)
+Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
+$boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Broken\broken.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Broken Game'); Start-Sleep 1; Click 'Add game' 2000 -Last
+Click 'Broken Game' 2500; Click "Why won't it start?" 5000; Shot 'start-check'
+# Notes
+Click 'Game Library' 1500; Click 'Fabric Sample' 2500; Click 'Notes' 1500; Click 'What do you still want to do?' 400; [Windows.Forms.SendKeys]::SendWait('Find an elytra{ENTER}Finish the storage room{ENTER}'); Start-Sleep 1
+Click 'Name of the place' 400; [Windows.Forms.SendKeys]::SendWait('Village with the good trades'); Click 'Where it is, such as 120 64 -300' 400; [Windows.Forms.SendKeys]::SendWait('1240 71 -880{ENTER}'); Start-Sleep 1
+Click 'Add a note' 1000; Click 'Note' 400; [Windows.Forms.SendKeys]::SendWait('Iron farm: three villagers, one zombie, beds in reach.'); Shot 'notes'; Click 'Overview' 1500; Shot 'notes-left'
+# Sessions
+Tool 'Game sessions' 1500; Shot 'sessions-empty'; Click 'Make a session' 1500; Click 'Name' 400; [Windows.Forms.SendKeys]::SendWait('Friday night'); Click 'Add a program' 500; File "$env:WINDIR\System32\charmap.exe"; Click 'Close it afterwards' 500; Click 'A web address' 400; [Windows.Forms.SendKeys]::SendWait('discord.com/app{ENTER}'); Start-Sleep 1; Shot 'session-edit'; Click 'Take it out' 500 -Last; Click 'Save' 1500; Shot 'sessions'
+Click 'Start' 3500; Shot 'session-on'; if (-not (Get-Process charmap -ErrorAction SilentlyContinue)) { $failed += 'the session opened nothing' }
+Click 'End it now' 4000; Shot 'session-off'; if (Get-Process charmap -ErrorAction SilentlyContinue) { $failed += 'the session did not close its program' } else { 'SESSION opened and closed' }
+Tool 'App volume' 3000; Shot 'volumes'
+# Plans
+Tool 'Backlog planner' 1500; Shot 'planner-empty'; Click 'Add a game to the plan' 500; [Windows.Forms.SendKeys]::SendWait('{DOWN}{ENTER}'); Start-Sleep 2; Shot 'planner'; Click 'Hours to finish' 400; [Windows.Forms.SendKeys]::SendWait('^a40{TAB}'); Start-Sleep 1; Shot 'planner-hours'
+Tool 'Storage advisor' 5000; Shot 'space'
+# A friend's month
+Tool 'Friend challenge' 2500; Click 'Your name' 400; [Windows.Forms.SendKeys]::SendWait('Ana{TAB}'); Start-Sleep 1; Shot 'challenge-alone'; Click 'Save my month' 500; File 'C:\check\ana.sleekmonth'
+if (Test-Path 'C:\check\ana.sleekmonth') { "MONTH $(Get-Content 'C:\check\ana.sleekmonth')"; (Get-Content 'C:\check\ana.sleekmonth' -Raw) -replace 'Ana', 'Ben' -replace '"Minutes": ?\d+', '"Minutes":2140' | Set-Content 'C:\check\ben.sleekmonth'; Click "Open a friend's month" 500; File 'C:\check\ben.sleekmonth'; Shot 'challenge' } else { $failed += 'month file' }
+# Minecraft
+Tool 'Modpack health' 9000; Shot 'pack-health'; Down; Shot 'pack-health-below'
+Tool 'World time machine' 2500; Shot 'world-time-empty'; Click 'Back up now' 5000; Shot 'world-time'; Click 'Bring this one back' 1500; Shot 'world-time-ask'; Click 'Bring it back' 4000 -Last; Shot 'world-time-back'
+"SAVES $((Get-ChildItem "$mc\saves" -Name) -join ' | ')"; if (@(Get-ChildItem "$mc\saves" -Directory).Count -lt 2) { $failed += 'the old world did not come back' }
+Tool 'Shared modpack' 2000; Shot 'shared-pack'; Click 'Choose where to keep the list' 500; File 'C:\check\pack.json'; Shot 'shared-pack-on'; if (-not (Test-Path 'C:\check\pack.json*')) { $failed += 'shared list' } else { "SHARED LIST $((Get-Item 'C:\check\pack.json*').Length)" }
+# Themes from the website
+Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'By time of day' 1500; Shot 'theme-clock'; Click 'Dark' 1000; Click 'More themes' 6000; Shot 'theme-shop'
+$use = $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.AndCondition((New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Northern lights')), (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Button)))))
+if ($use) { $use.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 6; Shot 'theme-shop-used'; Click 'Home' 2000; Shot 'home-lights' } else { $failed += 'themes from the website' }
+# A new PC: everything into one file, and back again here
+Tool 'Move to a new PC' 5000; Shot 'new-pc'; Click 'Make the file' 500; File 'C:\check\move.sleekmove'; Start-Sleep 6; Shot 'new-pc-made'
+if (Test-Path 'C:\check\move.sleekmove') {
+    "MOVE FILE $((Get-Item 'C:\check\move.sleekmove').Length)"; Click 'This is the new PC' 800; Click 'Open the file' 500; File 'C:\check\move.sleekmove'; Shot 'new-pc-open'
+    Click 'Take it over' 1500; Shot 'new-pc-ask'; Click 'Take it over' 9000 -Last; Shot 'new-pc-library'
+    Click 'Add the ticked ones' 6000; Shot 'new-pc-packs'; "INSTANCES $((Get-ChildItem $inst -Directory -Name) -join ' | ')"
+} else { $failed += 'the file for the new PC' }
 }
 if ($Part -in 'all', 'languages') {
 # Buttons are found by where they stand in English, since their names change with the language.

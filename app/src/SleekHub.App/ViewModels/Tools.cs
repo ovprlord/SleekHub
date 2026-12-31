@@ -34,6 +34,10 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
                 Card("Game night", "Find the games you and your friends all own.", "users", "friends together common owned multiplayer", () => new GameNightViewModel(shell)),
                 Card("What to play tonight", "Say how much time you have and get three picks.", "dices", "tonight pick random choose suggestion time bored", () => new TonightViewModel(shell)),
                 Card("Why did it crash?", "What went wrong in plain words, and what to try.", "file-warning", "crash error closed froze fix log problem", () => new CrashesViewModel(shell)),
+                Card("Why won't it start?", "Finds missing files and packages when a game does not open.", "circle-x", "start open launch missing dll visual c++ vcredist directx runtime blocked not opening", () => new StartCheckViewModel(shell)),
+                Card("Game sessions", "Open a game, your voice chat and music with one button.", "circle-play", "session preset routine discord spotify volume start together", () => new SetupsViewModel(shell)),
+                Card("Backlog planner", "See how long your unfinished games take, and pick one.", "hourglass", "backlog finish how long to beat hltb unfinished plan", () => new PlannerViewModel(shell)),
+                Card("Friend challenge", "Compare your month with friends by swapping a small file.", "medal", "compare friends month playtime achievements versus compete", () => new ChallengeViewModel(shell)),
                 Card("Achievements", "What you have on Steam and what is left.", "medal", "steam achievements trophies complete 100 percent", () => new AchievementsViewModel(shell)),
                 Card("Soundboard", "Play sounds with a key, also through a virtual cable.", "music", "sounds soundboard discord voice chat meme audio", () => new SoundboardViewModel(shell)),
                 Card("Counter-Strike", "Crosshairs, practice setups, settings and demos.", "crosshair", "cs2 csgo cs go crosshair demo practice config launch options", () => new CounterStrikeViewModel(shell)),
@@ -56,6 +60,9 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
                 Card("Pack memory", "See how much memory each modpack should have.", "memory-stick", "ram allocate minecraft prism java", () => new PackMemoryViewModel(shell)),
                 Card("Play together", "Host your world for friends without port forwarding.", "users", "sleek host world friends invite essential multiplayer lan", () => new PlayTogetherViewModel(shell)),
                 Card("Match a friend", "Compare your pack with a friend's and get what is missing.", "puzzle", "mods same compare sync friend modpack", () => new MatchPackViewModel(shell)),
+                Card("Modpack health", "Missing mods, conflicts, old mods and memory in one check.", "heart", "modpack check fix broken missing conflict abandoned memory updates", () => new PackHealthViewModel(shell)),
+                Card("Shared modpack", "Change your pack, and friends are asked if they want the same.", "link", "sync modpack friends share update github dropbox", () => new SharedPackViewModel(shell)),
+                Card("World time machine", "Look at old backups of a world on a map and go back to one.", "history", "world backup restore time machine undo griefed map", () => new WorldTimeViewModel(shell)),
                 Card("Minecraft calculator", "Portal coordinates, stacks, levels, fuel and beacons.", "calculator", "nether portal coordinates xp experience stack shulker furnace beacon", () => new MinecraftSumsViewModel(shell)),
                 Card("Key conflicts", "Find mods that fight over the same key.", "keyboard", "keybinds controls minecraft keys clash", () => new KeyConflictsViewModel(shell)),
                 Card("What mod updates change", "Read what is new before you update.", "list-checks", "changelog mods updates release notes", () => new ModNewsViewModel(shell)),
@@ -74,6 +81,9 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
                 Card("Test your gear", "Check keyboard, mouse and controller.", "keyboard", "keys mouse polling double click controller drift stick test", () => new InputTestViewModel(shell)),
                 Card("Screen check", "Is your screen running as fast as it can?", "monitor", "hz refresh rate resolution hdr display 144", () => new ScreensViewModel(shell)),
                 Card("Drive health", "How your drives are doing, and when they will be full.", "hard-drive", "disk ssd smart wear space forecast", () => new DriveHealthViewModel(shell)),
+                Card("Storage advisor", "Big games you have not touched for months.", "archive", "space uninstall big games unused free disk full", () => new SpaceAdviceViewModel(shell)),
+                Card("App volume", "How loud each program is, and should always be.", "volume-2", "volume mixer loud quiet sound per app game discord", () => new VolumesViewModel(shell)),
+                Card("Move to a new PC", "Take your library, saves and modpacks along in one file.", "share-2", "new pc transfer migrate move backup export everything reinstall", () => new NewPcViewModel(shell)),
             ]),
         ];
     }
@@ -433,11 +443,12 @@ public sealed partial class PackMemoryViewModel(ShellViewModel shell) : PageView
     }
 
     /// <summary>Prism keeps every setting in memory and would write its own copy back over ours.</summary>
-    private bool PrismOpen()
+    private bool PrismOpen() => PrismOpen(S);
+    public static bool PrismOpen(AppServices s)
     {
         if (System.Diagnostics.Process.GetProcessesByName("prismlauncher").Concat(System.Diagnostics.Process.GetProcessesByName("MultiMC")).ToList() is not { Count: > 0 } l) return false;
         foreach (var p in l) p.Dispose();
-        S.Toasts.Show("Close Prism Launcher first", "It would write its own copy of this setting back.", ToastKind.Error);
+        s.Toasts.Show("Close Prism Launcher first", "It would write its own copy of this setting back.", ToastKind.Error);
         return true;
     }
     public async Task ApplyAsync(PackMemoryItem i)

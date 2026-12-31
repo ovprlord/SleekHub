@@ -12,7 +12,7 @@ public static class Portable
 {
     public const string Marker = "portable.txt", Folder = "SleekHub data";
     /// <summary>In the settings, but true for one PC only. The CurseForge key is locked to a Windows account.</summary>
-    private static readonly string[] SettingsOfPc = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.PrismPath)];
+    private static readonly string[] SettingsOfPc = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.PrismPath), nameof(AppSettings.SessionToEnd)];
 
     /// <returns>The data folder beside the program, or null for an ordinary copy.</returns>
     public static string? DataFor(string? exe) =>
@@ -108,7 +108,7 @@ public static class Portable
     }
 
     // A stick is E: on one PC and F: on the next, and saved covers are remembered with their whole path.
-    private static void MoveCovers(SqliteConnection c, SqliteTransaction? tx, string from, string to)
+    internal static void MoveCovers(SqliteConnection c, SqliteTransaction? tx, string from, string to)
     {
         string a = from.TrimEnd('\\', '/'), b = to.TrimEnd('\\', '/');
         foreach (var col in new[] { "cover_path", "custom_cover" })

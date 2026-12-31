@@ -77,6 +77,15 @@ public sealed class AppServices : IAsyncDisposable
     public Looks Looks { get; }
     public Sounds Sounds { get; }
     public Soundboard Soundboard { get; }
+    public GameNotes Notes { get; }
+    public GameLengths Lengths { get; }
+    public PlaySetups Setups { get; }
+    public AppVolumes AppVolumes { get; }
+    public PlaySessionRuns Sessions { get; }
+    public PackLinks PackLinks { get; }
+    public PackSync PackSync { get; }
+    public Challenge Challenge { get; }
+    public MoveKit NewMoveKit() => new(Database, Saves, DataDir, Paths, Log);
     public DialogService Dialogs { get; } = new();
     public ToastService Toasts { get; } = new();
 
@@ -121,7 +130,7 @@ public sealed class AppServices : IAsyncDisposable
         Minecraft = new MinecraftTargets(Prism, Paths);
         Mods = new ModManager([new ModrinthSource(Http), new CurseForgeSource(Http, () => CurseForgeKey)], Http, Path.Combine(DataDir, "mod-backups"), Log);
         ModSets = new ModSets(Database);
-        Worlds = new WorldBackups(Path.Combine(DataDir, "world-backups"), Log);
+        Worlds = new WorldBackups(Path.Combine(DataDir, "world-backups"), Log, () => Settings.Current.KeepOlderWorlds);
         Saves = new GameSaves(Database, Paths, Path.Combine(DataDir, "save-backups"), Log);
         Steam = new SteamScanner(reg, Paths);
         (Wishlist, Backlog, GameNight, Measurements) = (new Wishlist(Database), new Backlog(Database), new GameNight(Database), new Measurements(Database));
@@ -147,6 +156,11 @@ public sealed class AppServices : IAsyncDisposable
             new EaScanner(reg, Paths), new UbisoftScanner(reg), new BattleNetScanner(reg), new RiotScanner(Paths), new RockstarScanner(reg, Paths), new AmazonScanner(Paths), new ItchScanner(Paths), new RobloxScanner(reg, Paths),
             new WindowsKnownGamesScanner(reg, Paths, ProductName),
         ], Monitor, Log);
+        (Notes, Lengths, Challenge) = (new GameNotes(Database), new GameLengths(Database), new Challenge(Database));
+        (Setups, AppVolumes) = (new PlaySetups(Database), new AppVolumes(Database));
+        Sessions = new PlaySessionRuns(this);
+        PackLinks = new PackLinks(Database);
+        PackSync = new PackSync(this);
     }
 
     private static string? ProductName(string exe)
@@ -257,6 +271,7 @@ public sealed class AppServices : IAsyncDisposable
 
     public async ValueTask DisposeAsync()
     {
+        Sessions.Dispose();
         Library.Dispose();
         await Monitor.DisposeAsync();
         Http.Dispose();

@@ -23,6 +23,7 @@ public sealed class Looks(AppServices s)
     /// <summary>How much of the background colour had to lie over the picture.</summary>
     public int Cover { get; private set; }
     public string? Problem { get; private set; }
+    public bool Dark { get; private set; } = true;
     public event Action? PictureChanged;
 
     public IReadOnlyDictionary<string, Rgb> Basis(bool dark)
@@ -32,10 +33,29 @@ public sealed class Looks(AppServices s)
         return _basis[dark] = d.Keys.OfType<string>().Where(k => d[k] is SolidColorBrush { Color.A: 255 }).ToDictionary(k => k, k => ((SolidColorBrush)d[k]).Color is var c ? new Rgb(c.R, c.G, c.B) : default);
     }
 
+    private string? LastCover => s.Library.Games.Where(g => !g.Hidden && g.EffectiveCover is not null && g.LastPlayedUtc is not null).MaxBy(g => g.LastPlayedUtc)?.EffectiveCover;
+
+    private (string Key, Rgb? Color)? _game;
+    private string? _asked;
+    /// <summary>The look with the colours of the game played last. Finding them takes a moment, so the first time it is painted twice.</summary>
+    private Look WithGame(Look l, bool dark, bool plain, bool visible)
+    {
+        if (!l.GameColors || LastCover is not { } file) return l;
+        var key = $"{file} {Stamp(file)}";
+        if (_game?.Key != key && _asked != key)
+        {
+            _asked = key;
+            _ = Find();
+            async Task Find() { var c = await Task.Run(() => AccentOf(file)); _game = (key, c); Apply(dark, plain, visible); }
+        }
+        // The colours before stay until the new ones are there. A cover without a strong colour leaves the user's own.
+        return _game?.Color is not { } c ? l : new Look { Accent = c.ToString(), Tint = c.ToString(), TintStrength = l.TintStrength, Picture = l.Picture, File = l.File, Blur = l.Blur, Cover = l.Cover, Glass = l.Glass, Scale = l.Scale, Font = l.Font };
+    }
+
     public string? Source(Look l) => l.Picture switch
     {
         "File" when l.File is { } f => Path.Combine(Folder, f),
-        "Game" => s.Library.Games.Where(g => !g.Hidden && g.EffectiveCover is not null && g.LastPlayedUtc is not null).MaxBy(g => g.LastPlayedUtc)?.EffectiveCover,
+        "Game" => LastCover,
         _ => null,
     };
 
@@ -43,7 +63,8 @@ public sealed class Looks(AppServices s)
     /// <param name="visible">False while the window is hidden: the picture is let go then.</param>
     public void Apply(bool dark, bool plain, bool visible)
     {
-        var l = plain ? new Look() : s.Settings.Current.Look;
+        var l = plain ? new Look() : WithGame(s.Settings.Current.Look, dark, plain, visible);
+        Dark = dark;
         var basis = Basis(dark);
         var made = LookColors.Make(l, dark, basis);
         Rgb C(string k) => made.TryGetValue(k, out var c) ? c : basis[k];

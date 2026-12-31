@@ -53,7 +53,7 @@ public sealed partial class ThemeViewModel : PageViewModel
             var basis = S.Looks.Basis(t == AppTheme.Dark);
             var c = LookColors.Make(new Look { Accent = accent, Tint = tint, TintStrength = strength }, t == AppTheme.Dark, basis);
             Brush K(string k) => B(c.TryGetValue(k, out var x) ? x : basis[k]);
-            return new(name, t, accent, tint, strength, K("Bg"), K("Surface"), K("BorderStrong"), K("Accent"), new RelayCommand(() => { S.Settings.Update(s => { s.Theme = t; (s.Look.Accent, s.Look.Tint, s.Look.TintStrength) = (accent, tint, strength); }); Refresh(); }));
+            return new(name, t, accent, tint, strength, K("Bg"), K("Surface"), K("BorderStrong"), K("Accent"), new RelayCommand(() => { S.Settings.Update(s => { s.Theme = t; s.Look.GameColors = false; (s.Look.Accent, s.Look.Tint, s.Look.TintStrength) = (accent, tint, strength); }); Refresh(); }));
         }
         Presets =
         [
@@ -67,13 +67,23 @@ public sealed partial class ThemeViewModel : PageViewModel
 
     private void Set(Action<Look> change) => S.Settings.Update(s => change(s.Look));
     private bool _quiet;
-    private void Refresh() { _quiet = true; Accent.Refresh(); Tint.Refresh(); foreach (var p in new[] { nameof(Theme), nameof(Strength), nameof(HasTint), nameof(Kind), nameof(HasPicture), nameof(ByFile), nameof(Blur), nameof(Cover), nameof(Glass), nameof(Font), nameof(Scale), nameof(Preview), nameof(CoverNote) }) OnPropertyChanged(p); _quiet = false; }
+    private void Refresh() { _quiet = true; Accent.Refresh(); Tint.Refresh(); foreach (var p in new[] { nameof(Theme), nameof(ByClock), nameof(GameColors), nameof(OwnColors), nameof(Strength), nameof(HasTint), nameof(Kind), nameof(HasPicture), nameof(ByFile), nameof(Blur), nameof(Cover), nameof(Glass), nameof(Font), nameof(Scale), nameof(Preview), nameof(CoverNote) }) OnPropertyChanged(p); _quiet = false; }
 
     public override void Enter() { S.Looks.PictureChanged += Shown; Refresh(); }
     public override void Leave() { S.Looks.PictureChanged -= Shown; S.Looks.Tidy(); }
     private void Shown() { OnPropertyChanged(nameof(CoverNote)); OnPropertyChanged(nameof(Preview)); }
 
-    public AppTheme Theme { get => S.Settings.Current.Theme; set { S.Settings.Update(s => s.Theme = value); OnPropertyChanged(); } }
+    public AppTheme Theme { get => S.Settings.Current.Theme; set { S.Settings.Update(s => s.Theme = value); OnPropertyChanged(); OnPropertyChanged(nameof(ByClock)); } }
+    public bool ByClock => Theme == AppTheme.Time;
+    public IReadOnlyList<string> Times { get; } = [.. Enumerable.Range(0, 48).Select(i => $"{i / 2:00}:{i % 2 * 30:00}")];
+    private static string Clock(int m) => $"{m / 60:00}:{m % 60:00}";
+    private static int Minutes(string s) => int.Parse(s[..2], System.Globalization.CultureInfo.InvariantCulture) * 60 + int.Parse(s[3..], System.Globalization.CultureInfo.InvariantCulture);
+    public string LightFrom { get => Clock(S.Settings.Current.LightFrom); set { if (value is null || _quiet) return; S.Settings.Update(s => s.LightFrom = Minutes(value)); OnPropertyChanged(); } }
+    public string DarkFrom { get => Clock(S.Settings.Current.DarkFrom); set { if (value is null || _quiet) return; S.Settings.Update(s => s.DarkFrom = Minutes(value)); OnPropertyChanged(); } }
+    /// <summary>Buttons and backgrounds follow the cover of the game played last.</summary>
+    public bool GameColors { get => L.GameColors; set { if (_quiet) return; Set(l => l.GameColors = value); OnPropertyChanged(); OnPropertyChanged(nameof(OwnColors)); } }
+    public bool OwnColors => !L.GameColors;
+    [RelayCommand] private void More() => Shell.Open(new ThemeShopViewModel(Shell));
     public bool HasTint => L.Tint.Length > 0;
     public double Strength { get => L.TintStrength; set => Set(l => l.TintStrength = (int)value); }
     public string Kind
@@ -122,7 +132,7 @@ public sealed partial class ThemeViewModel : PageViewModel
     {
         var d = new SaveFileDialog { Title = "Save this theme", Filter = "SleekHub theme|*" + LookFile.Extension, FileName = "My theme" + LookFile.Extension };
         if (d.ShowDialog() != true) return;
-        try { LookFile.Save(d.FileName, L, L.File is { } f ? Path.Combine(S.Looks.Folder, f) : null); S.Toasts.Show("Theme saved", "Send the file to a friend. It holds your colours and your picture.", ToastKind.Success); }
+        try { LookFile.Save(d.FileName, L, L.File is { } f ? Path.Combine(S.Looks.Folder, f) : null, S.Looks.Dark ? "Dark" : "Light"); S.Toasts.Show("Theme saved", "Send the file to a friend. It holds your colours and your picture.", ToastKind.Success); }
         catch (Exception e) when (SafeIo.IsExpected(e)) { S.Toasts.Error("The theme was not saved", e); }
     }
     [RelayCommand]
@@ -133,7 +143,7 @@ public sealed partial class ThemeViewModel : PageViewModel
     }
     public void Open(string file)
     {
-        try { var l = LookFile.Open(file, S.Looks.Folder); S.Settings.Update(s => s.Look = l); S.Toasts.Show("Theme applied", null, ToastKind.Success); }
+        try { var l = LookFile.Open(file, S.Looks.Folder); S.Settings.Update(s => { s.Look = l; if (l.Mode is { } m && s.Theme != AppTheme.Time) s.Theme = m == "Light" ? AppTheme.Light : AppTheme.Dark; }); S.Toasts.Show("Theme applied", null, ToastKind.Success); }
         catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException) { S.Toasts.Error("The theme was not opened", e); }
         Refresh();
     }

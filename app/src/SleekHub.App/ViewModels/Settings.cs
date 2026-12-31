@@ -79,7 +79,8 @@ public sealed partial class SettingsViewModel : PageViewModel
     {
         Toggle T(string n, string t, Func<AppSettings, bool> get, Action<AppSettings, bool> set) => new(n, t, () => get(C), v => S.Settings.Update(s => set(s, v)));
         Lighter = [T("Use fewer resources", "Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.", s => s.SaveResources, (s, v) => s.SaveResources = v)];
-        Worlds = [T("Back up worlds after playing", "When a Minecraft session ends, SleekHub copies the worlds you played. It keeps the newest five of each and never removes backups you made yourself.", s => s.BackUpWorldsAfterPlaying, (s, v) => s.BackUpWorldsAfterPlaying = v)];
+        Worlds = [T("Back up worlds after playing", "When a Minecraft session ends, SleekHub copies the worlds you played. It keeps the newest five of each and never removes backups you made yourself.", s => s.BackUpWorldsAfterPlaying, (s, v) => s.BackUpWorldsAfterPlaying = v),
+            T("Keep older world backups too", "Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.", s => s.KeepOlderWorlds, (s, v) => s.KeepOlderWorlds = v)];
         Packs = [new("Put Sleek Host into every modpack", "New packs and the ones you have get the mod for playing with friends. Take it out of a pack and it stays out.", () => C.SleekHostInPacks, v => { S.Settings.Update(s => s.SleekHostInPacks = v); if (v) _ = Task.Run(S.FillPacks); })];
         General = [T("Reduce motion", "Turns off page and hover animations.", s => s.ReduceMotion, (s, v) => s.ReduceMotion = v),
             T("Use a controller", "Xbox-style controllers, while SleekHub is in front. The menu button opens the full-screen view; F11 does too.", s => s.UseController, (s, v) => s.UseController = v),

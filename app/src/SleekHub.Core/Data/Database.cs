@@ -81,6 +81,15 @@ public sealed class Database
         CREATE TABLE drive_log(day TEXT NOT NULL, root TEXT NOT NULL, free INTEGER NOT NULL, total INTEGER NOT NULL, PRIMARY KEY(day, root));
         """,
         "CREATE TABLE sounds(id INTEGER PRIMARY KEY, name TEXT NOT NULL, path TEXT NOT NULL, keys TEXT, volume INTEGER NOT NULL DEFAULT 80);",
+        """
+        CREATE TABLE game_notes(id INTEGER PRIMARY KEY, game_id INTEGER NOT NULL REFERENCES games(id) ON DELETE CASCADE, kind TEXT NOT NULL, title TEXT NOT NULL, text TEXT NOT NULL DEFAULT '', done INTEGER NOT NULL DEFAULT 0, added_utc TEXT NOT NULL);
+        CREATE INDEX ix_notes_game ON game_notes(game_id);
+        CREATE TABLE game_lengths(game_id INTEGER PRIMARY KEY REFERENCES games(id) ON DELETE CASCADE, minutes INTEGER NOT NULL);
+        CREATE TABLE setups(id INTEGER PRIMARY KEY, name TEXT NOT NULL, info TEXT NOT NULL);
+        CREATE TABLE volumes(app TEXT PRIMARY KEY, name TEXT NOT NULL, percent INTEGER NOT NULL);
+        CREATE TABLE pack_links(game_dir TEXT PRIMARY KEY, name TEXT NOT NULL, file TEXT, url TEXT, seen TEXT, told TEXT, checked_utc TEXT, problem TEXT);
+        CREATE TABLE friend_months(name TEXT NOT NULL COLLATE NOCASE, month TEXT NOT NULL, info TEXT NOT NULL, PRIMARY KEY(name, month));
+        """,
     ];
 
     private static void Migrate(SqliteConnection c)

@@ -6,6 +6,8 @@
   <DataTemplate x:Key="ByLabel"><c:Words Text="{Binding Label, Mode=OneWay}"/></DataTemplate>
   <DataTemplate x:Key="ByName"><c:Words Text="{Binding Name, Mode=OneWay}"/></DataTemplate>
   <DataTemplate x:Key="ByTitle"><c:Words Text="{Binding Title, Mode=OneWay}"/></DataTemplate>
+  <DataTemplate x:Key="PlainTitle"><TextBlock Text="{Binding Title, Mode=OneWay}"/></DataTemplate>
+  <DataTemplate x:Key="PlainName"><TextBlock Text="{Binding Name, Mode=OneWay}"/></DataTemplate>
   <DataTemplate x:Key="SeasonLine"><c:Words Text="{Binding StringFormat=Season {0}, Mode=OneTime}"/></DataTemplate>
   <!-- Type scale -->
   <FontFamily x:Key="Font">Segoe UI Variable Text, Segoe UI, Inter</FontFamily>
