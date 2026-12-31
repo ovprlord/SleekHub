@@ -45,9 +45,14 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Your games, looked at | Why a game crashed in plain words, three picks for tonight by how much time you have, your month as a page and a picture, Steam achievements from the files on this PC, and saves of every game backed up after you play |
 | Safer modpack updates | Updates are tried on a copy of the modpack. Yours changes only once you have seen the copy work |
 | Soundboard | Your own sounds on keys that work in any game, through a virtual audio cable if you have one |
+| Why won't it start? | Looks for missing files, packages and settings when a game does not open |
+| Minecraft, looked after | Modpack health in one look, a World time machine that shows and brings back older days of a world, and one modpack shared with friends who are asked about each change |
+| Sessions and sound | One button opens a game with your voice chat and music. A volume for each program that is remembered |
+| Planning | How long your unfinished games will take, which big games you no longer play, and your month against a friend's by swapping a small file |
+| New PC | Library, themes, saves and modpacks in one file |
 | More tools | Turn the PC off later, carry mouse sensitivity to another game, a reaction test, a Minecraft calculator, and random teams with a tournament bracket |
 | Take it along | Settings, Updates and data, Copy to a stick puts SleekHub with your library and settings on a USB stick. With a `portable.txt` beside the program, its data stays in the folder beside it. Changes to Windows are remembered for each PC apart, so nothing from one PC is ever undone on another |
-| Languages | English, Portuguese (Brazil) and Spanish in full. Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean for menus, buttons, settings and short texts, with longer sentences in English |
+| Languages | Fifteen in full: English, Portuguese (Brazil), Spanish, Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean |
 
 ## Every kind of change it can make to Windows
 
@@ -100,7 +105,7 @@ SleekHub runs without administrator rights. When a confirmed change needs them, 
 - **Soundboard**: friends only hear it if you have a virtual audio cable and pick it as your microphone. SleekHub installs none.
 - **Automatic save backups** guess the folder from what changed while you played. The Saves tab of each game shows what was found.
 - **Counter-Strike**: SleekHub never touches the running game. It only writes while the game is closed: your own settings when you restore a copy, and `sleekhub_practice.cfg` if you ask for it. Sizes from CS:GO-era crosshair codes are close, not exact. Steam Cloud can bring back older settings. Launch options are copied, not written.
-- **Languages**: the translations were made by AI and no native speaker has checked them yet. In the twelve languages that are not complete, a bit over half of all texts, mostly the longer sentences, are still in English.
+- **Languages**: everything but English was translated by AI, and no native speaker has checked it yet.
 - **Turn off later** asks Windows to shut down normally. A program with unsaved work can hold that up, on purpose.
 - **Anime**: Crunchyroll and Netflix do not share what you watched, so episodes are marked by hand. Netflix opens on the show, not the episode, and its shows differ by country. SleekHub plays your own files with the codecs Windows has, without subtitles or a choice of sound language; use your own player for those.
 - **AniList** supplies the show details through its free public API. It receives your searches and the numbers of the shows you follow, and no account. The API is free for non-commercial use only.

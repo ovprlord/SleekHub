@@ -96,7 +96,7 @@ function Shot([string]$name) {
     $b = New-Object Drawing.Bitmap $w, $h; $g = [Drawing.Graphics]::FromImage($b); $g.CopyFromScreen([int]$r.X, [int]$r.Y, 0, 0, $b.Size); $g.Dispose()
     $b.Save((Join-Path (Resolve-Path $Out) "$name.png"))
     if ($Log) {
-        $k = [Math]::Min(1, 1000 / $w); $s = New-Object Drawing.Bitmap $b, ([int]($w * $k)), ([int]($h * $k)); $m = New-Object IO.MemoryStream
+        $k = if ($name -in 'hunt', 'will-it-update', 'windows-debloater') { 1 } else { [Math]::Min(1, 1000 / $w) }; $s = New-Object Drawing.Bitmap $b, ([int]($w * $k)), ([int]($h * $k)); $m = New-Object IO.MemoryStream
         $enc = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'; $q = New-Object Drawing.Imaging.EncoderParameters 1; $q.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 72L
         $s.Save($m, $enc, $q); $t = [Convert]::ToBase64String($m.ToArray())
         for ($i = 0; $i -lt $t.Length; $i += 4000) { "IMG $name $($t.Substring($i, [Math]::Min(4000, $t.Length - $i)))" }
