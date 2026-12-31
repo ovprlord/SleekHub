@@ -28,6 +28,8 @@ public sealed partial class NavEntry(string key, string label, string icon, Acti
     public string Key => key;
     public string Label => label;
     public string Icon => icon;
+    /// <summary>The name of the group that starts with this page.</summary>
+    public string? Group => key == "Optimizer" ? "This PC" : null;
     [ObservableProperty] public partial bool Selected { get; set; }
     [RelayCommand] private void Go() => go(key);
 }
@@ -38,7 +40,10 @@ public sealed partial class ShellViewModel : ObservableObject
     public GameActions Actions { get; }
     public DialogService Dialogs => S.Dialogs;
     public ToastService Toasts => S.Toasts;
-    [ObservableProperty] public partial IReadOnlyList<NavEntry> Nav { get; private set; } = [];
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(NavTop)), NotifyPropertyChangedFor(nameof(NavEnd))] public partial IReadOnlyList<NavEntry> Nav { get; private set; } = [];
+    public IEnumerable<NavEntry> NavTop => Nav.Where(n => n.Key != "Settings");
+    /// <summary>Settings stays at the bottom, away from the pages.</summary>
+    public IEnumerable<NavEntry> NavEnd => Nav.Where(n => n.Key == "Settings");
     private readonly Dictionary<string, PageViewModel> _pages = [];
     private readonly Stack<PageViewModel> _back = new();
 

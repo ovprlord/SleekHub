@@ -6,26 +6,31 @@
     <Style x:Key="Cap" TargetType="Button"><Setter Property="Width" Value="46"/><Setter Property="Height" Value="34"/><Setter Property="VerticalAlignment" Value="Top"/><Setter Property="Focusable" Value="False"/><Setter Property="WindowChrome.IsHitTestVisibleInChrome" Value="True"/><Setter Property="Foreground" Value="{DynamicResource Text2}"/>
       <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Border x:Name="Bd" Background="Transparent"><c:Icon Kind="{TemplateBinding c:Ui.Icon}" Width="15" Height="15" Foreground="{TemplateBinding Foreground}"/></Border>
         <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Bd" Property="Background" Value="{DynamicResource Hover}"/><Setter Property="Foreground" Value="{DynamicResource Text}"/></Trigger><MultiTrigger><MultiTrigger.Conditions><Condition Property="IsMouseOver" Value="True"/><Condition Property="Tag" Value="close"/></MultiTrigger.Conditions><Setter TargetName="Bd" Property="Background" Value="#C42B1C"/><Setter Property="Foreground" Value="White"/></MultiTrigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
+    <!-- One line of the sidebar; the first one of a group brings the group's name with it -->
+    <DataTemplate x:Key="NavRow"><StackPanel><Grid Height="34" Visibility="{Binding Group, Converter={StaticResource Show}}"><c:Words x:Name="Hd" Text="{Binding Group}" Style="{StaticResource T.Small}" VerticalAlignment="Bottom" Margin="15,0,0,6"/><Rectangle x:Name="Ln" Height="1" Margin="10,0" Fill="{DynamicResource Border}" Visibility="Collapsed"/></Grid>
+            <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" c:Ui.Icon="{Binding Icon}" IsChecked="{Binding Selected, Mode=OneWay}" Command="{Binding GoCommand}" AutomationProperties.Name="{Binding Label}">
+              <RadioButton.ToolTip><ToolTip Content="{Binding Label}" Placement="Right" Visibility="{Binding DataContext.IsCollapsed, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource Show}}"/></RadioButton.ToolTip>
+              <c:Words Text="{Binding Label}" TextTrimming="CharacterEllipsis"/></RadioButton></StackPanel>
+      <DataTemplate.Triggers><DataTrigger Binding="{Binding DataContext.IsCollapsed, RelativeSource={RelativeSource AncestorType=Window}}" Value="True"><Setter TargetName="Hd" Property="Visibility" Value="Collapsed"/><Setter TargetName="Ln" Property="Visibility" Value="Visible"/></DataTrigger></DataTemplate.Triggers></DataTemplate>
   </Window.Resources>
   <Grid x:Name="Root">
     <Image x:Name="Back" Stretch="UniformToFill" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" Focusable="False"/>
     <Grid x:Name="Body"><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/></Grid.ColumnDefinitions>
       <!-- Sidebar -->
-      <Border x:Name="Side" Width="236" Background="{DynamicResource Sidebar}" BorderBrush="{DynamicResource Border}" BorderThickness="0,0,1,0" ClipToBounds="True">
+      <Border x:Name="Side" Width="248" Background="{DynamicResource Sidebar}" BorderBrush="{DynamicResource Border}" BorderThickness="0,0,1,0" ClipToBounds="True">
         <DockPanel Margin="12,0,12,14">
           <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Height="62" Margin="9,0,0,0">
             <Path Data="M194,0 L525,0 441,79 205,79 145,138 406,138 484,209 362,324 0,324 80,247 335,247 387,197 163,197 72,116 Z" Fill="{DynamicResource Text}" Stretch="Uniform" Width="28" VerticalAlignment="Center"/>
             <c:Words Text="SleekHub" Style="{StaticResource T.Section}" VerticalAlignment="Center" Margin="13,0,0,0"/></StackPanel>
-          <Button x:Name="SearchBtn" DockPanel.Dock="Top" Style="{StaticResource B.Ghost}" c:Ui.Icon="search" HorizontalContentAlignment="Left" Command="{Binding SearchCommand}" ToolTip="Search everything (Ctrl+K)" AutomationProperties.Name="Search" Content="Search" Padding="16,0,0,0" Margin="0,0,0,8"/>
+          <Grid DockPanel.Dock="Top" Margin="0,0,0,12"><Button x:Name="SearchBtn" Style="{StaticResource B.Base}" FontWeight="Normal" Background="{DynamicResource Surface}" Foreground="{DynamicResource Text2}" c:Ui.Icon="search" HorizontalContentAlignment="Left" Command="{Binding SearchCommand}" ToolTip="Search everything (Ctrl+K)" AutomationProperties.Name="Search" Content="Search" Padding="14,0,0,0"/>
+            <TextBlock x:Name="SearchKeys" Text="Ctrl+K" Style="{StaticResource T.Small}" FontSize="11.5" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,12,0" IsHitTestVisible="False"/></Grid>
           <StackPanel DockPanel.Dock="Bottom">
             <Button Style="{StaticResource B.Card}" Command="{Binding OpenPlayingCommand}" Visibility="{Binding NowPlaying, Converter={StaticResource Show}}" Margin="0,0,0,8" ToolTip="{Binding NowPlaying}">
               <Border Background="{DynamicResource AccentSoft}" CornerRadius="10" Padding="15,10"><DockPanel><c:Icon Kind="gamepad-2" Width="18" Height="18" Foreground="{DynamicResource Accent}"/>
                 <StackPanel Margin="13,0,0,0"><c:Words Text="Playing now" Style="{StaticResource T.Small}"/><TextBlock Text="{Binding NowPlaying}" Style="{StaticResource T.Strong}"/></StackPanel></DockPanel></Border></Button>
-            <Button x:Name="CollapseBtn" Style="{StaticResource B.Ghost}" c:Ui.Icon="panel-left" HorizontalContentAlignment="Left" Command="{Binding ToggleSidebarCommand}" ToolTip="Collapse or expand the sidebar (Ctrl+B)" Content="Collapse" Padding="16,0,0,0"/></StackPanel>
-          <ScrollViewer><ItemsControl ItemsSource="{Binding Nav}" Focusable="False"><ItemsControl.ItemTemplate><DataTemplate>
-            <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" c:Ui.Icon="{Binding Icon}" IsChecked="{Binding Selected, Mode=OneWay}" Command="{Binding GoCommand}" AutomationProperties.Name="{Binding Label}">
-              <RadioButton.ToolTip><ToolTip Content="{Binding Label}" Placement="Right" Visibility="{Binding DataContext.IsCollapsed, Source={x:Reference Side}, Converter={StaticResource Show}}"/></RadioButton.ToolTip>
-              <c:Words Text="{Binding Label}"/></RadioButton></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></ScrollViewer>
+            <ItemsControl ItemsSource="{Binding NavEnd}" ItemTemplate="{StaticResource NavRow}" Focusable="False" Margin="0,8,0,1"/>
+            <Button x:Name="CollapseBtn" Style="{StaticResource B.Ghost}" c:Ui.Icon="panel-left" HorizontalContentAlignment="Left" Command="{Binding ToggleSidebarCommand}" ToolTip="Collapse or expand the sidebar (Ctrl+B)" AutomationProperties.Name="Collapse or expand the sidebar (Ctrl+B)" FontSize="14" FontWeight="Normal" Content="Collapse" Padding="16,0,0,0"/></StackPanel>
+          <ScrollViewer><ItemsControl ItemsSource="{Binding NavTop}" ItemTemplate="{StaticResource NavRow}" Focusable="False"/></ScrollViewer>
         </DockPanel></Border>
       <c:PageHost Grid.Column="1" Content="{Binding Shown}" Margin="0,38,0,0" Focusable="False"/>
     </Grid>

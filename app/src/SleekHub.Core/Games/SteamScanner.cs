@@ -105,6 +105,14 @@ public sealed class SteamScanner(IRegistryReader reg, KnownPaths paths) : IGameS
         return d;
     }
 
+    /// <summary>The wide picture Steam keeps on this PC for a game's page.</summary>
+    public string? FindWide(Game g)
+    {
+        if (g.Platform != GamePlatform.Steam || g.PlatformId.Length == 0 || !g.PlatformId.All(char.IsAsciiDigit) || FindSteam() is not { } steam) return null;
+        var cache = Path.Combine(steam, "appcache", "librarycache");
+        return SafeIo.FirstExisting([Path.Combine(cache, g.PlatformId, "library_hero.jpg"), Path.Combine(cache, $"{g.PlatformId}_library_hero.jpg"), .. SafeIo.Dirs(Path.Combine(cache, g.PlatformId)).Select(d => Path.Combine(d, "library_hero.jpg"))]);
+    }
+
     /// <summary>Steam already caches its library art on disk; reuse it instead of downloading.</summary>
     private static string? FindCover(string steam, string id)
     {

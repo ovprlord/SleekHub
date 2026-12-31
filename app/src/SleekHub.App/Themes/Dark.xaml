@@ -23,5 +23,6 @@
   <SolidColorBrush x:Key="DangerSoft" Color="#311B1A"/>
   <SolidColorBrush x:Key="Scrim" Color="#B3060807"/>
   <SolidColorBrush x:Key="Chrome" Color="#0C0F0E"/>
+  <SolidColorBrush x:Key="OnCover" Color="#F1F5F3"/>
   <SolidColorBrush x:Key="CoverShade" Color="#D9080A09"/>
 </ResourceDictionary>

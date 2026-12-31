@@ -29,10 +29,15 @@ public class DetectionTests
         s.File(Acf("99", "Half downloaded", 1026), "D", "SteamLibrary", "steamapps", "appmanifest_99.acf");
         s.File("garbage {{{", "D", "SteamLibrary", "steamapps", "appmanifest_5.acf");
         s.File("x", "Steam", "appcache", "librarycache", "730", "abcdef", "library_600x900.jpg");
+        s.File("x", "Steam", "appcache", "librarycache", "730", "012345", "library_hero.jpg");
         s.File("\"UserLocalConfigStore\" { \"Software\" { \"valve\" { \"Steam\" { \"apps\" { \"730\" { \"LastPlayed\" \"1700000000\" \"Playtime\" \"90\" } } } } } }", "Steam", "userdata", "1", "config", "localconfig.vdf");
         var reg = new FakeRegistry().Set(RegRoot.CurrentUser, @"Software\Valve\Steam", "SteamPath", steam);
 
-        var r = new SteamScanner(reg, s.Paths).Scan(default);
+        var scanner = new SteamScanner(reg, s.Paths);
+        var r = scanner.Scan(default);
+        Assert.EndsWith("library_hero.jpg", scanner.FindWide(new() { Platform = GamePlatform.Steam, PlatformId = "730" }));
+        Assert.Null(scanner.FindWide(new() { Platform = GamePlatform.Steam, PlatformId = "1145360" }));
+        Assert.Null(scanner.FindWide(new() { Platform = GamePlatform.Epic, PlatformId = "730" }));
 
         Assert.Equal(["1145360", "730"], r.Games.Select(g => g.PlatformId).Order(StringComparer.Ordinal));
         var cs = r.Games.Single(g => g.PlatformId == "730");

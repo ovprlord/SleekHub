@@ -78,6 +78,10 @@ public sealed partial class GameItem : ObservableObject
     public string Title => Game.Title;
     public string? Cover => Game.EffectiveCover;
     public string? Icon => Game.IconPath;
+    private string? _wide;
+    private bool _looked;
+    /// <summary>A wide picture for behind the title: Steam's own from this PC, or the cover. Looked up when a page asks for it.</summary>
+    public string? Wide { get { if (!_looked) (_looked, _wide) = (true, _shell.S.Steam.FindWide(Game)); return _wide ?? Cover; } }
     public string Platform => PlatformInfo.Name(Game.Platform);
     public string Details => Game.Subtitle is { Length: > 0 } s && Game.Platform is GamePlatform.Prism or GamePlatform.Minecraft ? s : Platform;
     public string PlaytimeText => Running ? "Playing now" : Game.Playtime > TimeSpan.Zero ? Format.Playtime(Game.Playtime) : Game.LastPlayedUtc is null ? "Not played yet" : "Played";

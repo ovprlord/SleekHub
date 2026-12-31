@@ -265,6 +265,9 @@ public sealed class Artwork : FrameworkElement
     public bool ShowTitle { get => (bool)GetValue(ShowTitleProperty); set => SetValue(ShowTitleProperty, value); }
     /// <summary>Shows the whole picture instead of filling the space.</summary>
     public bool Fit { get; set; }
+    /// <summary>For a large area behind text: without a picture only the game's colour is drawn.</summary>
+    public bool Wash { get; set; }
+    public bool Edge { get; set; } = true;
     /// <summary>Darkens the left side so text on top stays readable over any picture.</summary>
     public double Dim { get => (double)GetValue(DimProperty); set => SetValue(DimProperty, value); }
 
@@ -323,33 +326,44 @@ public sealed class Artwork : FrameworkElement
         }
         else
         {
-            dc.DrawRectangle((Brush)FindResource("Raised"), null, r);
-            if (r.Height > r.Width * 1.2 || r.Width > 300) Texture(dc, r);
+            // A game without a picture gets a cover in a colour of its own, always the same one.
+            var cover = Wash || r.Height > r.Width * 1.2;
+            dc.DrawRectangle(cover ? Own() : (Brush)FindResource("Raised"), null, r);
             var size = Math.Min(r.Width, r.Height) * (ShowTitle ? 0.42 : 0.62);
             var cy = ShowTitle ? r.Height * 0.4 : r.Height / 2;
-            if (_icon is { } ic) dc.DrawImage(ic, new Rect((r.Width - size) / 2, cy - size / 2, size, size));
-            else if (Title.Length > 0)
+            if (_icon is { } ic && !Wash) dc.DrawImage(ic, new Rect((r.Width - size) / 2, cy - size / 2, size, size));
+            else if (Title.Length > 0 && !Wash && !(cover && ShowTitle))
             {
                 var initials = string.Concat(Title.Split([' ', ':', '-'], StringSplitOptions.RemoveEmptyEntries).Where(w => char.IsLetterOrDigit(w[0])).Take(2).Select(w => char.ToUpper(w[0], CultureInfo.CurrentCulture)));
-                var t = Write(initials, Math.Max(9, size * (ShowTitle ? 0.62 : 0.56)), "Text2", FontWeights.SemiBold, r.Width);
+                var t = Write(initials, Math.Max(9, size * (ShowTitle ? 0.62 : 0.56)), cover ? "OnCover" : "Text2", FontWeights.SemiBold, r.Width);
                 dc.DrawText(t, new Point((r.Width - t.WidthIncludingTrailingWhitespace) / 2, cy - t.Height / 2));
             }
-            if (ShowTitle && r.Width > 90)
+            if (ShowTitle && cover && r.Width > 90)
             {
-                var t = Write(Title, 13.5, "Text", FontWeights.SemiBold, r.Width - 24);
-                t.TextAlignment = TextAlignment.Center; t.MaxLineCount = 3; t.Trimming = TextTrimming.CharacterEllipsis;
-                dc.DrawText(t, new Point(12, r.Height * 0.72));
+                var pad = r.Width * 0.09;
+                var t = Write(Title, Math.Clamp(r.Width * 0.125, 13.5, 30), "OnCover", FontWeights.Bold, r.Width - 2 * pad);
+                t.MaxLineCount = _icon is null ? 5 : 3; t.Trimming = TextTrimming.CharacterEllipsis;
+                dc.DrawText(t, new Point(pad, r.Height - pad - t.Height));
             }
         }
         if (Dim > 0) dc.DrawRectangle(new LinearGradientBrush(Color.FromArgb((byte)(255 * Dim), 8, 10, 9), Color.FromArgb((byte)(90 * Dim), 8, 10, 9), 0), null, r);
         dc.Pop();
-        dc.DrawRoundedRectangle(null, new Pen((Brush)FindResource("Border"), 1), Rect.Inflate(r, -0.5, -0.5), Radius, Radius);
+        if (Edge) dc.DrawRoundedRectangle(null, new Pen((Brush)FindResource("Border"), 1), Rect.Inflate(r, -0.5, -0.5), Radius, Radius);
     }
 
-    private void Texture(DrawingContext dc, Rect r)
+    private LinearGradientBrush Own()
     {
-        var pen = new Pen((Brush)FindResource("Hover"), 1);
-        for (var x = -r.Height; x < r.Width; x += 22) dc.DrawLine(pen, new Point(x, r.Height), new Point(x + r.Height, 0));
+        var h = 0u;
+        foreach (var c in Title) h = h * 31 + char.ToLowerInvariant(c);
+        var hue = h % 360;
+        static Color At(double hue, double s, double l)
+        {
+            byte F(double n) { var k = (n + hue / 30) % 12; return (byte)Math.Round(255 * (l - s * Math.Min(l, 1 - l) * Math.Max(-1, Math.Min(Math.Min(k - 3, 9 - k), 1)))); }
+            return Color.FromRgb(F(0), F(8), F(4));
+        }
+        var b = new LinearGradientBrush(At(hue, 0.34, Wash ? 0.24 : 0.30), At((hue + 28) % 360, 0.38, 0.09), new Point(1, 0), new Point(0.1, 1));
+        b.Freeze();
+        return b;
     }
 
     private FormattedText Write(string s, double size, string brush, FontWeight w, double max) =>

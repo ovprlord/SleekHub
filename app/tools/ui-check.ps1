@@ -40,6 +40,8 @@ if ($env:CI) {
         Set-Content "$st\steamapps\libraryfolders.vdf" "`"libraryfolders`"`n{`n`"0`"`n{`n`"path`" `"$($st.Replace('\','\\'))`"`n}`n}"
         Set-Content "$st\steamapps\appmanifest_440.acf" "`"AppState`"`n{`n`"appid`" `"440`"`n`"name`" `"Team Fortress 2`"`n`"StateFlags`" `"4`"`n`"installdir`" `"Team Fortress 2`"`n`"SizeOnDisk`" `"26000000000`"`n}"
         New-Item 'HKCU:\Software\Valve\Steam' -Force | Out-Null; Set-ItemProperty 'HKCU:\Software\Valve\Steam' SteamPath $st
+        $art = "$st\appcache\librarycache\440\art"; New-Item -ItemType Directory -Force $art | Out-Null
+        try { Invoke-WebRequest 'https://cdn.cloudflare.steamstatic.com/steam/apps/440/library_hero.jpg' -OutFile "$art\library_hero.jpg" } catch { "NO WIDE PICTURE $_" }
         # Achievements the way Steam keeps them.
         New-Item -ItemType Directory -Force "$st\appcache\stats", "$st\userdata\55\config\librarycache" | Out-Null; Set-Content "$st\userdata\55\config\localconfig.vdf" 'x'
         [IO.File]::WriteAllBytes("$st\appcache\stats\UserGameStatsSchema_440.bin", [Convert]::FromBase64String('ADQ0MAABZ2FtZW5hbWUAVGVhbSBGb3J0cmVzcyAyAABzdGF0cwAAMQABdHlwZQA0AAFpZAAxAABiaXRzAAAwAAFuYW1lAFRGXzAAAmJpdAAAAAAAAGRpc3BsYXkAAG5hbWUAAWVuZ2xpc2gASGVhZCBvZiB0aGUgQ2xhc3MACABkZXNjAAFlbmdsaXNoAFBsYXkgYSBjb21wbGV0ZSByb3VuZCB3aXRoIGV2ZXJ5IGNsYXNzLgAIAWhpZGRlbgAwAAgIADEAAW5hbWUAVEZfMQACYml0AAEAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABXb3JsZCBUcmF2ZWxlcgAIAGRlc2MAAWVuZ2xpc2gAUGxheSBhIGNvbXBsZXRlIGdhbWUgb24gc2l4IGRpZmZlcmVudCBtYXBzLgAIAWhpZGRlbgAwAAgIADIAAW5hbWUAVEZfMgACYml0AAIAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABUZWFtIERvY3RvcgAIAGRlc2MAAWVuZ2xpc2gAQnVpbGQgdXAgNzAwMCBoZWFsIHBvaW50cyBhcyBhIE1lZGljLgAIAWhpZGRlbgAwAAgIADMAAW5hbWUAVEZfMwACYml0AAMAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABTZW50cnkgR3VubmVyAAgAZGVzYwABZW5nbGlzaABHZXQgMTAga2lsbHMgd2l0aCBhIHNpbmdsZSBzZW50cnkuAAgBaGlkZGVuADAACAgANAABbmFtZQBURl80AAJiaXQABAAAAABkaXNwbGF5AABuYW1lAAFlbmdsaXNoAE5lbWVzaXMACABkZXNjAAFlbmdsaXNoAEdldCBmaXZlIGRvbWluYXRpb25zLgAIAWhpZGRlbgAwAAgIADUAAW5hbWUAVEZfNQACYml0AAUAAAAAZGlzcGxheQAAbmFtZQABZW5nbGlzaABXaXRoIEZyaWVuZHMgTGlrZSBUaGVzZQAIAGRlc2MAAWVuZ2xpc2gAUGxheSBpbiBhIGdhbWUgd2l0aCBzZXZlbiBvciBtb3JlIGZyaWVuZHMuAAgBaGlkZGVuADAACAgANgABbmFtZQBURl82AAJiaXQABgAAAABkaXNwbGF5AABuYW1lAAFlbmdsaXNoAEhhcmQgdG8gS2lsbAAIAGRlc2MAAWVuZ2xpc2gAR2V0IGZpdmUga2lsbHMgaW4gYSByb3cgd2l0aG91dCBkeWluZy4ACAFoaWRkZW4AMAAICAgICAgI'))
@@ -84,6 +86,7 @@ function Click([string]$name, [int]$wait = 1500, [switch]$Last) {
 }
 # Scrolls the page down.
 function Down { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)); 1..3 | ForEach-Object { [Mouse]::mouse_event(0x800, 0, 0, 4294967176, 0); Start-Sleep -Milliseconds 80 }; Start-Sleep -Milliseconds 400 }
+function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
 function Shot([string]$name) {
     if ($proc.HasExited) { "CLOSED with code $($proc.ExitCode)"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 40 | Write-Host; throw "SleekHub closed before '$name'" }
     $r = $win.Current.BoundingRectangle; $w = [int]$r.Width; $h = [int]$r.Height
@@ -123,6 +126,9 @@ if ($Part -eq 'update') {
 }
 if ($Part -in 'all', 'pages') {
 foreach ($p in 'Game Library', 'Game Launcher', 'Tools', 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center', 'Settings') { Click $p $(if ($p -match 'Debloater|Monitor|Optimizer') { 9000 } else { 3000 }); Shot ($p -replace ' ', '-').ToLower() }
+Click 'Tools' 1500; Type 'Search' 'mod'; Start-Sleep 1; Shot 'tools-search'; Type 'Search' ''
+Click 'Collapse or expand*' 800; Shot 'sidebar-small'; Click 'Collapse or expand*' 800
+Click 'Game Library' 1500; Click 'Team Fortress 2' 2500; Shot 'game-page'
 Click 'Game Launcher'; Click 'Fabric Sample' 2500; Click 'Get mods' 6000; Shot 'get-mods'; Click 'Logs' 2000; Shot 'logs'
 Click 'Screenshots' 2500; Shot 'screenshots'
 Click 'Mods' 2000; Click 'Mod sets' 1000; [Windows.Forms.SendKeys]::SendWait('All on{ENTER}'); Start-Sleep 1; Shot 'mod-sets'; Click 'Close' 1000 -Last
@@ -198,7 +204,6 @@ Tool 'Reaction test' 1200; Click 'Reaction field' 300; Shot 'reaction-wait'; Cli
 Click 'Settings' 1500; Down; Click 'Anime page' 1500; Shot 'anime-turned-off'
 if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Discover')))) { $failed += 'Anime still there' }
 }
-function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
 function File([string]$path) { Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait("$path{ENTER}"); Start-Sleep 3 }
 if ($Part -in 'all', 'more') {
 $inst = "$env:APPDATA\PrismLauncher\instances"; New-Item -ItemType Directory -Force C:\check | Out-Null # typed into dialogs, and a ~ in a path would count as Enter

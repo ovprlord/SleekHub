@@ -21,6 +21,10 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
     public override string Title => "Tools";
     public override string Section => "Tools";
     public IReadOnlyList<ToolGroup> Groups { get; } = All(shell);
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(Shown))] public partial string Search { get; set; } = "";
+    /// <summary>Only the tools whose name, text or keywords have every word that was typed, in English or the chosen language.</summary>
+    public IReadOnlyList<ToolGroup> Shown => Search.Split(' ', StringSplitOptions.RemoveEmptyEntries) is not { Length: > 0 } w ? Groups
+        : [.. Groups.Select(g => g with { Cards = [.. g.Cards.Where(c => $"{c.Title} {c.Text} {c.Words} {Words.Say(c.Title)} {Words.Say(c.Text)}" is var t && w.All(x => t.Contains(x, StringComparison.CurrentCultureIgnoreCase)))] }).Where(g => g.Cards.Count > 0)];
 
     public static IReadOnlyList<ToolGroup> All(ShellViewModel shell)
     {

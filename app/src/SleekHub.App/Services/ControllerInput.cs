@@ -166,7 +166,7 @@ public sealed class ControllerInput
     {
         var all = Targets(area).Select(t => (T: t, B: Box(t, area))).Where(x => !x.B.IsEmpty && x.B.Top >= 0 && x.B.Bottom <= area.ActualHeight).ToList();
         // The page, not the sidebar.
-        return all.Where(x => x.T is not RadioButton { GroupName: "Nav" } && x.B.Left > 240).Concat(all).Select(x => x.T).FirstOrDefault();
+        return all.Where(x => x.T is not RadioButton { GroupName: "Nav" } && x.B.Left > 250).Concat(all).Select(x => x.T).FirstOrDefault();
     }
 
     private static List<FrameworkElement> Targets(DependencyObject area)

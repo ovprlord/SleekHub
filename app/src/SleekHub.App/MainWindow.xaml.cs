@@ -31,7 +31,7 @@ public partial class MainWindow : Window
             if (DataContext is not ShellViewModel vm) return;
             vm.Narrow = Width / _scale < 1120;
             SizeChanged += (_, e) => vm.Narrow = e.NewSize.Width / _scale < 1120;
-            Side.Width = vm.IsCollapsed ? 68 : 236;
+            Side.Width = vm.IsCollapsed ? 68 : 248;
             Labels(vm.IsCollapsed);
             vm.PropertyChanged += (_, e) => { if (e.PropertyName == nameof(vm.IsCollapsed) && _shown != vm.IsCollapsed) Slide(vm.IsCollapsed); if (e.PropertyName == nameof(vm.Big)) FullScreen(vm.Big is not null); };
             vm.Dialogs.PropertyChanged += (_, _) => DialogChanged(vm.Dialogs.Current is not null);
@@ -87,11 +87,15 @@ public partial class MainWindow : Window
     {
         _shown = collapsed;
         Labels(collapsed);
-        var to = collapsed ? 68.0 : 236;
+        var to = collapsed ? 68.0 : 248;
         if (Ui.ReduceMotion) { Side.BeginAnimation(WidthProperty, null); Side.Width = to; return; }
         Side.BeginAnimation(WidthProperty, new DoubleAnimation(to, TimeSpan.FromMilliseconds(190)) { EasingFunction = new CubicEase { EasingMode = EasingMode.EaseOut } });
     }
-    private void Labels(bool collapsed) => (CollapseBtn.Content, SearchBtn.Content) = collapsed ? (null, null) : ("Collapse", "Search");
+    private void Labels(bool collapsed)
+    {
+        (CollapseBtn.Content, SearchBtn.Content) = collapsed ? (null, null) : ("Collapse", "Search");
+        SearchKeys.Visibility = collapsed ? Visibility.Collapsed : Visibility.Visible;
+    }
 
     // Keyboard focus moves into a dialog when it opens and back to where it was when it closes.
     private void DialogChanged(bool open)
