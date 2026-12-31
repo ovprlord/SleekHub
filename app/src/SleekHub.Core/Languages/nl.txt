@@ -4896,6 +4896,9 @@ Hier niet meer aan herinneren
 No new promotional apps.
 Geen nieuwe reclame-apps.
 
+No new Windows restore point: Windows makes at most one every 24 hours. The earlier one is still available.
+Geen nieuw herstelpunt: Windows maakt er hooguit één per 24 uur. Het vorige is er nog.
+
 No notes.
 Geen notities.
 
@@ -4928,6 +4931,9 @@ Nog geen meting
 
 No recognised mods
 Geen herkende mods
+
+No recording overhead. You will not be able to record with Game Bar.
+Geen belasting door opnemen. Opnemen met Game Bar kan dan niet.
 
 No recordings found
 Geen opnamen gevonden
@@ -4977,11 +4983,29 @@ Geen bovenste lijn (T-vorm)
 No two actions fight over a key here.
 Hier vechten geen twee acties om een toets.
 
+No updates found, but not everything could be checked.
+Geen updates gevonden, maar niet alles kon worden gecontroleerd.
+
 No updates found.
 Geen updates gevonden.
 
+No updates were posted here in the last six months.
+De laatste zes maanden is hier niets geplaatst.
+
+No whole invite was found in that. Ask your friend to copy it again. If they sent an ordinary address instead, add it as a server in Minecraft.
+Hier zit geen hele uitnodiging in. Vraag je vriend hem opnieuw te kopiëren. Is het een gewoon adres, voeg het dan toe als server in Minecraft.
+
 No Windows restore point:
 Geen Windows-herstelpunt:
+
+No Windows restore point: System Protection is turned off on this PC.
+Geen Windows-herstelpunt: Systeembeveiliging staat uit op deze pc.
+
+No Windows restore point: System Restore is not available on this PC.
+Geen Windows-herstelpunt: Systeemherstel is niet beschikbaar op deze pc.
+
+No Windows restore point: Windows returned error {0}.
+Geen Windows-herstelpunt: Windows gaf fout {0}.
 
 No Windows restore point: {t}
 Geen Windows-herstelpunt: {t}
@@ -4998,6 +5022,9 @@ Er is nog niemand anders. Bewaar je maand, stuur hem naar een vriend en open die
 Nobody has played yet this month
 Deze maand heeft nog niemand gespeeld
 
+Nobody reacts that fast, so this round does not count. Click to try it again.
+Zo snel reageert niemand, dus deze ronde telt niet. Klik om het over te doen.
+
 None
 Geen
 
@@ -5006,6 +5033,9 @@ Niets geïnstalleerd.
 
 None installed. Shaders need a mod such as Iris or OptiFine.
 Geen geïnstalleerd. Shaders hebben een mod zoals Iris of OptiFine nodig.
+
+None of the updates could be downloaded.
+Geen van de updates kon worden gedownload.
 
 None of these can be fetched
 Geen hiervan kan worden opgehaald
@@ -5046,6 +5076,9 @@ Niet beschikbaar
 Not checked
 Niet gecontroleerd
 
+Not cleaned, because the administrator prompt was declined.
+Niet opgeruimd, omdat de beheerdersvraag is geweigerd.
+
 Not copied:
 Niet gekopieerd:
 
@@ -5058,8 +5091,14 @@ Toch niet gedaan
 Not every file was added
 Niet elk bestand is toegevoegd
 
+Not every game from the Xbox app can be moved. The button is missing for those.
+Niet elke game uit de Xbox-app kan worden verplaatst. Bij die ontbreekt de knop.
+
 Not every mod was downloaded
 Niet elke mod is gedownload
+
+Not everything could be checked, so there may be updates that are missing here.
+Niet alles kon worden gecontroleerd, dus hier kunnen updates ontbreken.
 
 Not everything opened
 Niet alles ging open
@@ -5096,6 +5135,9 @@ Niet gemeld
 
 Not reversible: files are deleted
 Niet terug te draaien: bestanden worden gewist
+
+Not reversible: reinstall from the Microsoft Store
+Niet terug te draaien: installeer opnieuw via de Microsoft Store
 
 Not right now
 Nu even niet
@@ -5241,6 +5283,9 @@ Nog niets vastgelegd
 Nothing saved yet. Paste a code or build one, then save it here.
 Nog niets bewaard. Plak een code of maak er een en bewaar hem hier.
 
+Nothing saved yet. Save your settings now and you can always come back to them.
+Nog niets opgeslagen. Bewaar je instellingen nu, dan kun je er altijd naar terug.
+
 Nothing selected
 Niets geselecteerd
 
@@ -5340,6 +5385,9 @@ Nu uit, samen met {0}, dat hem nodig heeft.
 Off, but possible
 Uit, maar mogelijk
 
+Off. The list from {0} is kept until you delete it.
+Uit. De lijst van {0} blijft tot je hem verwijdert.
+
 Offer beta and alpha versions
 Bèta- en alfaversies aanbieden
 
@@ -5348,6 +5396,9 @@ Offline
 
 Offset
 Verschuiving
+
+Often fine, but the first thing to fix when joining fails.
+Vaak geen probleem, maar los dit als eerste op als meedoen mislukt.
 
 Ok
 Oké
@@ -5360,6 +5411,12 @@ Oude contacten-app.
 
 older version
 oudere versie
+
+Older versions of Epic's launcher have no Move button. Update the launcher if it is missing.
+Oudere versies van de Epic-launcher hebben geen verplaatsknop. Werk de launcher bij als hij ontbreekt.
+
+Older Windows parts most people no longer need.
+Oudere Windows-onderdelen die de meeste mensen niet meer nodig hebben.
 
 Olive
 Olijf
@@ -5375,6 +5432,9 @@ Boven op wat de game zelf gebruikt, als je ook op deze pc speelt
 
 on {0}
 op {0}
+
+On {0}. Open Free games in SleekHub to get it.
+Op {0}. Open Gratis games in SleekHub om hem te halen.
 
 On {d}
 Op {d}
@@ -5394,11 +5454,23 @@ Eén kopie blijft
 One file with your library, playtime, pins, mod sets and settings. Good before a reinstall or for a new PC. Your CurseForge key and world backups are not in it.
 Eén bestand met je bibliotheek, speeltijd, vastgemaakte items, modsets en instellingen. Goed voor een herinstallatie of nieuwe pc. Je CurseForge-sleutel en wereldback-ups zitten er niet in.
 
+One file works on every version it supports.
+Eén bestand werkt op elke ondersteunde versie.
+
+One full turn takes {n} cm on your mouse pad.
+Eén volledige draai kost {n} cm op je muismat.
+
+One less service running all the time. Windows can still start it on demand.
+Eén service minder die altijd draait. Windows kan hem nog starten als dat nodig is.
+
 One month
 Eén maand
 
 One name on each line.
 Eén naam per regel.
+
+One of the mods only works for players, not on a server. The console names it. Remove it from the server's mods folder.
+Een van de mods werkt alleen bij spelers, niet op een server. De console noemt hem. Haal hem uit de modmap van de server.
 
 One thing can stop this pack
 Eén ding kan dit pack tegenhouden
@@ -5415,14 +5487,35 @@ Alleen .exe-bestanden kunnen worden gestart.
 Only adds what the other one does not have. Nothing there is overwritten.
 Voegt alleen toe wat de andere niet heeft. Er wordt niets overschreven.
 
+Only between installations with the same loader and version. {0} is {1}
+Alleen tussen installaties met dezelfde loader en versie. {0} is {1}
+
 Only cuts
 Alleen knippen
+
+Only does something if you made a file called autoexec.cfg in the game's cfg folder.
+Werkt alleen als je autoexec.cfg hebt gemaakt in de cfg-map van de game.
+
+Only finished Minecraft versions are supported.
+Alleen voltooide Minecraft-versies worden ondersteund.
 
 Only for people who know they need it.
 Alleen voor wie weet dat het nodig is.
 
 Only games SleekHub recognises count, and only while it is open or resting in the notification area. Two games open at once both count. While you play in full screen, Windows may keep the message in its notification centre until you leave the game.
 Alleen games die SleekHub herkent tellen, en alleen terwijl het open is of in het systeemvak rust. Twee games tegelijk tellen allebei. In volledig scherm kan Windows de melding bewaren tot je stopt.
+
+Only if you never play with a controller.
+Alleen als je nooit met een controller speelt.
+
+Only mods that are turned on are in the picture.
+Alleen mods die aanstaan staan op de afbeelding.
+
+Only needed for faxing or its legacy scan window.
+Alleen nodig voor faxen of het oude scanvenster.
+
+Only needed to send and receive faxes with a fax modem.
+Alleen nodig om te faxen met een faxmodem.
 
 Only of games whose save folder SleekHub knows. You can set it on a game’s page, under Saves.
 Alleen van games waarvan SleekHub de map met saves kent. Je stelt die in op de pagina van de game, onder Saves.
@@ -5451,11 +5544,20 @@ Stuur alleen afbeeldingen die je zelf maakte of mag delen.
 Only SSDs report this.
 Alleen SSD's melden dit.
 
+Only the end of this large file is shown
+Alleen het einde van dit grote bestand wordt getoond
+
 Only the folders listed above are cleaned. Documents, pictures, downloads, saved games and graphics driver caches are never touched.
 Alleen de mappen hierboven worden opgeruimd. Documenten, afbeeldingen, downloads, saves en caches van het grafische stuurprogramma blijven onaangeroerd.
 
+Only the list in SleekHub goes. You can add the file again.
+Alleen de lijst in SleekHub verdwijnt. Je kunt het bestand weer toevoegen.
+
 Only they have
 Alleen zij hebben
+
+Only this is off now, and everything else is back on.
+Alleen deze staat nu uit, de rest staat weer aan.
 
 Only what can be undone
 Alleen wat terug te draaien is
@@ -5589,6 +5691,9 @@ Taakbeheer openen
 Open the console at the start
 Console openen bij de start
 
+Open the display settings, choose this screen, and set the refresh rate to {0} Hz. If the higher rate disappears or flickers, the cable or the port may not manage it.
+Open de beeldscherminstellingen, kies dit scherm en stel {0} Hz in. Verdwijnt of flikkert het, dan kan de kabel of poort het misschien niet aan.
+
 Open the file
 Bestand openen
 
@@ -5601,6 +5706,9 @@ Map openen
 Open the game in the EA app
 Het spel openen in de EA-app
 
+Open the game's ••• menu and choose Manage
+Open het •••-menu van de game en kies Beheren
+
 Open the instances folder
 Instantiemap openen
 
@@ -5612,6 +5720,9 @@ Modsmap openen
 
 Open the monitor
 Monitor openen
+
+Open the Restore Center to see what was done.
+Open het Herstelcentrum om te zien wat er is gedaan.
 
 Open the save folder
 Savemap openen
@@ -5633,6 +5744,12 @@ Maanden van je vrienden openen
 
 Open your launchers at a set time so games update.
 Opent je launchers op een vaste tijd zodat games bijwerken.
+
+Open your Library in the Epic Games Launcher
+Open je bibliotheek in de Epic Games Launcher
+
+Open your world to LAN in Minecraft, and the window finds it.
+Open je wereld voor LAN in Minecraft, dan vindt het venster hem.
 
 Open {0}
 {0} openen
@@ -5694,6 +5811,9 @@ Optionele services
 Optional Windows features
 Optionele Windows-onderdelen
 
+options.txt has characters SleekHub cannot keep, so it was left alone.
+options.txt bevat tekens die SleekHub niet kan behouden, dus het bestand is met rust gelaten.
+
 or another of yours
 of een andere van jou
 
@@ -5708,6 +5828,9 @@ Oranje
 
 Other
 Overig
+
+Other apps keep their files in that folder too. Choose the game's own folder inside it.
+Andere apps bewaren daar ook bestanden. Kies daarin de map van de game zelf.
 
 Other captures
 Andere opnamen
@@ -5775,6 +5898,12 @@ Papier
 Part of a game
 Deel van een game
 
+Part of a hardware driver. SleekHub leaves drivers alone.
+Onderdeel van een hardwarestuurprogramma. SleekHub blijft daarvan af.
+
+Part of this list is damaged. Ask your friend to save it again.
+Een deel van deze lijst is beschadigd. Vraag je vriend hem opnieuw op te slaan.
+
 Part of Windows
 Deel van Windows
 
@@ -5787,17 +5916,26 @@ Plakken
 Paste a crosshair code
 Plak een crosshair-code
 
+Paste it anywhere. Mods that are turned off are left out.
+Plak hem waar je wilt. Mods die uitstaan zitten er niet bij.
+
 Paste it into the game's console to watch this demo
 Plak het in de console van het spel om deze demo te bekijken
 
 Paste the invite here, or the whole message it came in.
 Plak hier de uitnodiging, of het hele bericht.
 
+Paste the invite your friend sent first. It starts with sleek-join-.
+Plak eerst de uitnodiging van je vriend. Hij begint met sleek-join-.
+
 Paste the link your friend gave you. SleekHub looks every six hours and asks you when something changed.
 Plak de link van je vriend. SleekHub kijkt elke zes uur en vraagt het je als er iets veranderd is.
 
 Paste them in Steam under General › Launch options. SleekHub does not write them itself: Steam keeps them in memory and would undo it.
 Plak ze in Steam onder General › Launch options. SleekHub schrijft ze niet zelf: Steam houdt ze in het geheugen en zou het terugdraaien.
+
+Paste them into the game's console and press Enter.
+Plak ze in de console van de game en druk op Enter.
 
 Paste your API key
 Plak je API-sleutel
@@ -5832,6 +5970,9 @@ Prestaties
 Performance Monitor
 Prestatiemeter
 
+Permissions or a security program stood in the way.
+Rechten of een beveiligingsprogramma stonden in de weg.
+
 Photo Realistic
 Fotorealistisch
 
@@ -5840,6 +5981,9 @@ Kies een dag en zie de wereld zoals hij was. Teruggaan zet de oude wereld naast 
 
 Pick a game for me
 Kies een spel voor mij
+
+Pick another one on the Soundboard page.
+Kies een andere op de Soundboard-pagina.
 
 Pick block
 Blok kiezen
@@ -5858,6 +6002,9 @@ Kies een modpack en SleekHub maakt er een passende server van: juiste versie, ju
 
 Pick one yourself below.
 Kies er hieronder zelf een.
+
+Pick the drive and wait for Steam to finish
+Kies de schijf en wacht tot Steam klaar is
 
 Pick the new place
 Kies de nieuwe plek
@@ -5988,6 +6135,9 @@ Speeltijd
 Playtime tracking is off
 Speeltijd wordt niet bijgehouden
 
+Playtime tracking is off. You can turn it on in Settings › Library.
+Speeltijd bijhouden staat uit. Zet het aan bij Instellingen › Bibliotheek.
+
 Plug one in or turn it on, and it appears here by itself. Windows shows Xbox-style controllers this way. A PlayStation or Switch controller usually only appears if a program such as Steam presents it as one.
 Sluit er een aan of zet hem aan, dan verschijnt hij vanzelf. Windows toont zo controllers in Xbox-stijl. Een PlayStation- of Switch-controller zie je meestal alleen als een programma als Steam hem zo doorgeeft.
 
@@ -5996,6 +6146,9 @@ Populair dit seizoen, {0}
 
 Port
 Poort
+
+Port forwarding: in your router's settings, send port {0} (TCP) to this PC, then give friends your public address
+Port forwarding: stuur in je router poort {0} (TCP) door naar deze pc en geef vrienden je openbare adres
 
 Portal coordinates, stacks, levels, fuel and beacons.
 Portaalcoördinaten, stapels, levels, brandstof en bakens.
@@ -6014,6 +6167,9 @@ Energieplan tijdens het spelen
 
 Power saver
 Energiebesparing
+
+Power saver holds the processor back even when a game needs it.
+Energiebesparing remt de processor, ook als een game hem nodig heeft.
 
 Power saver is active
 Energiebesparing staat aan
@@ -6035,6 +6191,9 @@ Vooraf geïnstalleerde reclame-app.
 
 Preinstalled promotional game.
 Vooraf geïnstalleerde reclamegame.
+
+Preinstalled. Only remove it if you do not use it.
+Vooraf geïnstalleerd. Verwijder het alleen als je het niet gebruikt.
 
 Prepares models for 3D printing.
 Maakt modellen klaar voor 3D-printen.
@@ -6060,6 +6219,9 @@ Druk op Verplaatsen naast Installatie
 Press the keys
 Druk op de toetsen
 
+Press the menu button for the full-screen view.
+Druk op de menuknop voor volledig scherm.
+
 Previous
 Vorige
 
@@ -6084,8 +6246,20 @@ prijs aanbieding steam wens korting
 Prices come straight from Steam. No account needed.
 Prijzen komen rechtstreeks van Steam. Geen account nodig.
 
+Prices from {0}, for the Steam shop in {1}
+Prijzen van {0}, voor de Steam-winkel, {1}
+
+Prints to the little-used XPS format. Printing to PDF is not affected.
+Print naar het weinig gebruikte XPS-formaat. Printen naar PDF blijft werken.
+
 prism curseforge key modrinth backup
 prism curseforge sleutel modrinth back-up
+
+Prism does not say which loader version this pack uses. Open the pack in Prism once and try again.
+Prism zegt niet welke loaderversie dit pack gebruikt. Open het één keer in Prism en probeer opnieuw.
+
+Prism Launcher downloads the game when you first play it.
+Prism Launcher downloadt de game als je die voor het eerst speelt.
 
 Prism Launcher is not here yet
 Prism Launcher is hier nog niet
@@ -6101,6 +6275,9 @@ Standaard van Prism
 
 Prism's version list
 De versielijst van Prism
+
+Prism's version list sent an unexpected reply.
+De versielijst van Prism gaf een onverwacht antwoord.
 
 Probably part of it
 Hoort er waarschijnlijk bij
@@ -6143,6 +6320,9 @@ Er zijn programma's open waar sommige games niet van houden
 
 Progress changed
 Voortgang gewijzigd
+
+Promoted apps can appear without you installing them.
+Aanbevolen apps kunnen verschijnen zonder dat je ze installeert.
 
 Promotional LinkedIn shortcut.
 Reclamesnelkoppeling voor LinkedIn.
@@ -6207,6 +6387,9 @@ Snel optimaliseren
 Quilt sent an unexpected reply.
 Quilt gaf een onverwacht antwoord.
 
+Quilt's installer finished without making a server.
+De installatie van Quilt eindigde zonder een server te maken.
+
 Quit
 Afsluiten
 
@@ -6248,6 +6431,9 @@ Wereld opnieuw lezen
 
 Read what is new before you update.
 Lees wat er nieuw is voor je bijwerkt.
+
+Read. Change it below, save it, or copy it.
+Gelezen. Wijzig het hieronder, bewaar het of kopieer het.
 
 Reading Minecraft's versions…
 Minecraft-versies lezen…
@@ -6330,6 +6516,9 @@ Register
 Reinstall
 Opnieuw installeren
 
+Reinstall it from the Microsoft Store to get it back
+Installeer hem opnieuw via de Microsoft Store om hem terug te krijgen
+
 Reload
 Opnieuw laden
 
@@ -6357,6 +6546,9 @@ Sleutel verwijderen
 Remove or switch off what you do not use. Defender, Firewall, Windows Update, the Store and drivers are never offered.
 Verwijder of schakel uit wat je niet gebruikt. Defender, Firewall, Windows Update, de Store en stuurprogramma's worden nooit aangeboden.
 
+Remove or turn off the older copy in the Mods tab.
+Verwijder de oudere kopie of zet hem uit op het tabblad Mods.
+
 Remove Sleek Host from {0}?
 Sleek Host uit {0} verwijderen?
 
@@ -6381,6 +6573,9 @@ Verwijderde games
 Removed, was version {0}
 Verwijderd, was versie {0}
 
+Removes third-party app suggestions from Windows Spotlight.
+Haalt appsuggesties van derden uit Windows Spotlight.
+
 Removing the copy…
 Kopie verwijderen…
 
@@ -6395,6 +6590,9 @@ Vervangen
 
 Replace what SleekHub knows with this backup?
 De gegevens van SleekHub vervangen door deze back-up?
+
+Replaced versions are kept, and the Mods tab of this installation can go back to them.
+Vervangen versies blijven bewaard; via het tabblad Mods van deze installatie kun je terug.
 
 Report a problem
 Probleem melden
@@ -6425,6 +6623,9 @@ Terugzetten als nieuwe wereld
 
 Restore Center
 Herstelcentrum
+
+Restored as a new world in the folder “{0}”. Minecraft shows both under the same name, with the folder below it. Your current world is unchanged.
+Teruggezet als nieuwe wereld in de map “{0}”. Minecraft toont beide met dezelfde naam, met de map eronder. Je huidige wereld is niet gewijzigd.
 
 Restoring
 Herstellen
@@ -6480,6 +6681,9 @@ Rozenrood
 Round {n}
 Ronde {n}
 
+Round {n} of {n1}. Click for the next one.
+Ronde {n} van {n1}. Klik voor de volgende.
+
 Rounds of an hour
 Rondes van een uur
 
@@ -6512,6 +6716,12 @@ Zo snel als kan bij dit formaat
 
 Runs at {0} Hz and could do {1} Hz
 Draait op {0} Hz en kan {1} Hz aan
+
+Runs at {0} Hz and could do {1} Hz, and shows less than its full {2} × {3}
+Draait op {0} Hz en kan {1} Hz aan, en toont minder dan de volle {2} × {3}
+
+Runs the demo mode used on display PCs in shops.
+Draait de demomodus van showroom-pc's in winkels.
 
 Safety
 Veiligheid
@@ -6621,6 +6831,9 @@ Vanzelf opgeslagen {1}, 1 bestand
 Saved by itself {1}, {n2} files
 Vanzelf opgeslagen {1}, {n2} bestanden
 
+Saved {0} ({1}). Friends choose Add Instance, then Import, in Prism Launcher. The Modrinth app opens it too.
+{0} opgeslagen ({1}). Vrienden kiezen Add Instance en dan Import in Prism Launcher. De Modrinth-app opent het ook.
+
 Saved {1}, 1 file
 {1} opgeslagen, 1 bestand
 
@@ -6642,8 +6855,14 @@ saves en instellingen
 Saves copied while a game writes them can come out broken.
 Saves die worden gekopieerd terwijl een game schrijft kunnen beschadigd zijn.
 
+Saves copied while the game writes them can come out broken.
+Saves die worden gekopieerd terwijl de game schrijft kunnen beschadigd zijn.
+
 Saves restored
 Saves hersteld
+
+Saving and loading hotbars only works in the creative inventory.
+Werkbalken opslaan en laden werkt alleen in de creatieve inventaris.
 
 Saving and stopping
 Opslaan en stoppen
@@ -6668,6 +6887,9 @@ Spellen zoeken
 
 Scan now
 Nu zoeken
+
+Scan result contains another platform's game.
+Het resultaat bevat een game van een ander platform.
 
 Scan when SleekHub opens
 Zoeken als SleekHub opent
@@ -6702,8 +6924,17 @@ Zoeken op naam
 Search everything (Ctrl+K)
 Alles doorzoeken (Ctrl+K)
 
+Search for "{0}" in Get mods and install it, or turn off {1}.
+Zoek “{0}” bij Mods zoeken en installeer hem, of zet {1} uit.
+
 Search for a game above and add it. SleekHub keeps an eye on the price.
 Zoek hierboven een game en voeg hem toe. SleekHub houdt de prijs in de gaten.
+
+Search for a game to give it a limit. Games you play this week show up here by themselves.
+Zoek een game om een limiet in te stellen. Games van deze week verschijnen vanzelf.
+
+Search for a show under Find and choose Start watching. It then waits here with the next episode, whichever service it is on.
+Zoek een serie bij Zoeken en kies Beginnen met kijken. Hij wacht dan hier met de volgende aflevering, bij welke dienst ook.
 
 Search games
 Games zoeken
@@ -6737,6 +6968,9 @@ Seizoen {0}
 
 season {0}, episode {1}
 seizoen {0}, aflevering {1}
+
+Security or anti-cheat software. SleekHub never disables it.
+Beveiligings- of anticheatsoftware. SleekHub zet die nooit uit.
 
 Security software and drivers are shown but locked. Stopping an app here does not uninstall it.
 Beveiliging en stuurprogramma's zijn zichtbaar maar vergrendeld. Een app hier stoppen verwijdert hem niet.
@@ -6834,8 +7068,14 @@ Je thema insturen?
 Send it in, and it can be here for everybody. A person looks at each one first.
 Stuur het in, dan kan het hier voor iedereen staan. Een mens bekijkt ze eerst.
 
+Send the file to a friend. It holds your colours and your picture.
+Stuur het bestand naar een vriend. Je kleuren en afbeelding zitten erin.
+
 Send the file to your friends. It holds your name, your hours and your five most played games.
 Stuur het bestand naar je vrienden. Er staan je naam, uren en vijf meest gespeelde games in.
+
+Send the file to your friends. They add it under Tools › Game night.
+Stuur het bestand naar je vrienden. Ze voegen het toe bij Hulpmiddelen › Game-avond.
 
 Sends feedback to Microsoft.
 Stuurt feedback naar Microsoft.
@@ -6864,6 +7104,9 @@ Servertools
 Server Utility
 Serverhulp
 
+server.properties could not be read, so nothing was changed. Another program may have it open.
+server.properties kon niet worden gelezen, dus er is niets gewijzigd. Misschien heeft een ander programma het open.
+
 Servers
 Servers
 
@@ -6872,6 +7115,12 @@ Services
 
 Services may only be set to Manual.
 Services mogen alleen op Handmatig.
+
+Services Microsoft documents as optional.
+Services die Microsoft als optioneel beschrijft.
+
+Services Microsoft documents as optional. SleekHub sets them to start on demand and never disables security, updates or drivers.
+Services die Microsoft als optioneel beschrijft. SleekHub laat ze op aanvraag starten en zet nooit beveiliging, updates of stuurprogramma's uit.
 
 Session summaries
 Samenvatting na het spelen
@@ -6918,11 +7167,17 @@ Game instellen
 Set your price
 Eigen prijs instellen
 
+Set {0} to start only when something needs it.
+{0} alleen starten als iets het nodig heeft.
+
 Settings
 Instellingen
 
 Settings did not open
 Instellingen gingen niet open
+
+Settings for another screen or graphics card come along too, if the copy was made on another PC
+Is de kopie op een andere pc gemaakt, dan komen instellingen voor dat scherm of die videokaart ook mee
 
 Settings saved
 Instellingen opgeslagen
@@ -7026,6 +7281,9 @@ De {n} grootste
 Showing what fits {0}
 Toont wat past bij {0}
 
+Shown while you stand still. In the game it opens up as you move or shoot.
+Zoals je hem ziet als je stilstaat. In de game gaat hij open als je beweegt of schiet.
+
 Shows less than its full {0} × {1}
 Toont minder dan de volle {0} × {1}
 
@@ -7037,6 +7295,12 @@ Toont wat er wacht
 
 Shows what your games take. Open a game's page to move it to another drive.
 Toont hoeveel je games innemen. Open de pagina van een game om hem naar een andere schijf te verplaatsen.
+
+Shows you want to see later go here. Find one under Discover and choose Watch later.
+Series die je later wilt zien komen hier. Zoek er een bij Ontdekken en kies Later kijken.
+
+Shows you want to see later go here. Search for one under Find and choose Watch later.
+Series die je later wilt zien komen hier. Zoek er een bij Zoeken en kies Later kijken.
 
 Shows, covers and ratings come from AniList. Netflix has different shows in each country, so one listed here may be missing in yours.
 Series, covers en scores komen van AniList. Netflix verschilt per land, dus iets wat hier staat kan bij jou ontbreken.
@@ -7086,6 +7350,9 @@ Leisteen
 Sleek Host did not open.
 Sleek Host ging niet open.
 
+Sleek Host needs Java 17 or newer, and none was found on this PC.
+Sleek Host heeft Java 17 of nieuwer nodig, en dat is niet gevonden op deze pc.
+
 Sleek Host was added
 Sleek Host is toegevoegd
 
@@ -7098,8 +7365,17 @@ Sleek Host is niet verwijderd
 sleek host world friends invite essential multiplayer lan
 sleek host wereld vrienden uitnodigen multiplayer lan
 
+Sleek Host's window needs Java 17 or newer, and none was found on this PC. Prism Launcher can download it: Settings, Java, Installations, Download. Starting Minecraft 1.18 or newer once also brings it along.
+Het venster van Sleek Host heeft Java 17 of nieuwer nodig, en dat is niet gevonden. Prism Launcher kan het downloaden: Settings, Java, Installations, Download. Eén keer Minecraft 1.18 of nieuwer starten brengt het ook mee.
+
+SleekHub always keeps at least one of each file.
+SleekHub houdt altijd minstens één van elk bestand.
+
 SleekHub asks Windows for a restore point first, and saves each original setting.
 SleekHub vraagt Windows eerst om een herstelpunt en bewaart elke oorspronkelijke instelling.
+
+SleekHub cannot ask it to save, so a copy made now could be broken.
+SleekHub kan hem niet vragen op te slaan, dus een kopie van nu kan beschadigd zijn.
 
 SleekHub cannot make {0} servers.
 SleekHub kan geen {0}-servers maken.
@@ -7109,6 +7385,15 @@ SleekHub kan niet zien of het gestart is
 
 SleekHub changes
 Wijzigingen van SleekHub
+
+SleekHub closed without stopping it, so it can no longer ask it to save. Minecraft saves by itself every five minutes. Anything newer is lost.
+SleekHub sloot zonder hem te stoppen en kan niet meer vragen op te slaan. Minecraft slaat zelf elke vijf minuten op. Alles wat nieuwer is gaat verloren.
+
+SleekHub closes once the world is saved.
+SleekHub sluit zodra de wereld is opgeslagen.
+
+SleekHub closes once these changes finish.
+SleekHub sluit zodra deze wijzigingen klaar zijn.
 
 SleekHub copies the modpack without its worlds, updates the copy and starts it. Your own modpack is only updated once you have seen that it works.
 SleekHub kopieert het modpack zonder werelden, werkt de kopie bij en start die. Je eigen modpack wordt pas bijgewerkt als je zag dat het werkt.
@@ -7122,11 +7407,29 @@ SleekHub ging niet opnieuw open
 SleekHub does not know where this game keeps its saves. Many games leave them on the PC or keep them online, but not all do.
 SleekHub weet niet waar deze game zijn saves bewaart. Veel games laten ze op de pc of online staan, maar niet allemaal.
 
+SleekHub does not know which program this game starts with.
+SleekHub weet niet met welk programma deze game start.
+
 SleekHub does not open {0}: links.
 SleekHub opent geen {0}:-links.
 
+SleekHub does not recognise any of these mods, so it cannot check them.
+SleekHub herkent geen van deze mods en kan ze dus niet controleren.
+
 SleekHub downloads the pack and Prism Launcher installs it as a new instance.
 SleekHub downloadt het pack en Prism Launcher installeert het als nieuwe instantie.
+
+SleekHub downloads {0} ({1}) and hands it to Prism Launcher, which asks for a name and then installs Minecraft and the pack's mods.
+SleekHub downloadt {0} ({1}) en geeft het aan Prism Launcher, die een naam vraagt en dan Minecraft en de mods installeert.
+
+SleekHub downloads {0} from its page on GitHub, checks that it arrived whole, puts it in place of this version and opens again. Your library and settings stay.
+SleekHub downloadt {0} van zijn GitHub-pagina, controleert of het heel is, vervangt deze versie en opent opnieuw. Bibliotheek en instellingen blijven.
+
+SleekHub forgets what was installed and every change it noticed. Nothing on your PC changes.
+SleekHub vergeet wat er geïnstalleerd was en elke gemerkte wijziging. Op je pc verandert niets.
+
+SleekHub found no Steam games on this PC.
+SleekHub vond geen Steam-games op deze pc.
 
 SleekHub found nothing worth touching.
 SleekHub vond niets dat de moeite waard is.
@@ -7136,6 +7439,9 @@ SleekHub heeft je de laatste tijd niet zien spelen, dus er zijn geen datums.
 
 SleekHub has to stay open, resting in the notification area is enough. No program is forced to close, so one with unsaved work can keep the PC on. Only Steam says when its downloads are done, and a paused download counts as not done.
 SleekHub moet open blijven, het systeemvak is genoeg. Geen programma wordt geforceerd gesloten, dus onopgeslagen werk kan de pc aanhouden. Alleen Steam zegt wanneer downloads klaar zijn, en een gepauzeerde telt als niet klaar.
+
+SleekHub is looking for the bad mod and needs the mods to stay as they are. Answer, or stop and put them back.
+SleekHub zoekt de foute mod en de mods moeten zo blijven. Antwoord, of stop en zet ze terug.
 
 SleekHub is now version {0}
 SleekHub is nu versie {0}
@@ -7149,17 +7455,41 @@ SleekHub telt de speeltijd nog.
 SleekHub keeps a small list of your mods in a file and writes it again when they change. Put it where friends can reach it, such as a Dropbox or OneDrive folder, or upload it to GitHub.
 SleekHub houdt een lijstje van je mods in een bestand bij en schrijft het opnieuw als ze veranderen. Zet het waar vrienden erbij kunnen, zoals een map van Dropbox of OneDrive, of upload het naar GitHub.
 
+SleekHub knows of no reliable way to move games from {0} while keeping them working.
+SleekHub kent geen betrouwbare manier om games van {0} te verplaatsen zonder dat ze stukgaan.
+
 SleekHub looks for Steam, Epic, GOG, Xbox, Prism Launcher, Minecraft and more by itself. Anything it misses can be added by hand.
 SleekHub zoekt zelf naar Steam, Epic, GOG, Xbox, Prism Launcher, Minecraft en meer. Wat het mist voeg je zelf toe.
 
+SleekHub looks for the number in the file names. Open the show to see all files.
+SleekHub zoekt het nummer in de bestandsnamen. Open de serie om alles te zien.
+
 SleekHub looks in your Videos folder, where Xbox Game Bar, NVIDIA, AMD and OBS usually save. With Game Bar, Win+Alt+R starts and stops a recording.
 SleekHub kijkt in je map Video's, waar Xbox Game Bar, NVIDIA, AMD en OBS meestal opslaan. In Game Bar start en stopt Win+Alt+R een opname.
+
+SleekHub makes a new Prism instance and downloads 1 mod into it. {1} stays as it is.
+SleekHub maakt een nieuwe Prism-instantie en downloadt er 1 mod in. {1} blijft zoals het is.
+
+SleekHub makes a new Prism instance and downloads {n} mods into it. {1} stays as it is.
+SleekHub maakt een nieuwe Prism-instantie en downloadt er {n} mods in. {1} blijft zoals het is.
+
+SleekHub needs it to find updates that fit.
+SleekHub heeft dit nodig om passende updates te vinden.
+
+SleekHub never asks for your Minecraft account, so the last step happens on Minecraft's own page.
+SleekHub vraagt nooit om je Minecraft-account, dus de laatste stap gebeurt op de pagina van Minecraft.
+
+SleekHub notes the free space once a day while it runs. A forecast needs {0} notes over at least two weeks. So far: {n1}.
+SleekHub noteert één keer per dag de vrije ruimte. Een voorspelling vraagt {0} notities over minstens twee weken. Tot nu toe: {n1}.
 
 SleekHub on your PC
 SleekHub op je pc
 
 SleekHub only opens them. The launchers download updates themselves, by their own settings. If a game is running at that time, it waits until you are done.
 SleekHub opent ze alleen. De launchers downloaden zelf, volgens hun eigen instellingen. Loopt er dan een game, dan wacht het tot je klaar bent.
+
+SleekHub only removes startup entries, it never adds them.
+SleekHub verwijdert alleen opstartitems en voegt ze nooit toe.
 
 SleekHub opens the launcher or Windows, which removes the game and asks you once more.
 SleekHub opent de launcher of Windows, die de game verwijdert en het je nog eens vraagt.
@@ -7173,11 +7503,17 @@ SleekHub stelt een onthouden volume één keer in, bij het eerste geluid. Verand
 SleekHub shortcuts
 Sneltoetsen van SleekHub
 
+SleekHub turns about half of your {n} mods off. You start the game and say whether it still crashes. Each answer halves what is left, so it takes at most about {1} tries.
+SleekHub zet ongeveer de helft van je {n} mods uit. Jij start de game en zegt of hij nog crasht. Elk antwoord halveert de rest, dus hooguit zo'n {1} pogingen.
+
 SleekHub updates
 SleekHub-updates
 
 SleekHub video
 SleekHub-video
+
+SleekHub was interrupted before this finished.
+SleekHub werd onderbroken voordat dit klaar was.
 
 SleekHub was not copied
 SleekHub is niet gekopieerd
@@ -7194,8 +7530,14 @@ SleekHub werkt met codes en je eigen bestanden en raakt de draaiende game nooit 
 SleekHub writes it again whenever your mods change. Give friends a link to the file.
 SleekHub schrijft het opnieuw als je mods veranderen. Geef vrienden een link naar het bestand.
 
+SleekHub writes {0} into the game's cfg folder, the place Valve made for players' own files. No file of the game changes.
+SleekHub schrijft {0} in de cfg-map van de game, die Valve voor bestanden van spelers maakte. Geen enkel gamebestand verandert.
+
 SleekHub {0} is available
 SleekHub {0} is beschikbaar
+
+SleekHub's data on this stick is damaged.
+De gegevens van SleekHub op deze stick zijn beschadigd.
 
 SleekHub's own
 Die van SleekHub
@@ -7251,8 +7593,14 @@ Sommige bestanden konden niet terug
 Some games close without telling Windows anything. Those cannot show up here.
 Sommige games sluiten zonder Windows iets te melden. Die kunnen hier niet verschijnen.
 
+Some mods do not fit together or need another mod. The console says which.
+Sommige mods passen niet samen of hebben een andere nodig. De console zegt welke.
+
 Some of what you send gets lost
 Een deel van wat je verstuurt raakt kwijt
+
+Some of your mods are off for now. Answer the question above, or put them all back.
+Sommige mods staan nu uit. Beantwoord de vraag hierboven, of zet alles terug.
 
 Some trade-offs
 Heeft nadelen
@@ -7302,6 +7650,9 @@ Toeschouwer
 Spectator effects
 Toeschouwereffecten
 
+Speeds up when needed and saves power when idle. Right for most PCs.
+Versnelt wanneer nodig en bespaart in rust. Goed voor de meeste pc's.
+
 Sprint
 Rennen
 
@@ -7323,6 +7674,15 @@ Starten
 Start at the top, then try the game again.
 Begin bovenaan en probeer de game dan opnieuw.
 
+Start Counter-Strike once, so it makes its settings folder.
+Start Counter-Strike één keer, zodat het zijn instellingenmap maakt.
+
+Start Counter-Strike once, so it writes its settings.
+Start Counter-Strike één keer, zodat het zijn instellingen schrijft.
+
+Start Counter-Strike, open the console, paste and press Enter.
+Start Counter-Strike, open de console, plak en druk op Enter.
+
 Start episode 1
 Aflevering 1 starten
 
@@ -7331,6 +7691,9 @@ Begin met een van deze
 
 Start it
 Starten
+
+Start it once to be sure that it works there.
+Start hem één keer om zeker te weten dat hij daar werkt.
 
 Start minimised
 Geminimaliseerd starten
@@ -7346,6 +7709,9 @@ Kopie opnieuw starten
 
 Start the game
 Start de game
+
+Start the game once from its own launcher
+Start de game één keer via zijn eigen launcher
 
 Start the keyboard over
 Toetsenbord opnieuw beginnen
@@ -7371,6 +7737,9 @@ Kopie starten…
 Starting {0}
 {0} starten
 
+Starting. The first time takes a few minutes
+Bezig met starten. De eerste keer duurt een paar minuten
+
 Starting…
 Starten…
 
@@ -7391,6 +7760,9 @@ Start met Windows ({0})
 
 Starts with Windows now
 Start nu met Windows
+
+Starts with Windows, but its file is missing
+Start met Windows, maar het bestand ontbreekt
 
 Startup
 Opstarten
@@ -7434,11 +7806,29 @@ Steam vond niets voor “{0}”.
 Steam game
 Steam-game
 
+Steam has not saved any achievements on this PC yet. It does so for a game once you play it or open its page in Steam.
+Steam heeft op deze pc nog geen prestaties opgeslagen. Dat gebeurt als je een game speelt of de pagina in Steam opent.
+
+Steam has not saved this game's achievements on this PC. Play it once, or open its page in Steam, and look again.
+Steam heeft de prestaties van deze game niet op deze pc opgeslagen. Speel hem één keer of open de pagina in Steam en kijk opnieuw.
+
+Steam is not downloading anything right now. Start the download first.
+Steam downloadt nu niets. Start eerst de download.
+
+Steam keeps this one secret until you have it.
+Steam houdt deze geheim tot je hem hebt.
+
+Steam was not found. Other launchers do not tell anyone which updates are waiting, so SleekHub can only open them.
+Steam is niet gevonden. Andere launchers vertellen niemand welke updates klaarstaan, dus SleekHub kan ze alleen openen.
+
 Steam web cache
 Webcache van Steam
 
 Stick drift
 Stickdrift
+
+Still open. It may be waiting for you to save, or it may keep running in the notification area.
+Nog open. Misschien wacht het tot je opslaat, of draait het door in het systeemvak.
 
 Still running
 Draait nog
@@ -7473,6 +7863,9 @@ Server stoppen?
 Stop your Minecraft server first.
 Stop eerst je Minecraft-server.
 
+Stop {0} from opening when Windows starts.
+{0} niet meer openen als Windows start.
+
 Stopped
 Gestopt
 
@@ -7503,11 +7896,20 @@ Stoppen
 Stopping your server
 Je server wordt gestopt
 
+Stops an app from running while it is closed, using the policy Microsoft documents for this.
+Voorkomt dat een app doordraait als hij gesloten is, met het beleid dat Microsoft hiervoor beschrijft.
+
 Stops reading sensors when the window is not visible.
 Stopt met sensoren lezen als het venster niet zichtbaar is.
 
+Stops Windows adding suggested third-party apps to Start.
+Windows voegt geen voorgestelde apps van derden meer toe aan Start.
+
 Stops Windows showing tips and tricks.
 Windows toont geen tips meer.
+
+Stops Windows using diagnostic data to show personalised tips, adverts and recommendations.
+Windows gebruikt diagnostische gegevens niet meer voor persoonlijke tips, reclame en aanbevelingen.
 
 Storage
 Opslag
@@ -7518,11 +7920,17 @@ Opslagadvies
 Storage map
 Opslagkaart
 
+Store and community pages. Games and library art are kept.
+Winkel- en communitypagina's. Games en bibliotheekafbeeldingen blijven.
+
 Store app
 Store-app
 
 Store apps
 Store-apps
+
+Store apps can refresh and send notifications while closed.
+Store-apps kunnen gesloten verversen en meldingen sturen.
 
 Store apps in the background
 Store-apps op de achtergrond
@@ -7547,6 +7955,9 @@ Naar rechts
 
 Streaming services do not share what you watched with other apps, so press Watched after an episode.
 Streamingdiensten delen niet wat je keek, dus druk na een aflevering op Gezien.
+
+Streams your media library to other devices on the network.
+Streamt je mediabibliotheek naar andere apparaten in het netwerk.
 
 Strength
 Sterkte
@@ -7595,6 +8006,9 @@ Aangezet voor
 
 Switches back when the game closes. Balanced suits most PCs, and gains from High performance are usually small.
 Gaat terug als de game sluit. Gebalanceerd past bij de meeste pc's, en Hoge prestaties levert meestal weinig op.
+
+Syncs files with a company server that has Work Folders set up.
+Synchroniseert bestanden met een bedrijfsserver die Werkmappen gebruikt.
 
 System
 Systeem
@@ -7649,6 +8063,9 @@ Neem je bibliotheek, saves en modpacks mee in één bestand.
 
 Takes about ten seconds. Close games and browsers first, both times, or you compare those instead. A few minutes after a restart is the fairest moment.
 Duurt zo'n tien seconden. Sluit beide keren eerst games en browsers, anders vergelijk je die. Een paar minuten na een herstart is het eerlijkst.
+
+Takes the place of the one there, which is kept under another name
+Neemt de plaats in van de huidige, die onder een andere naam blijft
 
 Taking over your library…
 Bibliotheek overnemen…
@@ -7734,6 +8151,9 @@ Dat bestand bestaat niet.
 That file is far too big for one month.
 Dat bestand is veel te groot voor één maand.
 
+That file is far too large for a game list.
+Dat bestand is veel te groot voor een gamelijst.
+
 That file is far too large for one month.
 Dat bestand is veel te groot voor één maand.
 
@@ -7767,6 +8187,18 @@ Die map bestaat niet meer.
 That installation could not be read.
 Die installatie kon niet worden gelezen.
 
+That is a device driver. SleekHub does not change drivers.
+Dat is een stuurprogramma. SleekHub wijzigt die niet.
+
+That is a reply, which goes back to the one who hosts. An invite starts with sleek-join-.
+Dat is een antwoord, dat gaat terug naar de host. Een uitnodiging begint met sleek-join-.
+
+That is not a complete crosshair code. Codes start with CS, and capital letters matter.
+Dat is geen volledige crosshaircode. Codes beginnen met CS en hoofdletters tellen.
+
+That is not a Crunchyroll or Netflix address. Copy the whole address from your browser.
+Dat is geen adres van Crunchyroll of Netflix. Kopieer het hele adres uit je browser.
+
 That is not a folder.
 Dat is geen map.
 
@@ -7784,6 +8216,9 @@ Dat is geen maand van SleekHub.
 
 That is not a picture.
 Dat is geen afbeelding.
+
+That is not a player name. They use letters, numbers and underscores.
+Dat is geen spelersnaam. Die bestaat uit letters, cijfers en lage streepjes.
 
 That is not a price
 Dat is geen prijs
@@ -7806,6 +8241,9 @@ Dat is geen webadres
 That is not a world folder name.
 Dat is geen naam van een wereldmap.
 
+That is not an address of {0} or {1}. Copy the whole address from your browser.
+Dat is geen adres van {0} of {1}. Kopieer het hele adres uit je browser.
+
 That is the key it has now.
 Die toets heeft het al.
 
@@ -7827,6 +8265,9 @@ Die lijst is geen toegestane instelling.
 That number of players cannot be used
 Dat aantal spelers kan niet
 
+That picture is not a Minecraft skin. Skins are PNG files of 64 by 64 pixels.
+Die afbeelding is geen Minecraft-skin. Skins zijn PNG-bestanden van 64 bij 64 pixels.
+
 That port cannot be used
 Die poort kan niet
 
@@ -7845,11 +8286,26 @@ Dat was een gok
 That was your play time for this week
 Dat was je speeltijd voor deze week
 
+The action stays in the game's list without a key.
+De actie blijft zonder toets in de lijst van de game staan.
+
 The address was not copied
 Het adres is niet gekopieerd
 
+The administrator helper did not respond.
+De beheerdershulp antwoordde niet.
+
 The administrator helper did not start.
 De beheerdershulp is niet gestart.
+
+The administrator helper stopped before reporting a result. Check the Restore Center for the current state.
+De beheerdershulp stopte zonder resultaat. Bekijk de huidige stand in het Herstelcentrum.
+
+The administrator prompt was declined, so nothing was changed.
+De beheerdersvraag is geweigerd, dus er is niets gewijzigd.
+
+The Amazon Games library could not be read.
+De Amazon Games-bibliotheek kon niet worden gelezen.
 
 The anti-cheat is switched off
 De anti-cheat staat uit
@@ -7857,8 +8313,17 @@ De anti-cheat staat uit
 The app is no longer installed.
 De app is niet meer geïnstalleerd.
 
+The author wrote nothing about this update.
+De maker schreef niets over deze update.
+
+The author wrote nothing about this version.
+De maker schreef niets over deze versie.
+
 The authors' own notes for every version between yours and the new one.
 De notities van de makers voor elke versie tussen die van jou en de nieuwe.
+
+The backup contains a file that points outside its folder.
+De back-up bevat een bestand dat buiten zijn map wijst.
 
 The backup did not come out complete.
 De back-up is niet volledig.
@@ -7914,11 +8379,20 @@ De controller antwoordde niet
 The controller does not move around in SleekHub while this page is open. Use the mouse or keyboard to leave.
 Zolang deze pagina open is bestuurt de controller SleekHub niet. Gebruik muis of toetsenbord om weg te gaan.
 
+The controls were changed meanwhile. Look again and retry.
+De besturing is intussen gewijzigd. Kijk opnieuw en probeer het nog eens.
+
 The copy did not start
 De kopie startte niet
 
+The copy goes to the Recycle Bin. The settings the game uses now stay as they are.
+De kopie gaat naar de Prullenbak. De huidige instellingen van de game blijven.
+
 The copy is in the Recycle Bin.
 De kopie ligt in de Prullenbak.
+
+the copy that would be left is gone or was changed since the scan
+de kopie die zou blijven is weg of gewijzigd sinds de scan
 
 The copy was not deleted
 De kopie is niet verwijderd
