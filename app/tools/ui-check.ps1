@@ -207,8 +207,8 @@ $sql = 0..45 | Where-Object { $_ % 3 } | ForEach-Object { "INSERT INTO sessions(
 "SESSIONS $([Db]::Run("$data\sleekhub.db", ($sql -join "`n")))"
 # What Windows writes when a program crashes.
 try {
-    $exe = "$env:LOCALAPPDATA\SampleSteam\steamapps\common\Team Fortress 2\hl2.exe"; Copy-Item "$env:WINDIR\System32\PING.EXE" $exe
-    [Diagnostics.EventLog]::WriteEvent('Application Error', (New-Object Diagnostics.EventInstance 1000, 100, 'Error'), @('hl2.exe', '1.0.0.0', '65f00000', 'nvwgf2umx.dll', '31.0.15.0', '65f00001', 'c0000005', '000000000001', '1a2b', '01db000000000000', $exe, 'C:\Windows\System32\nvwgf2umx.dll', 'id', '', ''))
+    $hl = "$env:LOCALAPPDATA\SampleSteam\steamapps\common\Team Fortress 2\hl2.exe"; Copy-Item "$env:WINDIR\System32\PING.EXE" $hl
+    [Diagnostics.EventLog]::WriteEvent('Application Error', (New-Object Diagnostics.EventInstance 1000, 100, 'Error'), @('hl2.exe', '1.0.0.0', '65f00000', 'nvwgf2umx.dll', '31.0.15.0', '65f00001', 'c0000005', '000000000001', '1a2b', '01db000000000000', $hl, 'C:\Windows\System32\nvwgf2umx.dll', 'id', '', ''))
 } catch { "No crash event: $_" }
 New-Item -ItemType Directory -Force "$inst\Sample\minecraft\crash-reports" | Out-Null
 Set-Content "$inst\Sample\minecraft\crash-reports\crash-2026-12-30_20.00.00-client.txt" "---- Minecraft Crash Report ----`n// Oops.`n`nTime: 2026-12-30 20:00:00`nDescription: Initializing game`n`njava.lang.OutOfMemoryError: Java heap space`n`tat net.minecraft.client.main.Main.main(Main.java:1)"
