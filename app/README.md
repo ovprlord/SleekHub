@@ -41,9 +41,13 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Cleanup Center | Temporary files, Recycle Bin, a map of your drive, large files, duplicate files, installed games by size |
 | Restore Center | Everything SleekHub changed, with undo |
 | Everywhere | Ctrl+K finds any game, pin, page or action. A shortcut of your choice can open the same search from any app. Right-click the taskbar icon for recent games. Optional reminders for breaks, heat and low disk space. Backup of SleekHub's own data to one file |
+| Themes | Your own picture behind the app with blur and strength, colours, accent taken from the picture, font, size, corners and see-through cards. Save a theme as a file and give it to a friend |
+| Your games, looked at | Why a game crashed in plain words, three picks for tonight by how much time you have, your month as a page and a picture, Steam achievements from the files on this PC, and saves of every game backed up after you play |
+| Safer modpack updates | Updates are tried on a copy of the modpack. Yours changes only once you have seen the copy work |
+| Soundboard | Your own sounds on keys that work in any game, through a virtual audio cable if you have one |
 | More tools | Turn the PC off later, carry mouse sensitivity to another game, a reaction test, a Minecraft calculator, and random teams with a tournament bracket |
 | Take it along | Settings, Updates and data, Copy to a stick puts SleekHub with your library and settings on a USB stick. With a `portable.txt` beside the program, its data stays in the folder beside it. Changes to Windows are remembered for each PC apart, so nothing from one PC is ever undone on another |
-| Languages | English, Portuguese (Brazil) and Spanish in full. Partly in Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean |
+| Languages | English, Portuguese (Brazil) and Spanish in full. Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean for menus, buttons, settings and short texts, with longer sentences in English |
 
 ## Every kind of change it can make to Windows
 
@@ -90,9 +94,13 @@ SleekHub runs without administrator rights. When a confirmed change needs them, 
 - **Skins** are put on by you, on Minecraft's own page. SleekHub never asks for your account.
 - **Clips** are made with the video tools in Windows. Unusual formats may need a codec from the Microsoft Store.
 - **Update night** opens launchers and nothing more. Only Steam leaves a note about which updates are waiting.
-- **Moving a game** is done by its launcher. SleekHub shows the way, and says so when a launcher has no such option.
+- **Moving a game** is done by its launcher, and SleekHub shows the way. A game without a launcher is copied, compared and tried from its new place before the old folder goes to the Recycle Bin.
+- **Crash reasons** come from what Windows and Minecraft wrote down. They are likely causes, and a game that closes without a trace does not show up.
+- **Achievements** are read from Steam's own files, which exist once a game was started on this PC. They show what Steam knew then.
+- **Soundboard**: friends only hear it if you have a virtual audio cable and pick it as your microphone. SleekHub installs none.
+- **Automatic save backups** guess the folder from what changed while you played. The Saves tab of each game shows what was found.
 - **Counter-Strike**: SleekHub never touches the running game. It only writes while the game is closed: your own settings when you restore a copy, and `sleekhub_practice.cfg` if you ask for it. Sizes from CS:GO-era crosshair codes are close, not exact. Steam Cloud can bring back older settings. Launch options are copied, not written.
-- **Languages**: the translations were made by AI and no native speaker has checked them yet. In the partly translated languages, longer explanations are in English.
+- **Languages**: the translations were made by AI and no native speaker has checked them yet. In the twelve languages that are not complete, a bit over half of all texts, mostly the longer sentences, are still in English.
 - **Turn off later** asks Windows to shut down normally. A program with unsaved work can hold that up, on purpose.
 - **Anime**: Crunchyroll and Netflix do not share what you watched, so episodes are marked by hand. Netflix opens on the show, not the episode, and its shows differ by country. SleekHub plays your own files with the codecs Windows has, without subtitles or a choice of sound language; use your own player for those.
 - **AniList** supplies the show details through its free public API. It receives your searches and the numbers of the shows you follow, and no account. The API is free for non-commercial use only.
