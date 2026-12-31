@@ -1,3 +1,4 @@
+using SleekHub.Core;
 using System.Collections.Concurrent;
 using System.Globalization;
 using System.IO;
@@ -174,9 +175,7 @@ public static class ImageLoader
                         using var zip = new System.IO.Compression.ZipArchive(fs, System.IO.Compression.ZipArchiveMode.Read);
                         if (zip.GetEntry(path[(bang + 2)..]) is not { Length: < 8 * 1024 * 1024 } entry) return null;
                         using var from = entry.Open();
-                        using var to = new MemoryStream();
-                        from.CopyTo(to);
-                        bytes = to.ToArray();
+                        bytes = SafeIo.ReadAtMost(from, 8 << 20, (int)entry.Length);
                     }
                     else if (path.StartsWith("https://", StringComparison.OrdinalIgnoreCase))
                     {
@@ -187,7 +186,14 @@ public static class ImageLoader
                         limit.CancelAfter(12000);
                         using var r = await Http.GetAsync(path, HttpCompletionOption.ResponseHeadersRead, limit.Token);
                         if (!r.IsSuccessStatusCode || r.Content.Headers.ContentLength > 8 * 1024 * 1024) return null;
-                        bytes = await r.Content.ReadAsByteArrayAsync(limit.Token);
+                        await using (var body = await r.Content.ReadAsStreamAsync(limit.Token))
+                        {
+                            // It need not have said how much is coming.
+                            using var all = new MemoryStream();
+                            var part = new byte[32768];
+                            for (int n; (n = await body.ReadAsync(part, limit.Token)) > 0;) { if (all.Length + n > 8 << 20) return null; all.Write(part, 0, n); }
+                            bytes = all.ToArray();
+                        }
                         var img = Decode(bytes, width); // only what turned out to be a picture is kept
                         if (kept is not null && bytes.Length < 2 * 1024 * 1024) Keep(kept, bytes);
                         return img;
@@ -260,6 +266,8 @@ public static class ImageLoader
         var frame = BitmapDecoder.Create(ms, BitmapCreateOptions.DelayCreation | BitmapCreateOptions.IgnoreColorProfile, BitmapCacheOption.None);
         var best = frame.Frames.MaxBy(f => f.PixelWidth)!; // .ico files hold several sizes
         var w = best.PixelWidth;
+        // A small file can unfold into a picture of many gigabytes.
+        if ((long)w * best.PixelHeight > 200_000_000) throw new NotSupportedException("Picture too large.");
         ms.Position = 0;
         if (frame is IconBitmapDecoder)
         {

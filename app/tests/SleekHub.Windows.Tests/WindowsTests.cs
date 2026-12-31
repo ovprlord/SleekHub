@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using System.IO;
 using System.Net.Http;
 using Microsoft.Win32;
@@ -197,13 +198,28 @@ public sealed class ChangesTests(ITestOutputHelper o)
         var good = new FindingScanner(null!, null!, new FileLog(Path.Combine(Path.GetTempPath(), "sleekhub-test.log"))).SuggestionFindings().First(f => f.Op!.RequiresAdmin).Op!;
         var bad = new ServiceStartOp("WinDefend", ServiceStart.Disabled);
         var was = ops.Capture(good);
-        var r = await SystemOps.RunElevatedAsync(new WorkBatch([new WorkItem(1, WorkKind.Apply, good, null), new WorkItem(2, WorkKind.Apply, bad, null)], false, ops.CurrentUserSid, ""), exe, default);
+        // The helper takes orders from SleekHub alone, and this test is another program.
+        var none = await Assert.ThrowsAsync<IOException>(() => SystemOps.RunElevatedAsync(new WorkBatch([new WorkItem(1, WorkKind.Apply, good, null)], false, ops.CurrentUserSid, ""), exe, default));
+        o.WriteLine("REFUSED " + none.Message);
+        Assert.Equal(was, ops.Capture(good));
+        // The same conversation with both ends in one program.
+        Process Here(string name) { _ = Task.Run(() => SystemOps.RunWorker(name)); return Process.GetCurrentProcess(); }
+        var r = await SystemOps.RunElevatedAsync(new WorkBatch([new WorkItem(1, WorkKind.Apply, good, null), new WorkItem(2, WorkKind.Apply, bad, null)], false, ops.CurrentUserSid, ""), Here, default);
         foreach (var x in r.Results) o.WriteLine($"{x.Id} {x.Ok} {x.Error}");
         Assert.True(r.Results.Single(x => x.Id == 1).Ok);
         Assert.False(r.Results.Single(x => x.Id == 2).Ok);
         Assert.True(ops.IsApplied(good));
-        r = await SystemOps.RunElevatedAsync(new WorkBatch([new WorkItem(3, WorkKind.Undo, good, was)], false, ops.CurrentUserSid, ""), exe, default);
+        r = await SystemOps.RunElevatedAsync(new WorkBatch([new WorkItem(3, WorkKind.Undo, good, was)], false, ops.CurrentUserSid, ""), Here, default);
         Assert.True(r.Results.Single().Ok, r.Results.Single().Error);
         Assert.Equal(was, ops.Capture(good));
+    }
+
+    /// <summary>A DLL with the name of a part of Windows, next to the program, is what SleekHub must not load. The images rule is what Windows itself reports.</summary>
+    [Fact]
+    public void Only_windows_own_parts_are_loaded()
+    {
+        Guard.Up();
+        o.WriteLine($"IMAGES {Guard.Images}");
+        Assert.Equal(7u, Guard.Images & 7);
     }
 }

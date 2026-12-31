@@ -77,6 +77,32 @@ public sealed class RecordingTests
         Load = s => Enumerable.Repeat((byte)(s.Time / 1000), s.Size).ToArray(),
     };
 
+    /// <summary>Videos come from anywhere, so a broken or hostile one may cost nothing but a "no".</summary>
+    [Fact]
+    public void Damaged_videos_do_no_harm()
+    {
+        var m = new MemoryStream();
+        Mp4.Write(m, [Fake(true, "Video", 90), Fake(false, "All sounds", 60), Fake(false, "Rally", 60, false)], [new("Rally", null, 1)]);
+        var ok = m.ToArray();
+        var from = ok.AsSpan().LastIndexOf("moov"u8);
+        var r = new Random(7);
+        var before = GC.GetTotalAllocatedBytes();
+        for (var i = 0; i < 4000; i++)
+        {
+            var b = (byte[])ok.Clone();
+            for (var k = r.Next(1, 5); k > 0; k--) if (r.Next(2) == 0) b[r.Next(from, b.Length)] = (byte)r.Next(256); else System.Buffers.Binary.BinaryPrimitives.WriteUInt32BigEndian(b.AsSpan(r.Next(from, b.Length - 4)), 0xFFFFFFF0);
+            if (Mp4.Read(new MemoryStream(b)) is { } f) foreach (var t in f.Tracks) foreach (var x in t.Samples.Take(3)) t.Load(x);
+        }
+        Assert.True(GC.GetTotalAllocatedBytes() - before < 3_000_000_000);
+        // Boxes inside boxes, half a million deep.
+        var deep = new MemoryStream();
+        void U(uint v) { Span<byte> x = stackalloc byte[4]; System.Buffers.Binary.BinaryPrimitives.WriteUInt32BigEndian(x, v); deep.Write(x); }
+        const uint n = 500_000;
+        U(n * 8 + 16); deep.Write("moov"u8); U(n * 8 + 8); deep.Write("trak"u8);
+        for (var i = n; i > 0; i--) { U(i * 8); deep.Write("mdia"u8); }
+        Assert.Null(Mp4.Read(deep));
+    }
+
     [Fact]
     public void A_file_reads_back_as_it_was_written()
     {

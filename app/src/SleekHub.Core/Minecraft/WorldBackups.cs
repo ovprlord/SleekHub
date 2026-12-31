@@ -109,7 +109,7 @@ public sealed class WorldBackups(string root, IAppLog log, Func<bool>? keepOlder
             var f = Path.GetFullPath(Path.Combine(to, e.FullName));
             if (!SafeIo.IsInside(f, to)) throw new InvalidDataException("The backup contains a file that points outside its folder.");
             Directory.CreateDirectory(Path.GetDirectoryName(f)!);
-            e.ExtractToFile(f);
+            SafeIo.Extract(e, f);
         }
     }
 

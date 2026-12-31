@@ -37,8 +37,16 @@ public sealed partial class SystemOps(SafetyContext safety, IAppLog log) : ISyst
     }
 
     [LibraryImport("kernel32.dll", SetLastError = true)] [return: MarshalAs(UnmanagedType.Bool)] private static partial bool GetNamedPipeClientProcessId(nint pipe, out uint pid);
+    [LibraryImport("kernel32.dll", SetLastError = true)] [return: MarshalAs(UnmanagedType.Bool)] private static partial bool GetNamedPipeServerProcessId(nint pipe, out uint pid);
 
-    internal static async Task<WorkReport> RunElevatedAsync(WorkBatch batch, string exe, CancellationToken ct)
+    internal static Task<WorkReport> RunElevatedAsync(WorkBatch batch, string exe, CancellationToken ct) => RunElevatedAsync(batch, name =>
+    {
+        var psi = new ProcessStartInfo(exe) { UseShellExecute = true, Verb = "runas" };
+        psi.ArgumentList.Add(WorkerSwitch);
+        psi.ArgumentList.Add(name);
+        return Process.Start(psi);
+    }, ct);
+    internal static async Task<WorkReport> RunElevatedAsync(WorkBatch batch, Func<string, Process?> start, CancellationToken ct)
     {
         var name = "SleekHub-" + Convert.ToHexString(System.Security.Cryptography.RandomNumberGenerator.GetBytes(16));
         var acl = new PipeSecurity();
@@ -47,11 +55,8 @@ public sealed partial class SystemOps(SafetyContext safety, IAppLog log) : ISyst
         acl.AddAccessRule(new PipeAccessRule(new SecurityIdentifier(WellKnownSidType.BuiltinAdministratorsSid, null), PipeAccessRights.ReadWrite, AccessControlType.Allow));
         await using var pipe = NamedPipeServerStreamAcl.Create(name, PipeDirection.InOut, 1, PipeTransmissionMode.Byte, PipeOptions.Asynchronous | PipeOptions.FirstPipeInstance, 0, 0, acl);
 
-        var psi = new ProcessStartInfo(exe) { UseShellExecute = true, Verb = "runas" };
-        psi.ArgumentList.Add(WorkerSwitch);
-        psi.ArgumentList.Add(name);
         Process worker;
-        try { worker = await Task.Run(() => Process.Start(psi), ct) ?? throw new InvalidOperationException("The administrator helper did not start."); }
+        try { worker = await Task.Run(() => start(name), ct) ?? throw new InvalidOperationException("The administrator helper did not start."); }
         catch (System.ComponentModel.Win32Exception e) when (e.NativeErrorCode == 1223) { throw new PromptDeclinedException(e); }
 
         using (worker)
@@ -74,6 +79,10 @@ public sealed partial class SystemOps(SafetyContext safety, IAppLog log) : ISyst
         {
             using var pipe = new NamedPipeClientStream(".", pipeName, PipeDirection.InOut, PipeOptions.Asynchronous, TokenImpersonationLevel.Identification);
             pipe.Connect(15000);
+            // Orders come from SleekHub itself, not from some program that started this one and hopes for a yes at the prompt.
+            if (!GetNamedPipeServerProcessId(pipe.SafePipeHandle.DangerousGetHandle(), out var by)) throw new System.ComponentModel.Win32Exception();
+            using (var p = Process.GetProcessById((int)by))
+                if (!string.Equals(p.MainModule?.FileName, Environment.ProcessPath, StringComparison.OrdinalIgnoreCase)) throw new SafetyException("The administrator helper was not started by SleekHub.");
             var batch = ReadAsync<WorkBatch>(pipe, default).GetAwaiter().GetResult();
             var sid = new SecurityIdentifier(batch.UserSid).Value;
             var safety = SafetyContext.FromSystem();

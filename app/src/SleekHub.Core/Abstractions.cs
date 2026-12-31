@@ -128,6 +128,33 @@ public static class SafeIo
     public static bool IsExpected(Exception e) => e is IOException or UnauthorizedAccessException or System.Security.SecurityException or ArgumentException or NotSupportedException;
 
     /// <summary>Unpacks a stream whose real size is only known at the end. Throws <see cref="InvalidDataException"/> past the limit.</summary>
+    /// <summary>Checks before unpacking that a file fits on the drive. Some are made to swell to many times their size.</summary>
+    public static void HasRoom(IEnumerable<System.IO.Compression.ZipArchiveEntry> all, string to)
+    {
+        long sum = 0;
+        foreach (var e in all) sum = checked(sum + Math.Max(0, e.Length));
+        if (Path.GetPathRoot(Path.GetFullPath(to)) is not { Length: > 0 } root || root.StartsWith(@"\\", StringComparison.Ordinal)) return;
+        long free;
+        try { free = new DriveInfo(root).AvailableFreeSpace; } catch (Exception e) when (IsExpected(e) || e is ArgumentException) { return; }
+        if (sum > free - (200L << 20)) throw new IOException("There is not enough free space to unpack this file.");
+    }
+    /// <summary>Unpacks one file, and stops when more comes out than the archive said.</summary>
+    public static void Extract(System.IO.Compression.ZipArchiveEntry e, string to, bool replace = false)
+    {
+        using (var from = e.Open())
+        using (var f = new FileStream(to, replace ? FileMode.Create : FileMode.CreateNew, FileAccess.Write, FileShare.None))
+        {
+            var buf = new byte[81920];
+            long all = 0;
+            for (int n; (n = from.Read(buf)) > 0;)
+            {
+                if ((all += n) > e.Length) throw new InvalidDataException("There is more in this file than it should hold.");
+                f.Write(buf, 0, n);
+            }
+        }
+        try { File.SetLastWriteTime(to, e.LastWriteTime.DateTime); } catch (Exception x) when (IsExpected(x) || x is ArgumentException) { }
+    }
+
     public static byte[] ReadAtMost(Stream from, int max, int guess)
     {
         using var ms = new MemoryStream(Math.Min(guess, max));

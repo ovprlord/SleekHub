@@ -142,7 +142,7 @@ public sealed partial class NewPcViewModel(ShellViewModel shell) : PageViewModel
         if (_file is not { } f || _theirs is not { } l || !Ready) return;
         if (S.Library.Running.Count > 0) { S.Toasts.Show("Close your game first", null, ToastKind.Error); return; }
         if (!await S.Dialogs.ConfirmAsync("Take over the library from your old PC?", "What this SleekHub knows is replaced: games, playtime, themes, pins, lists and notes. Your files and games on this PC stay as they are.", "Take it over",
-            note: "A copy of what is here now is kept, so you can go back under Settings, Updates and data.")) return;
+            note: "A copy of what is here now is kept, so you can go back under Settings, Updates and data. Only use backups you made yourself: they decide what the Play buttons start.")) return;
         await Work("Taking over your library…", "The library was not taken over", async _ =>
         {
             await Task.Run(() =>

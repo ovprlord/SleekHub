@@ -185,7 +185,7 @@ public static class Mp4
             var head = 8;
             if (n == 1) { if (from + 16 > to) yield break; n = BinaryPrimitives.ReadInt64BigEndian(d.AsSpan(from + 8)); head = 16; }
             if (n == 0) n = to - from;
-            if (n < head || from + n > to) throw new InvalidDataException("This video is damaged.");
+            if (n < head || n > to - from) throw new InvalidDataException("This video is damaged.");
             yield return (type, from + head, from + (int)n);
             from += (int)n;
         }
@@ -197,6 +197,7 @@ public static class Mp4
         try
         {
             byte[]? moov = null;
+            var boxes = 0;
             Span<byte> head = stackalloc byte[16];
             for (long at = 0; at + 8 <= s.Length;)
             {
@@ -206,7 +207,7 @@ public static class Mp4
                 long n = BinaryPrimitives.ReadUInt32BigEndian(head);
                 if (n == 1 && got >= 16) n = BinaryPrimitives.ReadInt64BigEndian(head[8..]);
                 if (n == 0) n = s.Length - at;
-                if (n < 8 || at + n > s.Length) return null;
+                if (n < 8 || n > s.Length - at || ++boxes > 10_000) return null;
                 if (head[4..8].SequenceEqual("moov"u8))
                 {
                     if (n > 64 << 20) return null;
@@ -234,12 +235,15 @@ public static class Mp4
     {
         uint U(int at) => BinaryPrimitives.ReadUInt32BigEndian(d.AsSpan(at));
         var box = new Dictionary<string, (int From, int To)>();
-        void Walk(int a, int b) { foreach (var x in Boxes(d, a, b)) { box[x.Type] = (x.From, x.To); if (x.Type is "mdia" or "minf" or "stbl" or "udta" or "edts") Walk(x.From, x.To); } }
-        Walk(from, to);
+        void Walk(int a, int b, int deep) { foreach (var x in Boxes(d, a, b)) { box[x.Type] = (x.From, x.To); if (deep < 4 && x.Type is ("mdia" or "minf" or "stbl" or "udta" or "edts")) Walk(x.From, x.To, deep + 1); } }
+        Walk(from, to, 0);
         var hd = box["hdlr"].From;
         var type = Encoding.Latin1.GetString(d, hd + 8, 4);
         if (type is not ("vide" or "soun")) return null;
-        var sizes = new int[U(box["stsz"].From + 8)];
+        // A list cannot have more entries than fit in its box, whatever it claims.
+        var many = U(box["stsz"].From + 8);
+        if (many > (box["stsz"].To - box["stsz"].From) / 4) throw new InvalidDataException("This video is damaged.");
+        var sizes = new int[many];
         for (var i = 0; i < sizes.Length; i++) sizes[i] = checked((int)U(box["stsz"].From + 12 + i * 4));
         if (sizes.Length == 0) return null;
         var offsets = new long[sizes.Length];
@@ -250,13 +254,14 @@ public static class Mp4
             var o = BinaryPrimitives.ReadInt64BigEndian(d.AsSpan(co + 8 + c * 8));
             for (var n = U(sc + 8 + r * 12 + 4); n > 0 && i < sizes.Length; n--) { offsets[i] = o; o += sizes[i++]; }
         }
+        for (var i = 0; i < sizes.Length; i++) if (sizes[i] > 64 << 20 || offsets[i] < 0 || offsets[i] > s.Length - sizes[i]) throw new InvalidDataException("This video is damaged.");
         var times = new long[sizes.Length];
         long t = 0, last = 0;
         var tt = box["stts"].From;
         for (int r = 0, i = 0; r < U(tt + 4); r++) for (var n = U(tt + 8 + r * 8); n > 0 && i < times.Length; n--) { times[i++] = t; t += last = U(tt + 12 + r * 8); }
         long late = 0;
         if (box.TryGetValue("ctts", out var ct)) { late = long.MaxValue; for (int r = 0, i = 0; r < U(ct.From + 4); r++) for (var n = U(ct.From + 8 + r * 8); n > 0 && i < times.Length; n--) { times[i] += U(ct.From + 12 + r * 8); late = Math.Min(late, times[i++]); } }
-        var keys = box.TryGetValue("stss", out var ss) ? Enumerable.Range(0, (int)U(ss.From + 4)).Select(i => U(ss.From + 8 + i * 4) - 1).ToHashSet() : null;
+        var keys = box.TryGetValue("stss", out var ss) ? Enumerable.Range(0, (int)Math.Min(U(ss.From + 4), many)).Select(i => U(ss.From + 8 + i * 4) - 1).ToHashSet() : null;
         var sd = box["stsd"];
         var tk = box["tkhd"].From;
         var scale = U(box["mdhd"].From + (d[box["mdhd"].From] == 1 ? 20 : 12));

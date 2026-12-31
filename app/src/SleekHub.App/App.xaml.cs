@@ -33,6 +33,7 @@ public partial class App : Application
     [STAThread]
     public static int Main(string[] args)
     {
+        Guard.Up();
         // The administrator helper: handles one confirmed batch and exits, without ever creating a window.
         if (args is [SystemOps.WorkerSwitch, var pipe]) return SystemOps.RunWorker(pipe);
         var app = new App();

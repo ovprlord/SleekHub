@@ -116,7 +116,7 @@ public sealed class AppServices : IAsyncDisposable
         Games = new GameStore(Database);
         Pins = new PinStore(Database);
         // Identifies the app and nothing else: no user or machine details.
-        Http = new HttpClient(new SocketsHttpHandler { AutomaticDecompression = System.Net.DecompressionMethods.All, PooledConnectionLifetime = TimeSpan.FromMinutes(10) }) { Timeout = TimeSpan.FromSeconds(100) };
+        Http = new HttpClient(new SocketsHttpHandler { AutomaticDecompression = System.Net.DecompressionMethods.All, PooledConnectionLifetime = TimeSpan.FromMinutes(10) }) { Timeout = TimeSpan.FromSeconds(100), MaxResponseContentBufferSize = 64 << 20 };
         Http.DefaultRequestHeaders.UserAgent.ParseAdd($"SleekHub/{Version}");
 
         var reg = new RegistryReader();

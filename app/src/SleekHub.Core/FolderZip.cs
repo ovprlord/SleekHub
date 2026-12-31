@@ -45,6 +45,7 @@ public static class FolderZip
         try
         {
             using var zip = ZipFile.OpenRead(zipFile);
+            SafeIo.HasRoom(zip.Entries, dest);
             foreach (var e in zip.Entries)
             {
                 ct.ThrowIfCancellationRequested();
@@ -52,7 +53,7 @@ public static class FolderZip
                 if (!SafeIo.IsInside(to, dest)) throw new InvalidDataException("The backup contains a file that points outside its folder.");
                 if (e.FullName.EndsWith('/')) { Directory.CreateDirectory(to); continue; }
                 Directory.CreateDirectory(Path.GetDirectoryName(to)!);
-                e.ExtractToFile(to);
+                SafeIo.Extract(e, to);
             }
         }
         catch { try { Directory.Delete(dest, true); } catch (Exception e) when (SafeIo.IsExpected(e)) { } throw; }

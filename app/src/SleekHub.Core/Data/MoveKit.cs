@@ -115,7 +115,8 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
         try
         {
             using var z = ZipFile.OpenRead(file);
-            z.GetEntry("data.db")!.ExtractToFile(data);
+            SafeIo.HasRoom(z.Entries.Where(e => e.FullName == "data.db" || e.FullName.StartsWith("own/", StringComparison.Ordinal)), data);
+            SafeIo.Extract(z.GetEntry("data.db")!, data);
             _ = DataBackup.Check(data);
             foreach (var d in Own) Unpack(z, $"own/{d}/", Path.Combine(dataDir, d), true, CancellationToken.None);
             new DataBackup(db).Restore(data);
@@ -172,11 +173,24 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
         {
             using (var z = ZipFile.OpenRead(file)) Unpack(z, $"packs/{p.Folder}/", tmp, false, ct);
             if (!File.Exists(Path.Combine(tmp, "instance.cfg"))) throw new InvalidDataException($"{p.Name} is not complete in this file.");
+            NoCommands(Path.Combine(tmp, "instance.cfg"));
             Directory.Move(tmp, dest);
         }
         catch { try { if (Directory.Exists(tmp)) Directory.Delete(tmp, true); } catch (Exception e) when (SafeIo.IsExpected(e)) { } throw; }
         log.Info($"Took over modpack {p.Name}");
         return Path.GetFileName(dest);
+    }
+
+    /// <summary>
+    /// A pack can name programs that Prism runs before, around and after the game, and a Java of its own. A file from elsewhere must not bring those
+    /// along unseen, and the Java of the old PC is not at the same place anyway. Prism then uses its own settings; the lines stay to be switched on again.
+    /// </summary>
+    internal static void NoCommands(string cfg)
+    {
+        var lines = File.ReadAllLines(cfg);
+        for (var i = 0; i < lines.Length; i++)
+            if (lines[i].Split('=')[0].Trim() is var k && (k.Equals("OverrideCommands", StringComparison.OrdinalIgnoreCase) || k.Equals("OverrideJavaLocation", StringComparison.OrdinalIgnoreCase))) lines[i] = k + "=false";
+        File.WriteAllLines(cfg, lines);
     }
 
     /// <summary>Where to get a game again: a link its launcher understands, or null when there is only the launcher itself.</summary>
@@ -200,6 +214,7 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
 
     private static void Unpack(ZipArchive z, string prefix, string to, bool replace, CancellationToken ct)
     {
+        SafeIo.HasRoom(z.Entries.Where(e => e.FullName.StartsWith(prefix, StringComparison.Ordinal)), to);
         foreach (var e in z.Entries)
         {
             if (!e.FullName.StartsWith(prefix, StringComparison.Ordinal) || e.FullName.EndsWith('/')) continue;
@@ -207,7 +222,7 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
             var f = Path.GetFullPath(Path.Combine(to, e.FullName[prefix.Length..]));
             if (!SafeIo.IsInside(f, to)) throw new InvalidDataException("This file contains something that points outside its folder.");
             Directory.CreateDirectory(Path.GetDirectoryName(f)!);
-            e.ExtractToFile(f, replace);
+            SafeIo.Extract(e, f, replace);
         }
     }
 }
