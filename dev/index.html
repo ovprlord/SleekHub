@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SleekHub</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c0f0e">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SleekHub">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline' blob: data:; worker-src blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'none'">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="open-375x667@2.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-375x812@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="open-414x896@2.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-414x896@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-390x844@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-393x852@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-402x874@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-420x912@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-428x926@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-430x932@3.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="open-440x956@3.png">
+<script>
+// iPhones must not see the manifest: with it, the home screen would open a fixed address instead of the one the page has when it is added.
+if (!('standalone' in navigator)) { const l = document.createElement('link'); l.rel = 'manifest'; l.href = 'manifest.json'; document.head.append(l); }
+</script>
+<style id="look">
+html { background: #0c0f0e; color: #edf1ef; font: 16px/1.5 -apple-system, "Segoe UI", system-ui, Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; box-sizing: border-box; padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 20px); }
+form { width: min(300px, 100%); text-align: center; } form img { width: 72px; height: 72px; border-radius: 17px; }
+label { position: absolute; opacity: 0; pointer-events: none; }
+input { box-sizing: border-box; width: 100%; min-height: 48px; margin: 22px 0 10px; font: inherit; font-size: 20px; letter-spacing: .2em; text-align: center; color: inherit; background: #1b211e; border: 1px solid #36403a; border-radius: 12px; -webkit-appearance: none; }
+input:focus { outline: 2px solid #3ddc84; outline-offset: -1px; }
+button { width: 100%; min-height: 48px; font: inherit; font-weight: 600; color: #04150b; background: #3ddc84; border: 0; border-radius: 12px; touch-action: manipulation; } button:disabled { opacity: .5; }
+p { min-height: 3em; margin: 14px 0 0; font-size: 15px; color: #a3aea8; }
+[hidden] { display: none; }
+</style>
+</head>
+<body>
+<form hidden>
+<img src="icon-180.png" alt="SleekHub">
+<label for="code">Code</label>
+<input id="code" inputmode="numeric" autocomplete="off" autocapitalize="off" enterkeyhint="go" required>
+<button type="submit">Open</button>
+<p id="says" role="alert"></p>
+</form>
+<noscript>This page needs JavaScript.</noscript>
+<script type="module" src="start.js"></script>
+</body>
+</html>
