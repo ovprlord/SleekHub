@@ -462,7 +462,7 @@ public sealed partial class MoveFolderDialog : DialogBase
     [ObservableProperty, NotifyPropertyChangedFor(nameof(HasPlace))] public partial MovePlace? Place { get; set; }
     public bool HasPlace => Place is not null;
     public string? Blocked { get; }
-    public string Now { get; }
+    public string Now { get; private set; }
     public IReadOnlyList<MovePlace> Places { get; } = [];
     public string Old { get; private set; } = "";
 
@@ -509,8 +509,8 @@ public sealed partial class MoveFolderDialog : DialogBase
             await Task.Run(() => FolderMove.Copy(from, to, new Progress<double>(p => { if ((int)(p * 100) is var n && n != shown) Percent = shown = n; }), _stop.Token));
             S.Settings.Update(s => s.Moving[_g.Id] = from);
             Point(from, to);
-            (Old, Moved) = (from, true);
-            OnPropertyChanged(nameof(Old));
+            (Old, Moved, Now) = (from, true, $"It is in {to}.");
+            OnPropertyChanged(nameof(Old)); OnPropertyChanged(nameof(Now));
         }
         catch (OperationCanceledException) { Finish(false); }
         catch (Exception e) when (SafeIo.IsExpected(e)) { S.Log.Error("Moving a game", e); Problem = e.Message + " The game is still where it was."; }

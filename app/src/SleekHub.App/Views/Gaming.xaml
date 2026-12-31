@@ -10,10 +10,10 @@
     <ScrollViewer Padding="36,14,16,36" VerticalScrollBarVisibility="Visible"><StackPanel MaxWidth="1360" Margin="0,0,10,0">
       <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="1.9*"/><ColumnDefinition Width="18"/><ColumnDefinition Width="*" MinWidth="300"/></Grid.ColumnDefinitions>
         <!-- Continue playing. Always dark: it sits on artwork. -->
-        <Border CornerRadius="16" Background="#101412" MinHeight="308" ClipToBounds="True" Visibility="{Binding Hero, Converter={StaticResource Show}}">
+        <Border CornerRadius="16" Background="#111314" MinHeight="308" ClipToBounds="True" Visibility="{Binding Hero, Converter={StaticResource Show}}">
           <Grid><c:Artwork Source="{Binding Hero.Cover}" Title="" Radius="16" Dim="0.86" Visibility="{Binding Hero.Cover, Converter={StaticResource Show}}"/>
             <DockPanel Margin="30,26"><c:Artwork Source="{Binding Hero.Cover}" IconSource="{Binding Hero.Icon}" Title="{Binding Hero.Title}" Width="170" Height="255" Radius="12" VerticalAlignment="Center" Margin="0,0,30,0" Visibility="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType=Grid}, Converter={StaticResource AtLeast}, ConverterParameter=520}"/>
-              <StackPanel VerticalAlignment="Bottom" Margin="0,0,0,6"><c:Words Text="{Binding HeroLabel}" Style="{StaticResource T.Strong}" Foreground="#3DDC84"/>
+              <StackPanel VerticalAlignment="Bottom" Margin="0,0,0,6"><c:Words Text="{Binding HeroLabel}" Style="{StaticResource T.Strong}" Foreground="#C6CFCA"/>
                 <TextBlock Text="{Binding Hero.Title}" Style="{StaticResource T.Hero}" Foreground="#F4F7F5" TextWrapping="Wrap" MaxHeight="96" Margin="0,4,0,6"/>
                 <TextBlock Style="{StaticResource T.Base}" Foreground="#B4C0B9"><c:Part Text="{Binding Hero.Details, Mode=OneWay}"/><Run Text="  ·  "/><c:Part Text="{Binding Hero.PlaytimeText, Mode=OneWay}"/></TextBlock>
                 <StackPanel Orientation="Horizontal" Margin="0,22,0,0"><Button Style="{StaticResource B.Big}" c:Ui.Icon="play" Content="Play" Command="{Binding Hero.PlayCommand}"/><Button Style="{StaticResource B.Big}" Background="#26FFFFFF" Foreground="#F4F7F5" Content="Details" Command="{Binding Hero.OpenCommand}" Margin="10,0,0,0"/></StackPanel></StackPanel></DockPanel></Grid></Border>

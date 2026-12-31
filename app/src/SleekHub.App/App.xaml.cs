@@ -82,7 +82,7 @@ public partial class App : Application
             if (AppServices.PortableData is { } p) Portable.Arrive(p, AppServices.ThisPc);
             _s = new AppServices(data ?? AppServices.PortableData);
         }
-        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or Microsoft.Data.Sqlite.SqliteException)
+        catch (Exception ex) when (ex is IOException or InvalidDataException or UnauthorizedAccessException or Microsoft.Data.Sqlite.SqliteException)
         {
             MessageBox.Show(Words.Say($"SleekHub could not open its data folder, so it cannot start.\n\n{ex.Message}"), "SleekHub", MessageBoxButton.OK, MessageBoxImage.Error);
             Shutdown(1);

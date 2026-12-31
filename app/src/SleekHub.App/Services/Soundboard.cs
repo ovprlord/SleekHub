@@ -40,7 +40,7 @@ public sealed class Soundboard(AppServices s)
             Start(x, to);
             if (to is not null && also) Start(x, null);
         }
-        catch (Exception e) when (Bad(e)) { s.Log.Error("Soundboard", e); s.Toasts.Show($"{x.Name} did not play", "Windows could not play it. MP3 and WAV always work.", ToastKind.Error); Stop(x.Id); }
+        catch (Exception e) when (Bad(e)) { s.Log.Error("Soundboard", e); s.Toasts.Show($"{x.Name} did not play", "Windows could not play it. Look whether speakers are connected. If they are, use an MP3 or WAV file.", ToastKind.Error); Stop(x.Id); }
     }
     private void Start(Sound x, DeviceInformation? on)
     {
@@ -50,7 +50,7 @@ public sealed class Soundboard(AppServices s)
         void Done() { bool was; lock (_lock) was = _now.RemoveAll(n => n.Player == p) > 0; if (!was) return; p.Dispose(); Changed?.Invoke(); }
         // The player must not be taken away from inside its own message.
         p.MediaEnded += (_, _) => Task.Run(Done);
-        p.MediaFailed += (_, e) => Task.Run(() => { s.Log.Info($"Soundboard: {e.Error} {e.ErrorMessage}"); if (on is null || !s.Settings.Current.SoundAlsoHere) s.Toasts.Show($"{x.Name} did not play", "Windows could not play it. MP3 and WAV always work.", ToastKind.Error); Done(); });
+        p.MediaFailed += (_, e) => Task.Run(() => { s.Log.Info($"Soundboard: {e.Error} {e.ErrorMessage}"); if (on is null || !s.Settings.Current.SoundAlsoHere) s.Toasts.Show($"{x.Name} did not play", "Windows could not play it. Look whether speakers are connected. If they are, use an MP3 or WAV file.", ToastKind.Error); Done(); });
         lock (_lock) _now.Add((x.Id, p));
         p.Source = MediaSource.CreateFromUri(new Uri(x.Path));
         p.Play();

@@ -98,11 +98,18 @@ function Shot([string]$name) {
     }
 }
 
+Add-Type @"
+using System; using System.Runtime.InteropServices; using System.Text;
+public static class Db { [DllImport("winsqlite3.dll")] static extern int sqlite3_open(byte[] f, out IntPtr db); [DllImport("winsqlite3.dll")] static extern int sqlite3_exec(IntPtr db, byte[] sql, IntPtr a, IntPtr b, IntPtr c); [DllImport("winsqlite3.dll")] static extern int sqlite3_close(IntPtr db);
+public static int Run(string file, string sql) { IntPtr db; int r = sqlite3_open(Encoding.UTF8.GetBytes(file + "\0"), out db); if (r == 0) r = sqlite3_exec(db, Encoding.UTF8.GetBytes(sql + "\0"), IntPtr.Zero, IntPtr.Zero, IntPtr.Zero); sqlite3_close(db); return r; } }
+"@
 Shot 'home'
 if ($Part -eq 'update') {
     # The exe given here says it is an old version, so the newest public release is a real update for it. Everything is real: the download, the swap and the restart.
     $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
-    Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; Click 'Update' 1500 -Last; Shot 'update-loading'
+    Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; 
+    # The newest public release can be older than this code and would rightly refuse newer data, which cannot happen in a real update.
+    "DATA AS BEFORE $([Db]::Run("$data\sleekhub.db", 'DROP TABLE IF EXISTS sounds; PRAGMA user_version=5;'))"; Click 'Update' 1500 -Last; Shot 'update-loading'
     if (-not $proc.WaitForExit(120000)) { Shot 'update-stuck'; $failed += 'the old version did not close'; Stop-Process -Id $proc.Id } else { "OLD CLOSED with code $($proc.ExitCode)" }
     for ($i = 0; $i -lt 40 -and -not (Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }); $i++) { Start-Sleep 1 }
     Start-Sleep 6; "WAITED $i s"
@@ -196,11 +203,6 @@ function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendan
 function File([string]$path) { Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait("$path{ENTER}"); Start-Sleep 3 }
 $inst = "$env:APPDATA\PrismLauncher\instances"; New-Item -ItemType Directory -Force C:\check | Out-Null # typed into dialogs, and a ~ in a path would count as Enter
 # Two months of play, written the way SleekHub writes it.
-Add-Type @"
-using System; using System.Runtime.InteropServices; using System.Text;
-public static class Db { [DllImport("winsqlite3.dll")] static extern int sqlite3_open(byte[] f, out IntPtr db); [DllImport("winsqlite3.dll")] static extern int sqlite3_exec(IntPtr db, byte[] sql, IntPtr a, IntPtr b, IntPtr c); [DllImport("winsqlite3.dll")] static extern int sqlite3_close(IntPtr db);
-public static int Run(string file, string sql) { IntPtr db; int r = sqlite3_open(Encoding.UTF8.GetBytes(file + "\0"), out db); if (r == 0) r = sqlite3_exec(db, Encoding.UTF8.GetBytes(sql + "\0"), IntPtr.Zero, IntPtr.Zero, IntPtr.Zero); sqlite3_close(db); return r; } }
-"@
 $sql = 0..45 | Where-Object { $_ % 3 } | ForEach-Object { "INSERT INTO sessions(game_id, start_utc, seconds) SELECT id, '$([DateTime]::UtcNow.AddDays(-$_).AddHours(-3).ToString('o'))', $(1500 + 700 * ($_ % 7)) FROM games ORDER BY id LIMIT 1 OFFSET $($_ % 2);" }
 "SESSIONS $([Db]::Run("$data\sleekhub.db", ($sql -join "`n")))"
 # What Windows writes when a program crashes.
@@ -301,8 +303,9 @@ Click 'Close' 4000
 if (-not $proc.HasExited) { $failed += 'closing'; Stop-Process -Id $proc.Id }
 "--- not translated ---"; Get-Content "$data\logs\sleekhub.log" | Select-String 'UNTRANSLATED pt (.*)$' | ForEach-Object { "UNTR $($_.Matches[0].Groups[1].Value)" } | Sort-Object -Unique
 "--- app log ---"; Get-Content "$data\logs\sleekhub.log" | Where-Object { $_ -notmatch 'UNTRANSLATED' } | Select-Object -Last 80
-$sw.Restart(); $again = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data -PassThru; [void]$again.WaitForInputIdle(30000)
-"SECOND START $([int]$sw.ElapsedMilliseconds) ms"; Start-Sleep 2; Stop-Process -Id $again.Id
+$sw.Restart(); $again = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data -PassThru; while (-not $again.HasExited -and $again.MainWindowHandle -eq 0 -and $sw.Elapsed.TotalSeconds -lt 60) { Start-Sleep -Milliseconds 40; $again.Refresh() }
+if ($again.HasExited) { $failed += "second start, code $($again.ExitCode)"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 30 }
+"SECOND START $([int]$sw.ElapsedMilliseconds) ms"; Start-Sleep 5; $proc = $again; $win = $auto::FromHandle($again.MainWindowHandle); Shot 'second-start'; Stop-Process -Id $again.Id
 # After an update: the new copy waits until the old one is gone, then opens.
 $old = Start-Process ping.exe -ArgumentList '-n', '7', '127.0.0.1' -PassThru -WindowStyle Hidden
 $new = Start-Process (Resolve-Path $Exe) -ArgumentList '--updated', $old.Id, '--data', $data -PassThru; Start-Sleep 3; $new.Refresh()

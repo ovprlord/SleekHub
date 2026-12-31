@@ -1770,9 +1770,6 @@ Oscuro
 Dark background
 Fondo oscuro
 
-Darkened to {0}% here, so that text stays readable on this picture.
-Aquí subió al {0}%, para que el texto se lea bien sobre esta imagen.
-
 Dashboard and monitoring
 Panel y supervisión
 
@@ -2240,6 +2237,9 @@ Aplicaciones de Facebook
 
 Fade it into the background
 Fundirla con el fondo
+
+Faded to {0}% here, so that text stays readable on this picture.
+Aquí subió al {0}%, para que el texto se lea bien sobre esta imagen.
 
 Failed
 Falló
@@ -9360,8 +9360,8 @@ Windows no pudo cargar un archivo del que depende el juego, a menudo de los paqu
 Windows could not move this to the Recycle Bin. It may be open in another program.
 Windows no pudo mover esto a la Papelera. Puede que esté abierto en otro programa.
 
-Windows could not play it. MP3 and WAV always work.
-Windows no pudo reproducirlo. MP3 y WAV siempre funcionan.
+Windows could not play it. Look whether speakers are connected. If they are, use an MP3 or WAV file.
+Windows no pudo reproducirlo. Mira si hay altavoces conectados. Si los hay, usa un archivo MP3 o WAV.
 
 Windows could not start it:
 Windows no pudo iniciarlo:
@@ -9749,6 +9749,9 @@ Antes se hace una copia de tus partidas actuales, para que puedas volver a ellas
 
 Your data
 Tus datos
+
+Your data was last used by a newer SleekHub. Open that one, or download the newest version. Nothing was changed.
+Tus datos los usó por última vez un SleekHub más nuevo. Abre ese, o descarga la versión más nueva. No se cambió nada.
 
 Your drives
 Tus unidades
@@ -10962,14 +10965,17 @@ El {n}% no llegó nunca, lo que se nota como saltos y bloqueos. Tu red de casa e
 “{0}” is missing
 Falta “{0}”
 
-•  An invite holds your internet address, as every direct connection must. Send it only to people you trust. Each invite is new.
-•  Una invitación contiene tu dirección de internet, como toda conexión directa. Envíala solo a gente de confianza. Cada invitación es nueva.
+•  An invite holds your internet address, as every direct connection must. Send it only to people you trust. It stays valid until you choose New invite.
+•  Una invitación contiene tu dirección de internet, como exige toda conexión directa. Envíala solo a gente de confianza. Vale hasta que elijas New invite.
 
 •  Everybody needs the same Minecraft version and usually the same mods. Match a friend, under Tools, compares them for you.
 •  Todos necesitan la misma versión de Minecraft y normalmente los mismos mods. Igualar con un amigo, en Herramientas, los compara por vosotros.
 
 •  Friends can play as long as your world is open. For a world that is always there, use the Server maker.
 •  Los amigos pueden jugar mientras tu mundo esté abierto. Para un mundo que esté siempre, usa el Creador de servidores.
+
+•  Friends who joined once can come back without codes. You still press Allow, and both of you need Sleek Host 1.2 or newer.
+•  Los amigos que ya entraron una vez pueden volver sin códigos. Tú sigues pulsando Allow, y ambos necesitáis Sleek Host 1.2 o más nuevo.
 
 •  Phone hotspots and some providers block direct connections. Sleek Host warns you then, and there is no way around it without a server.
 •  El internet del móvil y algunos proveedores bloquean las conexiones directas. Sleek Host te avisa, y no hay forma de evitarlo sin un servidor.

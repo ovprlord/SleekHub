@@ -62,18 +62,19 @@ public sealed partial class ThemeViewModel : PageViewModel
             P("Daylight", AppTheme.Light, "", "", 50), P("Paper", AppTheme.Light, "#A8541A", "#C98A4B", 70), P("Sky", AppTheme.Light, "#1F6FD1", "#5AA0F2", 70), P("Blossom", AppTheme.Light, "#C2336B", "#F08DB4", 70),
         ];
         Accent = new("SleekHub's own", [("Blue", "#4F9BFF"), ("Violet", "#A77BFF"), ("Pink", "#FF6FA5"), ("Red", "#FF6158"), ("Orange", "#FF9142"), ("Yellow", "#F4C542"), ("Lime", "#A6D93B"), ("Teal", "#2FD3C3"), ("White", "#E8ECEA")], () => L.Accent, v => Set(l => l.Accent = v));
-        Tint = new("Neutral", [("Blue", "#1D3B8B"), ("Violet", "#5B2EA6"), ("Wine", "#8C2148"), ("Brown", "#8A3A12"), ("Olive", "#5E6B14"), ("Green", "#14693C"), ("Teal", "#0B5C66"), ("Slate", "#4A5B70")], () => L.Tint, v => Set(l => l.Tint = v));
+        Tint = new("Neutral", [("Blue", "#1D3B8B"), ("Violet", "#5B2EA6"), ("Wine", "#8C2148"), ("Brown", "#8A3A12"), ("Olive", "#5E6B14"), ("Green", "#14693C"), ("Teal", "#0B5C66"), ("Slate", "#4A5B70")], () => L.Tint, v => { Set(l => l.Tint = v); OnPropertyChanged(nameof(HasTint)); });
     }
 
     private void Set(Action<Look> change) => S.Settings.Update(s => change(s.Look));
     private bool _quiet;
-    private void Refresh() { _quiet = true; Accent.Refresh(); Tint.Refresh(); foreach (var p in new[] { nameof(Theme), nameof(Strength), nameof(Kind), nameof(HasPicture), nameof(ByFile), nameof(Blur), nameof(Cover), nameof(Glass), nameof(Font), nameof(Scale), nameof(Preview), nameof(CoverNote) }) OnPropertyChanged(p); _quiet = false; }
+    private void Refresh() { _quiet = true; Accent.Refresh(); Tint.Refresh(); foreach (var p in new[] { nameof(Theme), nameof(Strength), nameof(HasTint), nameof(Kind), nameof(HasPicture), nameof(ByFile), nameof(Blur), nameof(Cover), nameof(Glass), nameof(Font), nameof(Scale), nameof(Preview), nameof(CoverNote) }) OnPropertyChanged(p); _quiet = false; }
 
     public override void Enter() { S.Looks.PictureChanged += Shown; Refresh(); }
     public override void Leave() { S.Looks.PictureChanged -= Shown; S.Looks.Tidy(); }
     private void Shown() { OnPropertyChanged(nameof(CoverNote)); OnPropertyChanged(nameof(Preview)); }
 
     public AppTheme Theme { get => S.Settings.Current.Theme; set { S.Settings.Update(s => s.Theme = value); OnPropertyChanged(); } }
+    public bool HasTint => L.Tint.Length > 0;
     public double Strength { get => L.TintStrength; set => Set(l => l.TintStrength = (int)value); }
     public string Kind
     {
@@ -92,7 +93,7 @@ public sealed partial class ThemeViewModel : PageViewModel
     public double Cover { get => L.Cover; set => Set(l => l.Cover = (int)value); }
     public double Glass { get => L.Glass; set => Set(l => l.Glass = (int)value); }
     public ImageSource? Preview => S.Looks.Picture;
-    public string? CoverNote => !HasPicture ? null : S.Looks.Problem ?? (S.Looks.Source(L) is null ? "It appears once you have played a game that has a cover." : S.Looks.Cover > L.Cover ? $"Darkened to {S.Looks.Cover}% here, so that text stays readable on this picture." : null);
+    public string? CoverNote => !HasPicture ? null : S.Looks.Problem ?? (S.Looks.Source(L) is null ? "It appears once you have played a game that has a cover." : S.Looks.Cover > L.Cover ? $"Faded to {S.Looks.Cover}% here, so that text stays readable on this picture." : null);
     public string Font { get => L.Font.Length == 0 ? Usual : L.Font; set { if (_quiet || value is null) return; Set(l => l.Font = value == Usual ? "" : value); OnPropertyChanged(); } }
     public int Scale { get => L.Scale; set { if (_quiet) return; Set(l => l.Scale = value); OnPropertyChanged(); } }
 

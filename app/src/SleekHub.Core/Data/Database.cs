@@ -86,7 +86,7 @@ public sealed class Database
     private static void Migrate(SqliteConnection c)
     {
         var v = Convert.ToInt32(Scalar(c, "PRAGMA user_version;"), CultureInfo.InvariantCulture);
-        if (v > Migrations.Length) throw new InvalidDataException("This SleekHub database was created by a newer version of the app.");
+        if (v > Migrations.Length) throw new InvalidDataException("Your data was last used by a newer SleekHub. Open that one, or download the newest version. Nothing was changed.");
         for (; v < Migrations.Length; v++)
         {
             using var tx = c.BeginTransaction();
