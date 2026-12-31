@@ -92,12 +92,36 @@ public sealed partial class ArtworkService(HttpClient http, GameStore store, Set
                 using (d)
                     if (d.RootElement.ValueKind == JsonValueKind.Object && d.RootElement.TryGetProperty(app, out var x) && x.TryGetProperty("data", out var data) && data.ValueKind == JsonValueKind.Object
                         && data.TryGetProperty("screenshots", out var shots) && shots.ValueKind == JsonValueKind.Array)
-                        foreach (var s in shots.EnumerateArray().Take(3))
-                            if (s.Str("path_thumbnail") is { } url && await SaveAsync(url, file, ct)) return file; // the small one, as it is only shown blurred
+                    {
+                        // The liveliest of the first few: a dark cave says nothing about a game once it is blurred. The small ones will do for that.
+                        var best = -1.0;
+                        var part = file + ".part";
+                        foreach (var s in shots.EnumerateArray().Take(5))
+                            if (s.Str("path_thumbnail") is { } url && await SaveAsync(url, part, ct) && Lively(part) is var l && l > best) { best = l; File.Move(part, file, true); }
+                        File.Delete(part);
+                        if (best >= 0) return file;
+                    }
             await File.WriteAllTextAsync(none, "", ct);
         }
         catch (Exception e) when (e is HttpRequestException or IOException or JsonException or InvalidOperationException or UnauthorizedAccessException || (e is OperationCanceledException && !ct.IsCancellationRequested)) { log.Error($"Scene for {g.Title}", e); }
         return null;
+    }
+
+    /// <summary>How much light and colour is in a picture, or below zero when it is none.</summary>
+    private static double Lively(string file)
+    {
+        try
+        {
+            var b = new BitmapImage();
+            b.BeginInit(); b.CacheOption = BitmapCacheOption.OnLoad; b.CreateOptions = BitmapCreateOptions.IgnoreImageCache; b.DecodePixelWidth = 48; b.UriSource = new Uri(file); b.EndInit();
+            var flat = new FormatConvertedBitmap(b, PixelFormats.Bgr32, null, 0);
+            var px = new byte[flat.PixelWidth * flat.PixelHeight * 4];
+            flat.CopyPixels(px, flat.PixelWidth * 4, 0);
+            double sum = 0;
+            for (var i = 0; i < px.Length; i += 4) { int max = Math.Max(px[i], Math.Max(px[i + 1], px[i + 2])), min = Math.Min(px[i], Math.Min(px[i + 1], px[i + 2])); sum += max * 0.4 + (max - min); }
+            return sum / px.Length;
+        }
+        catch (Exception e) when (e is NotSupportedException or IOException or ArgumentException or InvalidOperationException or OverflowException or COMException) { return -1; }
     }
 
     private string Marker(long id) => Path.Combine(folder, id + ".none");

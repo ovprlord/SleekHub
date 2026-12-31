@@ -117,6 +117,7 @@ public sealed class ToolTests(ITestOutputHelper o) : IAsyncLifetime
 }
 
 /// <summary>Real servers from the real sites. They download a few hundred megabytes, so only the throwaway CI machine runs them.</summary>
+[Collection("Busy")]
 public sealed class ServerTests(ITestOutputHelper o) : IAsyncLifetime
 {
     private readonly string _dir = Path.Combine(Path.GetTempPath(), "sleekhub-" + Guid.NewGuid().ToString("N"));

@@ -14,6 +14,7 @@ using Xunit.Abstractions;
 
 namespace SleekHub.Windows.Tests;
 
+[Collection("Busy")] // a server that makes its world takes all the processor there is, and the recorder is measured in real time
 public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
 {
     private const long Sec = TimeSpan.TicksPerSecond;

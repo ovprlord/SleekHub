@@ -314,7 +314,7 @@ public sealed class Artwork : FrameworkElement
     public bool Edge { get; set; } = true;
     /// <summary>Blurred, for a picture that is only there for its colours, behind text.</summary>
     public bool Soft { get; set; }
-    private const int SoftWidth = 128;
+    private const int SoftWidth = 256;
     /// <summary>Darkens the left side so text on top stays readable over any picture.</summary>
     public double Dim { get => (double)GetValue(DimProperty); set => SetValue(DimProperty, value); }
 
