@@ -15,8 +15,8 @@ using SleekHub.Platform.Recording;
 namespace SleekHub.App;
 
 /// <summary>
-/// A small strip in a corner above the game. It is an ordinary window of SleekHub that clicks go through: nothing is put into the game, so anti-cheats have nothing to
-/// find. It exists only while a game is in front, and draws at most once a second.
+/// A small strip in a corner above the game. It is an ordinary window of SleekHub that clicks go through: nothing is put into the game.
+/// It exists only while a game is in front, and draws at most once a second.
 /// </summary>
 public sealed partial class Overlay : IDisposable
 {

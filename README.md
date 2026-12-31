@@ -8,7 +8,7 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 [Website](https://ovprlord.github.io/SleekHub/) · [What's new](https://github.com/ovprlord/SleekHub/releases) · [Report a problem](https://github.com/ovprlord/SleekHub/issues)
 
-![The mods page of a Prism Launcher instance in SleekHub, halfway through finding out which mod crashes the game](img/mods.webp)
+![The Home page of SleekHub with made-up games: continue playing, PC health, pinned websites and recently played games](img/home.webp)
 
 ## What it does
 
@@ -28,7 +28,11 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 ![The Windows Debloater page](img/debloater.webp)
 
-**And more.** CPU, memory, GPU and network monitor, Counter-Strike 2 settings and demos, clips, an anime and series list, and pinned websites and apps.
+**Clips and overlay.** Keep the last seconds or minutes of your game with one key. Each program has its own sound in the clip, so you can turn Discord off afterwards. A small overlay can show FPS and load. Both are off until you turn them on.
+
+![A clip with a switch for each sound](img/clip.webp)
+
+**And more.** CPU, memory, GPU and network monitor, Counter-Strike 2 settings and demos, an anime and series list, and pinned websites and apps.
 
 ## Is it safe?
 
@@ -40,7 +44,7 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 ## Play Minecraft with friends: Sleek Host
 
-Sleek Host is our Minecraft mod for opening your own world to friends over the internet, without an account or a rented server. SleekHub puts it into your modpacks by itself, and you can turn that off.
+Sleek Host is our Minecraft mod for opening your own world to friends over the internet, without an account or a rented server. SleekHub puts it into your modpacks by itself, and you can turn that off. You can also add friends, see who is online and ask to join their world.
 
 Without SleekHub, download [`sleek-host.jar`](https://github.com/ovprlord/SleekHub/releases/latest/download/sleek-host.jar) and put it in the `mods` folder. It is one file for Fabric and Quilt (1.14 and newer), Forge (1.7.10 and newer) and NeoForge (1.20.1 and newer).
 

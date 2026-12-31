@@ -39,6 +39,7 @@
     <a href="#minecraft">Minecraft</a>
     <a href="#sleek-host">Sleek Host mod</a>
     <a href="#windows">Windows clean-up</a>
+    <a href="#clips">Clips</a>
     <a href="#else">Everything else</a>
     <a href="#install">Installing</a>
     <a href="#questions">Questions</a>
@@ -51,8 +52,8 @@
 <h1>Game library, Minecraft mod manager and clean-up tool for Windows 11</h1>
 <p class="lead">SleekHub keeps the games from all your launchers in one place, looks after the mods in your Minecraft instances, and helps you get rid of the parts of Windows you don't use. It's free, there is no account, and it doesn't show ads.</p>
 
-<figure><a href="img/mods.webp"><img src="img/mods.webp" width="1356" height="856" alt="The mods page of a Fabric 1.21.1 instance. A bar at the top says: Finding the bad mod, try 2, at most 3 tries left. Below it are the installed mods, two of them turned off."></a>
-<figcaption>A Prism instance in SleekHub, halfway through finding out which mod crashes it.</figcaption></figure>
+<figure><a href="img/home.webp"><img src="img/home.webp" width="1356" height="856" alt="The Home page: a big card to continue the last game, a short health check of the PC, pinned websites and a row of recently played games and Minecraft instances."></a>
+<figcaption>The Home page, with made-up games.</figcaption></figure>
 
 <h2 id="library">Library</h2>
 <p>SleekHub looks for installed games from Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, Rockstar, Amazon, itch.io, Roblox, Prism Launcher and the Minecraft Launcher. New installs show up while it is open. Anything it misses can be added by hand, and websites and other programs can be pinned next to your games.</p>
@@ -70,13 +71,19 @@
   <li>Share an instance as an <code>.mrpack</code> file, or compare yours with a friend's.</li>
   <li>Back up worlds, look at them from above, and turn a pack into a server.</li>
 </ul>
-<figure><a href="img/update.webp"><img loading="lazy" src="img/update.webp" width="1120" height="594" alt="Will it update? Five of six mods are ready for Minecraft 26.4.1, one of them as a beta."></a>
+<figure><a href="img/mods.webp"><img loading="lazy" src="img/mods.webp" width="1356" height="856" alt="The mods page of a Fabric 1.21.1 instance. A bar at the top says: Finding the bad mod, try 1, at most 4 tries left. Below it are the installed mods, three of them turned off."></a>
+<figcaption>A Prism instance in SleekHub, while it finds out which mod crashes it.</figcaption></figure>
+<figure><a href="img/update.webp"><img loading="lazy" src="img/update.webp" width="1356" height="650" alt="Will it update? Five of six mods are ready for Minecraft 26.4.1. For the sixth, SleekHub cannot tell."></a>
 <figcaption>Checking a 1.21.1 instance against 26.4.1.</figcaption></figure>
 
 <h2 id="sleek-host">Sleek Host</h2>
 <p>Sleek Host is a small mod that lets friends join your singleplayer world over the internet. You use Minecraft's own <i>Open to LAN</i> button, and a window asks whether to share the world. If your router allows it, you get an address that friends add to their server list, and they don't need the mod. If not, you get an invite code, and they need Sleek Host too. After the first time, friends you remember can come back without a new code. You have to allow each person before they can reach your world.</p>
 <p>From 0.17.0, SleekHub adds it to every modpack it fits. If you delete it from a pack it isn't put back, and there is a switch for the whole thing in Settings, Minecraft.</p>
 <p>The connection goes directly between the two PCs. That means nothing to pay for, but also that it can't work everywhere: phone hotspots and some internet providers block direct connections, and then there is no way around it. The mod tells you if yours looks like one of those. An invite contains your IP address, so only send it to people you know.</p>
+
+<h3>Friends</h3>
+<p>From version 1.3.0 you can add friends. One of you sends a friend code, the other pastes it, and after that you both see who is online and who has a world open. You can ask to join, or invite somebody, and the host always decides.</p>
+<p>It is off until you turn it on. There is no server of mine behind it: the PCs find each other through the public BitTorrent network, the same one torrent programs use, and what they leave there is encrypted for your friends. You can appear offline, or get a new code. So far it has been tested on simulated networks, so tell me if it doesn't work for you.</p>
 
 <h3>Tested versions</h3>
 <p>Each of these started the real game and joined a server through the mod. Versions in between should work but weren't tried one by one.</p>
@@ -110,6 +117,13 @@
 <p>It doesn't touch drivers, Defender, the firewall, Windows Update, the Store or anti-cheat. It runs without administrator rights and asks through the normal Windows prompt when a change needs them.</p>
 <p>Don't expect more FPS from this. If your PC is short on memory, closing background programs helps. Otherwise you won't notice much.</p>
 
+<h2 id="clips">Clips</h2>
+<p>Turn on the clip recorder and SleekHub keeps the last 15 seconds to 10 minutes of your game. Press Alt+F8 when something good happens and it becomes a file in your Videos folder.</p>
+<p>The game, your microphone and every other program get a sound of their own. If somebody talked over the best moment on Discord, turn Discord off in the finished clip. Then cut it and save a copy that is small enough to send.</p>
+<p>It is off until you turn it on, and nothing is uploaded. Tell your friends that they can be heard in your clips.</p>
+<figure><a href="img/clip.webp"><img loading="lazy" src="img/clip.webp" width="1356" height="856" alt="A clip of a test game. Next to the picture are two sounds, Rally and Friend, each with a switch and a volume slider. Rally is turned off."></a>
+<figcaption>The game's own sound is off here, and the friend can still be heard.</figcaption></figure>
+
 <h2 id="else">Everything else</h2>
 <dl>
 <dt>Themes</dt><dd>Put your own picture behind the program and choose blur, colours, font, size and corners. A theme can be saved as one file and sent to a friend.</dd>
@@ -119,7 +133,8 @@
 <dt>Drives</dt><dd>Health as reported by the drive, what takes up space, duplicate files, and when it will be full.</dd>
 <dt>Keyboard, mouse, controller</dt><dd>A test for every key, button and stick.</dd>
 <dt>Crashes</dt><dd>Says in plain words why a game probably crashed, from what Windows and Minecraft wrote down.</dd>
-<dt>Clips and screenshots</dt><dd>Cut and shrink recordings, and see the screenshots of all your games in one place.</dd>
+<dt>Overlay</dt><dd>Frames per second, load and playtime as small text in a corner, without a box behind it. Off until you turn it on. Games in exclusive full screen cover it.</dd>
+<dt>Screenshots</dt><dd>The screenshots of all your games in one place.</dd>
 <dt>Anime and series</dt><dd>Optional; turn the Anime page on in Settings. One watch list across Crunchyroll, Netflix and others. Opens the service in your browser. Episodes are ticked off by hand, because the services don't share what you've watched.</dd>
 </dl>
 
@@ -135,7 +150,7 @@
 <h3>Does it send anything anywhere?</h3>
 <p>There is no usage tracking and no SleekHub server. It does talk to the sites it gets things from: Modrinth and CurseForge for mods, Steam and Epic for covers and prices, AniList and TVmaze for shows. They see the search and your IP address, like when you visit them in a browser.</p>
 <h3>Which languages does it have?</h3>
-<p>English, Portuguese (Brazil) and Spanish in full, and twelve more in part: menus, buttons and settings are translated, longer sentences are still in English. They are Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean. All translations were made by AI, so tell me on GitHub if something reads wrong.</p>
+<p>Fifteen, all of them complete: English, Portuguese (Brazil), Spanish, Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean. Everything but English was translated by AI and has not been read by native speakers, so tell me on GitHub if something reads wrong.</p>
 <h3>Can I see the code?</h3>
 <p>Yes, SleekHub is open source. The code is <a href="https://github.com/ovprlord/SleekHub/tree/main/app">on GitHub</a> under the GPL 3.0: you can change it and share your version, as long as its code is public too.</p>
 <h3>Why does CurseForge ask for a key?</h3>
@@ -145,9 +160,29 @@
 <h3>Can I use it with a PlayStation controller?</h3>
 <p>Only through Steam or another program that makes it look like an Xbox controller.</p>
 <h3>Will it get me banned?</h3>
-<p>It doesn't inject into games, draw over them, or change anti-cheat files.</p>
+<p>SleekHub doesn't inject into games or change anti-cheat files. The overlay is off by default. It is a separate window above the game and puts nothing into it, but every anti-cheat has its own rules and I can't promise anything for them. If you want to be sure in a competitive game, leave it off.</p>
 
 <h2 id="changes">What's new</h2>
+<h3>0.22.0</h3>
+<ul>
+<li>Clip recorder: save the last seconds or minutes of your game, with a switch for the sound of each program.</li>
+<li>Overlay: a few small numbers in a corner of the game. Off until you turn it on.</li>
+<li>Friends in Sleek Host 1.3.0: see who is online, ask to join a world, invite somebody.</li>
+<li>Safer: Windows parts are only loaded from Windows itself, the administrator helper only listens to SleekHub, and damaged or booby-trapped videos, archives, pictures and modpacks are refused or made harmless.</li>
+<li>A new look: new buttons, drawn covers for games without a picture, launcher logos, and a glow in the colours of the game's cover.</li>
+<li>The sidebar is shorter: everything about your PC is in one group.</li>
+<li>Every page works in a small window and uses the room of a big one.</li>
+<li>More themes from this website, one click to use.</li>
+<li>Why won't it start? Looks for the usual reasons when a game doesn't open.</li>
+<li>Modpack health: missing mods, conflicts, old mods, memory and keys in one look.</li>
+<li>World time machine: see your world on an earlier day, and bring that day back beside the current one.</li>
+<li>Shared modpack: change it once, and your friends are asked if they want the same mods.</li>
+<li>Game sessions: one button opens the game, your voice chat and your music.</li>
+<li>A volume for each program, remembered.</li>
+<li>Backlog planner, storage advisor and a monthly challenge with friends.</li>
+<li>Move to a new PC: library, themes, saves and modpacks in one file.</li>
+<li>All fifteen languages are complete.</li>
+</ul>
 <h3>0.21.0</h3>
 <ul>
 <li>Themes: your own background picture, blur, colours, font, size, corners and see-through cards. Save a theme and share it.</li>
