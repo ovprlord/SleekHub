@@ -119,7 +119,11 @@ function Shot([string]$name) {
         $k = if ($name -in 'hunt', 'will-it-update', 'windows-debloater' -or $Part -eq 'photos') { 1 } else { [Math]::Min(1, 1000 / $w) }; $s = New-Object Drawing.Bitmap $b, ([int]($w * $k)), ([int]($h * $k)); $m = New-Object IO.MemoryStream
         $enc = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'; $q = New-Object Drawing.Imaging.EncoderParameters 1; $q.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality),  $(if ($Part -eq 'photos') { 95L } else { 72L })
         $s.Save($m, $enc, $q); $t = [Convert]::ToBase64String($m.ToArray())
-        for ($i = 0; $i -lt $t.Length; $i += 4000) { "IMG $name $($t.Substring($i, [Math]::Min(4000, $t.Length - $i)))" }
+        # The log sometimes swallows a line, so the good pictures are written twice, with a sum to tell which one is whole.
+        foreach ($copy in $(if ($Part -eq 'photos') { "$name", "$name~2" } else { $name })) {
+            "SUM $copy $([Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($m.ToArray())))"
+            for ($i = 0; $i -lt $t.Length; $i += 4000) { "IMG $copy $($t.Substring($i, [Math]::Min(4000, $t.Length - $i)))" }
+        }
     }
 }
 
@@ -144,9 +148,9 @@ public static int Run(string file, string sql) { IntPtr db; int r = sqlite3_open
 "@
 if ($Part -eq 'photos') {
     function Use([string]$theme) {
-        Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'More themes' 5000
+        Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'More themes' 9000
         $u = $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.AndCondition((New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $theme)), (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Button)))))
-        if ($u) { $u.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 9 } else { $script:failed += "theme $theme" }
+        if ($u) { $u.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 12 } else { $script:failed += "theme $theme" }
     }
     # Off to the side, so nothing looks pointed at.
     function Away { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + 6)); Start-Sleep 1 }

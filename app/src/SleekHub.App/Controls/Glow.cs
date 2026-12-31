@@ -32,7 +32,7 @@ public sealed class Glow : FrameworkElement
     public double Spread { get; set; } = 26;
     public double Radius { get; set; } = 12;
 
-    private const int Pad = 7;
+    private const int Pad = 7, Strip = 10;
     private static readonly Dictionary<string, ImageSource> Made = [];
     private ImageSource? _light;
     private string? _key;
@@ -122,11 +122,22 @@ public sealed class Glow : FrameworkElement
                 float b = tone.B, g = tone.G, r = tone.R;
                 if (px is not null)
                 {
-                    // Dark spots give no light, so they take the picture's strongest colour instead.
-                    var i = (y * dw + x) * 4;
-                    var max = Math.Max(px[i], Math.Max(px[i + 1], px[i + 2]));
-                    var own = Math.Min(0.75f, max / 255f);
-                    (b, g, r) = (b + (px[i] - b) * own, g + (px[i + 1] - g) * own, r + (px[i + 2] - r) * own);
+                    // Each side shines in what is at that side: the average of the strip along the edge, colourful dots first.
+                    // Only where that is black does the picture's strongest colour fill in.
+                    double sb = 0, sg = 0, sr = 0, sum = 0.001, seen = 0;
+                    int left = x, right = dw - 1 - x, top = y, low = dh - 1 - y, near = Math.Min(Math.Min(left, right), Math.Min(top, low));
+                    if (near > Pad) near = Pad;
+                    var (sx, sy) = near == left ? (1, 0) : near == right ? (-1, 0) : near == top ? (0, 1) : (0, -1);
+                    for (var k = 0; k < Strip; k++)
+                    {
+                        int qx = Math.Clamp(x + sx * (k - near), 0, dw - 1), qy = Math.Clamp(y + sy * (k - near), 0, dh - 1), i = (qy * dw + qx) * 4;
+                        int max = Math.Max(px[i], Math.Max(px[i + 1], px[i + 2])), min = Math.Min(px[i], Math.Min(px[i + 1], px[i + 2]));
+                        double v = (max - min + 12) * (max + 1.0) / (k + 3);
+                        (sb, sg, sr, sum, seen) = (sb + px[i] * v, sg + px[i + 1] * v, sr + px[i + 2] * v, sum + v, Math.Max(seen, max));
+                    }
+                    var own = Vivid(new Rgb((byte)(sr / sum), (byte)(sg / sum), (byte)(sb / sum)));
+                    var part = (float)Math.Clamp((seen - 20) / 70, 0, 1);
+                    (b, g, r) = (b + (own.B - b) * part, g + (own.G - g) * part, r + (own.R - r) * part);
                 }
                 var up = 225 / Math.Max(60, Math.Max(b, Math.Max(g, r)));
                 (a[o], a[o + 1], a[o + 2], a[o + 3]) = (Math.Min(255, b * up), Math.Min(255, g * up), Math.Min(255, r * up), 255);
@@ -185,16 +196,28 @@ public sealed class Glow : FrameworkElement
     private static void TonesChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
     {
         var f = (FrameworkElement)d;
+        // The cover often arrives a moment after the card.
+        if (e.OldValue is IPictured was) PropertyChangedEventManager.RemoveHandler(was, Late(f), string.Empty);
+        if (e.NewValue is IPictured now) PropertyChangedEventManager.AddHandler(now, Late(f), string.Empty);
         if (e.OldValue is null) f.SetResourceReference(TonesBack, "Raised"); // a new theme needs other shades
         if (f.IsLoaded) Tone(f); else { f.Loaded -= OnToned; f.Loaded += OnToned; }
+    }
+    private static readonly DependencyProperty LateProperty = DependencyProperty.RegisterAttached("Late", typeof(EventHandler<PropertyChangedEventArgs>), typeof(Glow));
+    private static EventHandler<PropertyChangedEventArgs> Late(FrameworkElement f)
+    {
+        if (f.GetValue(LateProperty) is EventHandler<PropertyChangedEventArgs> h) return h;
+        h = (_, e) => { if (e.PropertyName is null or "" or nameof(IPictured.Cover)) Tone(f); };
+        f.SetValue(LateProperty, h);
+        return h;
     }
     private static void OnToned(object s, RoutedEventArgs e) => Tone((FrameworkElement)s);
 
     private static async void Tone(FrameworkElement f)
     {
         if (GetTones(f) is not { } game || Application.Current.TryFindResource("Surface") is not SolidColorBrush back) return;
-        var (_, tone) = await Colours(game.Cover, game);
-        if (tone is not { } t || GetTones(f) != game) return;
+        var cover = game.Cover;
+        var (_, tone) = await Colours(cover, game);
+        if (tone is not { } t || GetTones(f) != game || game.Cover != cover) return;
         var s = new Rgb(back.Color.R, back.Color.G, back.Color.B);
         foreach (var (name, c) in LookColors.Make(new Look { Accent = new Rgb(t.R, t.G, t.B).ToString() }, s.Light < 0.4, new Dictionary<string, Rgb> { ["Surface"] = s }))
         {
