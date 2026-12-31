@@ -81,7 +81,9 @@ public sealed partial class GameItem : ObservableObject
     private string? _wide;
     private bool _looked;
     /// <summary>A wide picture for behind the title: Steam's own from this PC. Only on a plain dark theme: it is usually dark, and must not fight with a light page or the user's own picture.</summary>
-    public string? Wide { get { if (!_looked) (_looked, _wide) = (true, _shell.S.Steam.FindWide(Game)); return _shell.S.Looks is { Dark: true, Picture: null } ? _wide : null; } }
+    public string? Wide { get => _shell.S.Looks.Picture is null ? WideInCard : null; }
+    /// <summary>The same for a card, which covers the user's own picture anyway.</summary>
+    public string? WideInCard { get { if (!_looked) (_looked, _wide) = (true, _shell.S.Steam.FindWide(Game)); return _shell.S.Looks.Dark ? _wide : null; } }
     public string Platform => PlatformInfo.Name(Game.Platform);
     /// <summary>The launcher it came from, or for Minecraft its mod loader.</summary>
     public string? Logo => Game.Platform is GamePlatform.Minecraft or GamePlatform.Prism ? Marks.Loader(Game.Subtitle) : Marks.Name(Game.Platform);

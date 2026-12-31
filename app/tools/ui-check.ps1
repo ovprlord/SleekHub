@@ -70,7 +70,7 @@ if ($Part -eq 'photos') {
         try { Invoke-WebRequest "https://cdn.cloudflare.steamstatic.com/steam/apps/$($g[0])/library_hero.jpg" -OutFile "$st\appcache\librarycache\$($g[0])\art\library_hero.jpg" } catch { "NO WIDE PICTURE $($g[1]) $_" }
     }
     Set-Content "$st\userdata\55\config\localconfig.vdf" "`"UserLocalConfigStore`"`n{`n`"Software`"`n{`n`"Valve`"`n{`n`"Steam`"`n{`n`"apps`"`n{`n$apps}`n}`n}`n}`n}"
-    $c = "$p\instances\Sample\instance.cfg"; (Get-Content $c) -replace '^name=.*', 'name=Survival with friends' -replace '^lastLaunchTime=.*', "lastLaunchTime=$($now.AddDays(-3).ToUnixTimeMilliseconds())" | Set-Content $c
+    $c = "$p\instances\Sample\instance.cfg"; (Get-Content $c) -replace '^name=.*', 'name=Survival with friends' -replace '^lastLaunchTime=.*', "lastLaunchTime=$($now.AddDays(-100).ToUnixTimeMilliseconds())" | Set-Content $c
 }
 
 $data = Join-Path ([IO.Path]::GetTempPath()) ("sleekhub-ui-" + [guid]::NewGuid().ToString('N'))
