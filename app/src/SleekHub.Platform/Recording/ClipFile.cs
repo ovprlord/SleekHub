@@ -13,10 +13,6 @@ public static unsafe class ClipFile
 {
     public const string Everything = "All sounds";
     private const int Step = SoundLine.Rate / 2;
-    /// <summary>Samples that Windows' AAC encoder puts before the first real one.</summary>
-    public const int Lead = 1024;
-    /// <summary>Samples that come before the first real one when such sound is read back.</summary>
-    public const int ReadLead = 1024;
 
     private sealed class Spool : IDisposable
     {
@@ -28,9 +24,9 @@ public static unsafe class ClipFile
         public Mp4Track Finish(string name, bool on)
         {
             // Silence at the end pushes out what the encoder still holds back.
-            Write(new short[Lead * 4]);
+            Write(new short[4096]);
             _e.Finish();
-            return new() { Video = false, Name = name, On = on, Scale = SoundLine.Rate, Format = Mp4Track.Aac(Encoder.SoundBitrate), Lead = Lead, LastLength = 1024, Samples = [.. _made.Select((x, i) => new Mp4Sample(i * 1024L, x.Length, true, i))], Load = s => _made[(int)s.Offset] };
+            return new() { Video = false, Name = name, On = on, Scale = SoundLine.Rate, Format = Mp4Track.Aac(Encoder.SoundBitrate), LastLength = 1024, Samples = [.. _made.Select((x, i) => new Mp4Sample(i * 1024L, x.Length, true, i))], Load = s => _made[(int)s.Offset] };
         }
         public void Dispose() => _e.Dispose();
     }
@@ -117,7 +113,7 @@ public static unsafe class ClipFile
                 if (levels[i] <= 0) continue;
                 var file = Path.Combine(temp.FullName, $"{i}.mp4");
                 using (var o = File.Create(file)) Mp4.Write(o, [new() { Video = false, Name = t.Name, Scale = t.Scale, Format = t.Format, Samples = t.Samples, Load = t.Load, LastLength = t.LastLength }], [], ct);
-                var r = new Reader(file, ReadLead);
+                var r = new Reader(file);
                 readers.Add(r);
                 list.Add((t.Name, levels[i], (_, to) => r.Read(to)));
             }
@@ -138,12 +134,11 @@ public static unsafe class ClipFile
         private const uint First = 0xFFFFFFFD;
         private nint _r;
         private short[] _have = [];
-        private int _from, _skip;
+        private int _from;
         private bool _end;
-        public Reader(string file, int skip)
+        public Reader(string file)
         {
             Start();
-            _skip = skip * 2;
             Check(MFCreateSourceReaderFromURL(file, 0, out _r));
             var t = SoundType(Pcm, 192000, 4);
             try { Check(((delegate* unmanaged<nint, uint, uint*, nint, int>)Fn(_r, 7))(_r, First, null, t)); } finally { Release(ref t); }
@@ -174,9 +169,8 @@ public static unsafe class ClipFile
                     Unlock(b);
                 }
                 finally { Release(ref b); Release(ref s); }
-                _from = Math.Min(_skip, _have.Length);
-                _skip -= _from;
-                if (_from < _have.Length) return true;
+                _from = 0;
+                if (_have.Length > 0) return true;
             }
             return false;
         }

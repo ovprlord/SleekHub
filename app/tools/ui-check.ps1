@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -55,7 +55,7 @@ if ($env:CI) {
 }
 
 $data = Join-Path ([IO.Path]::GetTempPath()) ("sleekhub-ui-" + [guid]::NewGuid().ToString('N'))
-$sw = [Diagnostics.Stopwatch]::StartNew()
+$sw = [Diagnostics.Stopwatch]::StartNew(); $env:SLEEKHUB_SEE_OVERLAY = '1'
 $proc = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data, '--untranslated' -PassThru
 $auto = [Windows.Automation.AutomationElement]; $scope = [Windows.Automation.TreeScope]
 $win = $null
@@ -102,6 +102,9 @@ function Shot([string]$name) {
         for ($i = 0; $i -lt $t.Length; $i += 4000) { "IMG $name $($t.Substring($i, [Math]::Min(4000, $t.Length - $i)))" }
     }
 }
+
+# The whole screen, for what is not part of SleekHub's window.
+function Full([string]$name) { $keep = $script:win; $script:win = $auto::RootElement; try { Shot $name } finally { $script:win = $keep } }
 
 Add-Type @"
 using System; using System.Runtime.InteropServices; using System.Text;
@@ -357,6 +360,28 @@ $win.GetCurrentPattern([Windows.Automation.WindowPattern]::Pattern).SetWindowVis
 Click 'Close' 4000
 if (-not $proc.HasExited) { $failed += 'closing'; Stop-Process -Id $proc.Id }
 "--- not translated ---"; Get-Content "$data\logs\sleekhub.log" | Select-String 'UNTRANSLATED pt (.*)$' | ForEach-Object { "UNTR $($_.Matches[0].Groups[1].Value)" } | Sort-Object -Unique
+if ($Part -in 'all', 'clips') {
+# A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.
+New-Item -ItemType Directory -Force 'C:\Dash' | Out-Null
+$code = 'using System; using System.Drawing; using System.Windows.Forms; public class G : Form { int x; public G() { Text = "Dash"; FormBorderStyle = FormBorderStyle.None; StartPosition = FormStartPosition.Manual; Location = new Point(60, 40); ClientSize = new Size(1280, 720); DoubleBuffered = true; var t = new Timer(); t.Interval = 16; t.Tick += delegate { x = (x + 9) % 1280; Invalidate(); }; t.Start(); } protected override void OnPaint(PaintEventArgs e) { e.Graphics.Clear(Color.FromArgb(28, 60, 74)); e.Graphics.FillRectangle(Brushes.DarkSlateGray, 0, 520, 1280, 200); e.Graphics.FillEllipse(Brushes.Orange, x, 420, 100, 100); } [STAThread] static void Main() { Application.Run(new G()); } }'
+Set-Content C:\check-dash.cs $code; & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /out:C:\Dash\dash.exe C:\check-dash.cs
+Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
+$boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Dash\dash.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Dash'); Start-Sleep 1; Click 'Add game' 2000 -Last
+Tool 'Overlay' 2500; Click 'Show the overlay in games' 800; Click 'Memory' 500; Shot 'overlay'
+Tool 'Clip recorder' 2000; Shot 'recorder-off'; Click 'Hold the last moments of my games' 1000; Click 'Length' 600; [Windows.Forms.SendKeys]::SendWait('{HOME}{ENTER}'); Start-Sleep 1; Shot 'recorder'
+$game = Start-Process C:\Dash\dash.exe -PassThru; Start-Sleep 22; Shot 'recorder-on'
+$proc.Refresh(); $c0 = $proc.TotalProcessorTime.TotalSeconds; Start-Sleep 10; $proc.Refresh(); "RECORDING CPU $([Math]::Round(($proc.TotalProcessorTime.TotalSeconds - $c0) * 10 / [Environment]::ProcessorCount, 1)) %, $([int]($proc.PrivateMemorySize64 / 1MB)) MB private (encoded by the processor here)"
+[void][Mouse]::SetCursorPos(700, 300); [Mouse]::mouse_event(2, 0, 0, 0, 0); [Mouse]::mouse_event(4, 0, 0, 0, 0); (New-Object -ComObject WScript.Shell).AppActivate($game.Id) | Out-Null; Start-Sleep 4; Full 'overlay-in-game'
+[Windows.Forms.SendKeys]::SendWait('%{F8}'); Start-Sleep -Milliseconds 1200; Full 'clip-saved'; Start-Sleep 4
+$clip = Get-ChildItem "$HOME\Videos\Dash" -Filter *.mp4 -ErrorAction SilentlyContinue | Select-Object -First 1
+if (-not $clip) { $failed += 'no clip was saved' } else { "CLIP $($clip.Name) $([int]($clip.Length / 1KB)) KB" }
+[Windows.Forms.SendKeys]::SendWait('%{F7}'); Start-Sleep 2; Full 'overlay-hidden'
+Stop-Process -Id $game.Id; Start-Sleep 5; if (Test-Path "$data\clip-parts\*.part") { $failed += 'parts left behind' }
+[void][Mouse]::SetCursorPos(500, 12); (New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 1
+New-Item -ItemType Directory -Force "$HOME\Videos\Rally" | Out-Null; $two = "$HOME\Videos\Rally\Rally 2026-12-31 20-15-00.mp4"; Copy-Item "$PSScriptRoot\..\tests\samples\sounds.mp4" $two; (Get-Item $two).LastWriteTime = (Get-Date).AddMinutes(3); $was = (Get-FileHash $two).Hash
+Tool 'Clips' 4000; Shot 'clips-with-new'; Click 'Cut or shrink' 4000; Shot 'clip-sounds'; Click 'Rally' 5000; Shot 'clip-sound-off'; if ((Get-FileHash $two).Hash -eq $was) { $failed += 'the sounds were not changed' }
+Click 'Same quality' 700; Click 'Save a copy' 5000; Shot 'clip-copy'; if (-not (Test-Path "$HOME\Videos\Rally\*(cut)*")) { $failed += 'no copy with the chosen sounds' }
+}
 "--- app log ---"; Get-Content "$data\logs\sleekhub.log" | Where-Object { $_ -notmatch 'UNTRANSLATED' } | Select-Object -Last 80
 $sw.Restart(); $again = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data -PassThru; while (-not $again.HasExited -and $again.MainWindowHandle -eq 0 -and $sw.Elapsed.TotalSeconds -lt 60) { Start-Sleep -Milliseconds 40; $again.Refresh() }
 if ($again.HasExited) { $failed += "second start, code $($again.ExitCode)"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 30 }

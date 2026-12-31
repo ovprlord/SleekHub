@@ -101,7 +101,7 @@ public sealed partial class Overlay : IDisposable
         _h = new WindowInteropHelper(_w).EnsureHandle();
         // Clicks go through, it never takes the focus, and it is not among the windows of Alt+Tab.
         SetLong(_h, -20, GetLong(_h, -20) | 0x20 | 0x08000000 | 0x80);
-        _ = SetWindowDisplayAffinity(_h, 0x11); // not in recordings and screenshots
+        if (Environment.GetEnvironmentVariable("SLEEKHUB_SEE_OVERLAY") is null) _ = SetWindowDisplayAffinity(_h, 0x11); // not in recordings and screenshots, except in the check that looks at it
         _at = default;
     }
     private void Put((int X, int Y, int Width, int Height) g, string corner)

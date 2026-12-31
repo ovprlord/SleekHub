@@ -79,11 +79,10 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
             File.Move(two + ".new", two, true);
             var cut = Path.Combine(_dir, "sounds cut.mp4");
             VideoTool.WriteAsync(two, cut, TimeSpan.FromSeconds(0.5), TimeSpan.FromSeconds(4), null, null, default).GetAwaiter().GetResult();
-            var heard = All(cut, 0);
+            var heard = All(cut);
             var loud = Enumerable.Range(0, heard.Length / 4800).Count(k => heard.AsSpan(k * 4800, 4800).ContainsAnyExceptInRange((short)-6000, (short)6000)) * 0.05;
             o.WriteLine($"heard after the cut: {loud:0.0} s");
             Assert.InRange(loud, 1, 2.4); // the friend's two seconds, not the game's three
-            if (way == 0 && !disk) o.WriteLine("MP4 " + Convert.ToBase64String(File.ReadAllBytes(two)));
             // Another size starts anew and still gives a good file.
             size(800, 700);
             Thread.Sleep(6000);
@@ -100,7 +99,7 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
 
     private static byte[] Click(int frames, int at, int length, double hz) { var s = new short[frames * 2]; for (var i = at; i < at + length && i < frames; i++) s[i * 2] = s[i * 2 + 1] = (short)(20000 * Math.Sin((i - at) * hz * 2 * Math.PI / 48000)); return MemoryMarshal.AsBytes<short>(s).ToArray(); }
     private static int Begin(ReadOnlySpan<short> s, int threshold = 6000) { for (var i = 0; i < s.Length; i++) if (Math.Abs((int)s[i]) > threshold) return i / 2; return -1; }
-    private static short[] All(string file, int skip) { using var r = new ClipFile.Reader(file, skip); var b = new short[48000 * 2 * 4]; r.Read(b); return b; }
+    private static short[] All(string file) { using var r = new ClipFile.Reader(file); var b = new short[48000 * 2 * 4]; r.Read(b); return b; }
 
     [Fact]
     public void Sounds_stay_apart_and_can_be_mixed_again()
@@ -118,34 +117,21 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
         var file = Path.Combine(_dir, "two.mp4");
         using (var cut = b.Take(TimeSpan.FromSeconds(60))!) ClipFile.Save(file, cut, new(640, 360, sps, pps), new Dictionary<int, (string, string?)> { [1] = ("Microphone", null), [2] = ("Rally", "rally.exe") });
         Assert.Equal(["Microphone", "Rally"], ClipFile.Sounds(file).Select(s => s.Name));
-        // How much comes before the first real sound, as Windows writes and reads it.
-        int raw;
-        using (var f = File.OpenRead(file))
-        {
-            var t = Mp4.Read(f)!.Tracks[2];
-            var one = Path.Combine(_dir, "one.mp4");
-            using (var w = File.Create(one)) Mp4.Write(w, [new() { Video = false, Name = "x", Scale = t.Scale, Format = t.Format, Samples = t.Samples, Load = t.Load, LastLength = 1024 }], []);
-            raw = Begin(All(one, 0)) - 48000;
-            o.WriteLine($"LEAD raw {raw}, with the note in the file {Begin(All(file, 0)) - 48000}");
-            o.WriteLine("AAC " + Convert.ToBase64String(File.ReadAllBytes(one)));
-        }
-        Assert.InRange(raw - ClipFile.ReadLead, -120, 120);
-
-        var both = All(file, 0);
+        var both = All(file);
         var without = Path.Combine(_dir, "without.mp4");
         ClipFile.Remix(file, without, [0, 1], false);
-        var mix = All(without, 0);
+        var mix = All(without);
         o.WriteLine($"both begin {Begin(both)}, without microphone {Begin(mix)}");
-        Assert.InRange(Begin(both), 47000, 50500);
-        Assert.InRange(Begin(mix), 95000, 98500);
+        Assert.InRange(Begin(both), 47900, 48100);
+        Assert.InRange(Begin(mix), 95900, 96100);
         Assert.Equal([0.0, 1.0], ClipFile.Sounds(without).Select(s => s.Level));
         // Nothing is lost: switched on again it is there again, and in its place.
         ClipFile.Remix(without, without, [1, 1], false);
-        Assert.InRange(Begin(All(without, 0)) - Begin(both), -200, 200);
+        Assert.InRange(Begin(All(without)) - Begin(both), -200, 200);
         var share = Path.Combine(_dir, "share.mp4");
         ClipFile.Remix(without, share, [0, 1], true);
         Assert.Empty(ClipFile.Sounds(share));
-        Assert.InRange(Begin(All(share, 0)), 95000, 98500);
+        Assert.InRange(Begin(All(share)), 95900, 96100);
         Assert.InRange(new FileInfo(share).Length, 1000, new FileInfo(without).Length * 2 / 3);
     }
 
