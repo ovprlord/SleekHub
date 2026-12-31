@@ -8,7 +8,7 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 [Website](https://ovprlord.github.io/SleekHub/) · [What's new](https://github.com/ovprlord/SleekHub/releases) · [Report a problem](https://github.com/ovprlord/SleekHub/issues)
 
-![The Home page of SleekHub with made-up games: continue playing, PC health, pinned websites and recently played games](img/home.webp)
+![The Home page of SleekHub: continue playing, PC health and recently played games](img/home.webp)
 
 ## What it does
 
@@ -30,7 +30,9 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 **Clips and overlay.** Keep the last seconds or minutes of your game with one key. Each program has its own sound in the clip, so you can turn Discord off afterwards. A small overlay can show FPS and load. Both are off until you turn them on.
 
-![A clip with a switch for each sound](img/clip.webp)
+**Themes.** Twelve to choose from, or your own picture, colours and font. Save yours as a file and share it.
+
+![SleekHub with the theme Northern lights](img/theme-northern-lights.webp)
 
 **And more.** CPU, memory, GPU and network monitor, Counter-Strike 2 settings and demos, an anime and series list, and pinned websites and apps.
 
