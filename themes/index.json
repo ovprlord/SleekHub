@@ -1,0 +1,14 @@
+[
+  {"id": "northern-lights", "name": "Northern lights", "by": "SleekHub", "dark": true, "accent": "#3DDC97", "tint": "#12403A", "strength": 55, "picture": true, "bytes": 332093},
+  {"id": "night-ridge", "name": "Night ridge", "by": "SleekHub", "dark": true, "accent": "#8FA8E8", "tint": "#26365E", "strength": 60, "picture": true, "bytes": 308016},
+  {"id": "city-dusk", "name": "City at dusk", "by": "SleekHub", "dark": true, "accent": "#FF8F6B", "tint": "#3A1A4A", "strength": 60, "picture": true, "bytes": 429431},
+  {"id": "deep-water", "name": "Deep water", "by": "SleekHub", "dark": true, "accent": "#4FC3E0", "tint": "#0C3A52", "strength": 60, "picture": true, "bytes": 309741},
+  {"id": "dunes", "name": "Dunes", "by": "SleekHub", "dark": true, "accent": "#F0A060", "tint": "#4A2028", "strength": 55, "picture": true, "bytes": 303003},
+  {"id": "survey-map", "name": "Survey map", "by": "SleekHub", "dark": true, "accent": "#D9B56A", "tint": "#2A2620", "strength": 35, "picture": true, "bytes": 464510},
+  {"id": "paper-hills", "name": "Paper hills", "by": "SleekHub", "dark": false, "accent": "#B4532F", "tint": "#E8C4A4", "strength": 45, "picture": true, "bytes": 368569},
+  {"id": "morning-mist", "name": "Morning mist", "by": "SleekHub", "dark": false, "accent": "#2F6F60", "tint": "#B4CCC5", "strength": 50, "picture": true, "bytes": 309555},
+  {"id": "graphite", "name": "Graphite", "by": "SleekHub", "dark": true, "accent": "#C9CDD4", "tint": "", "strength": 0, "picture": false, "bytes": 205},
+  {"id": "moss", "name": "Moss", "by": "SleekHub", "dark": true, "accent": "#A3C65C", "tint": "#2C3A1E", "strength": 60, "picture": false, "bytes": 214},
+  {"id": "cherry", "name": "Cherry", "by": "SleekHub", "dark": true, "accent": "#F0607A", "tint": "#401620", "strength": 45, "picture": false, "bytes": 215},
+  {"id": "oat", "name": "Oat", "by": "SleekHub", "dark": false, "accent": "#8A5A2B", "tint": "#E6D8C0", "strength": 60, "picture": false, "bytes": 215}
+]

@@ -21,6 +21,7 @@ a:focus-visible, .scroll:focus-visible { outline: 2px solid var(--link); outline
 .soon { font-weight: 600; }
 .button { display: inline-block; background: var(--btn); color: #fff; padding: 7px 14px; border-radius: 4px; font-weight: 600; text-decoration: none; }
 .button:hover { text-decoration: underline; }
+.name + nav { margin-top: 16px; }
 nav { border-top: 1px solid var(--line); padding-top: 12px; }
 nav a { display: block; padding: 3px 0; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
@@ -45,6 +46,14 @@ th, td { text-align: left; vertical-align: top; padding: 6px 16px 6px 0; border-
 dt { font-weight: 600; margin-top: 12px; }
 dd { margin: 0; }
 footer { margin-top: 56px; border-top: 1px solid var(--line); padding-top: 14px; }
+
+main > .themes { max-width: 780px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 24px 20px; list-style: none; padding: 0; margin: 24px 0; }
+.themes li { margin: 0; font-size: 14px; color: var(--soft); }
+.themes img, .plain { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); margin-bottom: 6px; }
+.plain { position: relative; }
+.plain i { position: absolute; left: 14px; bottom: 14px; width: 56px; height: 16px; border-radius: 3px; }
+.themes b { display: block; font-size: 16px; color: var(--text); }
+.themes b + span::after { content: ""; display: block; }
 
 @media (max-width: 820px) {
   .page { display: block; padding: 20px 18px 56px; }
