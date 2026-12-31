@@ -69,7 +69,7 @@ public sealed class GameActions(ShellViewModel shell)
     }
 }
 
-public sealed partial class GameItem : ObservableObject
+public sealed partial class GameItem : ObservableObject, Controls.IPictured
 {
     private readonly ShellViewModel _shell;
     public Game Game { get; private set; }
