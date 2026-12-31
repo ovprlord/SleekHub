@@ -104,7 +104,8 @@ if ($Part -eq 'update') {
     $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
     Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; Click 'Update' 1500 -Last; Shot 'update-loading'
     if (-not $proc.WaitForExit(120000)) { Shot 'update-stuck'; $failed += 'the old version did not close'; Stop-Process -Id $proc.Id } else { "OLD CLOSED with code $($proc.ExitCode)" }
-    Start-Sleep 6
+    for ($i = 0; $i -lt 40 -and -not (Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }); $i++) { Start-Sleep 1 }
+    Start-Sleep 6; "WAITED $i s"
     $now = Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }
     "UPDATED from $was to $((Get-Item $path).VersionInfo.ProductVersion), running: $($now.Count), files: $((Get-ChildItem (Split-Path $path) -Name) -join ' | ')"
     if ((Get-Item $path).VersionInfo.ProductVersion -eq $was) { $failed += 'the program was not replaced' }
@@ -193,7 +194,7 @@ if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyC
 if ($Part -in 'all', 'more') {
 function Type([string]$box, [string]$text) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -like $box } | Select-Object -Last 1; if (-not $e) { $script:failed += "box $box"; "NOT FOUND: box $box"; return }; $e.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($text); Start-Sleep -Milliseconds 400 }
 function File([string]$path) { Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait("$path{ENTER}"); Start-Sleep 3 }
-$inst = "$env:APPDATA\PrismLauncher\instances"
+$inst = "$env:APPDATA\PrismLauncher\instances"; New-Item -ItemType Directory -Force C:\check | Out-Null # typed into dialogs, and a ~ in a path would count as Enter
 # Two months of play, written the way SleekHub writes it.
 Add-Type @"
 using System; using System.Runtime.InteropServices; using System.Text;
@@ -211,7 +212,7 @@ New-Item -ItemType Directory -Force "$inst\Sample\minecraft\crash-reports" | Out
 Set-Content "$inst\Sample\minecraft\crash-reports\crash-2026-12-30_20.00.00-client.txt" "---- Minecraft Crash Report ----`n// Oops.`n`nTime: 2026-12-30 20:00:00`nDescription: Initializing game`n`njava.lang.OutOfMemoryError: Java heap space`n`tat net.minecraft.client.main.Main.main(Main.java:1)"
 
 Tool 'What to play tonight' 2000; Shot 'tonight'; Click 'Not today' 1000; Click 'Two hours' 1000; Shot 'tonight-other'
-Tool 'Your month' 2500; Shot 'month'; $pic = "$env:TEMP\month.png"; Click 'Save as a picture' 500; File $pic; if (Test-Path $pic) { "MONTH PICTURE $((Get-Item $pic).Length)" } else { $failed += 'month picture' }
+Tool 'Your month' 2500; Shot 'month'; $pic = "C:\check\month.png"; Click 'Save as a picture' 500; File $pic; if (Test-Path $pic) { "MONTH PICTURE $((Get-Item $pic).Length)" } else { $failed += 'month picture' }
 Tool 'Why did it crash?' 5000; Shot 'crashes'
 Tool 'Achievements' 3000; Shot 'achievements'; Click 'Team Fortress 2' 2000; Shot 'achievements-game'; Click 'Reached' 1000; Shot 'achievements-reached'
 Tool 'Soundboard' 2000; Shot 'soundboard-empty'; Click 'Add sounds' 500; File "$env:WINDIR\Media\tada.wav"; Shot 'soundboard'; Click 'tada' 700; Shot 'soundboard-plays'
@@ -222,7 +223,7 @@ Tool 'Clips' 4000; Click 'Biggest' 1000; Shot 'clips-biggest'; Click 'Sort into 
 if (-not (Test-Path "$v\Team Fortress 2\Team Fortress 2 2026-12-01 20-15-00.mp4")) { $failed += 'clip was not sorted' }
 Click 'Undo' 2500; if (-not (Test-Path "$v\Team Fortress 2 2026-12-01 20-15-00.mp4")) { $failed += 'sorting was not undone' } else { 'CLIPS sorted and undone' }
 # Mod list as a picture, and updates tried on a copy
-Click 'Game Launcher' 1500; Click 'Fabric Sample' 3000; Shot 'pack-crashed'; Click 'Mods' 2500; $pic = "$env:TEMP\mods.png"; Click 'List as a picture' 500; File $pic; if (Test-Path $pic) { "MOD PICTURE $((Get-Item $pic).Length)" } else { $failed += 'mod picture' }
+Click 'Game Launcher' 1500; Click 'Fabric Sample' 3000; Shot 'pack-crashed'; Click 'Mods' 2500; $pic = "C:\check\mods.png"; Click 'List as a picture' 500; File $pic; if (Test-Path $pic) { "MOD PICTURE $((Get-Item $pic).Length)" } else { $failed += 'mod picture' }
 Click 'Check for updates' 8000; Click 'Try them first' 1500; Shot 'try-ask'; $mine = (Get-ChildItem "$inst\Sample\minecraft\mods" -File -Name) -join ' | '
 Click 'Try the updates' 9000 -Last; Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process; Start-Sleep 1; Shot 'try-starting'
 $copy = Get-ChildItem $inst -Directory | Where-Object { Test-Path "$($_.FullName)\sleekhub-test-copy.txt" } | Select-Object -First 1
@@ -237,8 +238,8 @@ if (-not $copy) { $failed += 'no test copy' } else {
 }
 # Moving a game that has no launcher
 New-Item -ItemType Directory -Force 'C:\Rally\data' | Out-Null; Copy-Item "$env:WINDIR\System32\PING.EXE" 'C:\Rally\rally.exe'; Set-Content 'C:\Rally\data\track.txt' 'one'
-Click 'Game Library' 1500; Click 'Add a game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
-$boxes[0].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Rally\rally.exe'); $boxes[2].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Rally'); Start-Sleep 1; Shot 'add-game'; Click 'Add' 2000 -Last
+Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
+$boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Rally\rally.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Rally'); Start-Sleep 1; Shot 'add-game'; Click 'Add game' 2000 -Last
 Click 'Rally' 2500; Shot 'rally'; Click 'Move' 1500; Shot 'move-ask'
 if ((Get-PSDrive D -ErrorAction SilentlyContinue)) {
     Click 'Move it' 5000 -Last; Shot 'move-test'; "MOVED $((Get-ChildItem 'D:\Games\Rally' -Recurse -File -Name -ErrorAction SilentlyContinue) -join ' | ')"
@@ -246,12 +247,12 @@ if ((Get-PSDrive D -ErrorAction SilentlyContinue)) {
     Click 'It works' 4000 -Last; Shot 'move-done'; if ((Test-Path 'C:\Rally') -or -not (Test-Path 'D:\Games\Rally\data\track.txt')) { $failed += 'moving the game' }
 } else { Click 'Close' 1000 -Last }
 # Themes. The picture is as hard as it gets: white, bright and busy.
-$photo = "$env:TEMP\photo.jpg"; $b = New-Object Drawing.Bitmap 1920, 1080; $g = [Drawing.Graphics]::FromImage($b); $g.Clear([Drawing.Color]::White)
+$photo = "C:\check\photo.jpg"; $b = New-Object Drawing.Bitmap 1920, 1080; $g = [Drawing.Graphics]::FromImage($b); $g.Clear([Drawing.Color]::White)
 $rnd = New-Object Random 3; 1..90 | ForEach-Object { $c = [Drawing.Color]::FromArgb(150 + $rnd.Next(100), $rnd.Next(120), 200 + $rnd.Next(55)); $s = 60 + $rnd.Next(320); $g.FillEllipse((New-Object Drawing.SolidBrush $c), $rnd.Next(1920) - 100, $rnd.Next(1080) - 100, $s, $s) }; $g.Dispose(); $b.Save($photo, [Drawing.Imaging.ImageFormat]::Jpeg)
 Click 'Settings' 1500; Click 'Make it yours' 2500; Shot 'themes'; Click 'Violet' 1200; Shot 'themes-violet'; Click 'My own picture' 500; File $photo; Start-Sleep 1; Shot 'themes-picture'
 Click 'Take its colours' 2000; Down; Shot 'themes-below'; Click 'Home' 2500; Shot 'home-picture'; Click 'Game Library' 2000; Shot 'library-picture'; Click 'Performance Monitor' 5000; Shot 'monitor-picture'
 [Windows.Forms.SendKeys]::SendWait('^k'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('theme'); Start-Sleep 1; Shot 'search-picture'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2
-$theme = "$env:TEMP\mine.sleektheme"; Click 'Save this theme' 500; File $theme; if (Test-Path $theme) { "THEME $((Get-Item $theme).Length)" } else { $failed += 'theme file' }
+$theme = "C:\check\mine.sleektheme"; Click 'Save this theme' 500; File $theme; if (Test-Path $theme) { "THEME $((Get-Item $theme).Length)" } else { $failed += 'theme file' }
 Click 'Light' 2500; Shot 'themes-light'; Click 'Home' 2000; Shot 'home-light-picture'
 Click 'Settings' 1500; Click 'Make it yours' 2000; Click 'Plain look' 1000; Click 'Go back' 1500 -Last; Shot 'themes-plain'; Click 'Open a theme' 500; File $theme; Shot 'themes-opened'
 }

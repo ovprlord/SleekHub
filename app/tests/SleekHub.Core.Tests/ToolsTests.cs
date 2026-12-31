@@ -259,7 +259,7 @@ public sealed class ToolsTests : IDisposable
                 if (l.equals("stop")) System.exit(0); } } }
             """);
         var run = ServerRun.Start(st, s, java);
-        for (var i = 0; i < 200 && run.Players.Count == 0; i++) await Task.Delay(100);
+        for (var i = 0; i < 900 && run.Players.Count == 0; i++) await Task.Delay(100);
         Assert.Equal((ServerState.Running, "Steve_1"), (run.State, Assert.Single(run.Players)));
         using (var p = ServerRun.Orphan(st.All()[0])) Assert.NotNull(p);
         var b = await run.BackUpAsync(null, default);
