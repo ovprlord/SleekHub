@@ -185,7 +185,7 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
     /// A pack can name programs that Prism runs before, around and after the game, and a Java of its own. A file from elsewhere must not bring those
     /// along unseen, and the Java of the old PC is not at the same place anyway. Prism then uses its own settings; the lines stay to be switched on again.
     /// </summary>
-    internal static void NoCommands(string cfg)
+    public static void NoCommands(string cfg)
     {
         var lines = File.ReadAllLines(cfg);
         for (var i = 0; i < lines.Length; i++)
