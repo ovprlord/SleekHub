@@ -50,6 +50,8 @@ public sealed unsafe class Recorder : IDisposable
     public int Dropped { get; private set; }
     public TimeSpan Held => _buffer.Held;
     public long Bytes => _buffer.Bytes;
+    /// <summary>For tests on a PC without sound.</summary>
+    internal void Pretend(int track, string name, long time, ReadOnlySpan<byte> pcm) { _names[track] = (name, null); _buffer.Add(track, time, true, pcm); }
     public bool HasMicrophone => _mic is not null;
     public IReadOnlyList<string> Sounds => [.. _names.Values.Select(n => n.Name).Distinct()];
     /// <summary>The window is gone, or recording failed for good. Raised once, on another thread.</summary>
@@ -145,6 +147,15 @@ public sealed unsafe class Recorder : IDisposable
                 if (gpu && _manager == 0) _manager = GpuManager(_device);
                 var run = ++_run;
                 _encoder = Encoder.Picture(w, h, _outW, _outH, (uint)_fps, (uint)_o.Megabits * 1_000_000, gpu ? _manager : 0, gpu, (t, d, n) => Made(run, t + time, d, n));
+                OnGraphicsCard = _encoder.OnGraphicsCard;
+                if (gpu && !OnGraphicsCard)
+                {
+                    // The processor would have to do it, and at full size a game would feel that.
+                    _encoder.Dispose();
+                    _encoder = null;
+                    _way = 1;
+                    continue;
+                }
                 if (!gpu) _staging = Texture(_device, w, h, true);
                 for (var i = 0; i < (gpu ? 8 : 4); i++)
                 {
@@ -153,7 +164,6 @@ public sealed unsafe class Recorder : IDisposable
                     s.Buffer = gpu ? OfTexture(s.Texture, (int)(w * h * 4)) : Native.Buffer((int)(w * h * 4));
                     s.Sample = Sample(s.Buffer, 0, 0);
                 }
-                OnGraphicsCard = _encoder.OnGraphicsCard;
                 _log.Info($"Recording {w} x {h} as {_outW} x {_outH}, {_fps} a second, {(OnGraphicsCard ? "on the graphics card" : "on the processor")}");
                 return;
             }
@@ -248,7 +258,7 @@ public sealed unsafe class Recorder : IDisposable
             _programs[a.Pid] = (_track++, s);
         }
     }
-    private static string NameOf(string file)
+    public static string NameOf(string file)
     {
         try { if (FileVersionInfo.GetVersionInfo(file).FileDescription is { Length: > 1 and < 60 } d) return d.Trim(); } catch (Exception e) when (SafeIo.IsExpected(e)) { }
         return Path.GetFileNameWithoutExtension(file);

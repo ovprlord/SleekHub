@@ -24,6 +24,7 @@ public partial class App : Application
     private MainWindow? _window;
     private TrayIcon? _tray;
     private Hotkeys? _keys;
+    private Overlay? _overlay;
     private ControllerInput? _pad;
     private Mutex? _single, _alsoPortable;
     private readonly CancellationTokenSource _stop = new();
@@ -116,6 +117,7 @@ public partial class App : Application
         else SetOutOfSight(true);
 
         WireLibrary();
+        _overlay = new Overlay(_s);
         _s.Library.Start();
         if (data is null) { _ = ListenAsync(); _s.Library.Changed += () => Dispatcher.InvokeAsync(UpdateJumpList, DispatcherPriority.Background); UpdateJumpList(); }
         if (play is { } id) PlayFromOutside(id);
@@ -587,7 +589,9 @@ public partial class App : Application
     private void ApplySettings()
     {
         var s = _s.Settings.Current;
-        void Key(int id, string? keys, Action run) { if (_keys?.Set(id, keys, run) == false) _s.Toasts.Show($"{keys} is taken", "Another app already uses that shortcut. Pick a different one in Settings › General.", ToastKind.Error); }
+        void Key(int id, string? keys, Action run) { if (_keys?.Set(id, keys, run) == false) _s.Toasts.Show($"{keys} is taken", "Another app already uses that shortcut. Pick a different one.", ToastKind.Error); }
+        Key(3, s.Clips ? s.ClipKeys : null, () => _s.Clips.Save());
+        Key(4, s.Overlay ? s.OverlayKeys : null, () => _overlay?.Toggle());
         Key(1, s.SearchHotkey, () => { ShowWindow(); _ = SearchDialog.ShowAsync(_shell); });
         if (Words.Use(s.Language) && _window is not null) Words.Refresh(_window);
         ImageLoader.KeepBytes = (s.SaveResources ? 4L : 16) << 20;
@@ -662,6 +666,7 @@ public partial class App : Application
             }
             await _stop.CancelAsync();
             _keys?.Dispose();
+            _overlay?.Dispose();
             _spaceTimer?.Dispose();
             _toolTimer?.Dispose();
             _animeTimer?.Dispose();

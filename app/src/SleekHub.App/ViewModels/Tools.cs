@@ -45,6 +45,8 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
                 Card("Achievements", "What you have on Steam and what is left.", "medal", "steam achievements trophies complete 100 percent", () => new AchievementsViewModel(shell)),
                 Card("Soundboard", "Play sounds with a key, also through a virtual cable.", "music", "sounds soundboard discord voice chat meme audio", () => new SoundboardViewModel(shell)),
                 Card("Counter-Strike", "Crosshairs, practice setups, settings and demos.", "crosshair", "cs2 csgo cs go crosshair demo practice config launch options", () => new CounterStrikeViewModel(shell)),
+                Card("Clip recorder", "Save the last seconds of your game with one key.", "circle-dot", "record replay instant clip shadowplay capture microphone sound", () => new RecorderViewModel(shell)),
+                Card("Overlay", "Time, clock and temperatures in a corner of your game.", "app-window", "overlay hud osd cpu gpu temperature clock ingame", () => new OverlayViewModel(shell)),
                 Card("Clips", "Sort recordings by game, cut them and shrink them to fit Discord.", "clapperboard", "video trim shrink discord recording record", () => new ClipsViewModel(shell)),
                 Card("Your month", "What you played this month, next to the one before.", "calendar-days", "month recap review stats monthly", () => new MonthViewModel(shell)),
                 Card("Your year", "Most played games, longest session and best month.", "trophy", "review recap wrapped stats", () => new YearViewModel(shell)),

@@ -39,7 +39,7 @@ internal static unsafe partial class Native
         Channels = G("37e48bf5-645e-4c5b-89de-ada9e29b696a"), Rate = G("5faeeae7-0290-4c31-9e8a-c534f68d9dba"), BytesPerSecond = G("1aab75c8-cfef-451c-ab95-ac034b8e1731"), Block = G("322de230-9eeb-43bd-ab7a-ff412251541d"), Bits = G("f2deb57f-40fa-4764-aa33-ed4f2d1ff669"),
         NoClock = G("0efda2c0-2b69-4e2e-ab8d-46dcbff7d25d"), Manager = G("ec822da2-e1e9-4b29-a0d8-563c719f5269"), Hardware = G("a634a91c-822b-41b9-a494-4de4643612b0"), LowLatency = G("9c27891a-ed7a-40e1-88e8-b22727a024ee"), NoThrottle = G("08b845d8-2b74-4afe-9d53-be16d2d5ae4f"),
         Gop = G("95f31b26-95a4-41aa-9303-246a7fc6eef1"), BPictures = G("8d390aac-dc5c-4200-b57f-814d04babab2"), RateControl = G("1c0608e9-370c-4710-8a58-cb6181c42423"), MeanRate = G("f7222374-2144-4815-b550-a37f8e12ee52"), MaxRate = G("9651eae4-39b9-4ebf-85ef-d7f444ec7465"),
-        HardwareUrl = G("2fb866ac-b078-4942-ab6c-003d05cda674");
+        HardwareUrl = G("2fb866ac-b078-4942-ab6c-003d05cda674"), Async = G("f81a699a-649a-497d-8c73-29f8fed6ad7a");
 
     public static void Set(nint a, Guid key, uint v) => Check(((delegate* unmanaged<nint, Guid*, uint, int>)Fn(a, 21))(a, &key, v));
     public static void Set(nint a, Guid key, uint high, uint low) => Check(((delegate* unmanaged<nint, Guid*, ulong, int>)Fn(a, 22))(a, &key, (ulong)high << 32 | low));

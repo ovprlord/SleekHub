@@ -107,7 +107,7 @@ internal sealed unsafe class Encoder : IDisposable
     {
         nint a = 0;
         if (!encoder || ((delegate* unmanaged<nint, nint*, int>)Fn(t, 8))(t, &a) < 0 || a == 0) return null;
-        var hit = Has(a, HardwareUrl);
+        var hit = Has(a, HardwareUrl) || Has(a, Async); // the encoder that comes with Windows has neither
         Release(ref a);
         return hit ? "yes" : null;
     }) is not null;

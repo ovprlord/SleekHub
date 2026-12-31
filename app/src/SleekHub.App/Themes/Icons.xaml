@@ -22,6 +22,8 @@
   <Geometry x:Key="Icon.chevron-down">M6 9l6 6 6-6</Geometry>
   <Geometry x:Key="Icon.chevron-right">M9 18l6-6-6-6</Geometry>
   <Geometry x:Key="Icon.circle-arrow-up">M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z M16 12l-4-4-4 4 M12 16V8</Geometry>
+  <Geometry x:Key="Icon.circle-dot">M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z</Geometry>
+  <Geometry x:Key="Icon.mic">M12 19v3 M19 10v2a7 7 0 0 1-14 0v-2 M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z</Geometry>
   <Geometry x:Key="Icon.circle-check">M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z M16 9l-5.5 5.5L8 12</Geometry>
   <Geometry x:Key="Icon.circle-play">M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z</Geometry>
   <Geometry x:Key="Icon.circle-slash">M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z M9 15L15 9</Geometry>

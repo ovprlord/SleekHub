@@ -27,7 +27,7 @@ public sealed partial class HardwareMonitor : IAsyncDisposable
     private readonly Thread _thread;
     private readonly HttpClient _http = new(new SocketsHttpHandler { UseProxy = false }) { Timeout = TimeSpan.FromMilliseconds(800) };
     private int _processUsers, _live, _glance;
-    private volatile bool _hidden, _heat;
+    private volatile bool _hidden, _heat, _overlay;
 
     public History<MetricsSnapshot> History { get; } = new(3600);
     public MetricsSnapshot? Latest { get; private set; }
@@ -50,7 +50,9 @@ public sealed partial class HardwareMonitor : IAsyncDisposable
     public void SetHidden(bool hidden) { _hidden = hidden; Wake(); }
     /// <summary>Keeps one reading every ten seconds going while hidden, for the heat warning during a game.</summary>
     public void WatchHeat(bool on) { if (_heat == on) return; _heat = on; Wake(); }
-    private bool Paused => _hidden && !_heat && _settings.Current.PauseMonitoringWhenHidden;
+    /// <summary>The overlay shows readings while SleekHub itself is out of sight.</summary>
+    public void ForOverlay(bool on) { if (_overlay == on) return; _overlay = on; Wake(); _wake2.Set(); }
+    private bool Paused => _hidden && !_heat && !_overlay && _settings.Current.PauseMonitoringWhenHidden;
     private void Wake() { if (Paused) _wake.Reset(); else _wake.Set(); }
 
     /// <summary>Full speed while the result is held: the Performance Monitor.</summary>
@@ -64,7 +66,7 @@ public sealed partial class HardwareMonitor : IAsyncDisposable
         get
         {
             var ms = Math.Clamp(_settings.Current.MonitorIntervalMs, 500, 10000) * (_settings.Current.SaveResources ? 2 : 1);
-            return Volatile.Read(ref _live) > 0 ? ms : Volatile.Read(ref _glance) > 0 ? Math.Min(ms * 2, 10000) : Math.Max(ms, 10000);
+            return Volatile.Read(ref _live) > 0 ? ms : Volatile.Read(ref _glance) > 0 || _overlay ? Math.Min(ms * 2, 10000) : Math.Max(ms, 10000);
         }
     }
 

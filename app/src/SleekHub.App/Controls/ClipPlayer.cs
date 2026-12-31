@@ -59,6 +59,7 @@ public sealed class ClipPlayer : DockPanel
             _m.Play(); // loads the first picture; paused again as soon as it is there
             Dispatcher.InvokeAsync(() => { if (!_playing) _m.Pause(); }, DispatcherPriority.Background);
         }
+        else if (p == SourceProperty) { Pause(); _m.Close(); _m.Source = null; }
         _bar.InvalidateVisual();
     }
     public double Position => _m.Position.TotalSeconds;

@@ -85,6 +85,17 @@ public static class Clips
         return new ClipPlan((uint)Math.Min(video, 20_000_000), audio, want < height ? want : null);
     }
 
+    /// <summary>A name for a new clip in the game's folder under Videos.</summary>
+    public static string NewFile(string videos, string game, DateTime now)
+    {
+        var name = SafeName(game);
+        var dir = Path.Combine(videos, name);
+        Directory.CreateDirectory(dir);
+        var p = Path.Combine(dir, $"{name} {now:yyyy-MM-dd HH-mm-ss}.mp4");
+        for (var n = 2; File.Exists(p); n++) p = Path.Combine(dir, $"{name} {now:yyyy-MM-dd HH-mm-ss} {n}.mp4");
+        return p;
+    }
+
     public static string FreeName(string source, string suffix)
     {
         var dir = Path.GetDirectoryName(source)!;

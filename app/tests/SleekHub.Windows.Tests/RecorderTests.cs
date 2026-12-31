@@ -67,6 +67,23 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
             o.WriteLine($"saved in {t.ElapsedMilliseconds} ms, {new FileInfo(file).Length / 1e6:0.0} MB: {i}");
             Assert.InRange(i.Length.TotalSeconds, 4.9, 7.5);
             Assert.Equal(480u, i.Height);
+            // Two sounds beside a real picture, then one of them switched off, and cut: what is left is what was chosen.
+            var from = SoundSource.Now() + Sec / 10;
+            for (var n = 0; n < 30; n++) { r.Pretend(90, "Rally", from + n * Sec / 10, Click(4800, 0, 4800, 1000)); if (n >= 10) r.Pretend(91, "Friend", from + n * Sec / 10, Click(4800, 0, 4800, 300)); }
+            Thread.Sleep(3500);
+            var two = Path.Combine(_dir, "sounds.mp4");
+            r.Save(two, TimeSpan.FromSeconds(4));
+            Assert.Equal(["Rally", "Friend"], ClipFile.Sounds(two).Select(x => x.Name));
+            Assert.True(VideoTool.InfoAsync(two).GetAwaiter().GetResult().HasSound);
+            ClipFile.Remix(two, two + ".new", [0, 1], false);
+            File.Move(two + ".new", two, true);
+            var cut = Path.Combine(_dir, "sounds cut.mp4");
+            VideoTool.WriteAsync(two, cut, TimeSpan.FromSeconds(0.5), TimeSpan.FromSeconds(4), null, null, default).GetAwaiter().GetResult();
+            var heard = All(cut, 0);
+            var loud = Enumerable.Range(0, heard.Length / 4800).Count(k => heard.AsSpan(k * 4800, 4800).ContainsAnyExceptInRange((short)-6000, (short)6000)) * 0.05;
+            o.WriteLine($"heard after the cut: {loud:0.0} s");
+            Assert.InRange(loud, 1, 2.4); // the friend's two seconds, not the game's three
+            if (way == 0 && !disk) o.WriteLine("MP4 " + Convert.ToBase64String(File.ReadAllBytes(two)));
             // Another size starts anew and still gives a good file.
             size(800, 700);
             Thread.Sleep(6000);

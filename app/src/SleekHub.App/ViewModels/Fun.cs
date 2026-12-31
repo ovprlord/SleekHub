@@ -186,6 +186,7 @@ public sealed partial class ClipsViewModel(ShellViewModel shell) : PageViewModel
     [RelayCommand] private void SelectOld() { foreach (var i in Items) i.Selected = DateTime.UtcNow - i.Clip.ChangedUtc > TimeSpan.FromDays(30); if (Picked is null) S.Toasts.Show("Nothing is older than 30 days"); }
     [RelayCommand] private void SelectNone() { foreach (var i in Items) i.Selected = false; }
     [RelayCommand] private void Browse() { var d = new OpenFileDialog { Title = "Choose a video", Filter = "Videos|*.mp4;*.mov;*.mkv;*.webm;*.avi;*.wmv;*.m4v" }; if (d.ShowDialog() == true) Shell.Open(new ClipViewModel(Shell, new Clip(d.FileName, new FileInfo(d.FileName).Length, File.GetLastWriteTimeUtc(d.FileName)))); }
+    [RelayCommand] private void Recorder() => Shell.Open(new RecorderViewModel(Shell));
     [RelayCommand] private void OpenFolder() => Shell.Actions.Try(() => Platform.Shell.OpenFolder(Videos), "The folder did not open");
 
     [RelayCommand]
@@ -220,13 +221,19 @@ public sealed partial class ClipViewModel : PageViewModel
     [ObservableProperty] public partial string? Problem { get; private set; }
     [ObservableProperty, NotifyPropertyChangedFor(nameof(CanSave))] public partial bool Possible { get; private set; }
     [ObservableProperty] public partial string? Saved { get; private set; }
+    /// <summary>The sounds of a clip that SleekHub recorded, one per program.</summary>
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(HasSounds))] public partial IReadOnlyList<ClipSoundItem> Sounds { get; private set; } = [];
+    public bool HasSounds => Sounds.Count > 0;
+    /// <summary>What the player plays. Empty for the moment in which the file changes.</summary>
+    [ObservableProperty] public partial string? Playing { get; private set; }
+    [ObservableProperty] public partial bool Mixing { get; private set; }
     private VideoInfo? _info;
     private string? _file;
     private CancellationTokenSource? _stop;
     public bool Idle => !Busy;
     public bool CanSave => !Busy && Possible;
 
-    public ClipViewModel(ShellViewModel shell, Clip c) : base(shell) { Section = shell.Page?.Section ?? "Tools"; Clip = c; Size = Sizes[1]; }
+    public ClipViewModel(ShellViewModel shell, Clip c) : base(shell) { Section = shell.Page?.Section ?? "Tools"; Clip = c; Size = Sizes[1]; Playing = c.Path; }
     public override void Enter() { if (_info is null) _ = Load(); }
 
     private async Task Load()
@@ -236,9 +243,33 @@ public sealed partial class ClipViewModel : PageViewModel
             _info = await VideoTool.InfoAsync(Path);
             Length = End = _info.Length.TotalSeconds;
             Info = $"{T(Length)}  ·  {_info.Width} × {_info.Height}  ·  {Format.Bytes(Clip.Size)}{(_info.HasSound ? "" : "  ·  no sound")}";
+            Sounds = [.. (await Task.Run(() => Platform.Recording.ClipFile.Sounds(Path))).Select(s => new ClipSoundItem(s, Mix))];
             Update();
         }
         catch (IOException e) { Problem = e.Message; }
+    }
+
+    private int _mix;
+    /// <summary>Puts the chosen sounds into the video, a moment after the last change. The separate sounds stay in it, so nothing is lost.</summary>
+    private async void Mix()
+    {
+        var turn = ++_mix;
+        await Task.Delay(500);
+        if (turn != _mix || Busy) return;
+        while (Mixing) { await Task.Delay(100); if (turn != _mix) return; }
+        Mixing = true;
+        var part = Path + ".new";
+        try
+        {
+            var levels = Sounds.Select(s => s.Level).ToArray();
+            await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, part, levels, false));
+            Playing = null; // lets go of the file
+            for (var n = 0; ; n++)
+                try { await Task.Delay(60); File.Move(part, Path, true); break; } catch (Exception e) when (n < 20 && SafeIo.IsExpected(e)) { }
+            Update();
+        }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { S.Log.Error("Sounds of a clip", e); S.Toasts.Error("The sounds were not changed", e); }
+        finally { Playing = Path; Mixing = false; try { File.Delete(part); } catch (Exception e) when (SafeIo.IsExpected(e)) { } }
     }
     public static string T(double s) => TimeSpan.FromSeconds(s) is var t && t.TotalHours >= 1 ? $"{(int)t.TotalHours}:{t.Minutes:00}:{t.Seconds:00}" : $"{t.Minutes}:{t.Seconds:00}.{t.Milliseconds / 100}";
     partial void OnSizeChanged(ClipSize value) => Update();
@@ -251,7 +282,7 @@ public sealed partial class ClipViewModel : PageViewModel
         var len = End - Start;
         Saved = null;
         _plan = null;
-        if (Size.Bytes is not { } max) { Possible = len >= 0.5 && (Start > 0.05 || End < Length - 0.05); Plan = Possible ? $"{T(len)} at the quality it was recorded in" : "Move the ends of the bar to choose what to keep"; return; }
+        if (Size.Bytes is not { } max) { var whole = !(Start > 0.05 || End < Length - 0.05); Possible = len >= 0.5 && (!whole || HasSounds); Plan = Possible ? $"{T(len)} at the quality it was recorded in" : "Move the ends of the bar to choose what to keep"; return; }
         _plan = Clips.Fit(len, max, _info.Height);
         // A clip that is small already would only grow or lose quality for nothing.
         if (_plan is { } p && p.VideoBitrate > _info.Bitrate && _info.Bitrate > 0) _plan = p with { VideoBitrate = _info.Bitrate, Height = null };
@@ -262,6 +293,7 @@ public sealed partial class ClipViewModel : PageViewModel
     [RelayCommand]
     private async Task Save()
     {
+        while (Mixing) await Task.Delay(100);
         if (!CanSave) return;
         (Busy, Percent, Saved) = (true, 0, null);
         _stop = new();
@@ -272,7 +304,8 @@ public sealed partial class ClipViewModel : PageViewModel
             var progress = new Progress<double>(p => Percent = p);
             for (var round = 0; ; round++)
             {
-                await Task.Run(() => VideoTool.WriteAsync(Path, dest, start, end, plan, progress, _stop.Token));
+                if (plan is null && HasSounds && Start <= 0.05 && End >= Length - 0.05) { var levels = Sounds.Select(s => s.Level).ToArray(); await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, dest, levels, true, _stop.Token)); }
+                else await Task.Run(() => VideoTool.WriteAsync(Path, dest, start, end, plan, progress, _stop.Token));
                 var size = new FileInfo(dest).Length;
                 // Graphics card encoders do not always keep to the size they were asked for. One more go, with what was learned.
                 if (Size.Bytes is not { } max || size <= max || plan is null || round == 1) { Saved = $"Saved as {System.IO.Path.GetFileName(dest)} ({Format.Bytes(size)})." + (Size.Bytes < size ? " It came out a little over the limit. Keep a bit less of it and try again." : ""); break; }

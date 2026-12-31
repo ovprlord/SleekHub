@@ -110,6 +110,30 @@ public sealed class AppSettings
     /// <summary>What a game session changed and still has to put back, so that a crash cannot leave the PC loud or quiet.</summary>
     public Games.SessionTrace? SessionToEnd { get; set; }
 
+    /// <summary>Off until the user turns it on: always holds the last seconds of the game that runs, ready to be saved with a key.</summary>
+    public bool Clips { get; set; }
+    public int ClipSeconds { get; set; } = 30;
+    /// <summary>Lines of the picture. 0 keeps the size of the game.</summary>
+    public int ClipHeight { get; set; } = 1080;
+    public int ClipFps { get; set; } = 60;
+    public int ClipMegabits { get; set; } = 12;
+    public bool ClipMicrophone { get; set; } = true;
+    public bool ClipPrograms { get; set; } = true;
+    /// <summary>The whole screen instead of the game's window.</summary>
+    public bool ClipScreen { get; set; }
+    /// <summary>Files of programs whose sound is never recorded.</summary>
+    public HashSet<string> ClipLeaveOut { get; set; } = [];
+    public string? ClipKeys { get; set; } = "Alt+F8";
+
+    /// <summary>Off until the user turns it on: a small strip in a corner while a game is in front.</summary>
+    public bool Overlay { get; set; }
+    public HashSet<string> OverlayItems { get; set; } = ["Clock", "Session", "Cpu", "Gpu", "Clips"];
+    /// <summary>TopLeft, TopRight, BottomLeft or BottomRight.</summary>
+    public string OverlayCorner { get; set; } = "TopRight";
+    /// <summary>How solid it is, in percent.</summary>
+    public int OverlayStrength { get; set; } = 75;
+    public string? OverlayKeys { get; set; } = "Alt+F7";
+
     public bool CreateRestorePoints { get; set; } = true;
     public bool LookForUpdates { get; set; } = true;
 

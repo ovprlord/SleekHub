@@ -82,6 +82,7 @@ public sealed class AppServices : IAsyncDisposable
     public PlaySetups Setups { get; }
     public AppVolumes AppVolumes { get; }
     public PlaySessionRuns Sessions { get; }
+    public ClipService Clips { get; }
     public PackLinks PackLinks { get; }
     public PackSync PackSync { get; }
     public Challenge Challenge { get; }
@@ -159,6 +160,7 @@ public sealed class AppServices : IAsyncDisposable
         (Notes, Lengths, Challenge) = (new GameNotes(Database), new GameLengths(Database), new Challenge(Database));
         (Setups, AppVolumes) = (new PlaySetups(Database), new AppVolumes(Database));
         Sessions = new PlaySessionRuns(this);
+        Clips = new ClipService(Settings, Library, Log, DataDir);
         PackLinks = new PackLinks(Database);
         PackSync = new PackSync(this);
     }
@@ -271,6 +273,7 @@ public sealed class AppServices : IAsyncDisposable
 
     public async ValueTask DisposeAsync()
     {
+        Clips.Dispose();
         Sessions.Dispose();
         Library.Dispose();
         await Monitor.DisposeAsync();

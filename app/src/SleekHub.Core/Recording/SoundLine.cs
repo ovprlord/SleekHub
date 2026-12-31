@@ -12,7 +12,7 @@ public sealed class SoundLine
 
     public SoundLine(IEnumerable<Piece> pieces, long start)
     {
-        long end = long.MinValue;
+        long end = long.MinValue / 4;
         foreach (var p in pieces)
         {
             var at = (long)Math.Round((p.Time - start) * (double)Rate / TimeSpan.TicksPerSecond);

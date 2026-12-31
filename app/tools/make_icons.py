@@ -4,7 +4,7 @@ Usage: make_icons.py <lucide-static/icons folder> <output.xaml>"""
 import re, sys, xml.etree.ElementTree as ET
 ICONS = """house library gamepad-2 rocket gauge sparkles package-x activity brush-cleaning history settings panel-left search play heart star plus x check
 triangle-alert info shield-check shield-alert trash-2 folder-open folder pencil image cpu memory-stick hard-drive network thermometer arrow-down arrow-up arrow-left
-chevron-right chevron-down clock refresh-cw power moon sun box boxes pickaxe server globe undo-2 file-warning zap circle-check circle-x circle-slash download
+chevron-right chevron-down clock refresh-cw power moon sun box boxes pickaxe server globe undo-2 file-warning zap circle-check circle-dot mic circle-x circle-slash download
 external-link list tag bell database monitor battery-charging app-window minus square copy ellipsis eye eye-off layers user link pin pin-off scroll-text puzzle
 package-plus circle-arrow-up microchip joystick lock key-round square-pen archive archive-restore chart-column dices keyboard list-checks gift share-2 bug maximize-2
 users trophy clapperboard calendar-clock map shirt wifi scale pause layout-grid scissors terminal flag
