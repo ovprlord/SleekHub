@@ -111,4 +111,22 @@ public static class Volumes
     /// <summary>How loud the usual output is, or null without one.</summary>
     public static int? Master() => Master<int>(v => v.Get(out var p) == 0 ? (int)Math.Round(p * 100) : null);
     public static bool SetMaster(int percent) => Master<bool>(v => v.Set(Math.Clamp(percent, 0, 100) / 100f, 0) == 0) == true;
+
+    /// <summary>The usual microphone (or output) as a plain pointer to what is asked for. 0 without one.</summary>
+    internal static nint Default(bool microphone, Guid iid)
+    {
+        try
+        {
+            var all = (IDeviceEnumerator)new DeviceEnumerator();
+            try
+            {
+                if (all.GetDefaultAudioEndpoint(microphone ? 1 : 0, 0, out var d) != 0) return 0;
+                if (d.Activate(iid, 23, 0, out var o) != 0) return 0;
+                var u = Marshal.GetIUnknownForObject(o);
+                try { return Marshal.QueryInterface(u, in iid, out var p) == 0 ? p : 0; } finally { Marshal.Release(u); Marshal.ReleaseComObject(o); Marshal.ReleaseComObject(d); }
+            }
+            finally { Marshal.ReleaseComObject(all); }
+        }
+        catch (Exception e) when (e is COMException or InvalidCastException or UnauthorizedAccessException) { return 0; }
+    }
 }

@@ -55,6 +55,15 @@ public static unsafe partial class ProcessList
         }
     }
 
+    /// <summary>Which program started which.</summary>
+    public static Dictionary<int, int> Parents()
+    {
+        if (Read().Count == 0) return [];
+        var d = new Dictionary<int, int>();
+        fixed (byte* b = _buf)
+            for (var p = b; ; p += *(uint*)p) { d[(int)*(long*)(p + 80)] = (int)*(long*)(p + 88); if (*(uint*)p == 0) return d; }
+    }
+
     /// <summary>Uses the most limited access right there is, which anti-cheat systems permit.</summary>
     public static string? ImagePath(int pid)
     {
