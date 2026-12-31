@@ -113,16 +113,26 @@ public static int Run(string file, string sql) { IntPtr db; int r = sqlite3_open
 "@
 Shot 'home'
 if ($Part -eq 'update') {
-    # The exe given here says it is an old version, so the newest public release is a real update for it. Everything is real: the download, the swap and the restart.
+    # The exe given here says it is an old version. The newer one comes from a release page on this machine: the real one would count every check as a download.
+    if (-not $env:CI) { throw 'This part changes the hosts file and is only for a machine of the CI.' }
+    $keys = "$env:RUNNER_TEMP\own-release"; New-Item -ItemType Directory -Force $keys | Out-Null
+    & "$env:ProgramFiles\Git\usr\bin\openssl.exe" req -x509 -newkey rsa:2048 -nodes -days 2 -subj '/CN=SleekHub test' -addext 'subjectAltName=DNS:github.com,DNS:api.github.com' -keyout "$keys\key.pem" -out "$keys\cert.pem" 2>$null
+    Import-Certificate "$keys\cert.pem" -CertStoreLocation Cert:\LocalMachine\Root | Out-Null
+    Add-Content "$env:WINDIR\System32\drivers\etc\hosts" "`n127.0.0.1 github.com`n127.0.0.1 api.github.com`n127.0.0.1 release-assets.githubusercontent.com`n127.0.0.1 objects.githubusercontent.com"
+    Clear-DnsClientCache
+    $own = Start-Process python -ArgumentList "`"$PSScriptRoot\own-release.py`"", "`"$(Resolve-Path newer/SleekHub.exe)`"", '99.0.0', "`"$keys`"" -PassThru -WindowStyle Hidden -RedirectStandardOutput "$keys\log.txt" -RedirectStandardError "$keys\error.txt"; Start-Sleep 12
+    foreach ($h in 'github.com', 'api.github.com', 'release-assets.githubusercontent.com') { if ("$((Resolve-DnsName $h -Type A).IPAddress)" -ne '127.0.0.1') { throw "$h is still the real one, so nothing is tried." } }
+    if ((Invoke-RestMethod 'https://api.github.com/releases/latest').tag_name -ne 'v99.0.0') { Get-Content "$keys\error.txt"; throw 'The release page of this machine does not answer.' }
     $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
     Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; 
-    # The newest public release can be older than this code and would rightly refuse newer data, which cannot happen in a real update.
-    "DATA AS BEFORE $([Db]::Run("$data\sleekhub.db", 'DROP TABLE IF EXISTS game_notes; DROP TABLE IF EXISTS game_lengths; DROP TABLE IF EXISTS setups; DROP TABLE IF EXISTS volumes; DROP TABLE IF EXISTS pack_links; DROP TABLE IF EXISTS friend_months; DROP TABLE IF EXISTS sounds; PRAGMA user_version=5;'))"; Click 'Update' 1500 -Last; Shot 'update-loading'
+    Click 'Update' 1500 -Last; Shot 'update-loading'
     if (-not $proc.WaitForExit(120000)) { Shot 'update-stuck'; $failed += 'the old version did not close'; Stop-Process -Id $proc.Id } else { "OLD CLOSED with code $($proc.ExitCode)" }
     for ($i = 0; $i -lt 40 -and -not (Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }); $i++) { Start-Sleep 1 }
     Start-Sleep 6; "WAITED $i s"
     $now = Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }
     "UPDATED from $was to $((Get-Item $path).VersionInfo.ProductVersion), running: $($now.Count), files: $((Get-ChildItem (Split-Path $path) -Name) -join ' | ')"
+    Stop-Process -Id $own.Id; Get-Content "$keys\log.txt"
+    if (-not (Select-String -Path "$keys\log.txt" -Pattern 'SleekHub.zip' -Quiet)) { $failed += 'the update did not come from this machine' }
     if ((Get-Item $path).VersionInfo.ProductVersion -eq $was) { $failed += 'the program was not replaced' }
     if (-not $now) { $failed += 'the new version is not running' } else { $now | Stop-Process }
     Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 30
