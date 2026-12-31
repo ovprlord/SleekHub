@@ -117,8 +117,10 @@ public sealed partial class PlayTogetherViewModel(ShellViewModel shell) : PageVi
     }
     [RelayCommand] private async Task OpenWindow() { (Problem, Opened) = (null, null); if (await StartAsync()) Opened = "Open your world to LAN in Minecraft, and the window finds it."; }
 
+    [RelayCommand] private async Task Friends() { (Problem, Opened) = (null, null); if (await StartAsync(friends: true)) Opened = "Your friends open in a window of Sleek Host."; }
+
     /// <summary>The window is a program of its own and stays open when SleekHub closes, so nobody loses the connection.</summary>
-    private async Task<bool> StartAsync(string? invite = null)
+    private async Task<bool> StartAsync(string? invite = null, bool friends = false)
     {
         try
         {
@@ -130,6 +132,7 @@ public sealed partial class PlayTogetherViewModel(ShellViewModel shell) : PageVi
                 psi.ArgumentList.Add("-jar");
                 psi.ArgumentList.Add(S.SleekHost.Copy());
                 if (invite is not null) { psi.ArgumentList.Add("--join"); psi.ArgumentList.Add(invite); }
+                if (friends) psi.ArgumentList.Add("--friends");
                 psi.Environment.Remove("JAVA_TOOL_OPTIONS");
                 psi.Environment.Remove("_JAVA_OPTIONS");
                 using var p = Process.Start(psi);

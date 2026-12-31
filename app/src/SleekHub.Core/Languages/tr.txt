@@ -12258,3 +12258,285 @@ Ortadan %{n} kaymış. Bu normal.
 •  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
 •  Simple Voice Chat gibi sesli sohbet modları da çalışır. Davetle katılımda ikinizde de Sleek Host 1.1 veya yenisi olmalı.
 
+Friends
+Arkadaşlar
+
+Under Friends you swap a code once.
+Arkadaşlar bölümünde bir kez kod değiş tokuş edersiniz.
+
+After that you see who is playing and can ask to join.
+Sonra kimin oynadığını görür ve katılmak isteyebilirsin.
+
+Your friends open in a window of Sleek Host.
+Arkadaşların bir Sleek Host penceresinde açılır.
+
+Clip recorder
+Klip kaydedici
+
+Save the last seconds of your game with one key.
+Oyununun son saniyelerini tek tuşla kaydet.
+
+Overlay
+Ekran üstü bilgi
+
+Time, clock and temperatures in a corner of your game.
+Süre, saat ve sıcaklıklar oyununun bir köşesinde.
+
+Changing...
+Değiştiriliyor...
+
+Sounds
+Sesler
+
+Choose who is heard.
+Kimin duyulacağını seç.
+
+The clip keeps every sound, so you can change it again.
+Klip tüm sesleri saklar, yani yeniden değiştirebilirsin.
+
+A saved copy only has what you chose.
+Kaydedilen kopyada yalnızca seçtiklerin bulunur.
+
+The sounds were not changed
+Sesler değiştirilmedi
+
+My clips
+Kliplerim
+
+Save a clip now
+Şimdi klip kaydet
+
+Hold the last moments of my games
+Oyunlarımın son anlarını tut
+
+Keys to save a clip
+Klip kaydetme tuşları
+
+Picture size
+Görüntü boyutu
+
+Pictures
+Kareler
+
+Quality
+Kalite
+
+Sound
+Ses
+
+My microphone
+Mikrofonum
+
+Only while a game is held.
+Yalnızca bir oyun kaydedilirken.
+
+Windows shows its microphone sign then.
+Windows o sırada mikrofon simgesini gösterir.
+
+The game and other programs
+Oyun ve diğer programlar
+
+Each one is kept apart, so you can switch it off in the clip later.
+Her biri ayrı tutulur, böylece daha sonra klipte kapatabilirsin.
+
+Programs that may be heard
+Duyulabilecek programlar
+
+Switch off what should not be in any clip.
+Hiçbir klipte olmaması gerekenleri kapat.
+
+Programs show up here once they have played a sound.
+Programlar bir ses çaldıktan sonra burada görünür.
+
+Record the whole screen
+Tüm ekranı kaydet
+
+For games whose clips stay black.
+Klipleri siyah kalan oyunlar için.
+
+Messages and other windows on that screen are in the clip then.
+O zaman o ekrandaki mesajlar ve diğer pencereler de klipte olur.
+
+Clips go into a folder per game under Videos.
+Klipler Videolar altında her oyun için ayrı bir klasöre gider.
+
+SleekHub does not touch the game: Windows hands over the pictures and your graphics card packs them.
+SleekHub oyuna dokunmaz: görüntüleri Windows verir, ekran kartın sıkıştırır.
+
+Tell your friends that they can be heard in your clips.
+Arkadaşlarına kliplerinde duyulabileceklerini söyle.
+
+Show the overlay in games
+Bilgileri oyunlarda göster
+
+Only while a game is in front.
+Yalnızca bir oyun öndeyken.
+
+It is a window above the game and puts nothing into it, so anti-cheats have nothing to find.
+Oyunun üstünde duran bir penceredir ve içine hiçbir şey koymaz, bu yüzden hile korumalarının bulacağı bir şey yoktur.
+
+Games in exclusive full screen cover it: choose borderless there.
+Özel tam ekrandaki oyunlar onu kapatır: orada kenarlıksız modu seç.
+
+Keys to show or hide it
+Gösterme ve gizleme tuşları
+
+What it shows
+Ne gösterir
+
+Frames per second are counted where they reach your screen, so they end at its rate, such as 144.
+Saniyedeki kareler ekranına ulaştığı yerde sayılır, bu yüzden ekranın hızında, örneğin 144'te biter.
+
+Where and how
+Nerede ve nasıl
+
+Corner
+Köşe
+
+Brightness
+Parlaklık
+
+Top left
+Sol üst
+
+Top right
+Sağ üst
+
+Bottom left
+Sol alt
+
+Bottom right
+Sağ alt
+
+15 seconds
+15 saniye
+
+30 seconds
+30 saniye
+
+1 minute
+1 dakika
+
+2 minutes
+2 dakika
+
+3 minutes
+3 dakika
+
+5 minutes
+5 dakika
+
+10 minutes
+10 dakika
+
+As in the game
+Oyundaki gibi
+
+30 per second
+Saniyede 30
+
+60 per second
+Saniyede 60
+
+120 per second
+Saniyede 120
+
+Small files
+Küçük dosyalar
+
+Good
+İyi
+
+Very good
+Çok iyi
+
+Best
+En iyi
+
+A clip is about {0}.
+Bir klip yaklaşık {0}.
+
+While you play, it needs about {0} of memory.
+Sen oynarken yaklaşık {0} bellek kullanır.
+
+While you play, it uses about {0} on your drive, and little memory.
+Sen oynarken diskinde yaklaşık {0} ve az bellek kullanır.
+
+Waiting for the game's window
+Oyunun penceresi bekleniyor
+
+Ready.
+Hazır.
+
+It starts by itself when you open a game.
+Bir oyun açtığında kendiliğinden başlar.
+
+Holding the last {0} seconds of {1}
+{1} oyununun son {0} saniyesi tutuluyor
+
+{0} × {1}, encoded by your graphics card
+{0} × {1}, ekran kartın kodluyor
+
+{0} × {1}, encoded by your graphics card.
+{0} × {1}, ekran kartın kodluyor.
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth
+{0} × {1}, işlemcin kodluyor, oyun akıcı kalsın diye 720p ve saniyede 30 kare
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth.
+{0} × {1}, işlemcin kodluyor, oyun akıcı kalsın diye 720p ve saniyede 30 kare.
+
+Sounds: {0}
+Sesler: {0}
+
+This version of Windows cannot record windows.
+Bu Windows sürümü pencereleri kaydedemez.
+
+It needs Windows 10 version 2004 or newer.
+Windows 10 sürüm 2004 veya daha yenisi gerekir.
+
+Windows did not let SleekHub record this game.
+Windows, SleekHub'ın bu oyunu kaydetmesine izin vermedi.
+
+No game is being recorded
+Kaydedilen bir oyun yok
+
+Clips are switched off
+Klipler kapalı
+
+The game was closed
+Oyun kapatıldı
+
+The clip was not saved
+Klip kaydedilmedi
+
+Clip saved
+Klip kaydedildi
+
+Frames per second
+Saniyedeki kare
+
+Clock
+Saat
+
+Windows has no video encoder that works on this PC.
+Windows'ta bu bilgisayarda çalışan bir video kodlayıcı yok.
+
+The sound could not be recorded.
+Ses kaydedilemedi.
+
+There is nothing to save yet.
+Henüz kaydedilecek bir şey yok.
+
+Try again in a few seconds.
+Birkaç saniye sonra yeniden dene.
+
+Windows could not write the clip.
+Windows klibi yazamadı.
+
+This clip has no separate sounds.
+Bu klipte ayrı sesler yok.
+
+Windows could not read the sounds of this clip.
+Windows bu klibin seslerini okuyamadı.
+

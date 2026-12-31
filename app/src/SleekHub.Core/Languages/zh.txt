@@ -12258,3 +12258,285 @@ Minecraft {1} 有 {n} 个更新。
 •  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
 •  Simple Voice Chat 等语音模组也可使用。通过邀请加入时，双方都需要 Sleek Host 1.1 或更新版本。
 
+Friends
+好友
+
+Under Friends you swap a code once.
+在“好友”里只需交换一次代码。
+
+After that you see who is playing and can ask to join.
+之后就能看到谁在玩，并请求加入。
+
+Your friends open in a window of Sleek Host.
+好友会在 Sleek Host 的窗口中打开。
+
+Clip recorder
+片段录制
+
+Save the last seconds of your game with one key.
+一键保存游戏的最后几秒。
+
+Overlay
+游戏内信息
+
+Time, clock and temperatures in a corner of your game.
+在游戏一角显示时长、时钟和温度。
+
+Changing...
+正在更改...
+
+Sounds
+声音
+
+Choose who is heard.
+选择能听到谁。
+
+The clip keeps every sound, so you can change it again.
+片段会保留所有声音，之后还能再改。
+
+A saved copy only has what you chose.
+保存的副本只包含你选择的声音。
+
+The sounds were not changed
+声音未更改
+
+My clips
+我的片段
+
+Save a clip now
+立即保存片段
+
+Hold the last moments of my games
+保留游戏的最后片刻
+
+Keys to save a clip
+保存片段的按键
+
+Picture size
+画面尺寸
+
+Pictures
+帧数
+
+Quality
+画质
+
+Sound
+声音
+
+My microphone
+我的麦克风
+
+Only while a game is held.
+仅在录制游戏时使用。
+
+Windows shows its microphone sign then.
+此时 Windows 会显示麦克风图标。
+
+The game and other programs
+游戏和其他程序
+
+Each one is kept apart, so you can switch it off in the clip later.
+各程序的声音分开保存，之后可在片段中单独关闭。
+
+Programs that may be heard
+允许录入声音的程序
+
+Switch off what should not be in any clip.
+关闭不应出现在任何片段中的程序。
+
+Programs show up here once they have played a sound.
+程序播放过声音后会显示在这里。
+
+Record the whole screen
+录制整个屏幕
+
+For games whose clips stay black.
+用于片段画面全黑的游戏。
+
+Messages and other windows on that screen are in the clip then.
+该屏幕上的消息和其他窗口也会录进片段。
+
+Clips go into a folder per game under Videos.
+片段按游戏存放在“视频”文件夹下。
+
+SleekHub does not touch the game: Windows hands over the pictures and your graphics card packs them.
+SleekHub 不会触碰游戏：画面由 Windows 提供，由显卡压缩。
+
+Tell your friends that they can be heard in your clips.
+请告诉朋友，他们的声音可能会出现在你的片段中。
+
+Show the overlay in games
+在游戏中显示信息
+
+Only while a game is in front.
+仅当游戏在最前面时显示。
+
+It is a window above the game and puts nothing into it, so anti-cheats have nothing to find.
+它只是游戏上方的一个窗口，不向游戏注入任何东西，反作弊系统无从发现异常。
+
+Games in exclusive full screen cover it: choose borderless there.
+独占全屏的游戏会遮住它：请在游戏里选择无边框。
+
+Keys to show or hide it
+显示或隐藏的按键
+
+What it shows
+显示内容
+
+Frames per second are counted where they reach your screen, so they end at its rate, such as 144.
+每秒帧数按到达屏幕的帧来计算，因此上限是屏幕刷新率，例如 144。
+
+Where and how
+位置和样式
+
+Corner
+角落
+
+Brightness
+亮度
+
+Top left
+左上
+
+Top right
+右上
+
+Bottom left
+左下
+
+Bottom right
+右下
+
+15 seconds
+15 秒
+
+30 seconds
+30 秒
+
+1 minute
+1 分钟
+
+2 minutes
+2 分钟
+
+3 minutes
+3 分钟
+
+5 minutes
+5 分钟
+
+10 minutes
+10 分钟
+
+As in the game
+与游戏相同
+
+30 per second
+每秒 30
+
+60 per second
+每秒 60
+
+120 per second
+每秒 120
+
+Small files
+小文件
+
+Good
+好
+
+Very good
+很好
+
+Best
+最佳
+
+A clip is about {0}.
+一个片段约 {0}。
+
+While you play, it needs about {0} of memory.
+游戏时约占用 {0} 内存。
+
+While you play, it uses about {0} on your drive, and little memory.
+游戏时约占用 {0} 磁盘空间，内存占用很少。
+
+Waiting for the game's window
+正在等待游戏窗口
+
+Ready.
+就绪。
+
+It starts by itself when you open a game.
+打开游戏时会自动开始。
+
+Holding the last {0} seconds of {1}
+正在保留 {1} 的最后 {0} 秒
+
+{0} × {1}, encoded by your graphics card
+{0} × {1}，由显卡编码
+
+{0} × {1}, encoded by your graphics card.
+{0} × {1}，由显卡编码。
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth
+{0} × {1}，由处理器编码，为保持游戏流畅限制为 720p、每秒 30 帧
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth.
+{0} × {1}，由处理器编码，为保持游戏流畅限制为 720p、每秒 30 帧。
+
+Sounds: {0}
+声音：{0}
+
+This version of Windows cannot record windows.
+此版本的 Windows 无法录制窗口。
+
+It needs Windows 10 version 2004 or newer.
+需要 Windows 10 版本 2004 或更高版本。
+
+Windows did not let SleekHub record this game.
+Windows 不允许 SleekHub 录制此游戏。
+
+No game is being recorded
+当前没有录制游戏
+
+Clips are switched off
+片段功能已关闭
+
+The game was closed
+游戏已关闭
+
+The clip was not saved
+片段未保存
+
+Clip saved
+片段已保存
+
+Frames per second
+每秒帧数
+
+Clock
+时钟
+
+Windows has no video encoder that works on this PC.
+Windows 没有可在此电脑上使用的视频编码器。
+
+The sound could not be recorded.
+无法录制声音。
+
+There is nothing to save yet.
+还没有可保存的内容。
+
+Try again in a few seconds.
+请几秒后重试。
+
+Windows could not write the clip.
+Windows 无法写入片段。
+
+This clip has no separate sounds.
+此片段没有分开的声音。
+
+Windows could not read the sounds of this clip.
+Windows 无法读取此片段的声音。
+

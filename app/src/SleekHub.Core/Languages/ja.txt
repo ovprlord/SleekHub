@@ -12258,3 +12258,285 @@ Minecraft {1} 用の更新が {n} 件。
 •  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
 •  Simple Voice Chat などのボイスチャット Mod も使えます。招待で入る場合は双方に Sleek Host 1.1 以降が必要です。
 
+Friends
+フレンド
+
+Under Friends you swap a code once.
+「フレンド」でコードを一度だけ交換します。
+
+After that you see who is playing and can ask to join.
+その後は、だれが遊んでいるかが分かり、参加を頼めます。
+
+Your friends open in a window of Sleek Host.
+フレンドは Sleek Host のウィンドウで開きます。
+
+Clip recorder
+クリップ録画
+
+Save the last seconds of your game with one key.
+キーひとつでゲームの直前の数秒を保存します。
+
+Overlay
+オーバーレイ
+
+Time, clock and temperatures in a corner of your game.
+プレイ時間、時計、温度をゲームの隅に表示します。
+
+Changing...
+変更中...
+
+Sounds
+音声
+
+Choose who is heard.
+聞こえる音を選びます。
+
+The clip keeps every sound, so you can change it again.
+クリップにはすべての音が残るので、また変更できます。
+
+A saved copy only has what you chose.
+保存したコピーには選んだ音だけが入ります。
+
+The sounds were not changed
+音声は変更されませんでした
+
+My clips
+自分のクリップ
+
+Save a clip now
+今すぐクリップを保存
+
+Hold the last moments of my games
+ゲームの直前の場面を残しておく
+
+Keys to save a clip
+クリップを保存するキー
+
+Picture size
+画面サイズ
+
+Pictures
+フレーム
+
+Quality
+画質
+
+Sound
+音声
+
+My microphone
+自分のマイク
+
+Only while a game is held.
+ゲームを録画している間だけです。
+
+Windows shows its microphone sign then.
+その間、Windows にマイクの印が出ます。
+
+The game and other programs
+ゲームとほかのプログラム
+
+Each one is kept apart, so you can switch it off in the clip later.
+それぞれ別々に残るので、あとでクリップの中で切れます。
+
+Programs that may be heard
+音を入れてよいプログラム
+
+Switch off what should not be in any clip.
+どのクリップにも入れたくないものを切ってください。
+
+Programs show up here once they have played a sound.
+音を鳴らしたプログラムがここに表示されます。
+
+Record the whole screen
+画面全体を録画する
+
+For games whose clips stay black.
+クリップが真っ黒になるゲーム向けです。
+
+Messages and other windows on that screen are in the clip then.
+その画面のメッセージやほかのウィンドウもクリップに入ります。
+
+Clips go into a folder per game under Videos.
+クリップは「ビデオ」の中のゲームごとのフォルダーに入ります。
+
+SleekHub does not touch the game: Windows hands over the pictures and your graphics card packs them.
+SleekHub はゲームに触れません。映像は Windows が渡し、グラフィックボードが圧縮します。
+
+Tell your friends that they can be heard in your clips.
+フレンドには、声がクリップに入ることがあると伝えてください。
+
+Show the overlay in games
+ゲーム中にオーバーレイを表示する
+
+Only while a game is in front.
+ゲームが手前にあるときだけです。
+
+It is a window above the game and puts nothing into it, so anti-cheats have nothing to find.
+ゲームの上に重なるウィンドウで、中には何も入れません。アンチチートが見つけるものはありません。
+
+Games in exclusive full screen cover it: choose borderless there.
+排他的フルスクリーンのゲームでは隠れます。ボーダーレスを選んでください。
+
+Keys to show or hide it
+表示と非表示を切り替えるキー
+
+What it shows
+表示する内容
+
+Frames per second are counted where they reach your screen, so they end at its rate, such as 144.
+1 秒あたりのフレーム数は画面に届いた分を数えるので、144 などの画面のリフレッシュレートが上限です。
+
+Where and how
+場所と見え方
+
+Corner
+隅
+
+Brightness
+明るさ
+
+Top left
+左上
+
+Top right
+右上
+
+Bottom left
+左下
+
+Bottom right
+右下
+
+15 seconds
+15 秒
+
+30 seconds
+30 秒
+
+1 minute
+1 分
+
+2 minutes
+2 分
+
+3 minutes
+3 分
+
+5 minutes
+5 分
+
+10 minutes
+10 分
+
+As in the game
+ゲームと同じ
+
+30 per second
+毎秒 30
+
+60 per second
+毎秒 60
+
+120 per second
+毎秒 120
+
+Small files
+小さいファイル
+
+Good
+良い
+
+Very good
+とても良い
+
+Best
+最高
+
+A clip is about {0}.
+クリップ 1 本は約 {0} です。
+
+While you play, it needs about {0} of memory.
+プレイ中は約 {0} のメモリを使います。
+
+While you play, it uses about {0} on your drive, and little memory.
+プレイ中はドライブを約 {0} 使い、メモリはわずかです。
+
+Waiting for the game's window
+ゲームのウィンドウを待っています
+
+Ready.
+準備できています。
+
+It starts by itself when you open a game.
+ゲームを開くと自動で始まります。
+
+Holding the last {0} seconds of {1}
+{1} の直前 {0} 秒を保持中
+
+{0} × {1}, encoded by your graphics card
+{0} × {1}、グラフィックボードで処理
+
+{0} × {1}, encoded by your graphics card.
+{0} × {1}、グラフィックボードで処理。
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth
+{0} × {1}、プロセッサで処理。ゲームを滑らかに保つため 720p、毎秒 30 フレーム
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth.
+{0} × {1}、プロセッサで処理。ゲームを滑らかに保つため 720p、毎秒 30 フレーム。
+
+Sounds: {0}
+音声：{0}
+
+This version of Windows cannot record windows.
+このバージョンの Windows ではウィンドウを録画できません。
+
+It needs Windows 10 version 2004 or newer.
+Windows 10 バージョン 2004 以降が必要です。
+
+Windows did not let SleekHub record this game.
+Windows がこのゲームの録画を許可しませんでした。
+
+No game is being recorded
+録画中のゲームはありません
+
+Clips are switched off
+クリップはオフです
+
+The game was closed
+ゲームが閉じられました
+
+The clip was not saved
+クリップは保存されませんでした
+
+Clip saved
+クリップを保存しました
+
+Frames per second
+1 秒あたりのフレーム数
+
+Clock
+時計
+
+Windows has no video encoder that works on this PC.
+この PC で動くビデオエンコーダーが Windows にありません。
+
+The sound could not be recorded.
+音声を録音できませんでした。
+
+There is nothing to save yet.
+まだ保存するものがありません。
+
+Try again in a few seconds.
+数秒後にもう一度試してください。
+
+Windows could not write the clip.
+Windows がクリップを書き込めませんでした。
+
+This clip has no separate sounds.
+このクリップには分かれた音声がありません。
+
+Windows could not read the sounds of this clip.
+Windows がこのクリップの音声を読み取れませんでした。
+

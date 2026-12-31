@@ -12258,3 +12258,285 @@ Minecraft {1}용 업데이트 {n}개.
 •  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
 •  Simple Voice Chat 같은 음성 모드도 됩니다. 초대로 들어올 때는 둘 다 Sleek Host 1.1 이상이어야 합니다.
 
+Friends
+친구
+
+Under Friends you swap a code once.
+친구에서 코드를 한 번만 주고받으면 됩니다.
+
+After that you see who is playing and can ask to join.
+그다음부터는 누가 게임 중인지 보고 참가를 요청할 수 있습니다.
+
+Your friends open in a window of Sleek Host.
+친구 목록이 Sleek Host 창에서 열립니다.
+
+Clip recorder
+클립 녹화
+
+Save the last seconds of your game with one key.
+키 하나로 게임의 마지막 몇 초를 저장합니다.
+
+Overlay
+오버레이
+
+Time, clock and temperatures in a corner of your game.
+게임 구석에 플레이 시간, 시계, 온도를 표시합니다.
+
+Changing...
+변경 중...
+
+Sounds
+소리
+
+Choose who is heard.
+누구의 소리를 들려줄지 고르세요.
+
+The clip keeps every sound, so you can change it again.
+클립에 모든 소리가 남아 있어 다시 바꿀 수 있습니다.
+
+A saved copy only has what you chose.
+저장한 사본에는 고른 소리만 들어갑니다.
+
+The sounds were not changed
+소리가 변경되지 않았습니다
+
+My clips
+내 클립
+
+Save a clip now
+지금 클립 저장
+
+Hold the last moments of my games
+내 게임의 마지막 순간 담아 두기
+
+Keys to save a clip
+클립 저장 키
+
+Picture size
+화면 크기
+
+Pictures
+프레임
+
+Quality
+화질
+
+Sound
+소리
+
+My microphone
+내 마이크
+
+Only while a game is held.
+게임을 담고 있는 동안에만 켜집니다.
+
+Windows shows its microphone sign then.
+이때 Windows에 마이크 표시가 나타납니다.
+
+The game and other programs
+게임과 다른 프로그램
+
+Each one is kept apart, so you can switch it off in the clip later.
+각각 따로 저장되어 나중에 클립에서 끌 수 있습니다.
+
+Programs that may be heard
+소리를 담아도 되는 프로그램
+
+Switch off what should not be in any clip.
+어떤 클립에도 넣지 않을 것은 끄세요.
+
+Programs show up here once they have played a sound.
+소리를 낸 프로그램이 여기에 나타납니다.
+
+Record the whole screen
+전체 화면 녹화
+
+For games whose clips stay black.
+클립이 검게 나오는 게임용입니다.
+
+Messages and other windows on that screen are in the clip then.
+그 화면의 메시지와 다른 창도 클립에 들어갑니다.
+
+Clips go into a folder per game under Videos.
+클립은 동영상 아래 게임별 폴더에 저장됩니다.
+
+SleekHub does not touch the game: Windows hands over the pictures and your graphics card packs them.
+SleekHub는 게임을 건드리지 않습니다. Windows가 화면을 넘겨주고 그래픽 카드가 압축합니다.
+
+Tell your friends that they can be heard in your clips.
+친구들에게 목소리가 클립에 담길 수 있다고 알려 주세요.
+
+Show the overlay in games
+게임에서 오버레이 표시
+
+Only while a game is in front.
+게임이 앞에 있을 때만 표시됩니다.
+
+It is a window above the game and puts nothing into it, so anti-cheats have nothing to find.
+게임 위에 뜨는 창일 뿐 게임 안에 아무것도 넣지 않으므로 안티치트가 찾을 것이 없습니다.
+
+Games in exclusive full screen cover it: choose borderless there.
+전용 전체 화면 게임에서는 가려집니다. 게임에서 테두리 없음을 고르세요.
+
+Keys to show or hide it
+표시하거나 숨기는 키
+
+What it shows
+표시할 내용
+
+Frames per second are counted where they reach your screen, so they end at its rate, such as 144.
+초당 프레임은 화면에 도달한 것을 세므로 144 같은 화면 주사율이 최대입니다.
+
+Where and how
+위치와 모양
+
+Corner
+모서리
+
+Brightness
+밝기
+
+Top left
+왼쪽 위
+
+Top right
+오른쪽 위
+
+Bottom left
+왼쪽 아래
+
+Bottom right
+오른쪽 아래
+
+15 seconds
+15초
+
+30 seconds
+30초
+
+1 minute
+1분
+
+2 minutes
+2분
+
+3 minutes
+3분
+
+5 minutes
+5분
+
+10 minutes
+10분
+
+As in the game
+게임과 같게
+
+30 per second
+초당 30
+
+60 per second
+초당 60
+
+120 per second
+초당 120
+
+Small files
+작은 파일
+
+Good
+좋음
+
+Very good
+아주 좋음
+
+Best
+최고
+
+A clip is about {0}.
+클립 하나는 약 {0}입니다.
+
+While you play, it needs about {0} of memory.
+게임하는 동안 메모리를 약 {0} 사용합니다.
+
+While you play, it uses about {0} on your drive, and little memory.
+게임하는 동안 드라이브를 약 {0} 쓰고 메모리는 적게 씁니다.
+
+Waiting for the game's window
+게임 창을 기다리는 중
+
+Ready.
+준비됨.
+
+It starts by itself when you open a game.
+게임을 열면 저절로 시작합니다.
+
+Holding the last {0} seconds of {1}
+{1}의 마지막 {0}초를 담는 중
+
+{0} × {1}, encoded by your graphics card
+{0} × {1}, 그래픽 카드로 인코딩
+
+{0} × {1}, encoded by your graphics card.
+{0} × {1}, 그래픽 카드로 인코딩.
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth
+{0} × {1}, 프로세서로 인코딩, 게임이 매끄럽도록 720p와 초당 30프레임
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth.
+{0} × {1}, 프로세서로 인코딩, 게임이 매끄럽도록 720p와 초당 30프레임.
+
+Sounds: {0}
+소리: {0}
+
+This version of Windows cannot record windows.
+이 버전의 Windows에서는 창을 녹화할 수 없습니다.
+
+It needs Windows 10 version 2004 or newer.
+Windows 10 버전 2004 이상이 필요합니다.
+
+Windows did not let SleekHub record this game.
+Windows가 이 게임의 녹화를 허용하지 않았습니다.
+
+No game is being recorded
+녹화 중인 게임이 없습니다
+
+Clips are switched off
+클립이 꺼져 있습니다
+
+The game was closed
+게임이 닫혔습니다
+
+The clip was not saved
+클립이 저장되지 않았습니다
+
+Clip saved
+클립 저장됨
+
+Frames per second
+초당 프레임
+
+Clock
+시계
+
+Windows has no video encoder that works on this PC.
+이 PC에서 작동하는 비디오 인코더가 Windows에 없습니다.
+
+The sound could not be recorded.
+소리를 녹음할 수 없었습니다.
+
+There is nothing to save yet.
+아직 저장할 것이 없습니다.
+
+Try again in a few seconds.
+몇 초 뒤에 다시 시도하세요.
+
+Windows could not write the clip.
+Windows가 클립을 쓰지 못했습니다.
+
+This clip has no separate sounds.
+이 클립에는 분리된 소리가 없습니다.
+
+Windows could not read the sounds of this clip.
+Windows가 이 클립의 소리를 읽지 못했습니다.
+

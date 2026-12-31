@@ -57,11 +57,12 @@ internal sealed unsafe partial class PictureSource : IDisposable
             if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 20348))
             {
                 // It has to be asked for first. That shows nothing to programs from outside the Store, and the answer comes at once.
-                AskBorderless();
+                var a = AskBorderless();
                 _session.IsBorderRequired = false;
+                Frameless = $"{a}, {(_session.IsBorderRequired ? "kept" : "left out")}";
             }
         }
-        catch (Exception e) when (e is COMException or UnauthorizedAccessException or AggregateException or InvalidCastException or TypeLoadException) { }
+        catch (Exception e) when (e is COMException or UnauthorizedAccessException or AggregateException or InvalidCastException or TypeLoadException) { Frameless = (e.InnerException ?? e).Message; }
         // Newer versions of Windows stop at 60 pictures a second unless told otherwise.
         var own = ((IWinRTObject)_session).NativeObject.ThisPtr;
         var newer = new Guid("67C0EA62-1F85-5061-925A-239BE0AC09CB");
@@ -71,7 +72,13 @@ internal sealed unsafe partial class PictureSource : IDisposable
         _session.StartCapture();
     }
     [System.Runtime.Versioning.SupportedOSPlatform("windows10.0.20348.0")]
-    private static void AskBorderless() => Task.Run(() => GraphicsCaptureAccess.RequestAccessAsync(GraphicsCaptureAccessKind.Borderless).AsTask()).Wait(2000);
+    private static string AskBorderless()
+    {
+        var t = Task.Run(() => GraphicsCaptureAccess.RequestAccessAsync(GraphicsCaptureAccessKind.Borderless).AsTask());
+        return t.Wait(2000) ? $"{t.Result}" : "no answer";
+    }
+    /// <summary>What Windows said about recording without its yellow frame, for the log.</summary>
+    public string Frameless { get; private set; } = "";
     private static GraphicsCaptureItem Item(nint handle, bool screen)
     {
         nint name = 0, f = 0, item = 0;

@@ -12258,3 +12258,285 @@ Durée {n}:{n1}
 •  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
 •  Les mods vocaux comme Simple Voice Chat marchent aussi. Avec une invitation, il faut Sleek Host 1.1 ou plus récent des deux côtés.
 
+Friends
+Amis
+
+Under Friends you swap a code once.
+Sous Amis, vous échangez un code une seule fois.
+
+After that you see who is playing and can ask to join.
+Ensuite, vous voyez qui joue et pouvez demander à rejoindre.
+
+Your friends open in a window of Sleek Host.
+Vos amis s'ouvrent dans une fenêtre de Sleek Host.
+
+Clip recorder
+Enregistreur de clips
+
+Save the last seconds of your game with one key.
+Enregistrez les dernières secondes de jeu avec une touche.
+
+Overlay
+Superposition
+
+Time, clock and temperatures in a corner of your game.
+Temps, horloge et températures dans un coin du jeu.
+
+Changing...
+Modification...
+
+Sounds
+Sons
+
+Choose who is heard.
+Choisissez qui on entend.
+
+The clip keeps every sound, so you can change it again.
+Le clip garde tous les sons, vous pouvez donc changer d'avis.
+
+A saved copy only has what you chose.
+Une copie enregistrée ne contient que ce que vous avez choisi.
+
+The sounds were not changed
+Les sons n'ont pas été modifiés
+
+My clips
+Mes clips
+
+Save a clip now
+Enregistrer un clip
+
+Hold the last moments of my games
+Garder les derniers instants de mes jeux
+
+Keys to save a clip
+Touches pour enregistrer un clip
+
+Picture size
+Taille de l'image
+
+Pictures
+Images
+
+Quality
+Qualité
+
+Sound
+Son
+
+My microphone
+Mon micro
+
+Only while a game is held.
+Seulement pendant qu'un jeu est enregistré.
+
+Windows shows its microphone sign then.
+Windows affiche alors son icône de micro.
+
+The game and other programs
+Le jeu et les autres programmes
+
+Each one is kept apart, so you can switch it off in the clip later.
+Chacun est gardé à part, vous pouvez donc le couper plus tard dans le clip.
+
+Programs that may be heard
+Programmes qu'on peut entendre
+
+Switch off what should not be in any clip.
+Désactivez ce qui ne doit figurer dans aucun clip.
+
+Programs show up here once they have played a sound.
+Les programmes apparaissent ici dès qu'ils ont émis un son.
+
+Record the whole screen
+Enregistrer tout l'écran
+
+For games whose clips stay black.
+Pour les jeux dont les clips restent noirs.
+
+Messages and other windows on that screen are in the clip then.
+Les messages et autres fenêtres de cet écran sont alors dans le clip.
+
+Clips go into a folder per game under Videos.
+Les clips vont dans un dossier par jeu, sous Vidéos.
+
+SleekHub does not touch the game: Windows hands over the pictures and your graphics card packs them.
+SleekHub ne touche pas au jeu : Windows fournit les images et votre carte graphique les compresse.
+
+Tell your friends that they can be heard in your clips.
+Prévenez vos amis qu'on peut les entendre dans vos clips.
+
+Show the overlay in games
+Afficher la superposition dans les jeux
+
+Only while a game is in front.
+Seulement quand un jeu est au premier plan.
+
+It is a window above the game and puts nothing into it, so anti-cheats have nothing to find.
+C'est une fenêtre au-dessus du jeu qui n'y ajoute rien : les anti-triche n'ont rien à trouver.
+
+Games in exclusive full screen cover it: choose borderless there.
+Les jeux en plein écran exclusif la recouvrent : choisissez-y le mode sans bordure.
+
+Keys to show or hide it
+Touches pour l'afficher ou la masquer
+
+What it shows
+Ce qu'elle affiche
+
+Frames per second are counted where they reach your screen, so they end at its rate, such as 144.
+Les images par seconde sont comptées à leur arrivée à l'écran : elles s'arrêtent donc à sa fréquence, par exemple 144.
+
+Where and how
+Où et comment
+
+Corner
+Coin
+
+Brightness
+Luminosité
+
+Top left
+En haut à gauche
+
+Top right
+En haut à droite
+
+Bottom left
+En bas à gauche
+
+Bottom right
+En bas à droite
+
+15 seconds
+15 secondes
+
+30 seconds
+30 secondes
+
+1 minute
+1 minute
+
+2 minutes
+2 minutes
+
+3 minutes
+3 minutes
+
+5 minutes
+5 minutes
+
+10 minutes
+10 minutes
+
+As in the game
+Comme dans le jeu
+
+30 per second
+30 par seconde
+
+60 per second
+60 par seconde
+
+120 per second
+120 par seconde
+
+Small files
+Petits fichiers
+
+Good
+Bonne
+
+Very good
+Très bonne
+
+Best
+La meilleure
+
+A clip is about {0}.
+Un clip fait environ {0}.
+
+While you play, it needs about {0} of memory.
+Pendant que vous jouez, il faut environ {0} de mémoire.
+
+While you play, it uses about {0} on your drive, and little memory.
+Pendant que vous jouez, il utilise environ {0} sur votre disque et peu de mémoire.
+
+Waiting for the game's window
+En attente de la fenêtre du jeu
+
+Ready.
+Prêt.
+
+It starts by itself when you open a game.
+Il démarre tout seul quand vous ouvrez un jeu.
+
+Holding the last {0} seconds of {1}
+Garde les {0} dernières secondes de {1}
+
+{0} × {1}, encoded by your graphics card
+{0} × {1}, encodé par votre carte graphique
+
+{0} × {1}, encoded by your graphics card.
+{0} × {1}, encodé par votre carte graphique.
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth
+{0} × {1}, encodé par votre processeur, en 720p à 30 images par seconde pour que le jeu reste fluide
+
+{0} × {1}, encoded by your processor, at 720p and 30 pictures a second to keep the game smooth.
+{0} × {1}, encodé par votre processeur, en 720p à 30 images par seconde pour que le jeu reste fluide.
+
+Sounds: {0}
+Sons : {0}
+
+This version of Windows cannot record windows.
+Cette version de Windows ne peut pas enregistrer les fenêtres.
+
+It needs Windows 10 version 2004 or newer.
+Il faut Windows 10 version 2004 ou plus récent.
+
+Windows did not let SleekHub record this game.
+Windows n'a pas laissé SleekHub enregistrer ce jeu.
+
+No game is being recorded
+Aucun jeu n'est enregistré
+
+Clips are switched off
+Les clips sont désactivés
+
+The game was closed
+Le jeu a été fermé
+
+The clip was not saved
+Le clip n'a pas été enregistré
+
+Clip saved
+Clip enregistré
+
+Frames per second
+Images par seconde
+
+Clock
+Horloge
+
+Windows has no video encoder that works on this PC.
+Windows n'a pas d'encodeur vidéo qui fonctionne sur ce PC.
+
+The sound could not be recorded.
+Le son n'a pas pu être enregistré.
+
+There is nothing to save yet.
+Il n'y a encore rien à enregistrer.
+
+Try again in a few seconds.
+Réessayez dans quelques secondes.
+
+Windows could not write the clip.
+Windows n'a pas pu écrire le clip.
+
+This clip has no separate sounds.
+Ce clip n'a pas de sons séparés.
+
+Windows could not read the sounds of this clip.
+Windows n'a pas pu lire les sons de ce clip.
+

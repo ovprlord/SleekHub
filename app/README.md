@@ -119,6 +119,8 @@ SleekHub runs without administrator rights. When a confirmed change needs them, 
 - **Screen check** changes nothing. It opens Windows' own display settings for that.
 - **Game news** covers Steam games only.
 - **Key conflicts** changes one line of `options.txt`, with a backup copy and undo, and only while the game is closed. Mods that keep keys in files of their own are not covered.
+- **Clip recorder** (Tools; off until you switch it on) holds the last 15 seconds to 10 minutes of the game you play and saves them with Alt+F8. The game, each other program and your microphone get a sound track of their own, so you can switch Discord off in a finished clip and on again later. It uses Windows' own screen capture and the video encoder of your graphics card, and puts nothing into the game.
+- **Overlay** (Tools; off until you switch it on) shows frames per second, load, temperature, playtime and the clip recorder as small text in a corner. It is a window above the game that clicks go through. Games in exclusive full screen cover it.
 - **Play together** puts the Sleek Host mod into every modpack, new ones included, and tells you when it did. It fits Fabric, Quilt, Forge and NeoForge packs; a pack you take it out of stays without it, and Settings, Minecraft turns it off. Friends need not be on your Wi-Fi, but some routers and mobile connections cannot be reached; the page says what to do then.
 - **Match a friend** exchanges a small file with mod names, versions and checksums. A friend's file is never used as a source of addresses; downloads come from Modrinth and CurseForge and are checked.
 - **Wishlist prices** use addresses Steam's own site uses, which can change.

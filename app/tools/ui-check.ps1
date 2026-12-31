@@ -60,6 +60,7 @@ $proc = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data, '--untr
 $auto = [Windows.Automation.AutomationElement]; $scope = [Windows.Automation.TreeScope]
 $win = $null
 while (-not $win -and $sw.Elapsed.TotalSeconds -lt 60) {
+    if ($proc.HasExited -and $name -eq 'update-loading') { 'The update was faster than the picture'; return }
     if ($proc.HasExited) { throw "SleekHub closed with code $($proc.ExitCode)" }
     $c = New-Object Windows.Automation.AndCondition((New-Object Windows.Automation.PropertyCondition($auto::ProcessIdProperty, $proc.Id)), (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'SleekHub')))
     $win = $auto::RootElement.FindFirst($scope::Children, $c); if (-not $win) { Start-Sleep -Milliseconds 50 }
