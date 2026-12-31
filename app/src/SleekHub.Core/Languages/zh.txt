@@ -1,5 +1,8 @@
 # Chinese, simplified. English, then the translation, then an empty line. Texts that are not here show in English.
 
+1 app starts with Windows
+1 个应用随 Windows 启动
+
 1 day
 1 天
 
@@ -9,11 +12,17 @@
 1 game
 1 个游戏
 
+1 hour
+1 小时
+
 1 hour ago
 1 小时前
 
 1 item
 1 项
+
+1 layer
+1 层
 
 1 mod
 1 个模组
@@ -21,26 +30,83 @@
 1 update
 1 个更新
 
+1.5 hours
+1.5 小时
+
+15 minutes
+15 分钟
+
+2 hours
+2 小时
+
+2.  You add the files here.
+2.  在这里添加文件。
+
+3 hours
+3 小时
+
+3.  Tick who is coming, and you see what you can all play.
+3.  勾选谁会来，就能看到大家都能玩什么。
+
 30 days
 30 天
+
+30 minutes
+30 分钟
 
 30 minutes more
 再加 30 分钟
 
+4 hours
+4 小时
+
+45 minutes
+45 分钟
+
+6 hours
+6 小时
+
 7 days
 7 天
+
+8085 unless you changed it there.
+8085，除非你在那边改过。
 
 90 days
 90 天
 
+A colour code such as #4F9BFF
+颜色代码，例如 #4F9BFF
+
+A folder opens with the skin selected
+会打开一个文件夹并选中皮肤
+
 A friend invited you
 朋友邀请了你
+
+A game no longer in the library
+不再在库中的游戏
 
 A key is saved
 已保存密钥
 
+A mod that others here need is missing.
+缺少其他模组需要的模组。
+
+A name for it, such as Before or After cleaning up
+一个名字，例如清理前或清理后
+
+A new world
+新世界
+
 A reasonable number.
 数量合理。
+
+A removed game
+已移除的游戏
+
+A touch of colour in the page and the cards.
+给页面和卡片加一点颜色。
 
 About
 关于
@@ -54,6 +120,9 @@ About the licence
 About the pack
 关于整合包
 
+About the same
+差不多
+
 Above 80°
 高于 80°
 
@@ -66,8 +135,17 @@ Above 90°
 Above 95°
 高于 95°
 
+Accent colour
+强调色
+
 Accidental double clicks
 意外双击
+
+Achievements
+成就
+
+Action
+操作
 
 Add
 添加
@@ -78,8 +156,17 @@ Add a friend's list
 Add a game
 添加游戏
 
+Add a game by hand
+手动添加游戏
+
 Add a mod file
 添加模组文件
+
+Add as a file
+以文件添加
+
+Add friends' game lists
+添加朋友的游戏列表
 
 Add from a file
 从文件添加
@@ -87,8 +174,29 @@ Add from a file
 Add game
 添加游戏
 
+Add it
+添加
+
 Add key
 添加密钥
+
+Add mod files
+添加模组文件
+
+Add skins
+添加皮肤
+
+Add sounds
+添加声音
+
+Add the practice file?
+添加练习文件？
+
+Add them with the command: whitelist add NAME
+用命令添加：whitelist add NAME
+
+Add to favourites
+加入收藏
 
 Add what is missing
 添加缺少的内容
@@ -96,8 +204,26 @@ Add what is missing
 Added
 已添加
 
+Added by you or your PC's maker.
+由你或电脑厂商添加。
+
+Added, but turned off
+已添加，但已关闭
+
 Address
 地址
+
+Address copied
+地址已复制
+
+Adds sleekhub_practice.cfg, so one short command is enough
+添加 sleekhub_practice.cfg，一条短命令就够了
+
+Adverts and suggestions, nothing removed
+广告和建议，不会删除任何东西
+
+After
+之后
 
 After a time
 一段时间后
@@ -105,11 +231,20 @@ After a time
 Airing
 连载中
 
+Airing now
+正在播出
+
 All
 全部
 
 All categories
 所有分类
+
+All evening
+整个晚上
+
+All games
+所有游戏
 
 All games together
 所有游戏合计
@@ -123,11 +258,35 @@ All pictures
 All platforms
 所有平台
 
+All recognised mods are up to date.
+所有识别出的模组都是最新的。
+
+All round
+全能
+
+All subjects
+所有主题
+
+All the money, buy anywhere
+满钱，任意位置购买
+
+Also show games that are no longer installed
+也显示已卸载的游戏
+
+An hour
+一小时
+
 Anime page
 动漫页面
 
+Another installation of yours
+你的另一个安装
+
 Another one
 换一个
+
+Any font installed on this PC.
+这台电脑上的任意字体。
 
 Any sale
 任何折扣
@@ -138,8 +297,41 @@ App on this PC
 Appearance
 外观
 
+Applied
+已应用
+
+Applied and checked.
+已应用并检查。
+
+Applied, restart Windows to finish
+已应用，重启 Windows 以完成
+
+Applied. Restart Windows to finish.
+已应用。重启 Windows 以完成。
+
+Applies when you open SleekHub yourself.
+在你自己打开 SleekHub 时生效。
+
+Apply
+应用
+
+Apply this change?
+应用这个改动？
+
+Applying changes…
+正在应用改动…
+
 Apps
 应用
+
+Asked to close…
+已请求关闭…
+
+Asking GitHub…
+正在询问 GitHub…
+
+Average on days played
+玩游戏的日子平均
 
 Back
 返回
@@ -153,6 +345,9 @@ Back up after playing
 Back up now
 立即备份
 
+Back up the saves of every game
+备份所有游戏的存档
+
 Back up worlds after playing
 游戏后备份世界
 
@@ -162,26 +357,83 @@ Background
 Background apps
 后台应用
 
+Background colour
+背景颜色
+
+Background picture
+背景图片
+
+Backing up
+正在备份
+
+Backing up…
+正在备份…
+
 Backup
 备份
+
+Backup made.
+备份完成。
+
+Backup restored
+备份已恢复
+
+Backup saved
+备份已保存
 
 Backups
 备份
 
+Before
+之前
+
 Before and after
 之前和之后
+
+Best match
+最佳匹配
 
 Best month
 最佳月份
 
+Beta only
+仅测试版
+
+Big covers, made for a controller (F11)
+大封面，适合手柄（F11）
+
+Biggest
+最大
+
+Blossom
+花朵
+
+Blue
+蓝色
+
+Blur
+模糊
+
 Both
 两者
+
+Bots that fight back
+会还击的机器人
+
+Bots that stand still
+站着不动的机器人
 
 Break reminder
 休息提醒
 
+Brings back games you removed from SleekHub.
+找回你从 SleekHub 移除的游戏。
+
 Brings SleekHub forward, ready to type a game.
 把 SleekHub 移到最前,可直接输入游戏。
+
+Brown
+棕色
 
 Browse
 浏览
@@ -192,20 +444,53 @@ Browse for a program
 Browse modpacks
 浏览整合包
 
+Build the second portal here. The height stays the same.
+在这里建第二个传送门。高度不变。
+
+Build your own
+自己制作
+
+Busy
+忙碌
+
+Buttons, switches and charts.
+按钮、开关和图表。
+
 Can be undone
 可以撤销
 
 Cancel
 取消
 
+Cancelled
+已取消
+
+Cannot be undone from SleekHub
+无法从 SleekHub 撤销
+
+Cannot tell
+无法判断
+
+Captures
+录像
+
+Categories
+类别
+
 Categories, separated by commas
 分类,用逗号分隔
+
+Category
+类别
 
 Change
 更改
 
 Change it
 更改
+
+Change the power plan
+更改电源计划
 
 Change the refresh rate
 更改刷新率
@@ -234,14 +519,68 @@ Check now
 Check prices
 查看价格
 
+Checking for updates…
+正在检查更新…
+
+Checking optional services…
+正在检查可选服务…
+
+Checking optional Windows features…
+正在检查可选的 Windows 功能…
+
+Checking promotions and suggestions…
+正在检查推广和建议…
+
+Checking the power plan…
+正在检查电源计划…
+
+Checking your PC…
+正在检查你的电脑…
+
+Checking…
+正在检查…
+
 Choose
 选择
+
+Choose a background picture
+选择背景图片
+
+Choose a backup
+选择备份
+
+Choose a cover
+选择封面
 
 Choose a folder
 选择文件夹
 
+Choose a Minecraft version.
+选择一个 Minecraft 版本。
+
+Choose a picture
+选择图片
+
+Choose a service
+选择服务
+
 Choose a video
 选择视频
+
+Choose an app
+选择应用
+
+Choose at least half a second
+至少选半秒
+
+Choose at least one day
+至少选一天
+
+Choose at least one launcher
+至少选一个启动器
+
+Choose at least one launcher.
+至少选一个启动器。
 
 Choose cover
 选择封面
@@ -249,10 +588,43 @@ Choose cover
 Choose folder
 选择文件夹
 
+Choose from 1 to 1000.
+请选 1 到 1000。
+
 Choose how long you want to play each week.
 决定每周想玩多久。
 
+Choose Manage, then Files
+选择“管理”，再选“文件”
+
+Choose Manage, then Move game folder
+选择“管理”，再选“移动游戏文件夹”
+
+Choose Prism Launcher
+选择 Prism Launcher
+
+Choose sounds
+选择声音
+
+Choose the game
+选择游戏
+
+Choose the game's program.
+选择游戏的程序。
+
+Choose the other installation first.
+先选另一个安装。
+
+Choose your USB stick or a folder
+选择你的 U 盘或文件夹
+
+Clean
+干净
+
 Clean up
+清理
+
+Cleanup
 清理
 
 Cleanup Center
@@ -264,8 +636,23 @@ Clear
 Clear filters
 清除筛选
 
+Click here and press the keys
+点这里，然后按下按键
+
+Click the box and press the keys. Backspace turns it off.
+点击方框，然后按下按键。Backspace 可关闭。
+
 Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
 点击方框并按下按键。Backspace 可关闭。在 SleekHub 中,Ctrl+K 始终用于搜索。
+
+Click the keyboard, then press your keys.
+点击键盘，然后按你的按键。
+
+Click to start
+点击开始
+
+Click whoever won. Clicking the other one corrects it.
+点击赢家。点另一个可以更正。
 
 Clicks
 点击
@@ -276,17 +663,59 @@ Clips
 Close
 关闭
 
+Close Counter-Strike first
+先关闭 Counter-Strike
+
+Close Prism Launcher first
+先关闭 Prism Launcher
+
 Close results
 关闭结果
+
+Close the game first.
+先关闭游戏。
+
+Close your game first
+先关闭你的游戏
+
+Co-op, Story, Finished
+合作、剧情、已通关
+
+Code copied
+代码已复制
 
 Collapse
 收起
 
+Collapse or expand the sidebar (Ctrl+B)
+收起或展开侧边栏（Ctrl+B）
+
 Color
 颜色
 
+Color as a number
+用数字表示颜色
+
+Colour
+颜色
+
+Colour code
+颜色代码
+
+Colours and background
+颜色和背景
+
 Coming next
 即将免费
+
+Command
+命令
+
+Command copied
+命令已复制
+
+Commands copied
+命令已复制
 
 Compare
 比较
@@ -297,8 +726,17 @@ Compare it with
 Compare your pack with a friend's and get what is missing.
 和朋友的整合包比较,获取缺少的内容。
 
+Comparing again…
+正在重新比较…
+
+Comparing…
+正在比较…
+
 Connection test
 连接测试
+
+Console
+控制台
 
 Continue
 继续
@@ -315,23 +753,65 @@ Copied
 Copy
 复制
 
+Copy address
+复制地址
+
+Copy as commands
+复制为命令
+
 Copy code
 复制代码
+
+Copy for Discord
+复制到 Discord
+
+Copy its code
+复制它的代码
+
+Copy launch options
+复制启动选项
 
 Copy list
 复制列表
 
+Copy the commands
+复制命令
+
 Copy to
 复制到
+
+Copy to a stick
+复制到 U 盘
 
 Copy to another instance
 复制到另一个实例
 
+Copy watch command
+复制观看命令
+
 Copy what is shown
 复制显示的内容
 
+Copying and comparing. Big games take a while.
+正在复制并比对。大游戏需要一些时间。
+
+Copying the modpack…
+正在复制整合包…
+
+Copying…
+正在复制…
+
+Could not be undone
+无法撤销
+
+Could not check everything
+没能全部检查
+
 CPU temperature
 处理器温度
+
+Crashes
+崩溃
 
 Create
 创建
@@ -339,11 +819,23 @@ Create
 Create a restore point first
 先创建还原点
 
+Crosshair code
+准星代码
+
+Crosshair code from a friend or a pro, old or new
+朋友或职业选手的准星代码，新旧都行
+
+Crosshair saved
+准星已保存
+
 Crosshairs
 准星
 
 Crosshairs, practice setups, settings and demos.
 准星、练习、设置和录像。
+
+CurseForge accepted the key.
+CurseForge 接受了密钥。
 
 Cut or shrink
 剪切或压缩
@@ -351,23 +843,59 @@ Cut or shrink
 Cut recordings and shrink them to fit Discord.
 剪切录像并压缩到适合 Discord 的大小。
 
+Cyan
+青色
+
 Dark
 深色
+
+Dark background
+深色背景
 
 Dashboard and monitoring
 主页和监视
 
+Day by day
+按天
+
+Daylight
+白天
+
 Days played
 游玩天数
+
+Days with a game
+玩过游戏的天数
+
+Debloater
+Debloater
 
 Delete
 删除
 
+Delete backup
+删除备份
+
+Delete permanently
+永久删除
+
 Delete the list
 删除列表
 
+Delete the list?
+删除列表？
+
+Delete these files?
+删除这些文件？
+
 Delete this backup
 删除此备份
+
+Delete this backup?
+删除这个备份？
+
+Delete this screenshot?
+删除这张截图？
 
 Delete this server
 删除此服务器
@@ -375,11 +903,32 @@ Delete this server
 Details
 详情
 
+Different version
+不同版本
+
 Difficulty
 难度
 
+Dimension
+维度
+
+Discord with Nitro
+有 Nitro 的 Discord
+
+Discord with Nitro Basic
+有 Nitro Basic 的 Discord
+
+Discord without Nitro
+没有 Nitro 的 Discord
+
 Discover
 发现
+
+Disk activity
+磁盘活动
+
+Dismiss
+关闭
 
 Display settings
 显示设置
@@ -390,14 +939,44 @@ Do not turn off
 Done
 完成
 
+Dot in the middle
+中心点
+
+Down
+下
+
+Download
+下载
+
 Download covers and website icons
 下载封面和网站图标
+
+Download it from its page
+从它自己的页面下载
+
+Downloads
+下载
 
 Drive health
 硬盘健康
 
+Drive or folder
+磁盘或文件夹
+
+Driver
+驱动程序
+
+Drives
+磁盘
+
 Duplicates
 重复文件
+
+Dynamic
+动态
+
+Dynamic quadrant
+动态四分之一
 
 Each one uses memory from the moment you sign in.
 每个应用从你登录起就占用内存。
@@ -405,14 +984,59 @@ Each one uses memory from the moment you sign in.
 Earlier
 更早
 
+Easy
+简单
+
 Edit details
 编辑详情
+
+Ember
+余烬
+
+Emptied the Recycle Bin
+回收站已清空
 
 Empty
 清空
 
+Empty the Recycle Bin?
+清空回收站？
+
+End it
+结束
+
+End it anyway
+仍然结束
+
+End it, losing unsaved work
+结束，未保存的内容会丢失
+
+End this server first
+先结束这个服务器
+
+End this server?
+结束这个服务器？
+
+Ended
+已完结
+
+Enlarged
+已放大
+
+Enter
+进入
+
+Enter a web address such as netflix.com.
+请输入网址，例如 netflix.com。
+
+Episode {n}
+第 {n} 集
+
 Episodes
 剧集
+
+Episodes not loaded yet
+剧集还没加载
 
 Errors
 错误
@@ -438,11 +1062,23 @@ Every 90 minutes
 Every hour
 每小时
 
+Every letter is in use.
+所有盘符都被占用了。
+
+Every pack in the folder
+文件夹里的每个包
+
 Every screenshot from every game in one place.
 所有游戏的所有截图都在一处。
 
 Every second
 每秒
+
+Every try
+每次尝试
+
+Everyone has these
+大家都有这些
 
 Everything
 全部
@@ -450,11 +1086,35 @@ Everything
 Everything checked looks fine.
 检查过的一切都正常。
 
+Everything is listed in the Restore Center.
+全部列在恢复中心里。
+
+Everything is sorted
+全部整理好了
+
+Exact change
+具体改动
+
+Exact changes
+具体改动
+
 Experience
 经验
 
+Fade it into the background
+融入背景
+
 Failed
 失败
+
+Failed, nothing changed
+失败，什么都没改
+
+Failed.
+失败。
+
+Failing
+即将损坏
 
 Favourite
 收藏
@@ -462,8 +1122,14 @@ Favourite
 Favourites
 收藏
 
+Files in this folder
+这个文件夹里的文件
+
 Files nothing needs any more.
 不再需要的文件。
+
+Final
+决赛
 
 Find
 查找
@@ -471,10 +1137,16 @@ Find
 Find a game in your library
 在游戏库中查找游戏
 
+Find a game on Steam
+在 Steam 上找游戏
+
 Find a game on Steam to add
 在 Steam 上查找要添加的游戏
 
 Find a series
+查找剧集
+
+Find a show
 查找剧集
 
 Find an anime
@@ -482,6 +1154,9 @@ Find an anime
 
 Find automatically
 自动查找
+
+Find duplicate files
+查找重复文件
 
 Find duplicates
 查找重复文件
@@ -510,20 +1185,68 @@ Find the bad mod
 Find the games you and your friends all own.
 找出你和朋友都有的游戏。
 
+Find the mod that crashes the game?
+查找让游戏崩溃的模组？
+
 Finding games
 查找游戏
+
+Finding out what is needed…
+正在找出需要什么…
+
+Finding out what they need…
+正在找出它们需要什么…
+
+Finish finding the bad mod first
+先完成对问题模组的查找
+
+Finish in Prism Launcher
+在 Prism Launcher 中完成
+
+Finish the search first
+先完成查找
 
 Finished
 已完成
 
+Finished games
+已通关的游戏
+
+Finished, with problems
+已完成，但有问题
+
 Folder
 文件夹
+
+Follow recoil
+跟随后坐力
+
+Font
+字体
+
+For when the game crashes and nothing says why
+游戏崩溃又看不出原因时
 
 Forget folder
 忘记文件夹
 
+Forget this set
+忘记这一组
+
+Forward
+前进
+
+Found
+已找到
+
+Found automatically
+自动找到
+
 Found on Steam
 在 Steam 上找到
+
+Free
+免费
 
 Free games
 免费游戏
@@ -531,17 +1254,29 @@ Free games
 Free now
 现在免费
 
+Free space
+可用空间
+
 Free up space
 释放空间
 
+Friends see the names and addresses
+朋友能看到名称和地址
+
 From level
 从等级
+
+From Steam's own files on this PC
+来自这台电脑上的 Steam 文件
 
 Full beacon
 完整信标
 
 Full screen
 全屏
+
+Game
+游戏
 
 Game Launcher
 游戏启动器
@@ -555,11 +1290,17 @@ Game news
 Game night
 游戏之夜
 
+Game settings and controls
+游戏设置和操作
+
 Games
 游戏
 
 Games by size
 按大小排列游戏
+
+Games you play show up here
+你玩的游戏会显示在这里
 
 Games, pins, pages and actions
 游戏、固定项、页面和操作
@@ -573,8 +1314,14 @@ Gaming profile
 Gaming profiles
 游戏配置
 
+Gap
+间隙
+
 General
 常规
+
+Get
+获取
 
 Get a key
 获取密钥
@@ -591,8 +1338,53 @@ Get more
 Get Prism Launcher
 获取 Prism Launcher
 
+Get their skin
+获取对方的皮肤
+
+Getting ready
+正在准备
+
+GitHub did not answer in time.
+GitHub 没有及时回应。
+
+Give the game a name.
+给游戏起个名字。
+
+Give the modpack a name.
+给整合包起个名字。
+
+Gives every game its own folder in Videos
+在“视频”里给每个游戏一个文件夹
+
+Go
+前往
+
+Go back
+返回
+
+Go back to the plain look?
+回到朴素外观？
+
+Go back to the previous versions?
+回到之前的版本？
+
+Go back to this
+回到这个
+
+Go back to this backup?
+回到这个备份？
+
+Going back
+返回
+
+Gold
+金色
+
 Good to know
 须知
+
+Got it
+知道了
 
 GPU temperature
 显卡温度
@@ -603,14 +1395,50 @@ Graphics
 Graphics driver
 显卡驱动
 
+Graphite
+石墨
+
+Grass background
+草地背景
+
+Green
+绿色
+
+Grenades refill too.
+手雷也会补满。
+
+Group
+分组
+
+Half an hour
+半小时
+
 Handy extras for your games, Minecraft and this PC.
 适合你的游戏、Minecraft 和这台电脑的实用工具。
+
+Hard
+困难
+
+Health comes back
+生命会恢复
+
+Healthy
+健康
 
 Heat warning
 过热警告
 
 Held right now
 当前按住
+
+Hide the numbers
+隐藏数字
+
+Hide them
+隐藏
+
+Higher risk
+风险较高
 
 Highest
 最高
@@ -624,8 +1452,14 @@ Home
 Host your world for friends without port forwarding.
 无需端口转发即可让朋友进入你的世界。
 
+How about this one?
+这个怎么样？
+
 How big may it be?
 最大可以多大?
+
+How each mod is set up
+每个模组的设置
 
 How fast do you click when it turns green?
 变绿时你点得有多快?
@@ -639,11 +1473,29 @@ How it works
 How to move it
 如何移动
 
+How to use it
+使用方法
+
 How your drives are doing, and when they will be full.
 硬盘状况如何,什么时候会满。
 
+I have
+我有
+
+I have it
+已拥有
+
+I want to hear it too
+我也想听到
+
 Import a modpack file
 导入整合包文件
+
+Import a modpack or instance
+导入整合包或实例
+
+In progress
+进行中
 
 In use
 使用中
@@ -657,23 +1509,77 @@ Include
 Install
 安装
 
+Installation
+安装
+
+Installed
+已安装
+
+Installed by Windows Update
+由 Windows 更新安装
+
+Installed here
+安装在这里
+
+Installed or last updated on this day
+这一天安装或更新
+
+Internet
+互联网
+
+Invite from a friend
+朋友的邀请
+
 Is it your Wi-Fi, your provider or the game?
 是 Wi-Fi、运营商还是游戏的问题?
 
 Is your screen running as fast as it can?
 你的屏幕是否以最高速度运行?
 
+It could not be reinstalled
+无法重新安装
+
 It crashed
 崩溃了
+
+It did not open
+没有打开
+
+It does not work
+没用
+
+It does work
+有用
+
+It goes to the Recycle Bin.
+会移到回收站。
+
+It has no files to download.
+没有可下载的文件。
 
 It is your world
 这是你的世界
 
+It starts with the updates
+带着更新能启动
+
 It works
 正常
 
+Its file is missing
+文件不见了
+
+Its sensors pause too.
+它的传感器也会暂停。
+
+Its size could not be read.
+无法读取大小。
+
 Join
 加入
+
+Join with this invite
+用这个邀请加入
 
 just now
 刚刚
@@ -684,6 +1590,12 @@ Keep an eye on changes
 Keep it off
 保持关闭
 
+Keep my settings of now
+保留我现在的设置
+
+Keep one
+保留一个
+
 Keep running in the notification area
 在通知区域继续运行
 
@@ -693,20 +1605,53 @@ Keep the same aim when you change games.
 Keep your skins together and see them before you wear them.
 把皮肤放在一起,穿上之前先看看。
 
+Kept on this PC only.
+只保存在这台电脑上。
+
 Key conflicts
 按键冲突
+
+Key removed from this PC.
+密钥已从这台电脑删除。
 
 Keyboard
 键盘
 
+Keys
+按键
+
 Keys that worked
 正常的按键
+
+Keys to stop all sounds
+停止所有声音的按键
+
+Lagoon
+潟湖
 
 Language
 语言
 
+Large
+大
+
 Large files
 大文件
+
+Last 3 months
+最近 3 个月
+
+Last 30 days
+最近 30 天
+
+Last 7 days
+最近 7 天
+
+Last played
+上次玩的
+
+Last year
+去年
 
 Later
 更晚
@@ -717,14 +1662,38 @@ Launch options
 Launch options (optional)
 启动选项 (可选)
 
+Launch options copied
+启动选项已复制
+
 Launchers on this PC
 这台电脑上的启动器
+
+Leave
+离开
+
+Leave as it is
+保持不变
+
+Leave everything as it is, so the result is about now.
+保持一切不变，结果就反映现在的情况。
 
 Leave full screen
 退出全屏
 
+Leave it without a key
+不设按键
+
+Leave my modpack as it is
+我的整合包保持不变
+
+Left
+左
+
 Left stick
 左摇杆
+
+Left to get
+还没拿到
 
 Left trigger
 左扳机
@@ -735,6 +1704,9 @@ Left:
 Length
 长度
 
+Length unknown
+时长未知
+
 Less time
 减少时间
 
@@ -744,14 +1716,38 @@ Less while minimised or hidden.
 Library
 游戏库
 
+LibreHardwareMonitor port
+LibreHardwareMonitor 端口
+
+Life used
+磨损
+
 Light
 浅色
+
+Lime
+青柠
+
+Limit removed
+上限已取消
 
 Line
 行
 
+Link saved
+链接已保存
+
 Linked portals
 相连的传送门
+
+List as a picture
+图片形式的列表
+
+List heavy background apps first
+先列出占用大的后台应用
+
+List saved
+列表已保存
 
 Little to clean up
 没什么可清理的
@@ -759,8 +1755,14 @@ Little to clean up
 Load more
 加载更多
 
+Loading…
+正在加载…
+
 Location
 位置
+
+Log copied
+日志已复制
 
 Log file
 日志文件
@@ -786,11 +1788,44 @@ Look inside
 Look now
 现在查看
 
+Looking at apps, features and settings…
+正在查看应用、功能和设置…
+
+Looking at startup apps…
+正在查看启动应用…
+
+Looking at your installations…
+正在查看你的安装…
+
+Looking for games…
+正在查找游戏…
+
+Looking for unused preinstalled apps…
+正在查找没用的预装应用…
+
+Looking for updates…
+正在查找更新…
+
+Looking up the mods…
+正在查询模组…
+
+Looking up the versions…
+正在查询版本…
+
+Looking up your mods…
+正在查询你的模组…
+
+Lost on the way
+途中丢失
+
 Low disk space
 磁盘空间不足
 
 Low risk
 低风险
+
+Made for players only
+仅供播放器使用
 
 Made from
 来源
@@ -801,17 +1836,53 @@ Main screen
 Make a tournament
 创建比赛
 
+Make it
+创建
+
+Make it yours
+变成你的风格
+
 Make teams
 组队
 
 Make the server
 创建服务器
 
+Makes all of SleekHub smaller or bigger.
+让整个 SleekHub 变小或变大。
+
+Making the instance…
+正在创建实例…
+
+Many routers ignore this test
+很多路由器会忽略这个测试
+
 Map
 地图
 
+Mark seen
+标为已看
+
+Marked Finished by you
+被你标为已通关
+
+Marks where every shot hits.
+标出每一枪打在哪里。
+
+Match
+统一
+
+Match 1 mod
+统一 1 个模组
+
 Match a friend
 和朋友保持一致
+
+Match the ticked mods
+统一勾选的模组
+
+Maximise
+最大化
 
 Measure again
 重新测量
@@ -825,6 +1896,12 @@ Measure this moment
 Measure your PC, optimize, and see what it really did.
 测量电脑,优化,再看真正的效果。
 
+Measuring did not work
+测量没有成功
+
+Measuring temporary files…
+正在测量临时文件…
+
 Measuring…
 正在测量…
 
@@ -834,17 +1911,32 @@ Memory
 Memory has room
 内存充足
 
+Memory in use
+已用内存
+
 Memory is nearly full
 内存快满了
+
+Menu
+菜单
 
 Microsoft's documentation
 微软文档
 
+Midnight
+午夜
+
 Minecraft calculator
 Minecraft 计算器
 
+Minecraft is starting with the updates
+Minecraft 带着更新能启动
+
 Minecraft version
 Minecraft 版本
+
+Minimise
+最小化
 
 Minimise SleekHub
 最小化 SleekHub
@@ -852,14 +1944,32 @@ Minimise SleekHub
 Mix fair teams or run a small knockout cup.
 组成公平的队伍,或办一场小型淘汰赛。
 
+Mod list copied
+模组列表已复制
+
 Mod loader
 模组加载器
+
+Mod problems
+模组问题
 
 Mod sets
 模组组合
 
+Mod settings
+模组设置
+
 Mod updates
 模组更新
+
+Monitor
+显示器
+
+Monitoring
+监控
+
+Month
+月
 
 Month by month
 逐月
@@ -870,11 +1980,17 @@ More time
 Most at once
 同时最多
 
+Most downloaded
+下载最多
+
 Most played
 最常玩
 
 Most played games, longest session and best month.
 最常玩的游戏、最长一次和最佳月份。
+
+Most players
+最多玩家数
 
 Mouse
 鼠标
@@ -888,8 +2004,14 @@ Mouse sensitivity
 Move
 移动
 
+Move it
+移动
+
 Move the pointer in here
 把指针移到这里
+
+Move them
+移动
 
 Move this game to another drive
 把这个游戏移到其他硬盘
@@ -900,11 +2022,29 @@ Move to Recycle Bin
 Move to the Recycle Bin
 移到回收站
 
+Moves on to the next episode
+自动进入下一集
+
+Moving…
+正在移动…
+
+Muted
+已静音
+
 My crosshairs
 我的准星
 
 My files
 我的文件
+
+My modpack
+我的整合包
+
+My own picture
+我自己的图片
+
+My server
+我的服务器
 
 Name
 名称
@@ -912,11 +2052,32 @@ Name
 Name (optional)
 名称 (可选)
 
+Name for the copy
+副本名称
+
+Name for this crosshair
+这个准星的名称
+
+Name for this one
+起个名字
+
+Name the mods that are on right now
+给现在开启的模组起个名字
+
+Name, such as Ranked
+名称，例如 Ranked
+
 Names of mods, games and web pages stay as their authors wrote them.
 模组、游戏和网页的名称保持作者所写的样子。
 
 Names the program that holds your PC up.
 找出拖慢电脑的程序。
+
+Needed by a mod you have
+你的某个模组需要它
+
+Needed by the mod you chose
+所选模组需要它
 
 Nether to Overworld
 下界到主世界
@@ -924,8 +2085,17 @@ Nether to Overworld
 Network
 网络
 
+Neutral
+中性
+
 Never
 从未
+
+Never run out of ammo
+弹药永远打不完
+
+Never, as far as SleekHub knows
+据 SleekHub 所知从未
 
 New DPI, if it changes
 新的 DPI (如有变化)
@@ -933,11 +2103,23 @@ New DPI, if it changes
 New games
 新游戏
 
+New key
+新按键
+
 New modpack
 新建整合包
 
+New name
+新名称
+
 New server
 新建服务器
+
+New this month
+本月新增
+
+Newest
+最新
 
 News
 新闻
@@ -951,17 +2133,56 @@ Next (right arrow)
 Next episode
 下一集
 
+Next picture
+下一张图片
+
+No active network connection.
+没有可用的网络连接。
+
+No answer
+没有回应
+
+No app has that name.
+没有这个名字的应用。
+
 No backups of this world yet.
 这个世界还没有备份。
+
+No bots
+没有机器人
+
+No clear trend
+没有明显趋势
 
 No controller found
 没有找到手柄
 
+No crashes in the last 30 days
+最近 30 天没有崩溃
+
+No date yet
+还没有日期
+
+No duplicates over 1 MB.
+没有大于 1 MB 的重复文件。
+
+No episode number found
+没找到集数
+
+No episodes known yet
+还没有剧集信息
+
 No files over 100 MB.
 没有超过 100 MB 的文件。
 
+No freeze time at the start either.
+开局也没有冻结时间。
+
 No game has a profile yet.
 还没有游戏有配置。
+
+No games found
+没有找到游戏
 
 No games found yet
 还没有找到游戏
@@ -972,11 +2193,38 @@ No games match
 No games match.
 没有匹配的游戏。
 
+No installed games with a folder of their own were found.
+没有找到有独立文件夹的已安装游戏。
+
+No large temporary files were found.
+没有找到大的临时文件。
+
 No limit
 无限制
 
+No logs yet. They appear after the game has run once.
+还没有日志。游戏运行一次后就会出现。
+
+No Minecraft installations were found.
+没有找到 Minecraft 安装。
+
+No Minecraft worlds were found.
+没有找到 Minecraft 世界。
+
+No missing, duplicate or conflicting mods found.
+没有缺失、重复或冲突的模组。
+
+No mod loader
+没有模组加载器
+
 No mods installed
 没有安装模组
+
+No mods, plain Minecraft
+没有模组，原版 Minecraft
+
+No more games to suggest
+没有更多游戏可推荐
 
 No more reminders about this one
 不再提醒这个
@@ -984,11 +2232,35 @@ No more reminders about this one
 No notes.
 没有说明。
 
+No opponent, goes through
+没有对手，直接晋级
+
 No pictures match
 没有匹配的图片
 
+No playtime recorded
+没有游戏时间记录
+
+No price
+没有价格
+
+No price right now
+现在没有价格
+
+No reading yet
+还没有读数
+
+No recognised mods
+没有识别出的模组
+
 No recordings found
 没有找到录像
+
+No removed games
+没有已移除的游戏
+
+No router found
+没有找到路由器
 
 No saved servers.
 没有保存的服务器。
@@ -1002,8 +2274,23 @@ No screenshots yet
 No servers yet
 还没有服务器
 
+No single mod is to blame
+没有哪个模组单独有错
+
 No skins yet
 还没有皮肤
+
+No sounds yet
+还没有声音
+
+No top line (T shape)
+没有上方的线（T 形）
+
+No two actions fight over a key here.
+这里没有两个操作抢同一个键。
+
+No updates found.
+没有找到更新。
 
 No worlds yet.
 还没有世界。
@@ -1011,41 +2298,170 @@ No worlds yet.
 Nobody
 没有人
 
+None
+无
+
 None installed.
 没有安装。
+
+None installed. Shaders need a mod such as Iris or OptiFine.
+没有安装。光影需要 Iris 或 OptiFine 这类模组。
+
+None of these can be fetched
+这些都无法获取
 
 None yet.
 还没有。
 
+None yet. You can back up while people play.
+还没有。有人在玩时也可以备份。
+
+Normal
+普通
+
+Not a CS2 demo, or damaged
+不是 CS2 演示，或已损坏
+
+Not added
+未添加
+
 Not available
 不可用
+
+Not checked
+未检查
+
+Not done after all
+其实没有完成
+
+Not every file was added
+不是所有文件都已添加
+
+Not every mod was downloaded
+不是所有模组都已下载
+
+Not filling up
+不会变满
+
+Not now
+以后再说
+
+Not out yet
+尚未推出
+
+Not played this week
+本周没玩
 
 Not played yet
 还没玩过
 
+Not reported
+未报告
+
+Not right now
+现在不行
+
+Not saved yet
+尚未保存
+
+Not started
+未启动
+
+Not supported
+不支持
+
+Not today
+今天不要
+
+Not yet
+还没有
+
 Notes
 备注
+
+Nothing big, but this may play a part
+问题不大，但可能有影响
+
+Nothing changed since the last look
+和上次相比没有变化
+
+Nothing could be added by itself
+没有能自动添加的
+
+Nothing else uses this key.
+没有别的功能使用这个键。
+
+Nothing finished yet
+还没有通关的
+
+Nothing found that fits.
+没有找到合适的。
 
 Nothing has changed.
 没有变化。
 
+Nothing has to be downloaded.
+不需要下载任何东西。
+
 Nothing here
 这里什么都没有
+
+Nothing in this time.
+这段时间没有。
+
+Nothing is airing
+没有正在播出的
+
+Nothing is being given away at the moment.
+现在没有免费赠送。
+
+Nothing is chosen yet
+还没有选择
+
+Nothing is coming up
+没有即将推出的
+
+Nothing is older than 30 days
+没有超过 30 天的
 
 Nothing matches.
 没有匹配的内容。
 
+Nothing new to copy
+没有新内容要复制
+
 Nothing on your wishlist yet
 愿望单还是空的
+
+Nothing optional opens at sign-in.
+登录时没有打开多余的东西。
+
+Nothing planned
+没有计划
+
+Nothing played
+没有玩
+
+Nothing played this week yet.
+本周还没玩过。
 
 Nothing recorded in this time
 这段时间没有记录
 
+Nothing recorded this month yet
+本月还没有记录
+
 Nothing recorded this year yet
 今年还没有记录
 
+Nothing recorded yet
+还没有记录
+
 Nothing selected
 未选择任何内容
+
+nothing set
+未设置
 
 Nothing starts with Windows.
 没有随 Windows 启动的程序。
@@ -1053,14 +2469,41 @@ Nothing starts with Windows.
 Nothing to change
 无需更改
 
+Nothing to continue yet
+还没有可继续的
+
+Nothing to open
+没有可打开的
+
+Nothing to pick from
+没有可选的
+
 Nothing to remove here.
 这里没有可移除的内容。
+
+Nothing was added
+没有添加任何东西
+
+Nothing was changed
+没有改动任何东西
+
+Nothing was copied
+没有复制任何东西
+
+Nothing was saved.
+没有保存任何东西。
 
 Notifications
 通知
 
 Now
 现在
+
+now
+现在
+
+Now!
+就是现在！
 
 Number of items
 物品数量
@@ -1071,17 +2514,59 @@ Number of teams
 Off
 关
 
+Off, but possible
+关闭，但可以开启
+
 Offer beta and alpha versions
 提供测试版和早期版本
+
+Ok
+好
+
+Olive
+橄榄色
+
+On
+开
+
+On a break
+休息中
+
+One copy stays
+保留一份
+
+One name on each line.
+每行一个名字。
+
+Only cuts
+仅剪切
+
+Only for people who know they need it.
+仅适合知道自己需要的人。
+
+Only one of you is missing these
+你们中只有一人没有这些
 
 Only players I allow
 仅限我允许的玩家
 
+Only players I allow can join (whitelist)
+只有我允许的玩家（whitelist）
+
 Only promotions
 仅推广内容
 
+Only SSDs report this.
+只有 SSD 会报告这个。
+
+Only they have
+只有对方有
+
 Only what can be undone
 仅可撤销的内容
+
+Only you have
+只有你有
 
 Open
 打开
@@ -1089,14 +2574,35 @@ Open
 Open a friend's list
 打开朋友的列表
 
+Open a friend's mod list
+打开朋友的模组列表
+
+Open a theme
+打开主题
+
+Open both
+两个都打开
+
 Open Cleanup
 打开清理
 
 Open folder
 打开文件夹
 
+Open game page
+打开游戏页面
+
+Open Get mods to find some on Modrinth and CurseForge.
+打开“获取模组”，在 Modrinth 和 CurseForge 上查找。
+
+Open in my player
+用我的播放器打开
+
 Open in player
 在播放器中打开
+
+Open in Prism
+在 Prism 中打开
 
 Open in Steam
 在 Steam 中打开
@@ -1107,8 +2613,14 @@ Open in the Photos app
 Open in your browser
 在浏览器中打开
 
+Open in your own player
+用你自己的播放器打开
+
 Open it
 打开
+
+Open it in Steam
+在 Steam 中打开
 
 Open its page
 打开它的页面
@@ -1125,6 +2637,9 @@ Open library
 Open on
 打开时显示
 
+Open page
+打开页面
+
 Open Prism
 打开 Prism
 
@@ -1137,11 +2652,17 @@ Open Sleek Host
 Open SleekHub
 打开 SleekHub
 
+Open the game in the EA app
+在 EA 应用中打开游戏
+
 Open the instances folder
 打开实例文件夹
 
 Open the mods folder
 打开模组文件夹
+
+Open the monitor
+打开监控
 
 Open the save folder
 打开存档文件夹
@@ -1158,14 +2679,59 @@ Open world folder
 Open your launchers at a set time so games update.
 在设定的时间打开启动器,让游戏更新。
 
+Opening the new version…
+正在打开新版本…
+
+Opens in your browser
+在浏览器中打开
+
+Opens the shop page in your browser
+在浏览器中打开商店页面
+
+Opens the shop's page in your browser
+在你的浏览器中打开商店的页面
+
+Opens the show's page on AniList
+打开该剧的 AniList 页面
+
+Opens the show's page on TVmaze
+打开该剧的 TVmaze 页面
+
 Opens when you sign in
 登录时打开
+
+Optimizer
+优化
 
 Optional pages
 可选页面
 
 Optional services
 可选服务
+
+or another of yours
+或你的其他名字
+
+Or pick one
+或者选一个
+
+Or type a player's name, yours too
+或输入玩家名，你自己的也行
+
+Orange
+橙色
+
+Other
+其他
+
+Other games Windows knows about
+Windows 知道的其他游戏
+
+Outline
+描边
+
+Output
+输出
 
 Overview
 概览
@@ -1182,8 +2748,20 @@ Packs
 Page
 页面
 
+Paper
+纸
+
 Paste
 粘贴
+
+Paste a crosshair code
+粘贴准星代码
+
+Paste it into the game's console to watch this demo
+粘贴到游戏控制台来观看这个演示
+
+Paste the invite here, or the whole message it came in.
+在这里粘贴邀请，或整条消息。
 
 Paste your API key
 粘贴你的 API 密钥
@@ -1194,17 +2772,35 @@ Pause while hidden
 PC Optimizer
 电脑优化
 
+Peaceful
+和平
+
 Per day
 每天
 
 Performance Monitor
 性能监视器
 
+Pick a game for me
+帮我选个游戏
+
 Pick for me
 帮我选
 
 Pick for us
 帮我们选
+
+Pick one yourself below.
+在下面自己选一个。
+
+Pick the new place
+选择新位置
+
+Picture
+图片
+
+Picture saved
+图片已保存
 
 Pictures, description and versions
 图片、说明和版本
@@ -1215,11 +2811,29 @@ Pin a website or app
 Pin website
 固定网站
 
+Pink
+粉色
+
 Pinned
 已固定
 
+Pinned app
+固定的应用
+
+Pinned website
+固定的网站
+
+Plain look
+朴素外观
+
+Plain Minecraft, no mods
+原版 Minecraft，没有模组
+
 Planned
 计划看
+
+Platform
+平台
 
 Play
 开始游戏
@@ -1233,8 +2847,14 @@ Play together
 Played
 已玩
 
+Played this week
+本周玩过
+
 Played {0}
 已玩 {0}
+
+Player's name
+玩家名
 
 Players
 玩家
@@ -1251,6 +2871,9 @@ Playtime
 Playtime tracking is off
 游戏时间记录已关闭
 
+Port
+端口
+
 Portal coordinates, stacks, levels, fuel and beacons.
 传送门坐标、堆叠、等级、燃料和信标。
 
@@ -1260,11 +2883,29 @@ Power plan
 Power plan while playing
 游戏时的电源计划
 
+Power saver is on
+省电模式已开启
+
 Practice
 练习
 
+Practice file added
+练习文件已添加
+
+Press Change drive
+按“更改驱动器”
+
+Press Ctrl+V in Discord to send it.
+在 Discord 中按 Ctrl+V 发送。
+
 Press F2 in Minecraft to take one.
 在 Minecraft 中按 F2 截图。
+
+Press Move install folder
+按“移动安装文件夹”
+
+Press Move next to Installation
+按“安装”旁边的“移动”
 
 Press the keys
 请按下按键
@@ -1275,14 +2916,56 @@ Previous
 Previous (left arrow)
 上一张 (左箭头)
 
+Previous picture
+上一张图片
+
+Previous versions are back
+之前的版本已恢复
+
+Price not checked yet
+价格尚未检查
+
+Prism Launcher was not found
+没有找到 Prism Launcher
+
+Prism's default
+Prism 默认
+
+Probably part of it
+可能是原因之一
+
 Processor
 处理器
+
+Processor while idle
+空闲时的处理器
+
+Profile
+配置
+
+Program
+程序
+
+Program or link
+程序或链接
 
 Programs
 程序
 
+Programs running
+正在运行的程序
+
+Programs that open when you sign in.
+登录时打开的程序。
+
+Progress changed
+进度已更改
+
 Promotions
 推广
+
+Put back
+放回
 
 Put it into every modpack
 放入每个整合包
@@ -1290,26 +2973,56 @@ Put it into every modpack
 Put Sleek Host into every modpack
 把 Sleek Host 放入每个整合包
 
+Quarter-finals
+四分之一决赛
+
 Quick Optimize
 快速优化
 
 Quit
 退出
 
+Reached
+已获得
+
+Reaction field
+反应区
+
 Reaction test
 反应测试
+
+Read
+读取
 
 Read it
 阅读
 
+Read the world again
+重新读取世界
+
 Read what is new before you update.
 更新前先看看有什么新内容。
+
+Reading Minecraft's versions…
+正在读取 Minecraft 版本…
+
+Reading your installations…
+正在读取你的安装…
 
 Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
 读取传感器的次数减半,关闭动画,内存中保留更少图片,隐藏时更早休息。
 
+Ready
+就绪
+
 Ready to play
 可以开始玩
+
+Real size
+实际大小
+
+Recent
+最近
 
 Recent games
 最近的游戏
@@ -1320,17 +3033,29 @@ Recently added
 Recently played
 最近玩过
 
+Recently updated
+最近更新
+
 Recommended
 推荐
 
 Recycle Bin
 回收站
 
+Recycle Bin emptied
+回收站已清空
+
+Red
+红色
+
 Reduce motion
 减少动画
 
 Refresh
 刷新
+
+Refresh rate
+刷新率
 
 Refresh rate now
 当前刷新率
@@ -1347,6 +3072,9 @@ Remind me
 Remove
 移除
 
+Remove from favourites
+从收藏中移除
+
 Remove from SleekHub
 从 SleekHub 移除
 
@@ -1359,8 +3087,17 @@ Remove this limit
 Removed games
 已移除的游戏
 
+Removing the copy…
+正在删除副本…
+
 Rename
 重命名
+
+Replace
+替换
+
+Reports a second
+每秒报告数
 
 Reset
 重置
@@ -1371,6 +3108,9 @@ Resolution
 Resource packs
 资源包
 
+Restart Windows to finish.
+重启 Windows 以完成。
+
 Restore
 还原
 
@@ -1380,11 +3120,23 @@ Restore as new world
 Restore Center
 还原中心
 
+Restoring
+正在恢复
+
+Restoring…
+正在恢复…
+
+Reversible
+可还原
+
 Review
 查看
 
 Review and apply
 查看并应用
+
+Right
+右
 
 Right stick
 右摇杆
@@ -1395,8 +3147,26 @@ Right trigger
 Right:
 右:
 
+Room for years
+够用好几年
+
+Rose
+玫瑰
+
+Rounds of an hour
+一小时的回合
+
+Run
+运行
+
+Running
+运行中
+
 Running programs
 正在运行的程序
+
+Running, nobody on it
+运行中，没有人在线
 
 Safety
 安全
@@ -1407,6 +3177,12 @@ Same as before
 Same as Windows
 与 Windows 相同
 
+Same quality
+相同画质
+
+Sand background
+沙地背景
+
 Save
 保存
 
@@ -1415,6 +3191,9 @@ Save a backup
 
 Save a copy
 保存副本
+
+Save a SleekHub backup
+保存 SleekHub 备份
 
 Save as a picture
 保存为图片
@@ -1434,8 +3213,44 @@ Save picture
 Save the file
 保存文件
 
+Save the mod list as a picture
+把模组列表存为图片
+
+Save the modpack
+保存整合包
+
+Save this crosshair
+保存这个准星
+
+Save this modpack as one file for friends
+把这个整合包存成一个文件给朋友
+
+Save this theme
+保存这个主题
+
+Save this view
+保存当前样子
+
+Save your game list
+保存你的游戏列表
+
+Save your mod list
+保存你的模组列表
+
+Saved
+已保存
+
+Saved. It counts from the next start
+已保存。下次启动生效
+
 Saves
 存档
+
+Saves restored
+存档已恢复
+
+Saving and stopping
+正在保存并停止
 
 Scaling
 缩放
@@ -1449,14 +3264,23 @@ Scan again
 Scan finished
 扫描完成
 
+Scan for games
+扫描游戏
+
 Scan now
 立即扫描
 
 Scan when SleekHub opens
 打开 SleekHub 时扫描
 
+Scans and explains. Nothing changes until you confirm.
+扫描并说明。你确认之前什么都不会改。
+
 Screen check
 屏幕检查
+
+Screenshot copied
+截图已复制
 
 Screenshots
 截图
@@ -1482,8 +3306,29 @@ Search installed apps
 Search installed mods
 搜索已安装的模组
 
+Search results
+搜索结果
+
+Search screenshots
+搜索截图
+
+Search shortcut
+搜索快捷键
+
+Search SleekHub
+在 SleekHub 中搜索
+
+Season
+季
+
+Season seen
+整季已看
+
 See a world from above without opening the game.
 不打开游戏就能从上方查看世界。
+
+See background apps
+查看后台应用
 
 See how much memory each modpack should have.
 查看每个整合包需要多少内存。
@@ -1494,8 +3339,29 @@ See this world from above
 See what is filling your drive
 查看是什么占满了硬盘
 
+See what is using it
+查看是什么在占用
+
 See what was installed or updated since your PC ran well.
 查看电脑正常以来安装或更新了什么。
+
+See where grenades go
+看手雷飞向哪里
+
+See whether this pack has enough
+看看这个整合包够不够用
+
+See which mods are ready for another Minecraft version
+看看哪些模组支持另一个 Minecraft 版本
+
+See-through cards
+透明卡片
+
+Seen
+已看
+
+Segoe UI (usual)
+Segoe UI（默认）
 
 Select
 选择
@@ -1512,6 +3378,9 @@ Select none
 Select older than 30 days
 选择 30 天前的
 
+Semi-finals
+半决赛
+
 Send
 发送
 
@@ -1523,6 +3392,9 @@ Sensors
 
 Series
 剧集
+
+Server list
+服务器列表
 
 Server maker
 服务器制作
@@ -1539,6 +3411,18 @@ Session summaries
 Set a limit
 设置限制
 
+Set a limit for all games
+为所有游戏设置上限
+
+Set in Steam now
+现在已在 Steam 中设置
+
+Set name
+设置名称
+
+Set the Minecraft version first
+先设置 Minecraft 版本
+
 Set these in Windows
 在 Windows 中设置
 
@@ -1551,6 +3435,12 @@ Set your price
 Settings
 设置
 
+Settings did not open
+设置没有打开
+
+Settings saved
+设置已保存
+
 Shaders
 光影
 
@@ -1560,14 +3450,26 @@ Share
 Share my list
 分享我的列表
 
+Share this modpack
+分享这个整合包
+
+Share your game list
+分享你的游戏列表
+
 Shortcut that works anywhere
 随处可用的快捷键
+
+Should be 0%
+应该是 0%
 
 Show
 显示
 
 Show as a list
 以列表显示
+
+Show bullet impacts
+显示弹着点
 
 Show file
 显示文件
@@ -1596,11 +3498,29 @@ Show more
 Show on Home
 在主页显示
 
+Show others
+显示其他
+
 Show removed games
 显示已移除的游戏
 
 Show the file
 显示文件
+
+Show the log
+显示日志
+
+Show the numbers
+显示数字
+
+Show them
+显示
+
+Shows the flight path and a small picture of where it lands.
+显示飞行路线和落点的小图。
+
+Shows what is waiting
+显示等待中的内容
 
 Shut down
 关机
@@ -1611,8 +3531,41 @@ Shut down or sleep after a time, a download or your game.
 Single games
 单个游戏
 
+Single items
+单个物品
+
+Size
+大小
+
 Skins
 皮肤
+
+Sky
+天空
+
+Sky background
+天空背景
+
+Slate
+板岩
+
+Sleek Host was not added
+没有添加 Sleek Host
+
+Sleek Host was not removed
+没有移除 Sleek Host
+
+SleekHub cannot tell whether it started
+SleekHub 无法判断是否已启动
+
+SleekHub found nothing worth touching.
+SleekHub 没有找到值得改动的。
+
+SleekHub is on your stick
+SleekHub 已在你的 U 盘上
+
+SleekHub is still counting its playtime.
+SleekHub 还在记录游戏时间。
 
 SleekHub on your PC
 你电脑上的 SleekHub
@@ -1620,14 +3573,50 @@ SleekHub on your PC
 SleekHub updates
 SleekHub 更新
 
+SleekHub was not copied
+SleekHub 没有复制
+
+SleekHub was not updated
+SleekHub 没有更新
+
+SleekHub will not delete this
+SleekHub 不会移除它
+
+SleekHub's own
+SleekHub 自带的
+
 Sleep
 睡眠
+
+Slower uses less processor time.
+慢一点更省处理器。
+
+Slower, for longer battery life.
+较慢，电池更耐用。
+
+Small
+小
+
+So your own grenades do not end the round.
+这样你自己的手雷不会结束回合。
+
+Some files could not be put back
+有些文件无法放回
 
 Some trade-offs
 有一些缺点
 
 Something went wrong
 出了点问题
+
+Sort by
+排序方式
+
+Sort into folders
+分类到文件夹
+
+Soundboard
+音效板
 
 Space
 空间
@@ -1638,8 +3627,23 @@ Space in use, day by day
 Stacks and fuel
 堆叠和燃料
 
+Stacks of 16
+每组 16 个
+
+Stacks of 64
+每组 64 个
+
+Star a game and it shows up here
+给游戏加星标，它就会显示在这里
+
 Start
 启动
+
+Start episode 1
+开始第 1 集
+
+Start from one of these
+从这些里选一个开始
 
 Start minimised
 启动时最小化
@@ -1647,13 +3651,37 @@ Start minimised
 Start over
 重新开始
 
+Start the copy again
+再次启动副本
+
 Start the game
 启动游戏
+
+Start the keyboard over
+键盘重新开始
+
+Start the mouse over
+鼠标重新开始
 
 Start watching
 开始观看
 
 Start with Windows
+随 Windows 启动
+
+Starting
+正在启动
+
+Starting the copy…
+正在启动副本…
+
+Starting…
+正在启动…
+
+Starts with
+随它启动
+
+Starts with Windows
 随 Windows 启动
 
 Startup
@@ -1662,11 +3690,38 @@ Startup
 Startup apps
 启动应用
 
+Static
+静态
+
+Static quadrant
+静态四分之一
+
+Static square
+静态方形
+
+Status
+状态
+
+Steam account
+Steam 账户
+
+Steam did not open
+Steam 没有打开
+
 Stick drift
 摇杆漂移
 
+Still running
+仍在运行
+
+Still running from before
+之前的仍在运行
+
 Stop
 停止
+
+Stop all
+全部停止
 
 Stop and put all mods back
 停止并还原所有模组
@@ -1674,14 +3729,56 @@ Stop and put all mods back
 Stop starting
 停止启动
 
+Stop the server first
+先停止服务器
+
+Stop the server?
+停止服务器？
+
+Stopped
+已停止
+
+Stopped by an error.
+因错误停止。
+
+Stopped by you
+已被你停止
+
+Stopped early
+提前停止
+
+Stopped.
+已停止。
+
+Stopped. Nothing was left behind.
+已停止。没有留下任何东西。
+
+Stopping
+正在停止
+
 Storage
 存储
 
 Storage map
 存储地图
 
+Store app
+商店应用
+
 Store apps
 商店应用
+
+Store apps in the background
+后台商店应用
+
+Store apps that may run while closed.
+关闭后仍可运行的商店应用。
+
+Store apps, in Windows Settings
+商店应用，在 Windows 设置中
+
+Strength
+强度
 
 Strong
 强
@@ -1689,8 +3786,38 @@ Strong
 Style
 样式
 
+Subject
+主题
+
+Surface
+表面
+
+Switch
+切换
+
+Switch list
+切换列表
+
+Switched on for
+已开启
+
 System health
 系统状态
+
+System Restore did not open
+系统还原没有打开
+
+Take it off the board
+从板上取下
+
+Take its colours
+采用它的颜色
+
+Take SleekHub along
+带上 SleekHub
+
+Teal
+青绿色
 
 Teams and tournaments
 队伍和比赛
@@ -1698,11 +3825,17 @@ Teams and tournaments
 Tell me about
 通知我
 
+Tell me about any sale
+所有优惠都提醒
+
 Tell me about new episodes
 有新剧集时通知我
 
 Tell me about sales
 有折扣时通知我
+
+Temperature
+温度
 
 Temporary files
 临时文件
@@ -1719,8 +3852,332 @@ Test your gear
 Testing…
 正在测试…
 
+Tests the updates on a copy of the modpack
+在整合包的副本上测试更新
+
+Text
+文字
+
+That does not look like Prism Launcher
+这不像是 Prism Launcher
+
+That file does not exist.
+那个文件不存在。
+
+That folder cannot be used
+那个文件夹不能用
+
+That installation could not be read.
+无法读取那个安装。
+
+That is not a Minecraft version
+那不是 Minecraft 版本
+
+That is not a price
+那不是价格
+
+That is the key it has now.
+它本来就是这个键。
+
+That number of players cannot be used
+那个玩家数不能用
+
+That port cannot be used
+那个端口不能用
+
+That was a guess
+这是猜的
+
+The address was not copied
+地址没有复制
+
+The backup is in the Recycle Bin.
+备份在回收站里。
+
+The backup was not deleted
+备份没有删除
+
+The backup was not saved
+备份没有保存
+
+The buy menu stays open the whole round.
+购买菜单整个回合都开着。
+
+The chosen output, not connected now
+选中的输出，现在未连接
+
+The clipboard is busy
+剪贴板正忙
+
+The console shows what the server says once it starts.
+服务器运行后，控制台会显示它的消息。
+
+The controller did not answer
+手柄没有回应
+
+The copy did not start
+副本没有启动
+
+The copy is in the Recycle Bin.
+副本在回收站里。
+
+The copy was not deleted
+副本没有删除
+
+The copy was not made
+副本没有创建
+
+The copy was not renamed
+副本没有重命名
+
+The demo was not deleted
+演示没有删除
+
+The demo was not renamed
+演示没有重命名
+
+The end date is on its page
+结束日期在它的页面上
+
+The episodes could not be loaded yet.
+剧集还无法加载。
+
+The file goes to the Recycle Bin.
+文件会移到回收站。
+
+The file itself is still there.
+文件本身还在。
+
+The folder did not open
+文件夹没有打开
+
+The game I played last
+我最近玩的游戏
+
+The key was not changed
+按键没有更改
+
+The key was not put back
+按键没有恢复
+
+The limit was not saved
+上限没有保存
+
+The list could not be read
+无法读取列表
+
+The list was not copied
+列表没有复制
+
+The list was not saved
+列表没有保存
+
+The log did not open
+日志没有打开
+
+The log does not say which mod it was.
+日志没有说明是哪个模组。
+
+The missing mods were not added
+缺少的模组没有添加
+
+The modpack's page did not open
+整合包页面没有打开
+
+The mods were not changed
+模组没有更改
+
+The mods were not matched
+模组没有统一
+
+The mods were not put back
+模组没有恢复
+
+The page did not open
+页面没有打开
+
+The picture did not open
+图片没有打开
+
+The picture was not copied
+图片没有复制
+
+The picture was not marked
+图片没有标记
+
+The picture was not saved
+图片没有保存
+
+The picture was not used
+图片没有使用
+
+The practice file was not written
+练习文件没有写入
+
+The Recycle Bin did not open
+回收站没有打开
+
+The Recycle Bin was not emptied
+回收站没有清空
+
+The report names no usual cause.
+报告中没有常见原因。
+
+The same
+相同
+
+The saves were not backed up
+存档没有备份
+
+The saves were not restored
+存档没有恢复
+
+The scan did not finish
+扫描没有完成
+
+The scan stopped
+扫描已停止
+
+The screenshot was not deleted
+截图没有删除
+
+The server did not start
+服务器没有启动
+
+The server does not stop
+服务器停不下来
+
+The server was not deleted
+服务器没有删除
+
+The server was not ended
+服务器没有结束
+
+The setting was not changed
+设置没有更改
+
+The setting was not put back
+设置没有恢复
+
+The settings did not open
+这些设置没有打开
+
+The settings were not changed
+这些设置没有更改
+
+The settings were not saved
+这些设置没有保存
+
+The show did not open
+剧集没有打开
+
+The site no longer lists it.
+网站已不再列出它。
+
+The skin was not deleted
+皮肤没有删除
+
+The skin was not renamed
+皮肤没有重命名
+
+The Store did not open
+商店没有打开
+
+The theme was not opened
+主题没有打开
+
+The theme was not saved
+主题没有保存
+
+The two were not compared
+两者没有比较
+
+The update stopped
+更新已停止
+
+The updates break this modpack
+更新会弄坏这个整合包
+
+The usual speakers
+平常的扬声器
+
+The video did not open
+视频没有打开
+
+The video was not copied
+视频没有复制
+
+The video was not saved
+视频没有保存
+
+The videos are back where they were
+视频已回到原处
+
+The world was not backed up
+世界没有备份
+
+The world was not restored
+世界没有恢复
+
 Theme
 主题
+
+Theme applied
+主题已应用
+
+Theme saved
+主题已保存
+
+Themes
+主题
+
+There are no mods to check
+没有可检查的模组
+
+There are no mods to show
+没有可显示的模组
+
+There are no videos in this folder.
+这个文件夹里没有视频。
+
+There is no game that all of you own.
+没有你们都拥有的游戏。
+
+There is no place to put them yet
+还没有地方放它们
+
+There is nothing to compare
+没有可比较的
+
+There is nothing to save yet
+还没有可保存的
+
+They come in
+它们出现在
+
+They look for updates by themselves.
+它们会自己查找更新。
+
+Thickness
+粗细
+
+This cannot be installed here
+这里无法安装它
+
+This cannot be undone from SleekHub.
+无法从 SleekHub 撤销。
+
+This drive does not report it.
+这个磁盘不报告它。
+
+This file is no longer there.
+这个文件已经不在了。
+
+this installation
+这个安装
+
+This instance has none
+这个实例没有
 
 This language is not complete yet. What is missing shows in English.
 这种语言尚未全部完成。缺少的部分显示为英语。
@@ -1728,14 +4185,32 @@ This language is not complete yet. What is missing shows in English.
 This PC
 这台电脑
 
+This picture has no strong colour
+这张图片没有鲜明的颜色
+
 This week
 本周
 
 Tick all but the oldest
 勾选除最旧以外的所有文件
 
+Tick something to copy.
+勾选要复制的内容。
+
+Time
+时间
+
+Time played
+游玩时间
+
+To get by hand
+需要手动获取
+
 To level
 到等级
+
+To smelt them all you need
+要全部熔炼，你需要
 
 To the internet
 到互联网
@@ -1743,8 +4218,26 @@ To the internet
 To your router
 到你的路由器
 
+Today
+今天
+
+Tomorrow
+明天
+
+Too early
+太早
+
+Too early to say
+现在下结论还太早
+
+Tool
+工具
+
 Tools
 工具
+
+Top and left
+上和左
 
 Total
 总计
@@ -1755,17 +4248,32 @@ Track playtime
 Try again
 重试
 
+Try the updates
+试试更新
+
+Try them first
+先试试
+
 Turn a modpack into a server for your friends.
 把整合包变成给朋友用的服务器。
 
 Turn it back on
 重新打开
 
+Turn off
+关闭
+
 Turn off later
 稍后关机
 
+Turn on
+开启
+
 Turn this mod on or off
 打开或关闭此模组
+
+Turned off in Task Manager
+已在任务管理器中关闭
 
 Turns off page and hover animations.
 关闭页面和悬停动画。
@@ -1773,26 +4281,95 @@ Turns off page and hover animations.
 Twice a second
 每秒两次
 
+Two hours
+两小时
+
+Type a command, such as op Steve
+输入命令，例如 op Steve
+
+Type a game's name and press Enter to play it
+输入游戏名，按 Enter 开始玩
+
+Type a whole number above 0.
+请输入大于 0 的整数。
+
+Type whole numbers.
+请输入整数。
+
+Under 1 ms
+不到 1 毫秒
+
 Under a minute
+不到一分钟
+
+Under a minute left
 不到一分钟
 
 Undo
 撤销
 
+Undo earlier changes in the Restore Center
+在恢复中心撤销以前的改动
+
 Undo everything
 全部撤销
+
+Undone
+已撤销
+
+Undone, restart Windows to finish
+已撤销，请重启 Windows
+
+Ungrouped
+未分组
+
+Uninstall in Epic
+在 Epic 中卸载
+
+Uninstall in itch
+在 itch 中卸载
+
+Uninstall in Steam
+在 Steam 中卸载
+
+Uninstall in Windows
+在 Windows 中卸载
 
 Uninstalled
 已卸载
 
+Unknown
+未知
+
+Unknown map
+未知地图
+
+unknown version
+未知版本
+
 Untick all
 取消全部勾选
+
+Unused apps and promotions with little downside
+没用的应用和推广，几乎没有坏处
+
+Up
+上
+
+Up  Down
+上  下
+
+Up to date
+已是最新
 
 Upcoming
 即将播出
 
 Update
 更新
+
+Update 1 mod?
+更新 1 个模组？
 
 Update all
 全部更新
@@ -1803,11 +4380,23 @@ Update everything
 Update in Prism
 在 Prism 中更新
 
+Update Minecraft mods
+更新 Minecraft 模组
+
+Update my modpack
+更新我的整合包
+
 Update night
 更新之夜
 
 Update speed
 更新速度
+
+Update waiting
+有更新
+
+Update {n} mods?
+更新 {n} 个模组？
 
 Updates
 更新
@@ -1818,8 +4407,17 @@ Updates and data
 Updates and patch notes for the games you own.
 你拥有的游戏的更新和补丁说明。
 
+Updates by itself once it is open
+打开时会自动更新
+
 Updates only
 仅更新
+
+Updating your modpack…
+正在更新你的整合包…
+
+Updating…
+正在更新…
 
 Use
 使用
@@ -1830,11 +4428,23 @@ Use a controller
 Use fewer resources
 减少资源占用
 
+Use it
+使用
+
+Use the form 1.21.1.
+请用 1.21.1 这种格式。
+
 Use this
 使用这个
 
+Used
+已用
+
 Using a lot right now
 当前占用很高
+
+Usually needed to join their world.
+进入他们的世界通常需要它。
 
 Version
 版本
@@ -1842,14 +4452,44 @@ Version
 Versions that fit
 适用的版本
 
+Very large
+非常大
+
+Very likely
+很有可能
+
 Vibration
 振动
+
+View
+查看
+
+Violet
+紫罗兰
 
 Visible
 可见
 
+Volume
+音量
+
+Wait a moment
+请稍等
+
+Wait for green
+等绿色
+
+Waiting
+等待中
+
 Waiting on Steam
 Steam 中等待的更新
+
+Waiting…
+正在等待…
+
+Warning
+警告
 
 Warnings and errors
 警告和错误
@@ -1878,6 +4518,12 @@ Wear it
 Website
 网站
 
+Websites and apps you pin show up here
+你固定的网站和应用会显示在这里
+
+Websites open in your default browser.
+网站会在默认浏览器中打开。
+
 What changed
 更改内容
 
@@ -1890,17 +4536,47 @@ Epic 和 Steam 正在赠送的游戏。
 What mod updates change
 模组更新改了什么
 
+What should it be like?
+想要什么样子？
+
+What SleekHub does when you start this game
+启动这个游戏时 SleekHub 做什么
+
 What to do
 做什么
+
+What to play tonight
+今晚玩什么
+
+What to try
+可以试什么
+
+What you get
+你会得到什么
+
+What you have on Steam and what is left.
+你在 Steam 上有什么，还剩什么。
 
 What's new
 新增内容
 
+Wheel click
+滚轮点击
+
+Wheel up / down
+滚轮上 / 下
+
 When
 什么时候
 
+When a newly installed game is added.
+有新安装的游戏加入时。
+
 When I close my game
 我关闭游戏时
+
+When Steam has finished downloading
+Steam 下载完成时
 
 Where are this game's saves?
 这个游戏的存档在哪里?
@@ -1911,20 +4587,38 @@ Where are you with this game?
 Where do you watch it?
 你在哪里看?
 
+Where it plays
+在哪里播放
+
+Where it was first shown
+最早播出的地方
+
 Which launchers
 哪些启动器
 
 Which version do you play?
 你玩哪个版本?
 
+White
+白色
+
 Who is coming?
 谁会来?
+
+Why did it crash?
+为什么崩溃？
 
 Why is it slow?
 为什么这么慢?
 
+Why it is listed
+为什么在列表里
+
 Will it update?
 能更新吗?
+
+Win + Alt + Print Screen takes one with the Xbox Game Bar.
+Win + Alt + Print Screen 会用 Xbox Game Bar 截图。
 
 Window and startup
 窗口和启动
@@ -1932,11 +4626,35 @@ Window and startup
 Windows Debloater
 Windows 精简
 
+Windows did not allow this
+Windows 不允许这样做
+
+Windows did not end it.
+Windows 没有结束它。
+
+Windows did not hand out this list.
+Windows 没有给出这个列表。
+
 Windows features
 Windows 功能
 
+Windows lists no drives here.
+Windows 在这里没有显示磁盘。
+
+Windows Settings did not open
+Windows 设置没有打开
+
+Windows settings that matter for games
+对游戏有影响的 Windows 设置
+
 Windows System Restore
 Windows 系统还原
+
+Windows updates
+Windows 更新
+
+Wine
+酒红
 
 Winner
 获胜者
@@ -1944,11 +4662,23 @@ Winner
 Wishlist
 愿望单
 
+With their settings
+使用他们的设置
+
+Working…
+正在处理…
+
 World
 世界
 
+World backed up
+世界已备份
+
 World map
 世界地图
+
+World restored
+世界已恢复
 
 Worlds
 世界
@@ -1956,14 +4686,59 @@ Worlds
 Worlds and servers
 世界和服务器
 
+Year
+年
+
+Yellow
+黄色
+
+Yesterday
+昨天
+
 yesterday
 昨天
+
+You
+你
+
+You are up to date
+已是最新版本
+
+You can still start it yourself.
+你仍然可以自己启动它。
+
+You choose what to close. Nothing is closed for you.
+由你选择关闭什么。不会自动关闭任何东西。
+
+You chose it.
+你选择的。
+
+You do not have it
+你没有
+
+You get a message two minutes before.
+提前两分钟会给你提示。
+
+You have it, but it is turned off
+你有，但已关闭
+
+You have the same mods
+你们的模组相同
+
+You have them all.
+你全都有。
+
+You own it, not installed
+已拥有，未安装
 
 Your data
 你的数据
 
 Your drives
 你的硬盘
+
+Your drives could not be read
+无法读取你的磁盘
 
 Your game
 你的游戏
@@ -1977,11 +4752,50 @@ Your installations
 Your library is empty
 你的游戏库是空的
 
+Your list is saved
+你的列表已保存
+
+Your mods are back as they were
+你的模组已恢复原样
+
+Your month
+你的本月
+
 Your name
 你的名字
 
+Your own link
+你自己的链接
+
+Your own picture, colours, font and size.
+你自己的图片、颜色、字体和大小。
+
 Your own video files
 你自己的视频文件
+
+Your own world stays as it is. The server gets a copy.
+你自己的世界保持不变。服务器得到的是副本。
+
+Your PC
+你的电脑
+
+Your PC goes to sleep after your game
+游戏结束后电脑将睡眠
+
+Your PC turns off after the downloads
+下载完成后电脑将关机
+
+Your PC turns off after your game
+游戏结束后电脑将关机
+
+Your price
+你的价格
+
+Your router
+你的路由器
+
+Your settings were not saved
+你的设置没有保存
 
 Your shows on Netflix and other services in one list.
 Netflix 等服务上的剧集集中在一个列表里。
@@ -2027,6 +4841,9 @@ Your year
 
 {n} selected
 已选择 {n} 项
+
+{n} unknown
+{n} 个未知
 
 {n} updates
 {n} 个更新

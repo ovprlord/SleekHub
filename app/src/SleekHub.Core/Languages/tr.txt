@@ -1,5 +1,8 @@
 # Turkish. English, then the translation, then an empty line. Texts that are not here show in English.
 
+1 app starts with Windows
+1 uygulama Windows ile başlıyor
+
 1 day
 1 gün
 
@@ -9,11 +12,17 @@
 1 game
 1 oyun
 
+1 hour
+1 saat
+
 1 hour ago
 1 saat önce
 
 1 item
 1 öğe
+
+1 layer
+1 katman
 
 1 mod
 1 mod
@@ -21,26 +30,83 @@
 1 update
 1 güncelleme
 
+1.5 hours
+1,5 saat
+
+15 minutes
+15 dakika
+
+2 hours
+2 saat
+
+2.  You add the files here.
+2.  Dosyaları buraya ekle.
+
+3 hours
+3 saat
+
+3.  Tick who is coming, and you see what you can all play.
+3.  Kimlerin geleceğini işaretle, hepinizin oynayabileceğini gör.
+
 30 days
 30 gün
+
+30 minutes
+30 dakika
 
 30 minutes more
 30 dakika daha
 
+4 hours
+4 saat
+
+45 minutes
+45 dakika
+
+6 hours
+6 saat
+
 7 days
 7 gün
+
+8085 unless you changed it there.
+Orada değiştirmediysen 8085.
 
 90 days
 90 gün
 
+A colour code such as #4F9BFF
+#4F9BFF gibi bir renk kodu
+
+A folder opens with the skin selected
+Skin seçili bir klasör açılır
+
 A friend invited you
 Bir arkadaşın davet etti
+
+A game no longer in the library
+Artık kitaplıkta olmayan bir oyun
 
 A key is saved
 Bir anahtar kayıtlı
 
+A mod that others here need is missing.
+Buradaki modların ihtiyaç duyduğu bir mod eksik.
+
+A name for it, such as Before or After cleaning up
+Bir ad, örneğin Temizlikten önce veya sonra
+
+A new world
+Yeni bir dünya
+
 A reasonable number.
 Makul bir sayı.
+
+A removed game
+Kaldırılmış bir oyun
+
+A touch of colour in the page and the cards.
+Sayfada ve kartlarda hafif bir renk.
 
 About
 Hakkında
@@ -54,6 +120,9 @@ Lisans hakkında
 About the pack
 Paket hakkında
 
+About the same
+Aşağı yukarı aynı
+
 Above 80°
 80° üstü
 
@@ -66,8 +135,17 @@ Above 90°
 Above 95°
 95° üstü
 
+Accent colour
+Vurgu rengi
+
 Accidental double clicks
 İstenmeyen çift tıklamalar
+
+Achievements
+Başarımlar
+
+Action
+Eylem
 
 Add
 Ekle
@@ -78,8 +156,17 @@ Arkadaşının listesini ekle
 Add a game
 Oyun ekle
 
+Add a game by hand
+Elle oyun ekle
+
 Add a mod file
 Mod dosyası ekle
+
+Add as a file
+Dosya olarak ekle
+
+Add friends' game lists
+Arkadaşların oyun listelerini ekle
 
 Add from a file
 Dosyadan ekle
@@ -87,8 +174,29 @@ Dosyadan ekle
 Add game
 Oyun ekle
 
+Add it
+Ekle
+
 Add key
 Anahtar ekle
+
+Add mod files
+Mod dosyası ekle
+
+Add skins
+Skin ekle
+
+Add sounds
+Ses ekle
+
+Add the practice file?
+Antrenman dosyası eklensin mi?
+
+Add them with the command: whitelist add NAME
+Şu komutla ekle: whitelist add NAME
+
+Add to favourites
+Favorilere ekle
 
 Add what is missing
 Eksikleri ekle
@@ -96,8 +204,26 @@ Eksikleri ekle
 Added
 Eklendi
 
+Added by you or your PC's maker.
+Sen veya PC üreticin eklemiş.
+
+Added, but turned off
+Eklendi ama kapalı
+
 Address
 Adres
+
+Address copied
+Adres kopyalandı
+
+Adds sleekhub_practice.cfg, so one short command is enough
+sleekhub_practice.cfg ekler, kısa bir komut yeter
+
+Adverts and suggestions, nothing removed
+Reklam ve öneriler, hiçbir şey silinmez
+
+After
+Sonra
 
 After a time
 Bir süre sonra
@@ -105,11 +231,20 @@ Bir süre sonra
 Airing
 Yayında
 
+Airing now
+Şu an yayında
+
 All
 Tümü
 
 All categories
 Tüm kategoriler
+
+All evening
+Bütün akşam
+
+All games
+Tüm oyunlar
 
 All games together
 Tüm oyunlar birlikte
@@ -123,11 +258,35 @@ Tüm resimler
 All platforms
 Tüm platformlar
 
+All recognised mods are up to date.
+Tanınan tüm modlar güncel.
+
+All round
+Çok yönlü
+
+All subjects
+Tüm konular
+
+All the money, buy anywhere
+Tüm para, her yerde satın al
+
+Also show games that are no longer installed
+Artık yüklü olmayan oyunları da göster
+
+An hour
+Bir saat
+
 Anime page
 Anime sayfası
 
+Another installation of yours
+Başka bir kurulumun
+
 Another one
 Başka bir tane
+
+Any font installed on this PC.
+Bu PC'de yüklü herhangi bir yazı tipi.
 
 Any sale
 Her indirim
@@ -138,8 +297,41 @@ Bu PC'deki uygulama
 Appearance
 Görünüm
 
+Applied
+Uygulandı
+
+Applied and checked.
+Uygulandı ve kontrol edildi.
+
+Applied, restart Windows to finish
+Uygulandı, bitirmek için Windows'u yeniden başlat
+
+Applied. Restart Windows to finish.
+Uygulandı. Bitirmek için Windows'u yeniden başlat.
+
+Applies when you open SleekHub yourself.
+SleekHub'ı kendin açtığında geçerli.
+
+Apply
+Uygula
+
+Apply this change?
+Bu değişiklik uygulansın mı?
+
+Applying changes…
+Değişiklikler uygulanıyor…
+
 Apps
 Uygulamalar
+
+Asked to close…
+Kapanması istendi…
+
+Asking GitHub…
+GitHub'a soruluyor…
+
+Average on days played
+Oynanan günlerin ortalaması
 
 Back
 Geri
@@ -153,6 +345,9 @@ Oynadıktan sonra yedekle
 Back up now
 Şimdi yedekle
 
+Back up the saves of every game
+Her oyunun kayıtlarını yedekle
+
 Back up worlds after playing
 Oynadıktan sonra dünyaları yedekle
 
@@ -162,26 +357,83 @@ Arka plan
 Background apps
 Arka plan uygulamaları
 
+Background colour
+Arka plan rengi
+
+Background picture
+Arka plan resmi
+
+Backing up
+Yedekleniyor
+
+Backing up…
+Yedekleniyor…
+
 Backup
 Yedek
+
+Backup made.
+Yedek alındı.
+
+Backup restored
+Yedek geri yüklendi
+
+Backup saved
+Yedek kaydedildi
 
 Backups
 Yedekler
 
+Before
+Önce
+
 Before and after
 Önce ve sonra
+
+Best match
+En iyi eşleşme
 
 Best month
 En iyi ay
 
+Beta only
+Yalnızca beta
+
+Big covers, made for a controller (F11)
+Büyük kapaklar, kontrolcü için (F11)
+
+Biggest
+En büyük
+
+Blossom
+Çiçek
+
+Blue
+Mavi
+
+Blur
+Bulanıklık
+
 Both
 İkisi de
+
+Bots that fight back
+Karşılık veren botlar
+
+Bots that stand still
+Duran botlar
 
 Break reminder
 Mola hatırlatıcısı
 
+Brings back games you removed from SleekHub.
+SleekHub'dan kaldırdığın oyunları geri getirir.
+
 Brings SleekHub forward, ready to type a game.
 SleekHub'ı öne getirir, oyun adı yazmaya hazır.
+
+Brown
+Kahverengi
 
 Browse
 Gözat
@@ -192,20 +444,53 @@ Program ara
 Browse modpacks
 Mod paketlerine göz at
 
+Build the second portal here. The height stays the same.
+İkinci portalı buraya kur. Yükseklik aynı kalır.
+
+Build your own
+Kendin yap
+
+Busy
+Meşgul
+
+Buttons, switches and charts.
+Düğmeler, anahtarlar ve grafikler.
+
 Can be undone
 Geri alınabilir
 
 Cancel
 İptal
 
+Cancelled
+İptal edildi
+
+Cannot be undone from SleekHub
+SleekHub'dan geri alınamaz
+
+Cannot tell
+Söylenemez
+
+Captures
+Kayıtlar
+
+Categories
+Kategoriler
+
 Categories, separated by commas
 Kategoriler, virgülle ayrılmış
+
+Category
+Kategori
 
 Change
 Değiştir
 
 Change it
 Değiştir
+
+Change the power plan
+Güç planını değiştir
 
 Change the refresh rate
 Yenileme hızını değiştir
@@ -234,14 +519,68 @@ Check now
 Check prices
 Fiyatlara bak
 
+Checking for updates…
+Güncellemeler aranıyor…
+
+Checking optional services…
+İsteğe bağlı hizmetler kontrol ediliyor…
+
+Checking optional Windows features…
+İsteğe bağlı Windows özellikleri kontrol ediliyor…
+
+Checking promotions and suggestions…
+Tanıtımlar ve öneriler kontrol ediliyor…
+
+Checking the power plan…
+Güç planı kontrol ediliyor…
+
+Checking your PC…
+PC'n kontrol ediliyor…
+
+Checking…
+Kontrol ediliyor…
+
 Choose
 Seç
+
+Choose a background picture
+Arka plan resmi seç
+
+Choose a backup
+Yedek seç
+
+Choose a cover
+Kapak seç
 
 Choose a folder
 Klasör seç
 
+Choose a Minecraft version.
+Bir Minecraft sürümü seç.
+
+Choose a picture
+Resim seç
+
+Choose a service
+Hizmet seç
+
 Choose a video
 Video seç
+
+Choose an app
+Uygulama seç
+
+Choose at least half a second
+En az yarım saniye seç
+
+Choose at least one day
+En az bir gün seç
+
+Choose at least one launcher
+En az bir launcher seç
+
+Choose at least one launcher.
+En az bir launcher seç.
 
 Choose cover
 Kapak seç
@@ -249,11 +588,44 @@ Kapak seç
 Choose folder
 Klasör seç
 
+Choose from 1 to 1000.
+1 ile 1000 arasında seç.
+
 Choose how long you want to play each week.
 Her hafta ne kadar oynamak istediğini seç.
 
+Choose Manage, then Files
+Yönet'i, sonra Dosyalar'ı seç
+
+Choose Manage, then Move game folder
+Yönet'i, sonra Oyun klasörünü taşı'yı seç
+
+Choose Prism Launcher
+Prism Launcher'ı seç
+
+Choose sounds
+Sesleri seç
+
+Choose the game
+Oyunu seç
+
+Choose the game's program.
+Oyunun programını seç.
+
+Choose the other installation first.
+Önce diğer kurulumu seç.
+
+Choose your USB stick or a folder
+USB belleğini veya bir klasör seç
+
+Clean
+Temiz
+
 Clean up
 Temizle
+
+Cleanup
+Temizlik
 
 Cleanup Center
 Temizlik merkezi
@@ -264,8 +636,23 @@ Temizle
 Clear filters
 Filtreleri temizle
 
+Click here and press the keys
+Buraya tıkla ve tuşlara bas
+
+Click the box and press the keys. Backspace turns it off.
+Kutuya tıkla ve tuşlara bas. Backspace kapatır.
+
 Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
 Kutuya tıkla ve tuşlara bas. Backspace kapatır. SleekHub içinde Ctrl+K her zaman arar.
+
+Click the keyboard, then press your keys.
+Klavyeye tıkla, sonra tuşlarına bas.
+
+Click to start
+Başlamak için tıkla
+
+Click whoever won. Clicking the other one corrects it.
+Kazanana tıkla. Diğerine tıklamak düzeltir.
 
 Clicks
 Tıklamalar
@@ -276,17 +663,59 @@ Klipler
 Close
 Kapat
 
+Close Counter-Strike first
+Önce Counter-Strike'ı kapat
+
+Close Prism Launcher first
+Önce Prism Launcher'ı kapat
+
 Close results
 Sonuçları kapat
+
+Close the game first.
+Önce oyunu kapat.
+
+Close your game first
+Önce oyununu kapat
+
+Co-op, Story, Finished
+Ortak oyun, Hikâye, Bitti
+
+Code copied
+Kod kopyalandı
 
 Collapse
 Daralt
 
+Collapse or expand the sidebar (Ctrl+B)
+Kenar çubuğunu daralt veya genişlet (Ctrl+B)
+
 Color
 Renk
 
+Color as a number
+Sayı olarak renk
+
+Colour
+Renk
+
+Colour code
+Renk kodu
+
+Colours and background
+Renkler ve arka plan
+
 Coming next
 Sırada
+
+Command
+Komut
+
+Command copied
+Komut kopyalandı
+
+Commands copied
+Komutlar kopyalandı
 
 Compare
 Karşılaştır
@@ -297,8 +726,17 @@ Compare it with
 Compare your pack with a friend's and get what is missing.
 Paketini arkadaşınınkiyle karşılaştır ve eksikleri al.
 
+Comparing again…
+Yeniden karşılaştırılıyor…
+
+Comparing…
+Karşılaştırılıyor…
+
 Connection test
 Bağlantı testi
+
+Console
+Konsol
 
 Continue
 Devam et
@@ -315,23 +753,65 @@ Kopyalandı
 Copy
 Kopyala
 
+Copy address
+Adresi kopyala
+
+Copy as commands
+Komut olarak kopyala
+
 Copy code
 Kodu kopyala
+
+Copy for Discord
+Discord için kopyala
+
+Copy its code
+Kodunu kopyala
+
+Copy launch options
+Başlatma seçeneklerini kopyala
 
 Copy list
 Listeyi kopyala
 
+Copy the commands
+Komutları kopyala
+
 Copy to
 Şuraya kopyala
+
+Copy to a stick
+Belleğe kopyala
 
 Copy to another instance
 Başka kuruluma kopyala
 
+Copy watch command
+İzleme komutunu kopyala
+
 Copy what is shown
 Görüneni kopyala
 
+Copying and comparing. Big games take a while.
+Kopyalanıyor ve karşılaştırılıyor. Büyük oyunlar zaman alır.
+
+Copying the modpack…
+Mod paketi kopyalanıyor…
+
+Copying…
+Kopyalanıyor…
+
+Could not be undone
+Geri alınamadı
+
+Could not check everything
+Her şey kontrol edilemedi
+
 CPU temperature
 İşlemci sıcaklığı
+
+Crashes
+Çökmeler
 
 Create
 Oluştur
@@ -339,11 +819,23 @@ Oluştur
 Create a restore point first
 Önce geri yükleme noktası oluştur
 
+Crosshair code
+Nişangâh kodu
+
+Crosshair code from a friend or a pro, old or new
+Arkadaşından veya bir profesyonelden nişangâh kodu, eski veya yeni
+
+Crosshair saved
+Nişangâh kaydedildi
+
 Crosshairs
 Nişangâhlar
 
 Crosshairs, practice setups, settings and demos.
 Nişangâhlar, antrenman, ayarlar ve demolar.
+
+CurseForge accepted the key.
+CurseForge anahtarı kabul etti.
 
 Cut or shrink
 Kes veya küçült
@@ -351,23 +843,59 @@ Kes veya küçült
 Cut recordings and shrink them to fit Discord.
 Kayıtları kes ve Discord'a sığacak kadar küçült.
 
+Cyan
+Camgöbeği
+
 Dark
 Koyu
+
+Dark background
+Koyu arka plan
 
 Dashboard and monitoring
 Ana sayfa ve izleme
 
+Day by day
+Günden güne
+
+Daylight
+Gün ışığı
+
 Days played
 Oynanan günler
+
+Days with a game
+Oyun oynanan günler
+
+Debloater
+Debloater
 
 Delete
 Sil
 
+Delete backup
+Yedeği sil
+
+Delete permanently
+Kalıcı olarak sil
+
 Delete the list
 Listeyi sil
 
+Delete the list?
+Liste silinsin mi?
+
+Delete these files?
+Bu dosyalar silinsin mi?
+
 Delete this backup
 Bu yedeği sil
+
+Delete this backup?
+Bu yedek silinsin mi?
+
+Delete this screenshot?
+Bu ekran görüntüsü silinsin mi?
 
 Delete this server
 Bu sunucuyu sil
@@ -375,11 +903,32 @@ Bu sunucuyu sil
 Details
 Ayrıntılar
 
+Different version
+Farklı sürüm
+
 Difficulty
 Zorluk
 
+Dimension
+Boyut
+
+Discord with Nitro
+Nitro ile Discord
+
+Discord with Nitro Basic
+Nitro Basic ile Discord
+
+Discord without Nitro
+Nitro olmadan Discord
+
 Discover
 Keşfet
+
+Disk activity
+Disk etkinliği
+
+Dismiss
+Kapat
 
 Display settings
 Ekran ayarları
@@ -390,14 +939,44 @@ Kapatma
 Done
 Bitti
 
+Dot in the middle
+Ortada nokta
+
+Down
+Aşağı
+
+Download
+İndir
+
 Download covers and website icons
 Kapakları ve site simgelerini indir
+
+Download it from its page
+Kendi sayfasından indir
+
+Downloads
+İndirilenler
 
 Drive health
 Disk sağlığı
 
+Drive or folder
+Sürücü veya klasör
+
+Driver
+Sürücü
+
+Drives
+Sürücüler
+
 Duplicates
 Yinelenenler
+
+Dynamic
+Dinamik
+
+Dynamic quadrant
+Dinamik çeyrek
 
 Each one uses memory from the moment you sign in.
 Her biri oturum açtığın andan itibaren bellek kullanır.
@@ -405,14 +984,59 @@ Her biri oturum açtığın andan itibaren bellek kullanır.
 Earlier
 Önce
 
+Easy
+Kolay
+
 Edit details
 Ayrıntıları düzenle
+
+Ember
+Kor
+
+Emptied the Recycle Bin
+Geri Dönüşüm Kutusu boşaltıldı
 
 Empty
 Boşalt
 
+Empty the Recycle Bin?
+Geri Dönüşüm Kutusu boşaltılsın mı?
+
+End it
+Sonlandır
+
+End it anyway
+Yine de sonlandır
+
+End it, losing unsaved work
+Sonlandır, kaydedilmeyen iş kaybolur
+
+End this server first
+Önce bu sunucuyu sonlandır
+
+End this server?
+Bu sunucu sonlandırılsın mı?
+
+Ended
+Bitti
+
+Enlarged
+Büyütülmüş
+
+Enter
+Gir
+
+Enter a web address such as netflix.com.
+netflix.com gibi bir web adresi yaz.
+
+Episode {n}
+Bölüm {n}
+
 Episodes
 Bölümler
+
+Episodes not loaded yet
+Bölümler henüz yüklenmedi
 
 Errors
 Hatalar
@@ -438,11 +1062,23 @@ Every 90 minutes
 Every hour
 Saatte bir
 
+Every letter is in use.
+Tüm harfler kullanımda.
+
+Every pack in the folder
+Klasördeki her paket
+
 Every screenshot from every game in one place.
 Tüm oyunların tüm ekran görüntüleri tek yerde.
 
 Every second
 Saniyede bir
+
+Every try
+Her deneme
+
+Everyone has these
+Bunlar herkeste var
 
 Everything
 Hepsi
@@ -450,11 +1086,35 @@ Hepsi
 Everything checked looks fine.
 Denetlenen her şey iyi görünüyor.
 
+Everything is listed in the Restore Center.
+Hepsi Geri Yükleme Merkezi'nde yazar.
+
+Everything is sorted
+Her şey düzenli
+
+Exact change
+Tam değişiklik
+
+Exact changes
+Tam değişiklikler
+
 Experience
 Deneyim
 
+Fade it into the background
+Arka plana karıştır
+
 Failed
 Başarısız
+
+Failed, nothing changed
+Olmadı, hiçbir şey değişmedi
+
+Failed.
+Olmadı.
+
+Failing
+Bozuluyor
 
 Favourite
 Favori
@@ -462,8 +1122,14 @@ Favori
 Favourites
 Favoriler
 
+Files in this folder
+Bu klasördeki dosyalar
+
 Files nothing needs any more.
 Artık hiçbir şeyin ihtiyaç duymadığı dosyalar.
+
+Final
+Final
 
 Find
 Bul
@@ -471,10 +1137,16 @@ Bul
 Find a game in your library
 Kitaplığında oyun bul
 
+Find a game on Steam
+Steam'de oyun ara
+
 Find a game on Steam to add
 Eklemek için Steam'de oyun bul
 
 Find a series
+Dizi bul
+
+Find a show
 Dizi bul
 
 Find an anime
@@ -482,6 +1154,9 @@ Anime bul
 
 Find automatically
 Otomatik bul
+
+Find duplicate files
+Çift dosyaları bul
 
 Find duplicates
 Yinelenenleri bul
@@ -510,20 +1185,68 @@ Bozuk modu bul
 Find the games you and your friends all own.
 Senin ve tüm arkadaşlarının sahip olduğu oyunları bul.
 
+Find the mod that crashes the game?
+Oyunu çökerten mod bulunsun mu?
+
 Finding games
 Oyunları bulma
+
+Finding out what is needed…
+Ne gerektiği araştırılıyor…
+
+Finding out what they need…
+Neye ihtiyaç duydukları araştırılıyor…
+
+Finish finding the bad mod first
+Önce bozuk mod aramasını bitir
+
+Finish in Prism Launcher
+Prism Launcher'da bitir
+
+Finish the search first
+Önce aramayı bitir
 
 Finished
 Bitti
 
+Finished games
+Biten oyunlar
+
+Finished, with problems
+Bitti, sorunlarla
+
 Folder
 Klasör
+
+Follow recoil
+Geri tepmeyi izle
+
+Font
+Yazı tipi
+
+For when the game crashes and nothing says why
+Oyun çökünce ve nedeni belli değilse
 
 Forget folder
 Klasörü unut
 
+Forget this set
+Bu seti unut
+
+Forward
+İleri
+
+Found
+Bulundu
+
+Found automatically
+Otomatik bulundu
+
 Found on Steam
 Steam'de bulunanlar
+
+Free
+Ücretsiz
 
 Free games
 Ücretsiz oyunlar
@@ -531,17 +1254,29 @@ Free games
 Free now
 Şu an ücretsiz
 
+Free space
+Boş alan
+
 Free up space
 Yer aç
 
+Friends see the names and addresses
+Arkadaşlar adları ve adresleri görür
+
 From level
 Şu seviyeden
+
+From Steam's own files on this PC
+Bu PC'deki Steam dosyalarından
 
 Full beacon
 Tam fener
 
 Full screen
 Tam ekran
+
+Game
+Oyun
 
 Game Launcher
 Oyun başlatıcı
@@ -555,11 +1290,17 @@ Oyun haberleri
 Game night
 Oyun gecesi
 
+Game settings and controls
+Oyun ayarları ve kontroller
+
 Games
 Oyunlar
 
 Games by size
 Boyuta göre oyunlar
+
+Games you play show up here
+Oynadığın oyunlar burada görünür
 
 Games, pins, pages and actions
 Oyunlar, sabitlenenler, sayfalar ve işlemler
@@ -573,8 +1314,14 @@ Oyun profili
 Gaming profiles
 Oyun profilleri
 
+Gap
+Boşluk
+
 General
 Genel
+
+Get
+Al
 
 Get a key
 Anahtar al
@@ -591,8 +1338,53 @@ Daha fazla bul
 Get Prism Launcher
 Prism Launcher'ı edin
 
+Get their skin
+Skinini al
+
+Getting ready
+Hazırlanıyor
+
+GitHub did not answer in time.
+GitHub zamanında yanıt vermedi.
+
+Give the game a name.
+Oyuna bir ad ver.
+
+Give the modpack a name.
+Mod paketine bir ad ver.
+
+Gives every game its own folder in Videos
+Her oyuna Videolar içinde bir klasör verir
+
+Go
+Git
+
+Go back
+Geri dön
+
+Go back to the plain look?
+Sade görünüme dönülsün mü?
+
+Go back to the previous versions?
+Önceki sürümlere dönülsün mü?
+
+Go back to this
+Buna dön
+
+Go back to this backup?
+Bu yedeğe dönülsün mü?
+
+Going back
+Geri dönmek
+
+Gold
+Altın
+
 Good to know
 Bilmekte fayda var
+
+Got it
+Anladım
 
 GPU temperature
 Ekran kartı sıcaklığı
@@ -603,14 +1395,50 @@ Ekran kartı
 Graphics driver
 Ekran kartı sürücüsü
 
+Graphite
+Grafit
+
+Grass background
+Çimen arka planı
+
+Green
+Yeşil
+
+Grenades refill too.
+Bombalar da dolar.
+
+Group
+Grup
+
+Half an hour
+Yarım saat
+
 Handy extras for your games, Minecraft and this PC.
 Oyunların, Minecraft ve bu PC için kullanışlı ekler.
+
+Hard
+Zor
+
+Health comes back
+Can geri gelir
+
+Healthy
+Sağlam
 
 Heat warning
 Isı uyarısı
 
 Held right now
 Şu an basılı
+
+Hide the numbers
+Sayıları gizle
+
+Hide them
+Gizle
+
+Higher risk
+Daha yüksek risk
 
 Highest
 En yüksek
@@ -624,8 +1452,14 @@ Ana sayfa
 Host your world for friends without port forwarding.
 Port açmadan dünyanı arkadaşlarına aç.
 
+How about this one?
+Buna ne dersin?
+
 How big may it be?
 En fazla ne kadar büyük olsun?
+
+How each mod is set up
+Her modun ayarları
 
 How fast do you click when it turns green?
 Yeşil olunca ne kadar hızlı tıklıyorsun?
@@ -639,11 +1473,29 @@ Nasıl çalışır
 How to move it
 Nasıl taşınır
 
+How to use it
+Nasıl kullanılır
+
 How your drives are doing, and when they will be full.
 Disklerin nasıl ve ne zaman dolacaklar.
 
+I have
+Zamanım
+
+I have it
+Bende var
+
+I want to hear it too
+Ben de duymak istiyorum
+
 Import a modpack file
 Mod paketi dosyası içe aktar
+
+Import a modpack or instance
+Mod paketi veya örnek içe aktar
+
+In progress
+Sürüyor
 
 In use
 Kullanımda
@@ -657,23 +1509,77 @@ Dahil et
 Install
 Yükle
 
+Installation
+Kurulum
+
+Installed
+Yüklü
+
+Installed by Windows Update
+Windows Update yükledi
+
+Installed here
+Burada yüklü
+
+Installed or last updated on this day
+Bu gün yüklendi veya güncellendi
+
+Internet
+İnternet
+
+Invite from a friend
+Arkadaşından davet
+
 Is it your Wi-Fi, your provider or the game?
 Sorun Wi-Fi'da mı, sağlayıcıda mı, oyunda mı?
 
 Is your screen running as fast as it can?
 Ekranın olabildiğince hızlı mı çalışıyor?
 
+It could not be reinstalled
+Yeniden yüklenemedi
+
 It crashed
 Çöktü
+
+It did not open
+Açılmadı
+
+It does not work
+Çalışmıyor
+
+It does work
+Çalışıyor
+
+It goes to the Recycle Bin.
+Geri Dönüşüm Kutusu'na gider.
+
+It has no files to download.
+İndirilecek dosyası yok.
 
 It is your world
 Bu senin dünyan
 
+It starts with the updates
+Güncellemelerle açılıyor
+
 It works
 Çalışıyor
 
+Its file is missing
+Dosyası yok
+
+Its sensors pause too.
+Sensörleri de durur.
+
+Its size could not be read.
+Boyutu okunamadı.
+
 Join
 Katıl
+
+Join with this invite
+Bu davetle katıl
 
 just now
 az önce
@@ -684,6 +1590,12 @@ Değişiklikleri izle
 Keep it off
 Kapalı bırak
 
+Keep my settings of now
+Şu anki ayarlarım kalsın
+
+Keep one
+Birini tut
+
 Keep running in the notification area
 Bildirim alanında çalışmaya devam et
 
@@ -693,20 +1605,53 @@ Oyun değiştirirken aynı nişanı koru.
 Keep your skins together and see them before you wear them.
 Görünümlerini bir arada tut ve giymeden önce gör.
 
+Kept on this PC only.
+Yalnızca bu PC'de kalır.
+
 Key conflicts
 Tuş çakışmaları
+
+Key removed from this PC.
+Anahtar bu PC'den kaldırıldı.
 
 Keyboard
 Klavye
 
+Keys
+Tuşlar
+
 Keys that worked
 Çalışan tuşlar
+
+Keys to stop all sounds
+Tüm sesleri durduran tuşlar
+
+Lagoon
+Lagün
 
 Language
 Dil
 
+Large
+Büyük
+
 Large files
 Büyük dosyalar
+
+Last 3 months
+Son 3 ay
+
+Last 30 days
+Son 30 gün
+
+Last 7 days
+Son 7 gün
+
+Last played
+Son oynanan
+
+Last year
+Geçen yıl
 
 Later
 Sonra
@@ -717,14 +1662,38 @@ Başlatma seçenekleri
 Launch options (optional)
 Başlatma seçenekleri (isteğe bağlı)
 
+Launch options copied
+Başlatma seçenekleri kopyalandı
+
 Launchers on this PC
 Bu PC'deki başlatıcılar
+
+Leave
+Ayrıl
+
+Leave as it is
+Olduğu gibi bırak
+
+Leave everything as it is, so the result is about now.
+Her şeyi olduğu gibi bırak, sonuç şu anı göstersin.
 
 Leave full screen
 Tam ekrandan çık
 
+Leave it without a key
+Tuşsuz bırak
+
+Leave my modpack as it is
+Mod paketimi olduğu gibi bırak
+
+Left
+Sol
+
 Left stick
 Sol çubuk
+
+Left to get
+Kalanlar
 
 Left trigger
 Sol tetik
@@ -735,6 +1704,9 @@ Sol:
 Length
 Uzunluk
 
+Length unknown
+Süre bilinmiyor
+
 Less time
 Daha az süre
 
@@ -744,14 +1716,38 @@ Küçültülmüş veya gizliyken daha az.
 Library
 Kitaplık
 
+LibreHardwareMonitor port
+LibreHardwareMonitor bağlantı noktası
+
+Life used
+Aşınma
+
 Light
 Açık
+
+Lime
+Misket limonu
+
+Limit removed
+Sınır kaldırıldı
 
 Line
 Satır
 
+Link saved
+Bağlantı kaydedildi
+
 Linked portals
 Bağlı portallar
+
+List as a picture
+Resim olarak liste
+
+List heavy background apps first
+Önce ağır arka plan uygulamaları
+
+List saved
+Liste kaydedildi
 
 Little to clean up
 Temizlenecek çok az şey var
@@ -759,8 +1755,14 @@ Temizlenecek çok az şey var
 Load more
 Daha fazla yükle
 
+Loading…
+Yükleniyor…
+
 Location
 Konum
+
+Log copied
+Kayıt kopyalandı
 
 Log file
 Günlük dosyası
@@ -786,11 +1788,44 @@ Look inside
 Look now
 Şimdi bak
 
+Looking at apps, features and settings…
+Uygulamalar, özellikler ve ayarlar inceleniyor…
+
+Looking at startup apps…
+Başlangıç uygulamaları inceleniyor…
+
+Looking at your installations…
+Kurulumların inceleniyor…
+
+Looking for games…
+Oyunlar aranıyor…
+
+Looking for unused preinstalled apps…
+Kullanılmayan hazır uygulamalar aranıyor…
+
+Looking for updates…
+Güncellemeler aranıyor…
+
+Looking up the mods…
+Modlar araştırılıyor…
+
+Looking up the versions…
+Sürümler araştırılıyor…
+
+Looking up your mods…
+Modların araştırılıyor…
+
+Lost on the way
+Yolda kaybolan
+
 Low disk space
 Az disk alanı
 
 Low risk
 Düşük risk
+
+Made for players only
+Yalnızca oynatıcılar için
 
 Made from
 Kaynağı
@@ -801,17 +1836,53 @@ Ana ekran
 Make a tournament
 Turnuva yap
 
+Make it
+Oluştur
+
+Make it yours
+Kendine göre yap
+
 Make teams
 Takım yap
 
 Make the server
 Sunucuyu oluştur
 
+Makes all of SleekHub smaller or bigger.
+Tüm SleekHub'ı küçültür veya büyütür.
+
+Making the instance…
+Örnek oluşturuluyor…
+
+Many routers ignore this test
+Çoğu yönlendirici bu testi yok sayar
+
 Map
 Harita
 
+Mark seen
+İzlendi işaretle
+
+Marked Finished by you
+Senin Bitti dediklerin
+
+Marks where every shot hits.
+Her atışın nereye geldiğini gösterir.
+
+Match
+Eşitle
+
+Match 1 mod
+1 modu eşitle
+
 Match a friend
 Arkadaşınla eşitle
+
+Match the ticked mods
+İşaretli modları eşitle
+
+Maximise
+Büyüt
 
 Measure again
 Yeniden ölç
@@ -825,6 +1896,12 @@ Bu anı ölç
 Measure your PC, optimize, and see what it really did.
 PC'ni ölç, iyileştir ve gerçek sonucu gör.
 
+Measuring did not work
+Ölçüm olmadı
+
+Measuring temporary files…
+Geçici dosyalar ölçülüyor…
+
 Measuring…
 Ölçülüyor…
 
@@ -834,17 +1911,32 @@ Bellek
 Memory has room
 Bellekte yer var
 
+Memory in use
+Kullanılan bellek
+
 Memory is nearly full
 Bellek neredeyse dolu
+
+Menu
+Menü
 
 Microsoft's documentation
 Microsoft'un belgeleri
 
+Midnight
+Gece yarısı
+
 Minecraft calculator
 Minecraft hesap makinesi
 
+Minecraft is starting with the updates
+Minecraft güncellemelerle başlıyor
+
 Minecraft version
 Minecraft sürümü
+
+Minimise
+Küçült
 
 Minimise SleekHub
 SleekHub'ı simge durumuna küçült
@@ -852,14 +1944,32 @@ SleekHub'ı simge durumuna küçült
 Mix fair teams or run a small knockout cup.
 Dengeli takımlar kur veya küçük bir kupa düzenle.
 
+Mod list copied
+Mod listesi kopyalandı
+
 Mod loader
 Mod yükleyici
+
+Mod problems
+Mod sorunları
 
 Mod sets
 Mod setleri
 
+Mod settings
+Mod ayarları
+
 Mod updates
 Mod güncellemeleri
+
+Monitor
+Monitör
+
+Monitoring
+İzleme
+
+Month
+Ay
 
 Month by month
 Ay ay
@@ -870,11 +1980,17 @@ Daha çok süre
 Most at once
 Aynı anda en çok
 
+Most downloaded
+En çok indirilen
+
 Most played
 En çok oynananlar
 
 Most played games, longest session and best month.
 En çok oynanan oyunlar, en uzun oturum ve en iyi ay.
+
+Most players
+En çok oyuncu
 
 Mouse
 Fare
@@ -888,8 +2004,14 @@ Fare hassasiyeti
 Move
 Taşı
 
+Move it
+Taşı
+
 Move the pointer in here
 İmleci buraya getir
+
+Move them
+Taşı
 
 Move this game to another drive
 Bu oyunu başka diske taşı
@@ -900,11 +2022,29 @@ Geri Dönüşüm Kutusu'na taşı
 Move to the Recycle Bin
 Geri Dönüşüm Kutusu'na taşı
 
+Moves on to the next episode
+Sonraki bölüme geçer
+
+Moving…
+Taşınıyor…
+
+Muted
+Sessiz
+
 My crosshairs
 Nişangâhlarım
 
 My files
 Dosyalarım
+
+My modpack
+Mod paketim
+
+My own picture
+Kendi resmim
+
+My server
+Sunucum
 
 Name
 Ad
@@ -912,11 +2052,32 @@ Ad
 Name (optional)
 Ad (isteğe bağlı)
 
+Name for the copy
+Kopyanın adı
+
+Name for this crosshair
+Bu nişangâhın adı
+
+Name for this one
+Bunun adı
+
+Name the mods that are on right now
+Şu an açık olan modlara ad ver
+
+Name, such as Ranked
+Ad, örneğin Ranked
+
 Names of mods, games and web pages stay as their authors wrote them.
 Mod, oyun ve web sayfası adları yazarlarının yazdığı gibi kalır.
 
 Names the program that holds your PC up.
 PC'ni yavaşlatan programı söyler.
+
+Needed by a mod you have
+Bir modun buna ihtiyacı var
+
+Needed by the mod you chose
+Seçtiğin modun buna ihtiyacı var
 
 Nether to Overworld
 Nether'dan Üst Dünya'ya
@@ -924,8 +2085,17 @@ Nether'dan Üst Dünya'ya
 Network
 Ağ
 
+Neutral
+Nötr
+
 Never
 Hiçbir zaman
+
+Never run out of ammo
+Mermi hiç bitmez
+
+Never, as far as SleekHub knows
+SleekHub'ın bildiği kadarıyla hiç
 
 New DPI, if it changes
 Yeni DPI, değişirse
@@ -933,11 +2103,23 @@ Yeni DPI, değişirse
 New games
 Yeni oyunlar
 
+New key
+Yeni tuş
+
 New modpack
 Yeni mod paketi
 
+New name
+Yeni ad
+
 New server
 Yeni sunucu
+
+New this month
+Bu ay yeni
+
+Newest
+En yeni
 
 News
 Haberler
@@ -951,17 +2133,56 @@ Sonraki (sağ ok)
 Next episode
 Sonraki bölüm
 
+Next picture
+Sonraki resim
+
+No active network connection.
+Etkin ağ bağlantısı yok.
+
+No answer
+Yanıt yok
+
+No app has that name.
+Bu adda bir uygulama yok.
+
 No backups of this world yet.
 Bu dünyanın henüz yedeği yok.
+
+No bots
+Bot yok
+
+No clear trend
+Belirgin bir eğilim yok
 
 No controller found
 Oyun kolu bulunamadı
 
+No crashes in the last 30 days
+Son 30 günde çökme yok
+
+No date yet
+Henüz tarih yok
+
+No duplicates over 1 MB.
+1 MB üstünde çift dosya yok.
+
+No episode number found
+Bölüm numarası bulunamadı
+
+No episodes known yet
+Henüz bilinen bölüm yok
+
 No files over 100 MB.
 100 MB'tan büyük dosya yok.
 
+No freeze time at the start either.
+Başta da donma süresi yok.
+
 No game has a profile yet.
 Henüz hiçbir oyunun profili yok.
+
+No games found
+Oyun bulunamadı
 
 No games found yet
 Henüz oyun bulunamadı
@@ -972,11 +2193,38 @@ Eşleşen oyun yok
 No games match.
 Eşleşen oyun yok.
 
+No installed games with a folder of their own were found.
+Kendi klasörü olan yüklü oyun bulunamadı.
+
+No large temporary files were found.
+Büyük geçici dosya bulunamadı.
+
 No limit
 Sınır yok
 
+No logs yet. They appear after the game has run once.
+Henüz kayıt yok. Oyun bir kez çalışınca görünür.
+
+No Minecraft installations were found.
+Minecraft kurulumu bulunamadı.
+
+No Minecraft worlds were found.
+Minecraft dünyası bulunamadı.
+
+No missing, duplicate or conflicting mods found.
+Eksik, çift veya çakışan mod yok.
+
+No mod loader
+Mod yükleyici yok
+
 No mods installed
 Yüklü mod yok
+
+No mods, plain Minecraft
+Mod yok, sade Minecraft
+
+No more games to suggest
+Önerecek başka oyun yok
 
 No more reminders about this one
 Bunu bir daha hatırlatma
@@ -984,11 +2232,35 @@ Bunu bir daha hatırlatma
 No notes.
 Not yok.
 
+No opponent, goes through
+Rakip yok, tur atlar
+
 No pictures match
 Eşleşen resim yok
 
+No playtime recorded
+Oyun süresi kaydı yok
+
+No price
+Fiyat yok
+
+No price right now
+Şu an fiyat yok
+
+No reading yet
+Henüz ölçüm yok
+
+No recognised mods
+Tanınan mod yok
+
 No recordings found
 Kayıt bulunamadı
+
+No removed games
+Kaldırılmış oyun yok
+
+No router found
+Yönlendirici bulunamadı
 
 No saved servers.
 Kayıtlı sunucu yok.
@@ -1002,8 +2274,23 @@ Henüz ekran görüntüsü yok
 No servers yet
 Henüz sunucu yok
 
+No single mod is to blame
+Tek bir mod suçlu değil
+
 No skins yet
 Henüz görünüm yok
+
+No sounds yet
+Henüz ses yok
+
+No top line (T shape)
+Üst çizgi yok (T şekli)
+
+No two actions fight over a key here.
+Burada hiçbir eylem tuş için yarışmıyor.
+
+No updates found.
+Güncelleme bulunamadı.
 
 No worlds yet.
 Henüz dünya yok.
@@ -1011,41 +2298,170 @@ Henüz dünya yok.
 Nobody
 Kimse
 
+None
+Yok
+
 None installed.
 Yüklü olan yok.
+
+None installed. Shaders need a mod such as Iris or OptiFine.
+Yüklü değil. Shader'lar için Iris veya OptiFine gibi bir mod gerekir.
+
+None of these can be fetched
+Bunların hiçbiri alınamıyor
 
 None yet.
 Henüz yok.
 
+None yet. You can back up while people play.
+Henüz yok. Oynanırken de yedek alabilirsin.
+
+Normal
+Normal
+
+Not a CS2 demo, or damaged
+CS2 demosu değil veya bozuk
+
+Not added
+Eklenmedi
+
 Not available
 Kullanılamıyor
+
+Not checked
+Kontrol edilmedi
+
+Not done after all
+Sonuçta yapılmadı
+
+Not every file was added
+Her dosya eklenmedi
+
+Not every mod was downloaded
+Her mod indirilmedi
+
+Not filling up
+Dolmuyor
+
+Not now
+Şimdi değil
+
+Not out yet
+Henüz çıkmadı
+
+Not played this week
+Bu hafta oynanmadı
 
 Not played yet
 Henüz oynanmadı
 
+Not reported
+Bildirilmiyor
+
+Not right now
+Şu an değil
+
+Not saved yet
+Henüz kaydedilmedi
+
+Not started
+Başlamadı
+
+Not supported
+Desteklenmiyor
+
+Not today
+Bugün değil
+
+Not yet
+Henüz değil
+
 Notes
 Notlar
+
+Nothing big, but this may play a part
+Büyük bir şey değil ama etkisi olabilir
+
+Nothing changed since the last look
+Son bakıştan beri bir şey değişmedi
+
+Nothing could be added by itself
+Kendiliğinden hiçbir şey eklenemedi
+
+Nothing else uses this key.
+Bu tuşu başka bir şey kullanmıyor.
+
+Nothing finished yet
+Henüz biten yok
+
+Nothing found that fits.
+Uygun bir şey bulunamadı.
 
 Nothing has changed.
 Hiçbir şey değişmedi.
 
+Nothing has to be downloaded.
+İndirilecek bir şey yok.
+
 Nothing here
 Burada bir şey yok
+
+Nothing in this time.
+Bu sürede bir şey yok.
+
+Nothing is airing
+Yayında bir şey yok
+
+Nothing is being given away at the moment.
+Şu an bedava verilen bir şey yok.
+
+Nothing is chosen yet
+Henüz seçilmedi
+
+Nothing is coming up
+Yaklaşan bir şey yok
+
+Nothing is older than 30 days
+30 günden eski bir şey yok
 
 Nothing matches.
 Sonuç yok.
 
+Nothing new to copy
+Kopyalanacak yeni bir şey yok
+
 Nothing on your wishlist yet
 İstek listen boş
+
+Nothing optional opens at sign-in.
+Oturum açarken gereksiz bir şey açılmıyor.
+
+Nothing planned
+Planlanan yok
+
+Nothing played
+Oynanmadı
+
+Nothing played this week yet.
+Bu hafta henüz oynanmadı.
 
 Nothing recorded in this time
 Bu sürede kayıt yok
 
+Nothing recorded this month yet
+Bu ay henüz kayıt yok
+
 Nothing recorded this year yet
 Bu yıl henüz kayıt yok
 
+Nothing recorded yet
+Henüz kayıt yok
+
 Nothing selected
 Seçili bir şey yok
+
+nothing set
+ayarlanmadı
 
 Nothing starts with Windows.
 Windows ile hiçbir şey başlamıyor.
@@ -1053,14 +2469,41 @@ Windows ile hiçbir şey başlamıyor.
 Nothing to change
 Değiştirilecek bir şey yok
 
+Nothing to continue yet
+Henüz devam edilecek bir şey yok
+
+Nothing to open
+Açılacak bir şey yok
+
+Nothing to pick from
+Seçilecek bir şey yok
+
 Nothing to remove here.
 Burada kaldırılacak bir şey yok.
+
+Nothing was added
+Hiçbir şey eklenmedi
+
+Nothing was changed
+Hiçbir şey değişmedi
+
+Nothing was copied
+Hiçbir şey kopyalanmadı
+
+Nothing was saved.
+Hiçbir şey kaydedilmedi.
 
 Notifications
 Bildirimler
 
 Now
 Şimdi
+
+now
+şimdi
+
+Now!
+Şimdi!
 
 Number of items
 Eşya sayısı
@@ -1071,17 +2514,59 @@ Takım sayısı
 Off
 Kapalı
 
+Off, but possible
+Kapalı ama mümkün
+
 Offer beta and alpha versions
 Beta ve alfa sürümleri öner
+
+Ok
+Tamam
+
+Olive
+Zeytin
+
+On
+Açık
+
+On a break
+Arada
+
+One copy stays
+Bir kopya kalır
+
+One name on each line.
+Her satıra bir ad.
+
+Only cuts
+Yalnızca keser
+
+Only for people who know they need it.
+Yalnızca ihtiyacı olduğunu bilenler için.
+
+Only one of you is missing these
+Bunlar yalnızca birinizde eksik
 
 Only players I allow
 Yalnızca izin verdiğim oyuncular
 
+Only players I allow can join (whitelist)
+Yalnızca izin verdiklerim girer (whitelist)
+
 Only promotions
 Yalnızca reklamlar
 
+Only SSDs report this.
+Bunu yalnızca SSD'ler bildirir.
+
+Only they have
+Yalnızca onlarda var
+
 Only what can be undone
 Yalnızca geri alınabilenler
+
+Only you have
+Yalnızca sende var
 
 Open
 Aç
@@ -1089,14 +2574,35 @@ Aç
 Open a friend's list
 Arkadaşının listesini aç
 
+Open a friend's mod list
+Bir arkadaşın mod listesini aç
+
+Open a theme
+Tema aç
+
+Open both
+İkisini de aç
+
 Open Cleanup
 Temizliği aç
 
 Open folder
 Klasörü aç
 
+Open game page
+Oyun sayfasını aç
+
+Open Get mods to find some on Modrinth and CurseForge.
+Modrinth ve CurseForge'da bulmak için Mod al'ı aç.
+
+Open in my player
+Oynatıcımda aç
+
 Open in player
 Oynatıcıda aç
+
+Open in Prism
+Prism'de aç
 
 Open in Steam
 Steam'de aç
@@ -1107,8 +2613,14 @@ Fotoğraflar'da aç
 Open in your browser
 Tarayıcıda aç
 
+Open in your own player
+Kendi oynatıcında aç
+
 Open it
 Aç
+
+Open it in Steam
+Steam'de aç
 
 Open its page
 Sayfasını aç
@@ -1125,6 +2637,9 @@ Kitaplığı aç
 Open on
 Şurada aç
 
+Open page
+Sayfayı aç
+
 Open Prism
 Prism'i aç
 
@@ -1137,11 +2652,17 @@ Sleek Host'u aç
 Open SleekHub
 SleekHub'ı aç
 
+Open the game in the EA app
+Oyunu EA uygulamasında aç
+
 Open the instances folder
 Kurulumlar klasörünü aç
 
 Open the mods folder
 Mod klasörünü aç
+
+Open the monitor
+Monitörü aç
 
 Open the save folder
 Kayıt klasörünü aç
@@ -1158,14 +2679,59 @@ Dünya klasörünü aç
 Open your launchers at a set time so games update.
 Oyunlar güncellensin diye başlatıcıları belirli saatte açar.
 
+Opening the new version…
+Yeni sürüm açılıyor…
+
+Opens in your browser
+Tarayıcında açılır
+
+Opens the shop page in your browser
+Mağaza sayfasını tarayıcıda açar
+
+Opens the shop's page in your browser
+Mağazanın sayfasını tarayıcında açar
+
+Opens the show's page on AniList
+Dizinin AniList sayfasını açar
+
+Opens the show's page on TVmaze
+Dizinin TVmaze sayfasını açar
+
 Opens when you sign in
 Oturum açınca açılır
+
+Optimizer
+İyileştirici
 
 Optional pages
 İsteğe bağlı sayfalar
 
 Optional services
 İsteğe bağlı hizmetler
+
+or another of yours
+veya başka bir tanen
+
+Or pick one
+Ya da birini seç
+
+Or type a player's name, yours too
+Ya da bir oyuncu adı yaz, seninki de olur
+
+Orange
+Turuncu
+
+Other
+Diğer
+
+Other games Windows knows about
+Windows'un bildiği diğer oyunlar
+
+Outline
+Çerçeve
+
+Output
+Çıkış
 
 Overview
 Genel bakış
@@ -1182,8 +2748,20 @@ Paketler
 Page
 Sayfa
 
+Paper
+Kâğıt
+
 Paste
 Yapıştır
+
+Paste a crosshair code
+Nişangâh kodu yapıştır
+
+Paste it into the game's console to watch this demo
+Bu demoyu izlemek için oyunun konsoluna yapıştır
+
+Paste the invite here, or the whole message it came in.
+Daveti veya geldiği mesajın tamamını buraya yapıştır.
 
 Paste your API key
 API anahtarını yapıştır
@@ -1194,17 +2772,35 @@ Gizliyken duraklat
 PC Optimizer
 PC iyileştirici
 
+Peaceful
+Barışçıl
+
 Per day
 Günlük
 
 Performance Monitor
 Performans izleyici
 
+Pick a game for me
+Benim için oyun seç
+
 Pick for me
 Benim için seç
 
 Pick for us
 Bizim için seç
+
+Pick one yourself below.
+Aşağıdan birini kendin seç.
+
+Pick the new place
+Yeni yeri seç
+
+Picture
+Resim
+
+Picture saved
+Resim kaydedildi
 
 Pictures, description and versions
 Resimler, açıklama ve sürümler
@@ -1215,11 +2811,29 @@ Site veya uygulama sabitle
 Pin website
 Siteyi sabitle
 
+Pink
+Pembe
+
 Pinned
 Sabitlenenler
 
+Pinned app
+Sabitlenen uygulama
+
+Pinned website
+Sabitlenen site
+
+Plain look
+Sade görünüm
+
+Plain Minecraft, no mods
+Sade Minecraft, mod yok
+
 Planned
 Planlanan
+
+Platform
+Platform
 
 Play
 Oyna
@@ -1233,8 +2847,14 @@ Birlikte oyna
 Played
 Oynandı
 
+Played this week
+Bu hafta oynandı
+
 Played {0}
 Oynanan: {0}
+
+Player's name
+Oyuncu adı
 
 Players
 Oyuncular
@@ -1251,6 +2871,9 @@ Oynama süresi
 Playtime tracking is off
 Oynama süresi kaydı kapalı
 
+Port
+Bağlantı noktası
+
 Portal coordinates, stacks, levels, fuel and beacons.
 Portal koordinatları, yığınlar, seviyeler, yakıt ve fenerler.
 
@@ -1260,11 +2883,29 @@ Güç planı
 Power plan while playing
 Oynarken güç planı
 
+Power saver is on
+Güç tasarrufu açık
+
 Practice
 Antrenman
 
+Practice file added
+Antrenman dosyası eklendi
+
+Press Change drive
+Sürücüyü değiştir'e bas
+
+Press Ctrl+V in Discord to send it.
+Göndermek için Discord'da Ctrl+V'ye bas.
+
 Press F2 in Minecraft to take one.
 Çekmek için Minecraft'ta F2'ye bas.
+
+Press Move install folder
+Kurulum klasörünü taşı'ya bas
+
+Press Move next to Installation
+Kurulum'un yanındaki Taşı'ya bas
 
 Press the keys
 Tuşlara bas
@@ -1275,14 +2916,56 @@ Previous
 Previous (left arrow)
 Önceki (sol ok)
 
+Previous picture
+Önceki resim
+
+Previous versions are back
+Önceki sürümler geri geldi
+
+Price not checked yet
+Fiyat henüz bakılmadı
+
+Prism Launcher was not found
+Prism Launcher bulunamadı
+
+Prism's default
+Prism'in varsayılanı
+
+Probably part of it
+Muhtemelen payı var
+
 Processor
 İşlemci
+
+Processor while idle
+Boştayken işlemci
+
+Profile
+Profil
+
+Program
+Program
+
+Program or link
+Program veya bağlantı
 
 Programs
 Programlar
 
+Programs running
+Çalışan programlar
+
+Programs that open when you sign in.
+Oturum açınca açılan programlar.
+
+Progress changed
+İlerleme değişti
+
 Promotions
 Reklamlar
+
+Put back
+Geri koy
 
 Put it into every modpack
 Her mod paketine koy
@@ -1290,26 +2973,56 @@ Her mod paketine koy
 Put Sleek Host into every modpack
 Sleek Host'u her mod paketine koy
 
+Quarter-finals
+Çeyrek final
+
 Quick Optimize
 Hızlı iyileştirme
 
 Quit
 Çık
 
+Reached
+Alınanlar
+
+Reaction field
+Tepki alanı
+
 Reaction test
 Tepki testi
+
+Read
+Okuma
 
 Read it
 Oku
 
+Read the world again
+Dünyayı yeniden oku
+
 Read what is new before you update.
 Güncellemeden önce yenilikleri oku.
+
+Reading Minecraft's versions…
+Minecraft sürümleri okunuyor…
+
+Reading your installations…
+Kurulumların okunuyor…
 
 Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
 Algılayıcıları yarı sıklıkta okur, animasyonları kapatır, bellekte daha az resim tutar ve gizliyken daha erken dinlenir.
 
+Ready
+Hazır
+
 Ready to play
 Oynamaya hazır
+
+Real size
+Gerçek boyut
+
+Recent
+Son
 
 Recent games
 Son oyunlar
@@ -1320,17 +3033,29 @@ Son eklenenler
 Recently played
 Son oynananlar
 
+Recently updated
+Son güncellenen
+
 Recommended
 Önerilenler
 
 Recycle Bin
 Geri Dönüşüm Kutusu
 
+Recycle Bin emptied
+Geri Dönüşüm Kutusu boşaltıldı
+
+Red
+Kırmızı
+
 Reduce motion
 Hareketi azalt
 
 Refresh
 Yenile
+
+Refresh rate
+Yenileme hızı
 
 Refresh rate now
 Şimdiki yenileme hızı
@@ -1347,6 +3072,9 @@ Hatırlat
 Remove
 Kaldır
 
+Remove from favourites
+Favorilerden çıkar
+
 Remove from SleekHub
 SleekHub'dan kaldır
 
@@ -1359,8 +3087,17 @@ Bu sınırı kaldır
 Removed games
 Kaldırılan oyunlar
 
+Removing the copy…
+Kopya kaldırılıyor…
+
 Rename
 Yeniden adlandır
+
+Replace
+Değiştir
+
+Reports a second
+Saniyedeki rapor
 
 Reset
 Sıfırla
@@ -1371,6 +3108,9 @@ Resolution
 Resource packs
 Kaynak paketleri
 
+Restart Windows to finish.
+Bitirmek için Windows'u yeniden başlat.
+
 Restore
 Geri yükle
 
@@ -1380,11 +3120,23 @@ Yeni dünya olarak geri yükle
 Restore Center
 Geri yükleme merkezi
 
+Restoring
+Geri yükleniyor
+
+Restoring…
+Geri yükleniyor…
+
+Reversible
+Geri alınabilir
+
 Review
 Gözden geçir
 
 Review and apply
 Gözden geçir ve uygula
+
+Right
+Sağ
 
 Right stick
 Sağ çubuk
@@ -1395,8 +3147,26 @@ Sağ tetik
 Right:
 Sağ:
 
+Room for years
+Yıllarca yeter
+
+Rose
+Gül
+
+Rounds of an hour
+Bir saatlik turlar
+
+Run
+Çalıştır
+
+Running
+Çalışıyor
+
 Running programs
 Çalışan programlar
+
+Running, nobody on it
+Çalışıyor, kimse yok
 
 Safety
 Güvenlik
@@ -1407,6 +3177,12 @@ Same as before
 Same as Windows
 Windows ile aynı
 
+Same quality
+Aynı kalite
+
+Sand background
+Kum arka planı
+
 Save
 Kaydet
 
@@ -1415,6 +3191,9 @@ Yedek kaydet
 
 Save a copy
 Kopyasını kaydet
+
+Save a SleekHub backup
+SleekHub yedeği kaydet
 
 Save as a picture
 Resim olarak kaydet
@@ -1434,8 +3213,44 @@ Resmi kaydet
 Save the file
 Dosyayı kaydet
 
+Save the mod list as a picture
+Mod listesini resim olarak kaydet
+
+Save the modpack
+Mod paketini kaydet
+
+Save this crosshair
+Bu nişangâhı kaydet
+
+Save this modpack as one file for friends
+Bu mod paketini arkadaşlar için tek dosya olarak kaydet
+
+Save this theme
+Bu temayı kaydet
+
+Save this view
+Bu görünümü kaydet
+
+Save your game list
+Oyun listeni kaydet
+
+Save your mod list
+Mod listeni kaydet
+
+Saved
+Kaydedildi
+
+Saved. It counts from the next start
+Kaydedildi. Sonraki açılışta geçerli
+
 Saves
 Kayıtlar
+
+Saves restored
+Kayıtlar geri yüklendi
+
+Saving and stopping
+Kaydediliyor ve durduruluyor
 
 Scaling
 Ölçekleme
@@ -1449,14 +3264,23 @@ Yeniden tara
 Scan finished
 Tarama bitti
 
+Scan for games
+Oyun ara
+
 Scan now
 Şimdi tara
 
 Scan when SleekHub opens
 SleekHub açılınca tara
 
+Scans and explains. Nothing changes until you confirm.
+Tarar ve açıklar. Sen onaylamadan hiçbir şey değişmez.
+
 Screen check
 Ekran denetimi
+
+Screenshot copied
+Ekran görüntüsü kopyalandı
 
 Screenshots
 Ekran görüntüleri
@@ -1482,8 +3306,29 @@ Yüklü uygulamalarda ara
 Search installed mods
 Yüklü modlarda ara
 
+Search results
+Arama sonuçları
+
+Search screenshots
+Ekran görüntülerinde ara
+
+Search shortcut
+Arama kısayolu
+
+Search SleekHub
+SleekHub'da ara
+
+Season
+Sezon
+
+Season seen
+Sezon izlendi
+
 See a world from above without opening the game.
 Oyunu açmadan bir dünyayı yukarıdan gör.
+
+See background apps
+Arka plan uygulamalarını gör
 
 See how much memory each modpack should have.
 Her mod paketine ne kadar bellek gerektiğini gör.
@@ -1494,8 +3339,29 @@ Bu dünyayı yukarıdan gör
 See what is filling your drive
 Diskini neyin doldurduğunu gör
 
+See what is using it
+Neyin kullandığını gör
+
 See what was installed or updated since your PC ran well.
 PC'nin iyi çalıştığı günden bu yana neyin yüklendiğini veya güncellendiğini gör.
+
+See where grenades go
+Bombaların nereye gittiğini gör
+
+See whether this pack has enough
+Bu pakete yetip yetmediğini gör
+
+See which mods are ready for another Minecraft version
+Hangi modların başka bir Minecraft sürümüne hazır olduğunu gör
+
+See-through cards
+Saydam kartlar
+
+Seen
+İzlendi
+
+Segoe UI (usual)
+Segoe UI (her zamanki)
 
 Select
 Seç
@@ -1512,6 +3378,9 @@ Hiçbirini seçme
 Select older than 30 days
 30 günden eski olanları seç
 
+Semi-finals
+Yarı final
+
 Send
 Gönder
 
@@ -1523,6 +3392,9 @@ Algılayıcılar
 
 Series
 Diziler
+
+Server list
+Sunucu listesi
 
 Server maker
 Sunucu oluşturucu
@@ -1539,6 +3411,18 @@ Oturum özetleri
 Set a limit
 Sınır koy
 
+Set a limit for all games
+Tüm oyunlar için sınır koy
+
+Set in Steam now
+Şu an Steam'de ayarlı
+
+Set name
+Ad ver
+
+Set the Minecraft version first
+Önce Minecraft sürümünü ayarla
+
 Set these in Windows
 Bunları Windows'ta ayarla
 
@@ -1551,6 +3435,12 @@ Kendi fiyatını belirle
 Settings
 Ayarlar
 
+Settings did not open
+Ayarlar açılmadı
+
+Settings saved
+Ayarlar kaydedildi
+
 Shaders
 Gölgelendiriciler
 
@@ -1560,14 +3450,26 @@ Paylaş
 Share my list
 Listemi paylaş
 
+Share this modpack
+Bu mod paketini paylaş
+
+Share your game list
+Oyun listeni paylaş
+
 Shortcut that works anywhere
 Her yerde çalışan kısayol
+
+Should be 0%
+%0 olmalı
 
 Show
 Göster
 
 Show as a list
 Liste olarak göster
+
+Show bullet impacts
+Mermi izlerini göster
 
 Show file
 Dosyayı göster
@@ -1596,11 +3498,29 @@ Daha fazla göster
 Show on Home
 Ana sayfada göster
 
+Show others
+Başkalarını göster
+
 Show removed games
 Kaldırılan oyunları göster
 
 Show the file
 Dosyayı göster
+
+Show the log
+Kaydı göster
+
+Show the numbers
+Sayıları göster
+
+Show them
+Göster
+
+Shows the flight path and a small picture of where it lands.
+Uçuş yolunu ve düştüğü yerin küçük resmini gösterir.
+
+Shows what is waiting
+Bekleyenleri gösterir
 
 Shut down
 Kapat
@@ -1611,8 +3531,41 @@ Bir süre, indirme veya oyundan sonra kapat ya da uyut.
 Single games
 Tek tek oyunlar
 
+Single items
+Tek eşyalar
+
+Size
+Boyut
+
 Skins
 Görünümler
+
+Sky
+Gökyüzü
+
+Sky background
+Gökyüzü arka planı
+
+Slate
+Arduvaz
+
+Sleek Host was not added
+Sleek Host eklenmedi
+
+Sleek Host was not removed
+Sleek Host kaldırılmadı
+
+SleekHub cannot tell whether it started
+SleekHub açılıp açılmadığını anlayamıyor
+
+SleekHub found nothing worth touching.
+SleekHub değecek bir şey bulmadı.
+
+SleekHub is on your stick
+SleekHub belleğinde
+
+SleekHub is still counting its playtime.
+SleekHub oyun süresini hâlâ sayıyor.
 
 SleekHub on your PC
 PC'ndeki SleekHub
@@ -1620,14 +3573,50 @@ PC'ndeki SleekHub
 SleekHub updates
 SleekHub güncellemeleri
 
+SleekHub was not copied
+SleekHub kopyalanmadı
+
+SleekHub was not updated
+SleekHub güncellenmedi
+
+SleekHub will not delete this
+SleekHub bunu silmez
+
+SleekHub's own
+SleekHub'ınki
+
 Sleep
 Uyku
+
+Slower uses less processor time.
+Daha yavaş olan işlemciyi daha az yorar.
+
+Slower, for longer battery life.
+Daha yavaş, pil daha uzun gider.
+
+Small
+Küçük
+
+So your own grenades do not end the round.
+Kendi bombaların turu bitirmesin diye.
+
+Some files could not be put back
+Bazı dosyalar geri konamadı
 
 Some trade-offs
 Bazı eksileri var
 
 Something went wrong
 Bir şeyler ters gitti
+
+Sort by
+Sırala
+
+Sort into folders
+Klasörlere ayır
+
+Soundboard
+Ses paneli
 
 Space
 Alan
@@ -1638,8 +3627,23 @@ Gün gün kullanılan alan
 Stacks and fuel
 Yığınlar ve yakıt
 
+Stacks of 16
+16'lık yığınlar
+
+Stacks of 64
+64'lük yığınlar
+
+Star a game and it shows up here
+Bir oyuna yıldız ver, burada görünsün
+
 Start
 Başlat
+
+Start episode 1
+Bölüm 1'i başlat
+
+Start from one of these
+Bunlardan biriyle başla
 
 Start minimised
 Küçültülmüş başlat
@@ -1647,8 +3651,17 @@ Küçültülmüş başlat
 Start over
 Baştan başla
 
+Start the copy again
+Kopyayı yeniden başlat
+
 Start the game
 Oyunu başlat
+
+Start the keyboard over
+Klavyeye baştan başla
+
+Start the mouse over
+Fareye baştan başla
 
 Start watching
 İzlemeye başla
@@ -1656,17 +3669,59 @@ Start watching
 Start with Windows
 Windows ile başlat
 
+Starting
+Başlıyor
+
+Starting the copy…
+Kopya başlatılıyor…
+
+Starting…
+Başlatılıyor…
+
+Starts with
+Şununla başlar
+
+Starts with Windows
+Windows ile başlar
+
 Startup
 Başlangıç
 
 Startup apps
 Başlangıç uygulamaları
 
+Static
+Sabit
+
+Static quadrant
+Sabit çeyrek
+
+Static square
+Sabit kare
+
+Status
+Durum
+
+Steam account
+Steam hesabı
+
+Steam did not open
+Steam açılmadı
+
 Stick drift
 Çubuk kayması
 
+Still running
+Hâlâ çalışıyor
+
+Still running from before
+Önceden beri çalışıyor
+
 Stop
 Durdur
+
+Stop all
+Hepsini durdur
 
 Stop and put all mods back
 Dur ve tüm modları geri koy
@@ -1674,14 +3729,56 @@ Dur ve tüm modları geri koy
 Stop starting
 Başlatmayı durdur
 
+Stop the server first
+Önce sunucuyu durdur
+
+Stop the server?
+Sunucu durdurulsun mu?
+
+Stopped
+Durduruldu
+
+Stopped by an error.
+Bir hata durdurdu.
+
+Stopped by you
+Senin durdurduğun
+
+Stopped early
+Erken durduruldu
+
+Stopped.
+Durduruldu.
+
+Stopped. Nothing was left behind.
+Durduruldu. Geride bir şey kalmadı.
+
+Stopping
+Durduruluyor
+
 Storage
 Depolama
 
 Storage map
 Depolama haritası
 
+Store app
+Store uygulaması
+
 Store apps
 Store uygulamaları
+
+Store apps in the background
+Arka plandaki Store uygulamaları
+
+Store apps that may run while closed.
+Kapalıyken çalışabilen Store uygulamaları.
+
+Store apps, in Windows Settings
+Store uygulamaları, Windows Ayarları'nda
+
+Strength
+Güç
 
 Strong
 Güçlü
@@ -1689,8 +3786,38 @@ Güçlü
 Style
 Stil
 
+Subject
+Konu
+
+Surface
+Yüzey
+
+Switch
+Değiştir
+
+Switch list
+Liste değiştir
+
+Switched on for
+Açık olduğu
+
 System health
 Sistem durumu
+
+System Restore did not open
+Sistem Geri Yükleme açılmadı
+
+Take it off the board
+Panelden çıkar
+
+Take its colours
+Renklerini al
+
+Take SleekHub along
+SleekHub'ı yanına al
+
+Teal
+Turkuaz
 
 Teams and tournaments
 Takımlar ve turnuvalar
@@ -1698,11 +3825,17 @@ Takımlar ve turnuvalar
 Tell me about
 Şunları haber ver
 
+Tell me about any sale
+Her indirimi haber ver
+
 Tell me about new episodes
 Yeni bölümleri haber ver
 
 Tell me about sales
 İndirimleri haber ver
+
+Temperature
+Sıcaklık
 
 Temporary files
 Geçici dosyalar
@@ -1719,8 +3852,332 @@ Donanımını dene
 Testing…
 Deneniyor…
 
+Tests the updates on a copy of the modpack
+Güncellemeleri mod paketinin kopyasında dener
+
+Text
+Metin
+
+That does not look like Prism Launcher
+Bu Prism Launcher'a benzemiyor
+
+That file does not exist.
+O dosya yok.
+
+That folder cannot be used
+O klasör kullanılamaz
+
+That installation could not be read.
+O kurulum okunamadı.
+
+That is not a Minecraft version
+Bu bir Minecraft sürümü değil
+
+That is not a price
+Bu bir fiyat değil
+
+That is the key it has now.
+Zaten bu tuşu var.
+
+That number of players cannot be used
+Bu oyuncu sayısı kullanılamaz
+
+That port cannot be used
+Bu bağlantı noktası kullanılamaz
+
+That was a guess
+Bu bir tahmindi
+
+The address was not copied
+Adres kopyalanmadı
+
+The backup is in the Recycle Bin.
+Yedek Geri Dönüşüm Kutusu'nda.
+
+The backup was not deleted
+Yedek silinmedi
+
+The backup was not saved
+Yedek kaydedilmedi
+
+The buy menu stays open the whole round.
+Satın alma menüsü tur boyunca açık kalır.
+
+The chosen output, not connected now
+Seçilen çıkış, şu an bağlı değil
+
+The clipboard is busy
+Pano meşgul
+
+The console shows what the server says once it starts.
+Konsol, sunucu başlayınca ne dediğini gösterir.
+
+The controller did not answer
+Kontrolcü yanıt vermedi
+
+The copy did not start
+Kopya başlamadı
+
+The copy is in the Recycle Bin.
+Kopya Geri Dönüşüm Kutusu'nda.
+
+The copy was not deleted
+Kopya silinmedi
+
+The copy was not made
+Kopya yapılmadı
+
+The copy was not renamed
+Kopyanın adı değişmedi
+
+The demo was not deleted
+Demo silinmedi
+
+The demo was not renamed
+Demonun adı değişmedi
+
+The end date is on its page
+Bitiş tarihi sayfasında yazar
+
+The episodes could not be loaded yet.
+Bölümler henüz yüklenemedi.
+
+The file goes to the Recycle Bin.
+Dosya Geri Dönüşüm Kutusu'na gider.
+
+The file itself is still there.
+Dosyanın kendisi hâlâ yerinde.
+
+The folder did not open
+Klasör açılmadı
+
+The game I played last
+En son oynadığım oyun
+
+The key was not changed
+Tuş değişmedi
+
+The key was not put back
+Tuş geri konmadı
+
+The limit was not saved
+Sınır kaydedilmedi
+
+The list could not be read
+Liste okunamadı
+
+The list was not copied
+Liste kopyalanmadı
+
+The list was not saved
+Liste kaydedilmedi
+
+The log did not open
+Kayıt açılmadı
+
+The log does not say which mod it was.
+Kayıt hangi mod olduğunu söylemiyor.
+
+The missing mods were not added
+Eksik modlar eklenmedi
+
+The modpack's page did not open
+Mod paketinin sayfası açılmadı
+
+The mods were not changed
+Modlar değişmedi
+
+The mods were not matched
+Modlar eşitlenmedi
+
+The mods were not put back
+Modlar geri konmadı
+
+The page did not open
+Sayfa açılmadı
+
+The picture did not open
+Resim açılmadı
+
+The picture was not copied
+Resim kopyalanmadı
+
+The picture was not marked
+Resim işaretlenmedi
+
+The picture was not saved
+Resim kaydedilmedi
+
+The picture was not used
+Resim kullanılmadı
+
+The practice file was not written
+Antrenman dosyası yazılmadı
+
+The Recycle Bin did not open
+Geri Dönüşüm Kutusu açılmadı
+
+The Recycle Bin was not emptied
+Geri Dönüşüm Kutusu boşaltılmadı
+
+The report names no usual cause.
+Rapor bilinen bir neden söylemiyor.
+
+The same
+Aynı
+
+The saves were not backed up
+Kayıtlar yedeklenmedi
+
+The saves were not restored
+Kayıtlar geri yüklenmedi
+
+The scan did not finish
+Tarama bitmedi
+
+The scan stopped
+Tarama durdu
+
+The screenshot was not deleted
+Ekran görüntüsü silinmedi
+
+The server did not start
+Sunucu başlamadı
+
+The server does not stop
+Sunucu durmuyor
+
+The server was not deleted
+Sunucu silinmedi
+
+The server was not ended
+Sunucu sonlandırılmadı
+
+The setting was not changed
+Ayar değişmedi
+
+The setting was not put back
+Ayar geri konmadı
+
+The settings did not open
+Ayarlar açılmadı
+
+The settings were not changed
+Ayarlar değişmedi
+
+The settings were not saved
+Ayarlar kaydedilmedi
+
+The show did not open
+Dizi açılmadı
+
+The site no longer lists it.
+Site artık listelemiyor.
+
+The skin was not deleted
+Skin silinmedi
+
+The skin was not renamed
+Skinin adı değişmedi
+
+The Store did not open
+Store açılmadı
+
+The theme was not opened
+Tema açılmadı
+
+The theme was not saved
+Tema kaydedilmedi
+
+The two were not compared
+İkisi karşılaştırılmadı
+
+The update stopped
+Güncelleme durdu
+
+The updates break this modpack
+Güncellemeler bu mod paketini bozuyor
+
+The usual speakers
+Her zamanki hoparlörler
+
+The video did not open
+Video açılmadı
+
+The video was not copied
+Video kopyalanmadı
+
+The video was not saved
+Video kaydedilmedi
+
+The videos are back where they were
+Videolar eski yerlerinde
+
+The world was not backed up
+Dünya yedeklenmedi
+
+The world was not restored
+Dünya geri yüklenmedi
+
 Theme
 Tema
+
+Theme applied
+Tema uygulandı
+
+Theme saved
+Tema kaydedildi
+
+Themes
+Temalar
+
+There are no mods to check
+Kontrol edilecek mod yok
+
+There are no mods to show
+Gösterilecek mod yok
+
+There are no videos in this folder.
+Bu klasörde video yok.
+
+There is no game that all of you own.
+Hepinizde olan bir oyun yok.
+
+There is no place to put them yet
+Koyacak yer henüz yok
+
+There is nothing to compare
+Karşılaştıracak bir şey yok
+
+There is nothing to save yet
+Henüz kaydedilecek bir şey yok
+
+They come in
+Çıktıkları yer
+
+They look for updates by themselves.
+Güncellemeleri kendileri arar.
+
+Thickness
+Kalınlık
+
+This cannot be installed here
+Bu buraya yüklenemez
+
+This cannot be undone from SleekHub.
+Bu SleekHub'dan geri alınamaz.
+
+This drive does not report it.
+Bu sürücü bildirmiyor.
+
+This file is no longer there.
+Bu dosya artık yok.
+
+this installation
+bu kurulum
+
+This instance has none
+Bu örnekte yok
 
 This language is not complete yet. What is missing shows in English.
 Bu dil henüz tamamlanmadı. Eksik olanlar İngilizce görünür.
@@ -1728,14 +4185,32 @@ Bu dil henüz tamamlanmadı. Eksik olanlar İngilizce görünür.
 This PC
 Bu PC
 
+This picture has no strong colour
+Bu resimde güçlü bir renk yok
+
 This week
 Bu hafta
 
 Tick all but the oldest
 En eskiler dışında hepsini işaretle
 
+Tick something to copy.
+Kopyalamak için bir şey işaretle.
+
+Time
+Süre
+
+Time played
+Oynama süresi
+
+To get by hand
+Elle toplanacak
+
 To level
 Şu seviyeye
+
+To smelt them all you need
+Hepsini eritmek için gereken
 
 To the internet
 İnternete
@@ -1743,8 +4218,26 @@ To the internet
 To your router
 Yönlendiricine
 
+Today
+Bugün
+
+Tomorrow
+Yarın
+
+Too early
+Çok erken
+
+Too early to say
+Söylemek için erken
+
+Tool
+Araç
+
 Tools
 Araçlar
+
+Top and left
+Üst ve sol
 
 Total
 Toplam
@@ -1755,17 +4248,32 @@ Oynama süresini kaydet
 Try again
 Yeniden dene
 
+Try the updates
+Güncellemeleri dene
+
+Try them first
+Önce dene
+
 Turn a modpack into a server for your friends.
 Bir mod paketini arkadaşların için sunucuya çevir.
 
 Turn it back on
 Yeniden aç
 
+Turn off
+Kapat
+
 Turn off later
 Sonra kapat
 
+Turn on
+Aç
+
 Turn this mod on or off
 Bu modu aç veya kapat
+
+Turned off in Task Manager
+Görev Yöneticisi'nde kapatılmış
 
 Turns off page and hover animations.
 Sayfa ve üzerine gelme animasyonlarını kapatır.
@@ -1773,26 +4281,95 @@ Sayfa ve üzerine gelme animasyonlarını kapatır.
 Twice a second
 Saniyede iki kez
 
+Two hours
+İki saat
+
+Type a command, such as op Steve
+Bir komut yaz, örneğin op Steve
+
+Type a game's name and press Enter to play it
+Bir oyunun adını yaz ve oynamak için Enter'a bas
+
+Type a whole number above 0.
+0'dan büyük bir tam sayı yaz.
+
+Type whole numbers.
+Tam sayı yaz.
+
+Under 1 ms
+1 ms'den az
+
 Under a minute
+Bir dakikadan az
+
+Under a minute left
 Bir dakikadan az
 
 Undo
 Geri al
 
+Undo earlier changes in the Restore Center
+Eski değişiklikleri Geri Yükleme Merkezi'nde geri al
+
 Undo everything
 Her şeyi geri al
+
+Undone
+Geri alındı
+
+Undone, restart Windows to finish
+Geri alındı, Windows'u yeniden başlat
+
+Ungrouped
+Grupsuz
+
+Uninstall in Epic
+Epic'te kaldır
+
+Uninstall in itch
+itch'te kaldır
+
+Uninstall in Steam
+Steam'de kaldır
+
+Uninstall in Windows
+Windows'ta kaldır
 
 Uninstalled
 Kaldırılanlar
 
+Unknown
+Bilinmiyor
+
+Unknown map
+Bilinmeyen harita
+
+unknown version
+bilinmeyen sürüm
+
 Untick all
 Tüm işaretleri kaldır
+
+Unused apps and promotions with little downside
+Kullanılmayan uygulamalar ve tanıtımlar, neredeyse zararsız
+
+Up
+Yukarı
+
+Up  Down
+Yukarı  Aşağı
+
+Up to date
+Güncel
 
 Upcoming
 Yakında
 
 Update
 Güncelle
+
+Update 1 mod?
+1 mod güncellensin mi?
 
 Update all
 Tümünü güncelle
@@ -1803,11 +4380,23 @@ Hepsini güncelle
 Update in Prism
 Prism'de güncelle
 
+Update Minecraft mods
+Minecraft modlarını güncelle
+
+Update my modpack
+Mod paketimi güncelle
+
 Update night
 Güncelleme gecesi
 
 Update speed
 Güncelleme hızı
+
+Update waiting
+Güncelleme bekliyor
+
+Update {n} mods?
+{n} mod güncellensin mi?
 
 Updates
 Güncellemeler
@@ -1818,8 +4407,17 @@ Güncellemeler ve veriler
 Updates and patch notes for the games you own.
 Oyunlarının güncellemeleri ve yama notları.
 
+Updates by itself once it is open
+Açıkken kendini günceller
+
 Updates only
 Yalnızca güncellemeler
+
+Updating your modpack…
+Mod paketin güncelleniyor…
+
+Updating…
+Güncelleniyor…
 
 Use
 Kullan
@@ -1830,11 +4428,23 @@ Oyun kolu kullan
 Use fewer resources
 Daha az kaynak kullan
 
+Use it
+Kullan
+
+Use the form 1.21.1.
+1.21.1 biçiminde yaz.
+
 Use this
 Bunu kullan
 
+Used
+Dolu
+
 Using a lot right now
 Şu an çok kullananlar
+
+Usually needed to join their world.
+Dünyalarına girmek için genelde gerekir.
 
 Version
 Sürüm
@@ -1842,14 +4452,44 @@ Sürüm
 Versions that fit
 Uyan sürümler
 
+Very large
+Çok büyük
+
+Very likely
+Çok olası
+
 Vibration
 Titreşim
+
+View
+Görüntüle
+
+Violet
+Mor
 
 Visible
 Görünür
 
+Volume
+Ses düzeyi
+
+Wait a moment
+Biraz bekle
+
+Wait for green
+Yeşili bekle
+
+Waiting
+Bekliyor
+
 Waiting on Steam
 Steam'de bekleyenler
+
+Waiting…
+Bekleniyor…
+
+Warning
+Uyarı
 
 Warnings and errors
 Uyarılar ve hatalar
@@ -1878,6 +4518,12 @@ Giy
 Website
 Web sitesi
 
+Websites and apps you pin show up here
+Sabitlediğin siteler ve uygulamalar burada görünür
+
+Websites open in your default browser.
+Siteler varsayılan tarayıcında açılır.
+
 What changed
 Neler değişti
 
@@ -1890,17 +4536,47 @@ Epic ve Steam'in şu an verdiği ücretsiz oyunlar.
 What mod updates change
 Mod güncellemeleri neyi değiştirir
 
+What should it be like?
+Nasıl olsun?
+
+What SleekHub does when you start this game
+Bu oyunu başlatınca SleekHub ne yapar
+
 What to do
 Ne yapılsın
+
+What to play tonight
+Bu akşam ne oynamalı
+
+What to try
+Ne denemeli
+
+What you get
+Ne elde edersin
+
+What you have on Steam and what is left.
+Steam'de neyin var, ne kaldı.
 
 What's new
 Yenilikler
 
+Wheel click
+Tekerlek tıklaması
+
+Wheel up / down
+Tekerlek yukarı / aşağı
+
 When
 Ne zaman
 
+When a newly installed game is added.
+Yeni yüklenen bir oyun eklendiğinde.
+
 When I close my game
 Oyunumu kapatınca
+
+When Steam has finished downloading
+Steam indirmeyi bitirince
 
 Where are this game's saves?
 Bu oyunun kayıtları nerede?
@@ -1911,20 +4587,38 @@ Bu oyunda neredesin?
 Where do you watch it?
 Nerede izliyorsun?
 
+Where it plays
+Nerede çalar
+
+Where it was first shown
+İlk gösterildiği yer
+
 Which launchers
 Hangi başlatıcılar
 
 Which version do you play?
 Hangi sürümü oynuyorsun?
 
+White
+Beyaz
+
 Who is coming?
 Kimler geliyor?
+
+Why did it crash?
+Neden çöktü?
 
 Why is it slow?
 Neden yavaş?
 
+Why it is listed
+Neden listede
+
 Will it update?
 Güncellenir mi?
+
+Win + Alt + Print Screen takes one with the Xbox Game Bar.
+Win + Alt + Print Screen, Xbox Game Bar ile bir tane alır.
 
 Window and startup
 Pencere ve başlangıç
@@ -1932,11 +4626,35 @@ Pencere ve başlangıç
 Windows Debloater
 Windows temizleyici
 
+Windows did not allow this
+Windows buna izin vermedi
+
+Windows did not end it.
+Windows bunu sonlandırmadı.
+
+Windows did not hand out this list.
+Windows bu listeyi vermedi.
+
 Windows features
 Windows özellikleri
 
+Windows lists no drives here.
+Windows burada sürücü göstermiyor.
+
+Windows Settings did not open
+Windows Ayarları açılmadı
+
+Windows settings that matter for games
+Oyunlar için önemli Windows ayarları
+
 Windows System Restore
 Windows Sistem Geri Yükleme
+
+Windows updates
+Windows güncellemeleri
+
+Wine
+Şarap
 
 Winner
 Kazanan
@@ -1944,11 +4662,23 @@ Kazanan
 Wishlist
 İstek listesi
 
+With their settings
+Onların ayarlarıyla
+
+Working…
+Çalışılıyor…
+
 World
 Dünya
 
+World backed up
+Dünya yedeklendi
+
 World map
 Dünya haritası
+
+World restored
+Dünya geri yüklendi
 
 Worlds
 Dünyalar
@@ -1956,14 +4686,59 @@ Dünyalar
 Worlds and servers
 Dünyalar ve sunucular
 
+Year
+Yıl
+
+Yellow
+Sarı
+
+Yesterday
+Dün
+
 yesterday
 dün
+
+You
+Sen
+
+You are up to date
+Güncelsin
+
+You can still start it yourself.
+Yine de kendin başlatabilirsin.
+
+You choose what to close. Nothing is closed for you.
+Neyin kapanacağını sen seçersin. Hiçbir şey kendiliğinden kapanmaz.
+
+You chose it.
+Senin seçimin.
+
+You do not have it
+Sende yok
+
+You get a message two minutes before.
+İki dakika önce mesaj alırsın.
+
+You have it, but it is turned off
+Sende var ama kapalı
+
+You have the same mods
+Aynı modlara sahipsiniz
+
+You have them all.
+Hepsi sende.
+
+You own it, not installed
+Senin, yüklü değil
 
 Your data
 Verilerin
 
 Your drives
 Disklerin
+
+Your drives could not be read
+Sürücülerin okunamadı
 
 Your game
 Oyunun
@@ -1977,11 +4752,50 @@ Kurulumların
 Your library is empty
 Kitaplığın boş
 
+Your list is saved
+Listen kaydedildi
+
+Your mods are back as they were
+Modların eskisi gibi
+
+Your month
+Senin ayın
+
 Your name
 Adın
 
+Your own link
+Kendi bağlantın
+
+Your own picture, colours, font and size.
+Kendi resmin, renklerin, yazı tipin ve boyutun.
+
 Your own video files
 Kendi video dosyaların
+
+Your own world stays as it is. The server gets a copy.
+Kendi dünyan olduğu gibi kalır. Sunucuya kopyası gider.
+
+Your PC
+PC'n
+
+Your PC goes to sleep after your game
+Oyundan sonra PC'n uyku moduna geçer
+
+Your PC turns off after the downloads
+İndirmelerden sonra PC'n kapanır
+
+Your PC turns off after your game
+Oyundan sonra PC'n kapanır
+
+Your price
+Senin fiyatın
+
+Your router
+Yönlendiricin
+
+Your settings were not saved
+Ayarların kaydedilmedi
 
 Your shows on Netflix and other services in one list.
 Netflix ve diğer servislerdeki dizilerin tek listede.
@@ -2027,6 +4841,9 @@ Toplam {d}
 
 {n} selected
 {n} seçildi
+
+{n} unknown
+{n} bilinmiyor
 
 {n} updates
 {n} güncelleme

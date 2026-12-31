@@ -1,5 +1,8 @@
 # Dutch. English, then the translation, then an empty line. Texts that are not here show in English.
 
+1 app starts with Windows
+1 app start met Windows
+
 1 day
 1 dag
 
@@ -9,38 +12,101 @@
 1 game
 1 game
 
+1 hour
+1 uur
+
 1 hour ago
 1 uur geleden
 
 1 item
 1 item
 
+1 layer
+1 laag
+
 1 mod
 1 mod
 
 1 update
 1 update
+
+1.5 hours
+1,5 uur
+
+15 minutes
+15 minuten
+
+2 hours
+2 uur
+
+2.  You add the files here.
+2.  Je voegt de bestanden hier toe.
+
+3 hours
+3 uur
+
+3.  Tick who is coming, and you see what you can all play.
+3.  Vink aan wie komt en je ziet wat jullie allemaal kunnen spelen.
 
 30 days
 30 dagen
 
+30 minutes
+30 minuten
+
 30 minutes more
 30 minuten langer
+
+4 hours
+4 uur
+
+45 minutes
+45 minuten
+
+6 hours
+6 uur
 
 7 days
 7 dagen
 
+8085 unless you changed it there.
+8085, tenzij je het daar hebt veranderd.
+
 90 days
 90 dagen
+
+A colour code such as #4F9BFF
+Een kleurcode zoals #4F9BFF
+
+A folder opens with the skin selected
+Er opent een map met de skin geselecteerd
 
 A friend invited you
 Een vriend heeft je uitgenodigd
 
+A game no longer in the library
+Een spel dat niet meer in de bibliotheek staat
+
 A key is saved
 Er is een sleutel opgeslagen
 
+A mod that others here need is missing.
+Een mod die anderen hier nodig hebben ontbreekt.
+
+A name for it, such as Before or After cleaning up
+Een naam, bijvoorbeeld Voor of Na het opruimen
+
+A new world
+Een nieuwe wereld
+
 A reasonable number.
 Een redelijk aantal.
+
+A removed game
+Een verwijderd spel
+
+A touch of colour in the page and the cards.
+Een vleugje kleur op de pagina en de kaarten.
 
 About
 Over
@@ -54,6 +120,9 @@ Over de licentie
 About the pack
 Over het pakket
 
+About the same
+Ongeveer gelijk
+
 Above 80°
 Boven 80°
 
@@ -66,8 +135,17 @@ Boven 90°
 Above 95°
 Boven 95°
 
+Accent colour
+Accentkleur
+
 Accidental double clicks
 Ongewilde dubbelklikken
+
+Achievements
+Prestaties
+
+Action
+Actie
 
 Add
 Toevoegen
@@ -78,8 +156,17 @@ Lijst van een vriend toevoegen
 Add a game
 Game toevoegen
 
+Add a game by hand
+Een spel met de hand toevoegen
+
 Add a mod file
 Modbestand toevoegen
+
+Add as a file
+Toevoegen als bestand
+
+Add friends' game lists
+Spellenlijsten van vrienden toevoegen
 
 Add from a file
 Uit bestand toevoegen
@@ -87,8 +174,29 @@ Uit bestand toevoegen
 Add game
 Game toevoegen
 
+Add it
+Toevoegen
+
 Add key
 Sleutel toevoegen
+
+Add mod files
+Modbestanden toevoegen
+
+Add skins
+Skins toevoegen
+
+Add sounds
+Geluiden toevoegen
+
+Add the practice file?
+Oefenbestand toevoegen?
+
+Add them with the command: whitelist add NAME
+Voeg ze toe met de opdracht: whitelist add NAME
+
+Add to favourites
+Aan favorieten toevoegen
 
 Add what is missing
 Toevoegen wat ontbreekt
@@ -96,8 +204,26 @@ Toevoegen wat ontbreekt
 Added
 Toegevoegd
 
+Added by you or your PC's maker.
+Toegevoegd door jou of de maker van je pc.
+
+Added, but turned off
+Toegevoegd, maar uitgezet
+
 Address
 Adres
+
+Address copied
+Adres gekopieerd
+
+Adds sleekhub_practice.cfg, so one short command is enough
+Voegt sleekhub_practice.cfg toe, zodat één korte opdracht genoeg is
+
+Adverts and suggestions, nothing removed
+Reclame en suggesties, er wordt niets verwijderd
+
+After
+Na
 
 After a time
 Na een tijd
@@ -105,11 +231,20 @@ Na een tijd
 Airing
 Loopt nu
 
+Airing now
+Nu op tv
+
 All
 Alles
 
 All categories
 Alle categorieën
+
+All evening
+De hele avond
+
+All games
+Alle spellen
 
 All games together
 Alle games samen
@@ -123,11 +258,35 @@ Alle afbeeldingen
 All platforms
 Alle platforms
 
+All recognised mods are up to date.
+Alle herkende mods zijn bijgewerkt.
+
+All round
+Veelzijdig
+
+All subjects
+Alle onderwerpen
+
+All the money, buy anywhere
+Al het geld, overal kopen
+
+Also show games that are no longer installed
+Toon ook spellen die niet meer geïnstalleerd zijn
+
+An hour
+Een uur
+
 Anime page
 Animepagina
 
+Another installation of yours
+Een andere installatie van jou
+
 Another one
 Een andere
+
+Any font installed on this PC.
+Elk lettertype op deze pc.
 
 Any sale
 Elke aanbieding
@@ -138,8 +297,41 @@ App op deze pc
 Appearance
 Uiterlijk
 
+Applied
+Toegepast
+
+Applied and checked.
+Toegepast en gecontroleerd.
+
+Applied, restart Windows to finish
+Toegepast, herstart Windows om af te ronden
+
+Applied. Restart Windows to finish.
+Toegepast. Herstart Windows om af te ronden.
+
+Applies when you open SleekHub yourself.
+Geldt als je SleekHub zelf opent.
+
+Apply
+Toepassen
+
+Apply this change?
+Deze wijziging toepassen?
+
+Applying changes…
+Wijzigingen toepassen…
+
 Apps
 Apps
+
+Asked to close…
+Gevraagd te sluiten…
+
+Asking GitHub…
+GitHub vragen…
+
+Average on days played
+Gemiddeld op speeldagen
 
 Back
 Terug
@@ -153,6 +345,9 @@ Back-up na het spelen
 Back up now
 Nu back-up maken
 
+Back up the saves of every game
+Back-up maken van alle spelsaves
+
 Back up worlds after playing
 Back-up van werelden na het spelen
 
@@ -162,26 +357,83 @@ Achtergrond
 Background apps
 Achtergrond-apps
 
+Background colour
+Achtergrondkleur
+
+Background picture
+Achtergrondafbeelding
+
+Backing up
+Back-up maken
+
+Backing up…
+Back-up maken…
+
 Backup
 Back-up
+
+Backup made.
+Back-up gemaakt.
+
+Backup restored
+Back-up hersteld
+
+Backup saved
+Back-up opgeslagen
 
 Backups
 Back-ups
 
+Before
+Voor
+
 Before and after
 Voor en na
+
+Best match
+Beste resultaat
 
 Best month
 Beste maand
 
+Beta only
+Alleen bèta
+
+Big covers, made for a controller (F11)
+Grote covers, gemaakt voor een controller (F11)
+
+Biggest
+Grootste
+
+Blossom
+Bloesem
+
+Blue
+Blauw
+
+Blur
+Vervaging
+
 Both
 Beide
+
+Bots that fight back
+Bots die terugvechten
+
+Bots that stand still
+Bots die stilstaan
 
 Break reminder
 Pauzeherinnering
 
+Brings back games you removed from SleekHub.
+Haalt spellen terug die je uit SleekHub hebt verwijderd.
+
 Brings SleekHub forward, ready to type a game.
 Haalt SleekHub naar voren, klaar om een game te typen.
+
+Brown
+Bruin
 
 Browse
 Bladeren
@@ -192,20 +444,53 @@ Programma zoeken
 Browse modpacks
 Modpacks bekijken
 
+Build the second portal here. The height stays the same.
+Bouw het tweede portaal hier. De hoogte blijft gelijk.
+
+Build your own
+Zelf bouwen
+
+Busy
+Bezig
+
+Buttons, switches and charts.
+Knoppen, schakelaars en grafieken.
+
 Can be undone
 Kan ongedaan worden gemaakt
 
 Cancel
 Annuleren
 
+Cancelled
+Geannuleerd
+
+Cannot be undone from SleekHub
+Kan niet ongedaan vanuit SleekHub
+
+Cannot tell
+Niet te zeggen
+
+Captures
+Opnames
+
+Categories
+Categorieën
+
 Categories, separated by commas
 Categorieën, gescheiden door komma's
+
+Category
+Categorie
 
 Change
 Wijzigen
 
 Change it
 Wijzigen
+
+Change the power plan
+Energieplan wijzigen
 
 Change the refresh rate
 Verversingssnelheid wijzigen
@@ -234,14 +519,68 @@ Nu controleren
 Check prices
 Prijzen controleren
 
+Checking for updates…
+Zoeken naar updates…
+
+Checking optional services…
+Optionele services controleren…
+
+Checking optional Windows features…
+Optionele Windows-functies controleren…
+
+Checking promotions and suggestions…
+Promoties en suggesties controleren…
+
+Checking the power plan…
+Energieplan controleren…
+
+Checking your PC…
+Je pc controleren…
+
+Checking…
+Controleren…
+
 Choose
 Kiezen
+
+Choose a background picture
+Kies een achtergrondafbeelding
+
+Choose a backup
+Kies een back-up
+
+Choose a cover
+Kies een cover
 
 Choose a folder
 Een map kiezen
 
+Choose a Minecraft version.
+Kies een Minecraft-versie.
+
+Choose a picture
+Kies een afbeelding
+
+Choose a service
+Kies een dienst
+
 Choose a video
 Kies een video
+
+Choose an app
+Kies een app
+
+Choose at least half a second
+Kies minstens een halve seconde
+
+Choose at least one day
+Kies minstens één dag
+
+Choose at least one launcher
+Kies minstens één launcher
+
+Choose at least one launcher.
+Kies minstens één launcher.
 
 Choose cover
 Cover kiezen
@@ -249,10 +588,43 @@ Cover kiezen
 Choose folder
 Map kiezen
 
+Choose from 1 to 1000.
+Kies van 1 tot 1000.
+
 Choose how long you want to play each week.
 Kies hoe lang je per week wilt spelen.
 
+Choose Manage, then Files
+Kies Beheren, dan Bestanden
+
+Choose Manage, then Move game folder
+Kies Beheren, dan Spelmap verplaatsen
+
+Choose Prism Launcher
+Kies Prism Launcher
+
+Choose sounds
+Kies geluiden
+
+Choose the game
+Kies het spel
+
+Choose the game's program.
+Kies het programma van het spel.
+
+Choose the other installation first.
+Kies eerst de andere installatie.
+
+Choose your USB stick or a folder
+Kies je USB-stick of een map
+
+Clean
+Schoon
+
 Clean up
+Opruimen
+
+Cleanup
 Opruimen
 
 Cleanup Center
@@ -264,8 +636,23 @@ Wissen
 Clear filters
 Filters wissen
 
+Click here and press the keys
+Klik hier en druk op de toetsen
+
+Click the box and press the keys. Backspace turns it off.
+Klik in het vak en druk op de toetsen. Backspace zet het uit.
+
 Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
 Klik op het vak en druk op de toetsen. Backspace zet het uit. In SleekHub zoekt Ctrl+K altijd.
+
+Click the keyboard, then press your keys.
+Klik op het toetsenbord en druk dan op je toetsen.
+
+Click to start
+Klik om te beginnen
+
+Click whoever won. Clicking the other one corrects it.
+Klik op wie won. Klikken op de ander verbetert het.
 
 Clicks
 Klikken
@@ -276,17 +663,59 @@ Clips
 Close
 Sluiten
 
+Close Counter-Strike first
+Sluit eerst Counter-Strike
+
+Close Prism Launcher first
+Sluit eerst Prism Launcher
+
 Close results
 Resultaten sluiten
+
+Close the game first.
+Sluit eerst het spel.
+
+Close your game first
+Sluit eerst je spel
+
+Co-op, Story, Finished
+Co-op, Verhaal, Uitgespeeld
+
+Code copied
+Code gekopieerd
 
 Collapse
 Inklappen
 
+Collapse or expand the sidebar (Ctrl+B)
+Zijbalk in- of uitklappen (Ctrl+B)
+
 Color
 Kleur
 
+Color as a number
+Kleur als getal
+
+Colour
+Kleur
+
+Colour code
+Kleurcode
+
+Colours and background
+Kleuren en achtergrond
+
 Coming next
 Binnenkort
+
+Command
+Opdracht
+
+Command copied
+Opdracht gekopieerd
+
+Commands copied
+Opdrachten gekopieerd
 
 Compare
 Vergelijken
@@ -297,8 +726,17 @@ Vergelijken met
 Compare your pack with a friend's and get what is missing.
 Vergelijk je pakket met dat van een vriend en haal wat ontbreekt.
 
+Comparing again…
+Opnieuw vergelijken…
+
+Comparing…
+Vergelijken…
+
 Connection test
 Verbindingstest
+
+Console
+Console
 
 Continue
 Doorgaan
@@ -315,23 +753,65 @@ Gekopieerd
 Copy
 Kopiëren
 
+Copy address
+Adres kopiëren
+
+Copy as commands
+Kopiëren als opdrachten
+
 Copy code
 Code kopiëren
+
+Copy for Discord
+Kopiëren voor Discord
+
+Copy its code
+Code kopiëren
+
+Copy launch options
+Startopties kopiëren
 
 Copy list
 Lijst kopiëren
 
+Copy the commands
+Opdrachten kopiëren
+
 Copy to
 Kopiëren naar
+
+Copy to a stick
+Naar een stick kopiëren
 
 Copy to another instance
 Naar andere instantie kopiëren
 
+Copy watch command
+Kijkopdracht kopiëren
+
 Copy what is shown
 Kopiëren wat je ziet
 
+Copying and comparing. Big games take a while.
+Kopiëren en vergelijken. Grote spellen duren even.
+
+Copying the modpack…
+Modpack kopiëren…
+
+Copying…
+Kopiëren…
+
+Could not be undone
+Kon niet ongedaan worden gemaakt
+
+Could not check everything
+Kon niet alles controleren
+
 CPU temperature
 Processortemperatuur
+
+Crashes
+Crashes
 
 Create
 Maken
@@ -339,11 +819,23 @@ Maken
 Create a restore point first
 Eerst een herstelpunt maken
 
+Crosshair code
+Crosshair-code
+
+Crosshair code from a friend or a pro, old or new
+Crosshair-code van een vriend of pro, oud of nieuw
+
+Crosshair saved
+Crosshair opgeslagen
+
 Crosshairs
 Vizieren
 
 Crosshairs, practice setups, settings and demos.
 Vizieren, oefenen, instellingen en demo's.
+
+CurseForge accepted the key.
+CurseForge heeft de sleutel geaccepteerd.
 
 Cut or shrink
 Knippen of verkleinen
@@ -351,23 +843,59 @@ Knippen of verkleinen
 Cut recordings and shrink them to fit Discord.
 Knip opnamen en maak ze klein genoeg voor Discord.
 
+Cyan
+Cyaan
+
 Dark
 Donker
+
+Dark background
+Donkere achtergrond
 
 Dashboard and monitoring
 Startpagina en meting
 
+Day by day
+Dag na dag
+
+Daylight
+Daglicht
+
 Days played
 Dagen gespeeld
+
+Days with a game
+Dagen met een spel
+
+Debloater
+Debloater
 
 Delete
 Verwijderen
 
+Delete backup
+Back-up verwijderen
+
+Delete permanently
+Definitief verwijderen
+
 Delete the list
 Lijst verwijderen
 
+Delete the list?
+Lijst verwijderen?
+
+Delete these files?
+Deze bestanden verwijderen?
+
 Delete this backup
 Deze back-up verwijderen
+
+Delete this backup?
+Deze back-up verwijderen?
+
+Delete this screenshot?
+Deze schermafbeelding verwijderen?
 
 Delete this server
 Deze server verwijderen
@@ -375,11 +903,32 @@ Deze server verwijderen
 Details
 Details
 
+Different version
+Andere versie
+
 Difficulty
 Moeilijkheid
 
+Dimension
+Dimensie
+
+Discord with Nitro
+Discord met Nitro
+
+Discord with Nitro Basic
+Discord met Nitro Basic
+
+Discord without Nitro
+Discord zonder Nitro
+
 Discover
 Ontdekken
+
+Disk activity
+Schijfactiviteit
+
+Dismiss
+Sluiten
 
 Display settings
 Beeldscherminstellingen
@@ -390,14 +939,44 @@ Niet uitzetten
 Done
 Klaar
 
+Dot in the middle
+Stip in het midden
+
+Down
+Omlaag
+
+Download
+Downloaden
+
 Download covers and website icons
 Covers en websitepictogrammen downloaden
+
+Download it from its page
+Downloaden van de eigen pagina
+
+Downloads
+Downloads
 
 Drive health
 Toestand van schijven
 
+Drive or folder
+Schijf of map
+
+Driver
+Stuurprogramma
+
+Drives
+Schijven
+
 Duplicates
 Dubbele
+
+Dynamic
+Dynamisch
+
+Dynamic quadrant
+Dynamisch kwadrant
 
 Each one uses memory from the moment you sign in.
 Elke app gebruikt geheugen zodra je je aanmeldt.
@@ -405,14 +984,59 @@ Elke app gebruikt geheugen zodra je je aanmeldt.
 Earlier
 Eerder
 
+Easy
+Makkelijk
+
 Edit details
 Details bewerken
+
+Ember
+Gloed
+
+Emptied the Recycle Bin
+Prullenbak geleegd
 
 Empty
 Legen
 
+Empty the Recycle Bin?
+Prullenbak legen?
+
+End it
+Beëindigen
+
+End it anyway
+Toch beëindigen
+
+End it, losing unsaved work
+Beëindigen, niet-opgeslagen werk gaat verloren
+
+End this server first
+Beëindig eerst deze server
+
+End this server?
+Deze server beëindigen?
+
+Ended
+Afgelopen
+
+Enlarged
+Vergroot
+
+Enter
+Binnengaan
+
+Enter a web address such as netflix.com.
+Voer een webadres in, zoals netflix.com.
+
+Episode {n}
+Aflevering {n}
+
 Episodes
 Afleveringen
+
+Episodes not loaded yet
+Afleveringen nog niet geladen
 
 Errors
 Fouten
@@ -438,11 +1062,23 @@ Elke 90 minuten
 Every hour
 Elk uur
 
+Every letter is in use.
+Elke letter is bezet.
+
+Every pack in the folder
+Elk pack in de map
+
 Every screenshot from every game in one place.
 Alle schermafbeeldingen van alle games op één plek.
 
 Every second
 Elke seconde
+
+Every try
+Elke poging
+
+Everyone has these
+Iedereen heeft deze
 
 Everything
 Alles
@@ -450,11 +1086,35 @@ Alles
 Everything checked looks fine.
 Alles wat is gecontroleerd ziet er goed uit.
 
+Everything is listed in the Restore Center.
+Alles staat in het Herstelcentrum.
+
+Everything is sorted
+Alles is gesorteerd
+
+Exact change
+Exacte wijziging
+
+Exact changes
+Exacte wijzigingen
+
 Experience
 Ervaring
 
+Fade it into the background
+In de achtergrond laten opgaan
+
 Failed
 Mislukt
+
+Failed, nothing changed
+Mislukt, niets gewijzigd
+
+Failed.
+Mislukt.
+
+Failing
+Valt uit
 
 Favourite
 Favoriet
@@ -462,8 +1122,14 @@ Favoriet
 Favourites
 Favorieten
 
+Files in this folder
+Bestanden in deze map
+
 Files nothing needs any more.
 Bestanden die nergens meer voor nodig zijn.
+
+Final
+Finale
 
 Find
 Zoeken
@@ -471,17 +1137,26 @@ Zoeken
 Find a game in your library
 Game in je bibliotheek zoeken
 
+Find a game on Steam
+Zoek een spel op Steam
+
 Find a game on Steam to add
 Zoek een game op Steam om toe te voegen
 
 Find a series
 Serie zoeken
 
+Find a show
+Zoek een serie
+
 Find an anime
 Anime zoeken
 
 Find automatically
 Automatisch vinden
+
+Find duplicate files
+Dubbele bestanden zoeken
 
 Find duplicates
 Dubbele zoeken
@@ -510,20 +1185,68 @@ De kapotte mod vinden
 Find the games you and your friends all own.
 Vind de games die jij en je vrienden allemaal hebben.
 
+Find the mod that crashes the game?
+De mod zoeken die het spel laat crashen?
+
 Finding games
 Games vinden
+
+Finding out what is needed…
+Uitzoeken wat nodig is…
+
+Finding out what they need…
+Uitzoeken wat ze nodig hebben…
+
+Finish finding the bad mod first
+Rond eerst het zoeken naar de slechte mod af
+
+Finish in Prism Launcher
+Afronden in Prism Launcher
+
+Finish the search first
+Rond eerst het zoeken af
 
 Finished
 Klaar
 
+Finished games
+Uitgespeelde spellen
+
+Finished, with problems
+Klaar, met problemen
+
 Folder
 Map
+
+Follow recoil
+Terugslag volgen
+
+Font
+Lettertype
+
+For when the game crashes and nothing says why
+Als het spel crasht en niets zegt waarom
 
 Forget folder
 Map vergeten
 
+Forget this set
+Deze set vergeten
+
+Forward
+Vooruit
+
+Found
+Gevonden
+
+Found automatically
+Automatisch gevonden
+
 Found on Steam
 Gevonden op Steam
+
+Free
+Gratis
 
 Free games
 Gratis games
@@ -531,17 +1254,29 @@ Gratis games
 Free now
 Nu gratis
 
+Free space
+Vrije ruimte
+
 Free up space
 Ruimte vrijmaken
 
+Friends see the names and addresses
+Vrienden zien de namen en adressen
+
 From level
 Van level
+
+From Steam's own files on this PC
+Uit de bestanden van Steam op deze pc
 
 Full beacon
 Volledig baken
 
 Full screen
 Volledig scherm
+
+Game
+Spel
 
 Game Launcher
 Games starten
@@ -555,11 +1290,17 @@ Gamenieuws
 Game night
 Game-avond
 
+Game settings and controls
+Spelinstellingen en besturing
+
 Games
 Games
 
 Games by size
 Games op grootte
+
+Games you play show up here
+Spellen die je speelt verschijnen hier
 
 Games, pins, pages and actions
 Games, vastgemaakt, pagina's en acties
@@ -573,8 +1314,14 @@ Gameprofiel
 Gaming profiles
 Gameprofielen
 
+Gap
+Ruimte
+
 General
 Algemeen
+
+Get
+Halen
 
 Get a key
 Sleutel ophalen
@@ -591,8 +1338,53 @@ Meer zoeken
 Get Prism Launcher
 Prism Launcher ophalen
 
+Get their skin
+Hun skin halen
+
+Getting ready
+Voorbereiden
+
+GitHub did not answer in time.
+GitHub antwoordde niet op tijd.
+
+Give the game a name.
+Geef het spel een naam.
+
+Give the modpack a name.
+Geef het modpack een naam.
+
+Gives every game its own folder in Videos
+Geeft elk spel een eigen map in Video's
+
+Go
+Ga
+
+Go back
+Terug
+
+Go back to the plain look?
+Terug naar het eenvoudige uiterlijk?
+
+Go back to the previous versions?
+Terug naar de vorige versies?
+
+Go back to this
+Terug naar dit
+
+Go back to this backup?
+Terug naar deze back-up?
+
+Going back
+Teruggaan
+
+Gold
+Goud
+
 Good to know
 Goed om te weten
+
+Got it
+Begrepen
 
 GPU temperature
 Grafische temperatuur
@@ -603,14 +1395,50 @@ Grafisch
 Graphics driver
 Grafisch stuurprogramma
 
+Graphite
+Grafiet
+
+Grass background
+Gras als achtergrond
+
+Green
+Groen
+
+Grenades refill too.
+Granaten vullen ook aan.
+
+Group
+Groep
+
+Half an hour
+Een half uur
+
 Handy extras for your games, Minecraft and this PC.
 Handige extra's voor je games, Minecraft en deze pc.
+
+Hard
+Moeilijk
+
+Health comes back
+Leven komt terug
+
+Healthy
+Gezond
 
 Heat warning
 Hittewaarschuwing
 
 Held right now
 Nu ingedrukt
+
+Hide the numbers
+Getallen verbergen
+
+Hide them
+Verbergen
+
+Higher risk
+Hoger risico
 
 Highest
 Hoogste
@@ -624,8 +1452,14 @@ Start
 Host your world for friends without port forwarding.
 Open je wereld voor vrienden zonder poorten door te sturen.
 
+How about this one?
+Wat dacht je van deze?
+
 How big may it be?
 Hoe groot mag het zijn?
+
+How each mod is set up
+Hoe elke mod is ingesteld
 
 How fast do you click when it turns green?
 Hoe snel klik je als het groen wordt?
@@ -639,11 +1473,29 @@ Hoe het werkt
 How to move it
 Zo verplaats je het
 
+How to use it
+Zo gebruik je het
+
 How your drives are doing, and when they will be full.
 Hoe het met je schijven gaat en wanneer ze vol zijn.
 
+I have
+Ik heb
+
+I have it
+Heb ik
+
+I want to hear it too
+Ik wil het ook horen
+
 Import a modpack file
 Modpackbestand importeren
+
+Import a modpack or instance
+Een modpack of instantie importeren
+
+In progress
+Bezig
 
 In use
 In gebruik
@@ -657,23 +1509,77 @@ Meenemen
 Install
 Installeren
 
+Installation
+Installatie
+
+Installed
+Geïnstalleerd
+
+Installed by Windows Update
+Geïnstalleerd door Windows Update
+
+Installed here
+Hier geïnstalleerd
+
+Installed or last updated on this day
+Op deze dag geïnstalleerd of bijgewerkt
+
+Internet
+Internet
+
+Invite from a friend
+Uitnodiging van een vriend
+
 Is it your Wi-Fi, your provider or the game?
 Ligt het aan de wifi, de provider of de game?
 
 Is your screen running as fast as it can?
 Draait je scherm zo snel als het kan?
 
+It could not be reinstalled
+Kon niet opnieuw worden geïnstalleerd
+
 It crashed
 Hij crashte
+
+It did not open
+Het ging niet open
+
+It does not work
+Het werkt niet
+
+It does work
+Het werkt wel
+
+It goes to the Recycle Bin.
+Het gaat naar de Prullenbak.
+
+It has no files to download.
+Het heeft geen bestanden om te downloaden.
 
 It is your world
 Het is jouw wereld
 
+It starts with the updates
+Het start met de updates
+
 It works
 Het werkt
 
+Its file is missing
+Het bestand ontbreekt
+
+Its sensors pause too.
+De sensoren pauzeren ook.
+
+Its size could not be read.
+De grootte kon niet worden gelezen.
+
 Join
 Meedoen
+
+Join with this invite
+Meedoen met deze uitnodiging
 
 just now
 zojuist
@@ -684,6 +1590,12 @@ Veranderingen in de gaten houden
 Keep it off
 Uit laten
 
+Keep my settings of now
+Mijn huidige instellingen houden
+
+Keep one
+Houd er één
+
 Keep running in the notification area
 Doorgaan in het systeemvak
 
@@ -693,20 +1605,53 @@ Houd hetzelfde mikgevoel als je van game wisselt.
 Keep your skins together and see them before you wear them.
 Bewaar je skins bij elkaar en bekijk ze voor je ze draagt.
 
+Kept on this PC only.
+Blijft alleen op deze pc.
+
 Key conflicts
 Toetsconflicten
+
+Key removed from this PC.
+Sleutel van deze pc verwijderd.
 
 Keyboard
 Toetsenbord
 
+Keys
+Toetsen
+
 Keys that worked
 Toetsen die werkten
+
+Keys to stop all sounds
+Toetsen om alle geluiden te stoppen
+
+Lagoon
+Lagune
 
 Language
 Taal
 
+Large
+Groot
+
 Large files
 Grote bestanden
+
+Last 3 months
+Laatste 3 maanden
+
+Last 30 days
+Laatste 30 dagen
+
+Last 7 days
+Laatste 7 dagen
+
+Last played
+Laatst gespeeld
+
+Last year
+Vorig jaar
 
 Later
 Later
@@ -717,14 +1662,38 @@ Startopties
 Launch options (optional)
 Startopties (optioneel)
 
+Launch options copied
+Startopties gekopieerd
+
 Launchers on this PC
 Launchers op deze pc
+
+Leave
+Verlaten
+
+Leave as it is
+Laten zoals het is
+
+Leave everything as it is, so the result is about now.
+Laat alles zoals het is, dan gaat het resultaat over nu.
 
 Leave full screen
 Volledig scherm verlaten
 
+Leave it without a key
+Zonder toets laten
+
+Leave my modpack as it is
+Mijn modpack laten zoals het is
+
+Left
+Links
+
 Left stick
 Linkerstick
+
+Left to get
+Nog te halen
 
 Left trigger
 Linkertrigger
@@ -735,6 +1704,9 @@ Links:
 Length
 Lengte
 
+Length unknown
+Lengte onbekend
+
 Less time
 Minder tijd
 
@@ -744,14 +1716,38 @@ Minder als het geminimaliseerd of verborgen is.
 Library
 Bibliotheek
 
+LibreHardwareMonitor port
+Poort van LibreHardwareMonitor
+
+Life used
+Slijtage
+
 Light
 Licht
+
+Lime
+Limoen
+
+Limit removed
+Limiet verwijderd
 
 Line
 Regel
 
+Link saved
+Link opgeslagen
+
 Linked portals
 Gekoppelde portalen
+
+List as a picture
+Lijst als afbeelding
+
+List heavy background apps first
+Zware achtergrond-apps eerst
+
+List saved
+Lijst opgeslagen
 
 Little to clean up
 Weinig op te ruimen
@@ -759,8 +1755,14 @@ Weinig op te ruimen
 Load more
 Meer laden
 
+Loading…
+Laden…
+
 Location
 Locatie
+
+Log copied
+Log gekopieerd
 
 Log file
 Logbestand
@@ -786,11 +1788,44 @@ Binnenkijken
 Look now
 Nu kijken
 
+Looking at apps, features and settings…
+Apps, functies en instellingen bekijken…
+
+Looking at startup apps…
+Opstart-apps bekijken…
+
+Looking at your installations…
+Je installaties bekijken…
+
+Looking for games…
+Spellen zoeken…
+
+Looking for unused preinstalled apps…
+Ongebruikte voorgeïnstalleerde apps zoeken…
+
+Looking for updates…
+Updates zoeken…
+
+Looking up the mods…
+Mods opzoeken…
+
+Looking up the versions…
+Versies opzoeken…
+
+Looking up your mods…
+Je mods opzoeken…
+
+Lost on the way
+Onderweg verloren
+
 Low disk space
 Weinig schijfruimte
 
 Low risk
 Laag risico
+
+Made for players only
+Alleen voor spelers gemaakt
 
 Made from
 Gemaakt van
@@ -801,17 +1836,53 @@ Hoofdscherm
 Make a tournament
 Toernooi maken
 
+Make it
+Maken
+
+Make it yours
+Maak het van jou
+
 Make teams
 Teams maken
 
 Make the server
 De server maken
 
+Makes all of SleekHub smaller or bigger.
+Maakt heel SleekHub kleiner of groter.
+
+Making the instance…
+Instantie maken…
+
+Many routers ignore this test
+Veel routers negeren deze test
+
 Map
 Kaart
 
+Mark seen
+Markeren als gezien
+
+Marked Finished by you
+Door jou als uitgespeeld gemarkeerd
+
+Marks where every shot hits.
+Laat zien waar elk schot raakt.
+
+Match
+Gelijkmaken
+
+Match 1 mod
+1 mod gelijkmaken
+
 Match a friend
 Gelijk met een vriend
+
+Match the ticked mods
+Aangevinkte mods gelijkmaken
+
+Maximise
+Maximaliseren
 
 Measure again
 Opnieuw meten
@@ -825,6 +1896,12 @@ Dit moment meten
 Measure your PC, optimize, and see what it really did.
 Meet je pc, optimaliseer en zie wat het echt deed.
 
+Measuring did not work
+Meten is niet gelukt
+
+Measuring temporary files…
+Tijdelijke bestanden meten…
+
 Measuring…
 Meten…
 
@@ -834,17 +1911,32 @@ Geheugen
 Memory has room
 Geheugen heeft ruimte
 
+Memory in use
+Geheugen in gebruik
+
 Memory is nearly full
 Geheugen is bijna vol
+
+Menu
+Menu
 
 Microsoft's documentation
 Documentatie van Microsoft
 
+Midnight
+Middernacht
+
 Minecraft calculator
 Minecraft-rekenmachine
 
+Minecraft is starting with the updates
+Minecraft start met de updates
+
 Minecraft version
 Minecraft-versie
+
+Minimise
+Minimaliseren
 
 Minimise SleekHub
 SleekHub minimaliseren
@@ -852,14 +1944,32 @@ SleekHub minimaliseren
 Mix fair teams or run a small knockout cup.
 Maak eerlijke teams of speel een klein bekertoernooi.
 
+Mod list copied
+Modlijst gekopieerd
+
 Mod loader
 Modloader
+
+Mod problems
+Modproblemen
 
 Mod sets
 Modsets
 
+Mod settings
+Modinstellingen
+
 Mod updates
 Mod-updates
+
+Monitor
+Monitor
+
+Monitoring
+Bewaking
+
+Month
+Maand
 
 Month by month
 Maand voor maand
@@ -870,11 +1980,17 @@ Meer tijd
 Most at once
 Meeste tegelijk
 
+Most downloaded
+Meest gedownload
+
 Most played
 Meest gespeeld
 
 Most played games, longest session and best month.
 Meest gespeelde games, langste sessie en beste maand.
+
+Most players
+Meeste spelers
 
 Mouse
 Muis
@@ -888,8 +2004,14 @@ Muisgevoeligheid
 Move
 Verplaatsen
 
+Move it
+Verplaatsen
+
 Move the pointer in here
 Beweeg de aanwijzer hierheen
+
+Move them
+Verplaatsen
 
 Move this game to another drive
 Deze game naar een andere schijf verplaatsen
@@ -900,11 +2022,29 @@ Naar de Prullenbak
 Move to the Recycle Bin
 Naar de Prullenbak verplaatsen
 
+Moves on to the next episode
+Gaat door naar de volgende aflevering
+
+Moving…
+Verplaatsen…
+
+Muted
+Gedempt
+
 My crosshairs
 Mijn vizieren
 
 My files
 Mijn bestanden
+
+My modpack
+Mijn modpack
+
+My own picture
+Mijn eigen afbeelding
+
+My server
+Mijn server
 
 Name
 Naam
@@ -912,11 +2052,32 @@ Naam
 Name (optional)
 Naam (optioneel)
 
+Name for the copy
+Naam voor de kopie
+
+Name for this crosshair
+Naam voor deze crosshair
+
+Name for this one
+Naam hiervoor
+
+Name the mods that are on right now
+Geef de mods die nu aan staan een naam
+
+Name, such as Ranked
+Naam, bijvoorbeeld Ranked
+
 Names of mods, games and web pages stay as their authors wrote them.
 Namen van mods, games en webpagina's blijven zoals hun makers ze schreven.
 
 Names the program that holds your PC up.
 Noemt het programma dat je pc ophoudt.
+
+Needed by a mod you have
+Nodig voor een mod van jou
+
+Needed by the mod you chose
+Nodig voor de gekozen mod
 
 Nether to Overworld
 Nether naar bovenwereld
@@ -924,8 +2085,17 @@ Nether naar bovenwereld
 Network
 Netwerk
 
+Neutral
+Neutraal
+
 Never
 Nooit
+
+Never run out of ammo
+Munitie raakt nooit op
+
+Never, as far as SleekHub knows
+Nooit, voor zover SleekHub weet
 
 New DPI, if it changes
 Nieuwe DPI, als die verandert
@@ -933,11 +2103,23 @@ Nieuwe DPI, als die verandert
 New games
 Nieuwe games
 
+New key
+Nieuwe toets
+
 New modpack
 Nieuw modpack
 
+New name
+Nieuwe naam
+
 New server
 Nieuwe server
+
+New this month
+Nieuw deze maand
+
+Newest
+Nieuwste
 
 News
 Nieuws
@@ -951,17 +2133,56 @@ Volgende (pijl rechts)
 Next episode
 Volgende aflevering
 
+Next picture
+Volgende afbeelding
+
+No active network connection.
+Geen actieve netwerkverbinding.
+
+No answer
+Geen antwoord
+
+No app has that name.
+Geen app heet zo.
+
 No backups of this world yet.
 Nog geen back-ups van deze wereld.
+
+No bots
+Geen bots
+
+No clear trend
+Geen duidelijke trend
 
 No controller found
 Geen controller gevonden
 
+No crashes in the last 30 days
+Geen crashes in de laatste 30 dagen
+
+No date yet
+Nog geen datum
+
+No duplicates over 1 MB.
+Geen dubbele bestanden boven 1 MB.
+
+No episode number found
+Geen afleveringsnummer gevonden
+
+No episodes known yet
+Nog geen afleveringen bekend
+
 No files over 100 MB.
 Geen bestanden boven 100 MB.
 
+No freeze time at the start either.
+Ook geen freeze-time aan het begin.
+
 No game has a profile yet.
 Nog geen game heeft een profiel.
+
+No games found
+Geen spellen gevonden
 
 No games found yet
 Nog geen games gevonden
@@ -972,11 +2193,38 @@ Geen games gevonden
 No games match.
 Geen games gevonden.
 
+No installed games with a folder of their own were found.
+Geen geïnstalleerde spellen met een eigen map gevonden.
+
+No large temporary files were found.
+Geen grote tijdelijke bestanden gevonden.
+
 No limit
 Geen limiet
 
+No logs yet. They appear after the game has run once.
+Nog geen logs. Ze verschijnen nadat het spel één keer draaide.
+
+No Minecraft installations were found.
+Geen Minecraft-installaties gevonden.
+
+No Minecraft worlds were found.
+Geen Minecraft-werelden gevonden.
+
+No missing, duplicate or conflicting mods found.
+Geen ontbrekende, dubbele of botsende mods gevonden.
+
+No mod loader
+Geen modloader
+
 No mods installed
 Geen mods geïnstalleerd
+
+No mods, plain Minecraft
+Geen mods, gewoon Minecraft
+
+No more games to suggest
+Geen spellen meer om voor te stellen
 
 No more reminders about this one
 Hier niet meer aan herinneren
@@ -984,11 +2232,35 @@ Hier niet meer aan herinneren
 No notes.
 Geen notities.
 
+No opponent, goes through
+Geen tegenstander, gaat door
+
 No pictures match
 Geen afbeeldingen gevonden
 
+No playtime recorded
+Geen speeltijd vastgelegd
+
+No price
+Geen prijs
+
+No price right now
+Nu geen prijs
+
+No reading yet
+Nog geen meting
+
+No recognised mods
+Geen herkende mods
+
 No recordings found
 Geen opnamen gevonden
+
+No removed games
+Geen verwijderde spellen
+
+No router found
+Geen router gevonden
 
 No saved servers.
 Geen opgeslagen servers.
@@ -1002,8 +2274,23 @@ Nog geen schermafbeeldingen
 No servers yet
 Nog geen servers
 
+No single mod is to blame
+Geen enkele mod is alleen schuldig
+
 No skins yet
 Nog geen skins
+
+No sounds yet
+Nog geen geluiden
+
+No top line (T shape)
+Geen bovenste lijn (T-vorm)
+
+No two actions fight over a key here.
+Hier vechten geen twee acties om een toets.
+
+No updates found.
+Geen updates gevonden.
 
 No worlds yet.
 Nog geen werelden.
@@ -1011,41 +2298,170 @@ Nog geen werelden.
 Nobody
 Niemand
 
+None
+Geen
+
 None installed.
 Niets geïnstalleerd.
+
+None installed. Shaders need a mod such as Iris or OptiFine.
+Geen geïnstalleerd. Shaders hebben een mod zoals Iris of OptiFine nodig.
+
+None of these can be fetched
+Geen hiervan kan worden opgehaald
 
 None yet.
 Nog geen.
 
+None yet. You can back up while people play.
+Nog geen. Je kunt een back-up maken terwijl er gespeeld wordt.
+
+Normal
+Normaal
+
+Not a CS2 demo, or damaged
+Geen CS2-demo, of beschadigd
+
+Not added
+Niet toegevoegd
+
 Not available
 Niet beschikbaar
+
+Not checked
+Niet gecontroleerd
+
+Not done after all
+Toch niet gedaan
+
+Not every file was added
+Niet elk bestand is toegevoegd
+
+Not every mod was downloaded
+Niet elke mod is gedownload
+
+Not filling up
+Loopt niet vol
+
+Not now
+Niet nu
+
+Not out yet
+Nog niet uit
+
+Not played this week
+Deze week niet gespeeld
 
 Not played yet
 Nog niet gespeeld
 
+Not reported
+Niet gemeld
+
+Not right now
+Nu even niet
+
+Not saved yet
+Nog niet opgeslagen
+
+Not started
+Niet gestart
+
+Not supported
+Niet ondersteund
+
+Not today
+Vandaag niet
+
+Not yet
+Nog niet
+
 Notes
 Notities
+
+Nothing big, but this may play a part
+Niets groots, maar het kan meespelen
+
+Nothing changed since the last look
+Niets veranderd sinds de vorige keer
+
+Nothing could be added by itself
+Niets kon vanzelf worden toegevoegd
+
+Nothing else uses this key.
+Niets anders gebruikt deze toets.
+
+Nothing finished yet
+Nog niets afgerond
+
+Nothing found that fits.
+Niets passends gevonden.
 
 Nothing has changed.
 Er is niets veranderd.
 
+Nothing has to be downloaded.
+Er hoeft niets gedownload te worden.
+
 Nothing here
 Hier is niets
+
+Nothing in this time.
+Niets in deze tijd.
+
+Nothing is airing
+Er is niets op tv
+
+Nothing is being given away at the moment.
+Er wordt nu niets weggegeven.
+
+Nothing is chosen yet
+Nog niets gekozen
+
+Nothing is coming up
+Er komt niets aan
+
+Nothing is older than 30 days
+Niets is ouder dan 30 dagen
 
 Nothing matches.
 Niets gevonden.
 
+Nothing new to copy
+Niets nieuws om te kopiëren
+
 Nothing on your wishlist yet
 Je verlanglijst is leeg
+
+Nothing optional opens at sign-in.
+Niets overbodigs opent bij het aanmelden.
+
+Nothing planned
+Niets gepland
+
+Nothing played
+Niets gespeeld
+
+Nothing played this week yet.
+Deze week nog niets gespeeld.
 
 Nothing recorded in this time
 Niets vastgelegd in deze tijd
 
+Nothing recorded this month yet
+Deze maand nog niets vastgelegd
+
 Nothing recorded this year yet
 Dit jaar nog niets vastgelegd
 
+Nothing recorded yet
+Nog niets vastgelegd
+
 Nothing selected
 Niets geselecteerd
+
+nothing set
+niets ingesteld
 
 Nothing starts with Windows.
 Er start niets met Windows.
@@ -1053,14 +2469,41 @@ Er start niets met Windows.
 Nothing to change
 Niets te veranderen
 
+Nothing to continue yet
+Nog niets om verder te kijken
+
+Nothing to open
+Niets te openen
+
+Nothing to pick from
+Niets om uit te kiezen
+
 Nothing to remove here.
 Hier valt niets te verwijderen.
+
+Nothing was added
+Er is niets toegevoegd
+
+Nothing was changed
+Er is niets gewijzigd
+
+Nothing was copied
+Er is niets gekopieerd
+
+Nothing was saved.
+Er is niets opgeslagen.
 
 Notifications
 Meldingen
 
 Now
 Nu
+
+now
+nu
+
+Now!
+Nu!
 
 Number of items
 Aantal voorwerpen
@@ -1071,17 +2514,59 @@ Aantal teams
 Off
 Uit
 
+Off, but possible
+Uit, maar mogelijk
+
 Offer beta and alpha versions
 Bèta- en alfaversies aanbieden
+
+Ok
+Oké
+
+Olive
+Olijf
+
+On
+Aan
+
+On a break
+Op pauze
+
+One copy stays
+Eén kopie blijft
+
+One name on each line.
+Eén naam per regel.
+
+Only cuts
+Alleen knippen
+
+Only for people who know they need it.
+Alleen voor wie weet dat het nodig is.
+
+Only one of you is missing these
+Alleen een van jullie mist deze
 
 Only players I allow
 Alleen spelers die ik toelaat
 
+Only players I allow can join (whitelist)
+Alleen spelers die ik toesta (whitelist)
+
 Only promotions
 Alleen reclame
 
+Only SSDs report this.
+Alleen SSD's melden dit.
+
+Only they have
+Alleen zij hebben
+
 Only what can be undone
 Alleen wat terug te draaien is
+
+Only you have
+Alleen jij hebt
 
 Open
 Openen
@@ -1089,14 +2574,35 @@ Openen
 Open a friend's list
 Lijst van een vriend openen
 
+Open a friend's mod list
+Modlijst van een vriend openen
+
+Open a theme
+Een thema openen
+
+Open both
+Beide openen
+
 Open Cleanup
 Opruimen openen
 
 Open folder
 Map openen
 
+Open game page
+Spelpagina openen
+
+Open Get mods to find some on Modrinth and CurseForge.
+Open Mods halen om ze te vinden op Modrinth en CurseForge.
+
+Open in my player
+Openen in mijn speler
+
 Open in player
 Openen in speler
+
+Open in Prism
+Openen in Prism
 
 Open in Steam
 Openen in Steam
@@ -1107,8 +2613,14 @@ Openen in Foto's
 Open in your browser
 Openen in je browser
 
+Open in your own player
+Openen in je eigen speler
+
 Open it
 Openen
+
+Open it in Steam
+Openen in Steam
 
 Open its page
 Pagina openen
@@ -1125,6 +2637,9 @@ Bibliotheek openen
 Open on
 Openen op
 
+Open page
+Pagina openen
+
 Open Prism
 Prism openen
 
@@ -1137,11 +2652,17 @@ Sleek Host openen
 Open SleekHub
 SleekHub openen
 
+Open the game in the EA app
+Het spel openen in de EA-app
+
 Open the instances folder
 Instantiemap openen
 
 Open the mods folder
 Modsmap openen
+
+Open the monitor
+Monitor openen
 
 Open the save folder
 Savemap openen
@@ -1158,14 +2679,59 @@ Wereldmap openen
 Open your launchers at a set time so games update.
 Opent je launchers op een vaste tijd zodat games bijwerken.
 
+Opening the new version…
+Nieuwe versie openen…
+
+Opens in your browser
+Opent in je browser
+
+Opens the shop page in your browser
+Opent de winkelpagina in je browser
+
+Opens the shop's page in your browser
+Opent de pagina van de winkel in je browser
+
+Opens the show's page on AniList
+Opent de pagina van de serie op AniList
+
+Opens the show's page on TVmaze
+Opent de pagina van de serie op TVmaze
+
 Opens when you sign in
 Opent bij het aanmelden
+
+Optimizer
+Optimizer
 
 Optional pages
 Optionele pagina's
 
 Optional services
 Optionele services
+
+or another of yours
+of een andere van jou
+
+Or pick one
+Of kies er een
+
+Or type a player's name, yours too
+Of typ een spelersnaam, ook die van jou
+
+Orange
+Oranje
+
+Other
+Overig
+
+Other games Windows knows about
+Andere spellen die Windows kent
+
+Outline
+Omlijning
+
+Output
+Uitvoer
 
 Overview
 Overzicht
@@ -1182,8 +2748,20 @@ Pakketten
 Page
 Pagina
 
+Paper
+Papier
+
 Paste
 Plakken
+
+Paste a crosshair code
+Plak een crosshair-code
+
+Paste it into the game's console to watch this demo
+Plak het in de console van het spel om deze demo te bekijken
+
+Paste the invite here, or the whole message it came in.
+Plak hier de uitnodiging, of het hele bericht.
 
 Paste your API key
 Plak je API-sleutel
@@ -1194,17 +2772,35 @@ Pauzeren als het verborgen is
 PC Optimizer
 Pc-optimalisatie
 
+Peaceful
+Vreedzaam
+
 Per day
 Per dag
 
 Performance Monitor
 Prestatiemeter
 
+Pick a game for me
+Kies een spel voor mij
+
 Pick for me
 Kies voor mij
 
 Pick for us
 Kies voor ons
+
+Pick one yourself below.
+Kies er hieronder zelf een.
+
+Pick the new place
+Kies de nieuwe plek
+
+Picture
+Afbeelding
+
+Picture saved
+Afbeelding opgeslagen
 
 Pictures, description and versions
 Afbeeldingen, beschrijving en versies
@@ -1215,11 +2811,29 @@ Website of app vastmaken
 Pin website
 Website vastmaken
 
+Pink
+Roze
+
 Pinned
 Vastgemaakt
 
+Pinned app
+Vastgemaakte app
+
+Pinned website
+Vastgemaakte website
+
+Plain look
+Eenvoudig uiterlijk
+
+Plain Minecraft, no mods
+Gewoon Minecraft, geen mods
+
 Planned
 Gepland
+
+Platform
+Platform
 
 Play
 Spelen
@@ -1233,8 +2847,14 @@ Samen spelen
 Played
 Gespeeld
 
+Played this week
+Deze week gespeeld
+
 Played {0}
 Gespeeld: {0}
+
+Player's name
+Spelersnaam
 
 Players
 Spelers
@@ -1251,6 +2871,9 @@ Speeltijd
 Playtime tracking is off
 Speeltijd wordt niet bijgehouden
 
+Port
+Poort
+
 Portal coordinates, stacks, levels, fuel and beacons.
 Portaalcoördinaten, stapels, levels, brandstof en bakens.
 
@@ -1260,11 +2883,29 @@ Energieplan
 Power plan while playing
 Energieplan tijdens het spelen
 
+Power saver is on
+Energiebesparing staat aan
+
 Practice
 Oefenen
 
+Practice file added
+Oefenbestand toegevoegd
+
+Press Change drive
+Druk op Schijf wijzigen
+
+Press Ctrl+V in Discord to send it.
+Druk op Ctrl+V in Discord om het te sturen.
+
 Press F2 in Minecraft to take one.
 Druk in Minecraft op F2 om er een te maken.
+
+Press Move install folder
+Druk op Installatiemap verplaatsen
+
+Press Move next to Installation
+Druk op Verplaatsen naast Installatie
 
 Press the keys
 Druk op de toetsen
@@ -1275,14 +2916,56 @@ Vorige
 Previous (left arrow)
 Vorige (pijl links)
 
+Previous picture
+Vorige afbeelding
+
+Previous versions are back
+De vorige versies zijn terug
+
+Price not checked yet
+Prijs nog niet bekeken
+
+Prism Launcher was not found
+Prism Launcher is niet gevonden
+
+Prism's default
+Standaard van Prism
+
+Probably part of it
+Hoort er waarschijnlijk bij
+
 Processor
 Processor
+
+Processor while idle
+Processor in rust
+
+Profile
+Profiel
+
+Program
+Programma
+
+Program or link
+Programma of link
 
 Programs
 Programma's
 
+Programs running
+Draaiende programma's
+
+Programs that open when you sign in.
+Programma's die openen als je je aanmeldt.
+
+Progress changed
+Voortgang gewijzigd
+
 Promotions
 Reclame
+
+Put back
+Terugzetten
 
 Put it into every modpack
 In elk modpack zetten
@@ -1290,26 +2973,56 @@ In elk modpack zetten
 Put Sleek Host into every modpack
 Sleek Host in elk modpack zetten
 
+Quarter-finals
+Kwartfinales
+
 Quick Optimize
 Snel optimaliseren
 
 Quit
 Afsluiten
 
+Reached
+Behaald
+
+Reaction field
+Reactieveld
+
 Reaction test
 Reactietest
+
+Read
+Lezen
 
 Read it
 Lezen
 
+Read the world again
+Wereld opnieuw lezen
+
 Read what is new before you update.
 Lees wat er nieuw is voor je bijwerkt.
+
+Reading Minecraft's versions…
+Minecraft-versies lezen…
+
+Reading your installations…
+Je installaties lezen…
 
 Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
 Leest sensoren half zo vaak, zet animaties uit, houdt minder afbeeldingen in het geheugen en rust eerder als het verborgen is.
 
+Ready
+Klaar
+
 Ready to play
 Klaar om te spelen
+
+Real size
+Ware grootte
+
+Recent
+Recent
 
 Recent games
 Recente games
@@ -1320,17 +3033,29 @@ Laatst toegevoegd
 Recently played
 Laatst gespeeld
 
+Recently updated
+Recent bijgewerkt
+
 Recommended
 Aanbevolen
 
 Recycle Bin
 Prullenbak
 
+Recycle Bin emptied
+Prullenbak geleegd
+
+Red
+Rood
+
 Reduce motion
 Minder beweging
 
 Refresh
 Vernieuwen
+
+Refresh rate
+Verversingssnelheid
 
 Refresh rate now
 Verversingssnelheid nu
@@ -1347,6 +3072,9 @@ Herinner me
 Remove
 Verwijderen
 
+Remove from favourites
+Uit favorieten halen
+
 Remove from SleekHub
 Uit SleekHub verwijderen
 
@@ -1359,8 +3087,17 @@ Deze limiet verwijderen
 Removed games
 Verwijderde games
 
+Removing the copy…
+Kopie verwijderen…
+
 Rename
 Naam wijzigen
+
+Replace
+Vervangen
+
+Reports a second
+Meldingen per seconde
 
 Reset
 Herstellen
@@ -1371,6 +3108,9 @@ Resolutie
 Resource packs
 Bronpakketten
 
+Restart Windows to finish.
+Herstart Windows om af te ronden.
+
 Restore
 Terugzetten
 
@@ -1380,11 +3120,23 @@ Terugzetten als nieuwe wereld
 Restore Center
 Herstelcentrum
 
+Restoring
+Herstellen
+
+Restoring…
+Herstellen…
+
+Reversible
+Omkeerbaar
+
 Review
 Bekijken
 
 Review and apply
 Bekijken en toepassen
+
+Right
+Rechts
 
 Right stick
 Rechterstick
@@ -1395,8 +3147,26 @@ Rechtertrigger
 Right:
 Rechts:
 
+Room for years
+Ruimte voor jaren
+
+Rose
+Rozenrood
+
+Rounds of an hour
+Rondes van een uur
+
+Run
+Uitvoeren
+
+Running
+Draait
+
 Running programs
 Actieve programma's
+
+Running, nobody on it
+Draait, niemand erop
 
 Safety
 Veiligheid
@@ -1407,6 +3177,12 @@ Zelfde als eerst
 Same as Windows
 Zelfde als Windows
 
+Same quality
+Zelfde kwaliteit
+
+Sand background
+Zand als achtergrond
+
 Save
 Opslaan
 
@@ -1415,6 +3191,9 @@ Back-up opslaan
 
 Save a copy
 Kopie opslaan
+
+Save a SleekHub backup
+Een SleekHub-back-up opslaan
 
 Save as a picture
 Opslaan als afbeelding
@@ -1434,8 +3213,44 @@ Afbeelding opslaan
 Save the file
 Bestand opslaan
 
+Save the mod list as a picture
+Modlijst als afbeelding opslaan
+
+Save the modpack
+Modpack opslaan
+
+Save this crosshair
+Deze crosshair opslaan
+
+Save this modpack as one file for friends
+Dit modpack als één bestand voor vrienden opslaan
+
+Save this theme
+Dit thema opslaan
+
+Save this view
+Deze weergave opslaan
+
+Save your game list
+Je spellenlijst opslaan
+
+Save your mod list
+Je modlijst opslaan
+
+Saved
+Opgeslagen
+
+Saved. It counts from the next start
+Opgeslagen. Telt vanaf de volgende start
+
 Saves
 Saves
+
+Saves restored
+Saves hersteld
+
+Saving and stopping
+Opslaan en stoppen
 
 Scaling
 Schaal
@@ -1449,14 +3264,23 @@ Opnieuw zoeken
 Scan finished
 Zoeken klaar
 
+Scan for games
+Spellen zoeken
+
 Scan now
 Nu zoeken
 
 Scan when SleekHub opens
 Zoeken als SleekHub opent
 
+Scans and explains. Nothing changes until you confirm.
+Kijkt en legt uit. Er verandert niets tot je bevestigt.
+
 Screen check
 Schermcontrole
+
+Screenshot copied
+Schermafbeelding gekopieerd
 
 Screenshots
 Schermafbeeldingen
@@ -1482,8 +3306,29 @@ Geïnstalleerde apps zoeken
 Search installed mods
 Geïnstalleerde mods zoeken
 
+Search results
+Zoekresultaten
+
+Search screenshots
+Schermafbeeldingen zoeken
+
+Search shortcut
+Sneltoets voor zoeken
+
+Search SleekHub
+Zoeken in SleekHub
+
+Season
+Seizoen
+
+Season seen
+Seizoen gezien
+
 See a world from above without opening the game.
 Bekijk een wereld van boven zonder de game te openen.
+
+See background apps
+Achtergrond-apps bekijken
 
 See how much memory each modpack should have.
 Zie hoeveel geheugen elk modpack nodig heeft.
@@ -1494,8 +3339,29 @@ Deze wereld van boven zien
 See what is filling your drive
 Zie wat je schijf vult
 
+See what is using it
+Bekijk wat het gebruikt
+
 See what was installed or updated since your PC ran well.
 Zie wat er is geïnstalleerd of bijgewerkt sinds je pc goed liep.
+
+See where grenades go
+Zie waar granaten heen gaan
+
+See whether this pack has enough
+Kijk of dit modpack genoeg heeft
+
+See which mods are ready for another Minecraft version
+Kijk welke mods klaar zijn voor een andere Minecraft-versie
+
+See-through cards
+Doorzichtige kaarten
+
+Seen
+Gezien
+
+Segoe UI (usual)
+Segoe UI (gebruikelijk)
 
 Select
 Selecteren
@@ -1512,6 +3378,9 @@ Niets selecteren
 Select older than 30 days
 Ouder dan 30 dagen selecteren
 
+Semi-finals
+Halve finales
+
 Send
 Versturen
 
@@ -1523,6 +3392,9 @@ Sensoren
 
 Series
 Series
+
+Server list
+Serverlijst
 
 Server maker
 Server maken
@@ -1539,6 +3411,18 @@ Samenvatting na het spelen
 Set a limit
 Limiet instellen
 
+Set a limit for all games
+Een limiet voor alle spellen instellen
+
+Set in Steam now
+Nu ingesteld in Steam
+
+Set name
+Naam instellen
+
+Set the Minecraft version first
+Stel eerst de Minecraft-versie in
+
 Set these in Windows
 Stel dit in Windows in
 
@@ -1551,6 +3435,12 @@ Eigen prijs instellen
 Settings
 Instellingen
 
+Settings did not open
+Instellingen gingen niet open
+
+Settings saved
+Instellingen opgeslagen
+
 Shaders
 Shaders
 
@@ -1560,14 +3450,26 @@ Delen
 Share my list
 Mijn lijst delen
 
+Share this modpack
+Dit modpack delen
+
+Share your game list
+Je spellenlijst delen
+
 Shortcut that works anywhere
 Sneltoets die overal werkt
+
+Should be 0%
+Zou 0% moeten zijn
 
 Show
 Tonen
 
 Show as a list
 Tonen als lijst
+
+Show bullet impacts
+Kogelinslagen tonen
 
 Show file
 Bestand tonen
@@ -1596,11 +3498,29 @@ Meer tonen
 Show on Home
 Op startpagina tonen
 
+Show others
+Andere tonen
+
 Show removed games
 Verwijderde games tonen
 
 Show the file
 Bestand tonen
+
+Show the log
+Log tonen
+
+Show the numbers
+Getallen tonen
+
+Show them
+Tonen
+
+Shows the flight path and a small picture of where it lands.
+Toont de baan en een klein beeld van de landingsplek.
+
+Shows what is waiting
+Toont wat er wacht
 
 Shut down
 Afsluiten
@@ -1611,8 +3531,41 @@ Zet uit of in slaapstand na een tijd, een download of je game.
 Single games
 Losse games
 
+Single items
+Losse voorwerpen
+
+Size
+Grootte
+
 Skins
 Skins
+
+Sky
+Lucht
+
+Sky background
+Lucht als achtergrond
+
+Slate
+Leisteen
+
+Sleek Host was not added
+Sleek Host is niet toegevoegd
+
+Sleek Host was not removed
+Sleek Host is niet verwijderd
+
+SleekHub cannot tell whether it started
+SleekHub kan niet zien of het gestart is
+
+SleekHub found nothing worth touching.
+SleekHub vond niets dat de moeite waard is.
+
+SleekHub is on your stick
+SleekHub staat op je stick
+
+SleekHub is still counting its playtime.
+SleekHub telt de speeltijd nog.
 
 SleekHub on your PC
 SleekHub op je pc
@@ -1620,14 +3573,50 @@ SleekHub op je pc
 SleekHub updates
 SleekHub-updates
 
+SleekHub was not copied
+SleekHub is niet gekopieerd
+
+SleekHub was not updated
+SleekHub is niet bijgewerkt
+
+SleekHub will not delete this
+SleekHub verwijdert dit niet
+
+SleekHub's own
+Die van SleekHub
+
 Sleep
 Slaapstand
+
+Slower uses less processor time.
+Langzamer kost minder processortijd.
+
+Slower, for longer battery life.
+Langzamer, voor een langere accuduur.
+
+Small
+Klein
+
+So your own grenades do not end the round.
+Zodat je eigen granaten de ronde niet beëindigen.
+
+Some files could not be put back
+Sommige bestanden konden niet terug
 
 Some trade-offs
 Heeft nadelen
 
 Something went wrong
 Er ging iets mis
+
+Sort by
+Sorteren op
+
+Sort into folders
+In mappen sorteren
+
+Soundboard
+Soundboard
 
 Space
 Ruimte
@@ -1638,8 +3627,23 @@ Gebruikte ruimte per dag
 Stacks and fuel
 Stapels en brandstof
 
+Stacks of 16
+Stapels van 16
+
+Stacks of 64
+Stapels van 64
+
+Star a game and it shows up here
+Geef een spel een ster en het verschijnt hier
+
 Start
 Starten
+
+Start episode 1
+Aflevering 1 starten
+
+Start from one of these
+Begin met een van deze
 
 Start minimised
 Geminimaliseerd starten
@@ -1647,8 +3651,17 @@ Geminimaliseerd starten
 Start over
 Opnieuw beginnen
 
+Start the copy again
+Kopie opnieuw starten
+
 Start the game
 Start de game
+
+Start the keyboard over
+Toetsenbord opnieuw beginnen
+
+Start the mouse over
+Muis opnieuw beginnen
 
 Start watching
 Beginnen met kijken
@@ -1656,17 +3669,59 @@ Beginnen met kijken
 Start with Windows
 Starten met Windows
 
+Starting
+Starten
+
+Starting the copy…
+Kopie starten…
+
+Starting…
+Starten…
+
+Starts with
+Start met
+
+Starts with Windows
+Start met Windows
+
 Startup
 Opstarten
 
 Startup apps
 Opstart-apps
 
+Static
+Statisch
+
+Static quadrant
+Statisch kwadrant
+
+Static square
+Statisch vierkant
+
+Status
+Status
+
+Steam account
+Steam-account
+
+Steam did not open
+Steam ging niet open
+
 Stick drift
 Stickdrift
 
+Still running
+Draait nog
+
+Still running from before
+Draait nog van eerder
+
 Stop
 Stoppen
+
+Stop all
+Alles stoppen
 
 Stop and put all mods back
 Stoppen en alle mods terugzetten
@@ -1674,14 +3729,56 @@ Stoppen en alle mods terugzetten
 Stop starting
 Niet meer starten
 
+Stop the server first
+Stop eerst de server
+
+Stop the server?
+Server stoppen?
+
+Stopped
+Gestopt
+
+Stopped by an error.
+Gestopt door een fout.
+
+Stopped by you
+Door jou gestopt
+
+Stopped early
+Voortijdig gestopt
+
+Stopped.
+Gestopt.
+
+Stopped. Nothing was left behind.
+Gestopt. Er is niets achtergebleven.
+
+Stopping
+Stoppen
+
 Storage
 Opslag
 
 Storage map
 Opslagkaart
 
+Store app
+Store-app
+
 Store apps
 Store-apps
+
+Store apps in the background
+Store-apps op de achtergrond
+
+Store apps that may run while closed.
+Store-apps die gesloten mogen doordraaien.
+
+Store apps, in Windows Settings
+Store-apps, in de Windows-instellingen
+
+Strength
+Sterkte
 
 Strong
 Sterk
@@ -1689,8 +3786,38 @@ Sterk
 Style
 Stijl
 
+Subject
+Onderwerp
+
+Surface
+Oppervlak
+
+Switch
+Wisselen
+
+Switch list
+Van lijst wisselen
+
+Switched on for
+Aangezet voor
+
 System health
 Toestand van het systeem
+
+System Restore did not open
+Systeemherstel ging niet open
+
+Take it off the board
+Van het bord halen
+
+Take its colours
+De kleuren overnemen
+
+Take SleekHub along
+SleekHub meenemen
+
+Teal
+Groenblauw
 
 Teams and tournaments
 Teams en toernooien
@@ -1698,11 +3825,17 @@ Teams en toernooien
 Tell me about
 Vertel me over
 
+Tell me about any sale
+Meld elke aanbieding
+
 Tell me about new episodes
 Nieuwe afleveringen melden
 
 Tell me about sales
 Vertel me over aanbiedingen
+
+Temperature
+Temperatuur
 
 Temporary files
 Tijdelijke bestanden
@@ -1719,8 +3852,332 @@ Test je spullen
 Testing…
 Testen…
 
+Tests the updates on a copy of the modpack
+Test de updates op een kopie van het modpack
+
+Text
+Tekst
+
+That does not look like Prism Launcher
+Dat lijkt niet op Prism Launcher
+
+That file does not exist.
+Dat bestand bestaat niet.
+
+That folder cannot be used
+Die map kan niet worden gebruikt
+
+That installation could not be read.
+Die installatie kon niet worden gelezen.
+
+That is not a Minecraft version
+Dat is geen Minecraft-versie
+
+That is not a price
+Dat is geen prijs
+
+That is the key it has now.
+Die toets heeft het al.
+
+That number of players cannot be used
+Dat aantal spelers kan niet
+
+That port cannot be used
+Die poort kan niet
+
+That was a guess
+Dat was een gok
+
+The address was not copied
+Het adres is niet gekopieerd
+
+The backup is in the Recycle Bin.
+De back-up ligt in de Prullenbak.
+
+The backup was not deleted
+De back-up is niet verwijderd
+
+The backup was not saved
+De back-up is niet opgeslagen
+
+The buy menu stays open the whole round.
+Het koopmenu blijft de hele ronde open.
+
+The chosen output, not connected now
+De gekozen uitvoer, nu niet verbonden
+
+The clipboard is busy
+Het klembord is bezet
+
+The console shows what the server says once it starts.
+De console toont wat de server zegt zodra die start.
+
+The controller did not answer
+De controller antwoordde niet
+
+The copy did not start
+De kopie startte niet
+
+The copy is in the Recycle Bin.
+De kopie ligt in de Prullenbak.
+
+The copy was not deleted
+De kopie is niet verwijderd
+
+The copy was not made
+De kopie is niet gemaakt
+
+The copy was not renamed
+De kopie is niet hernoemd
+
+The demo was not deleted
+De demo is niet verwijderd
+
+The demo was not renamed
+De demo is niet hernoemd
+
+The end date is on its page
+De einddatum staat op de pagina
+
+The episodes could not be loaded yet.
+De afleveringen konden nog niet worden geladen.
+
+The file goes to the Recycle Bin.
+Het bestand gaat naar de Prullenbak.
+
+The file itself is still there.
+Het bestand zelf is er nog.
+
+The folder did not open
+De map ging niet open
+
+The game I played last
+Het spel dat ik het laatst speelde
+
+The key was not changed
+De toets is niet gewijzigd
+
+The key was not put back
+De toets is niet teruggezet
+
+The limit was not saved
+De limiet is niet opgeslagen
+
+The list could not be read
+De lijst kon niet worden gelezen
+
+The list was not copied
+De lijst is niet gekopieerd
+
+The list was not saved
+De lijst is niet opgeslagen
+
+The log did not open
+Het log ging niet open
+
+The log does not say which mod it was.
+Het log zegt niet welke mod het was.
+
+The missing mods were not added
+De ontbrekende mods zijn niet toegevoegd
+
+The modpack's page did not open
+De pagina van het modpack ging niet open
+
+The mods were not changed
+De mods zijn niet gewijzigd
+
+The mods were not matched
+De mods zijn niet gelijkgemaakt
+
+The mods were not put back
+De mods zijn niet teruggezet
+
+The page did not open
+De pagina ging niet open
+
+The picture did not open
+De afbeelding ging niet open
+
+The picture was not copied
+De afbeelding is niet gekopieerd
+
+The picture was not marked
+De afbeelding is niet gemarkeerd
+
+The picture was not saved
+De afbeelding is niet opgeslagen
+
+The picture was not used
+De afbeelding is niet gebruikt
+
+The practice file was not written
+Het oefenbestand is niet geschreven
+
+The Recycle Bin did not open
+De Prullenbak ging niet open
+
+The Recycle Bin was not emptied
+De Prullenbak is niet geleegd
+
+The report names no usual cause.
+Het rapport noemt geen gewone oorzaak.
+
+The same
+Hetzelfde
+
+The saves were not backed up
+Van de saves is geen back-up gemaakt
+
+The saves were not restored
+De saves zijn niet hersteld
+
+The scan did not finish
+De scan is niet afgerond
+
+The scan stopped
+De scan is gestopt
+
+The screenshot was not deleted
+De schermafbeelding is niet verwijderd
+
+The server did not start
+De server startte niet
+
+The server does not stop
+De server stopt niet
+
+The server was not deleted
+De server is niet verwijderd
+
+The server was not ended
+De server is niet beëindigd
+
+The setting was not changed
+De instelling is niet gewijzigd
+
+The setting was not put back
+De instelling is niet teruggezet
+
+The settings did not open
+De instellingen gingen niet open
+
+The settings were not changed
+De instellingen zijn niet gewijzigd
+
+The settings were not saved
+De instellingen zijn niet opgeslagen
+
+The show did not open
+De serie ging niet open
+
+The site no longer lists it.
+De site toont het niet meer.
+
+The skin was not deleted
+De skin is niet verwijderd
+
+The skin was not renamed
+De skin is niet hernoemd
+
+The Store did not open
+De Store ging niet open
+
+The theme was not opened
+Het thema is niet geopend
+
+The theme was not saved
+Het thema is niet opgeslagen
+
+The two were not compared
+De twee zijn niet vergeleken
+
+The update stopped
+De update is gestopt
+
+The updates break this modpack
+De updates maken dit modpack kapot
+
+The usual speakers
+De gewone luidsprekers
+
+The video did not open
+De video ging niet open
+
+The video was not copied
+De video is niet gekopieerd
+
+The video was not saved
+De video is niet opgeslagen
+
+The videos are back where they were
+De video's staan weer waar ze waren
+
+The world was not backed up
+Van de wereld is geen back-up gemaakt
+
+The world was not restored
+De wereld is niet hersteld
+
 Theme
 Thema
+
+Theme applied
+Thema toegepast
+
+Theme saved
+Thema opgeslagen
+
+Themes
+Thema's
+
+There are no mods to check
+Er zijn geen mods om te controleren
+
+There are no mods to show
+Er zijn geen mods om te tonen
+
+There are no videos in this folder.
+Er staan geen video's in deze map.
+
+There is no game that all of you own.
+Er is geen spel dat jullie allemaal hebben.
+
+There is no place to put them yet
+Er is nog geen plek voor
+
+There is nothing to compare
+Er is niets te vergelijken
+
+There is nothing to save yet
+Er is nog niets om op te slaan
+
+They come in
+Ze komen in
+
+They look for updates by themselves.
+Ze zoeken zelf naar updates.
+
+Thickness
+Dikte
+
+This cannot be installed here
+Dit kan hier niet worden geïnstalleerd
+
+This cannot be undone from SleekHub.
+Dit kan niet ongedaan vanuit SleekHub.
+
+This drive does not report it.
+Deze schijf meldt het niet.
+
+This file is no longer there.
+Dit bestand is er niet meer.
+
+this installation
+deze installatie
+
+This instance has none
+Deze instantie heeft er geen
 
 This language is not complete yet. What is missing shows in English.
 Deze taal is nog niet compleet. Wat ontbreekt staat er in het Engels.
@@ -1728,14 +4185,32 @@ Deze taal is nog niet compleet. Wat ontbreekt staat er in het Engels.
 This PC
 Deze pc
 
+This picture has no strong colour
+Deze afbeelding heeft geen sterke kleur
+
 This week
 Deze week
 
 Tick all but the oldest
 Alles behalve de oudste aanvinken
 
+Tick something to copy.
+Vink iets aan om te kopiëren.
+
+Time
+Tijd
+
+Time played
+Speeltijd
+
+To get by hand
+Met de hand te halen
+
 To level
 Tot level
+
+To smelt them all you need
+Om alles te smelten heb je nodig
 
 To the internet
 Naar internet
@@ -1743,8 +4218,26 @@ Naar internet
 To your router
 Naar je router
 
+Today
+Vandaag
+
+Tomorrow
+Morgen
+
+Too early
+Te vroeg
+
+Too early to say
+Te vroeg om te zeggen
+
+Tool
+Hulpmiddel
+
 Tools
 Hulpmiddelen
+
+Top and left
+Boven en links
 
 Total
 Totaal
@@ -1755,17 +4248,32 @@ Speeltijd bijhouden
 Try again
 Opnieuw proberen
 
+Try the updates
+Updates proberen
+
+Try them first
+Eerst proberen
+
 Turn a modpack into a server for your friends.
 Maak van een modpack een server voor je vrienden.
 
 Turn it back on
 Weer aanzetten
 
+Turn off
+Uitzetten
+
 Turn off later
 Later uitzetten
 
+Turn on
+Aanzetten
+
 Turn this mod on or off
 Deze mod aan- of uitzetten
+
+Turned off in Task Manager
+Uitgezet in Taakbeheer
 
 Turns off page and hover animations.
 Zet animaties van pagina's en bij aanwijzen uit.
@@ -1773,26 +4281,95 @@ Zet animaties van pagina's en bij aanwijzen uit.
 Twice a second
 Twee keer per seconde
 
+Two hours
+Twee uur
+
+Type a command, such as op Steve
+Typ een opdracht, zoals op Steve
+
+Type a game's name and press Enter to play it
+Typ de naam van een spel en druk op Enter om te spelen
+
+Type a whole number above 0.
+Typ een heel getal boven 0.
+
+Type whole numbers.
+Typ hele getallen.
+
+Under 1 ms
+Minder dan 1 ms
+
 Under a minute
 Minder dan een minuut
+
+Under a minute left
+Nog geen minuut
 
 Undo
 Ongedaan maken
 
+Undo earlier changes in the Restore Center
+Eerdere wijzigingen ongedaan maken in het Herstelcentrum
+
 Undo everything
 Alles ongedaan maken
+
+Undone
+Ongedaan gemaakt
+
+Undone, restart Windows to finish
+Ongedaan gemaakt, herstart Windows
+
+Ungrouped
+Zonder groep
+
+Uninstall in Epic
+Verwijderen in Epic
+
+Uninstall in itch
+Verwijderen in itch
+
+Uninstall in Steam
+Verwijderen in Steam
+
+Uninstall in Windows
+Verwijderen in Windows
 
 Uninstalled
 Verwijderd
 
+Unknown
+Onbekend
+
+Unknown map
+Onbekende map
+
+unknown version
+onbekende versie
+
 Untick all
 Alles uitvinken
+
+Unused apps and promotions with little downside
+Ongebruikte apps en promoties, nauwelijks nadelen
+
+Up
+Omhoog
+
+Up  Down
+Omhoog  Omlaag
+
+Up to date
+Bijgewerkt
 
 Upcoming
 Binnenkort
 
 Update
 Bijwerken
+
+Update 1 mod?
+1 mod bijwerken?
 
 Update all
 Alles bijwerken
@@ -1803,11 +4380,23 @@ Alles bijwerken
 Update in Prism
 Bijwerken in Prism
 
+Update Minecraft mods
+Minecraft-mods bijwerken
+
+Update my modpack
+Mijn modpack bijwerken
+
 Update night
 Update-avond
 
 Update speed
 Meetsnelheid
+
+Update waiting
+Update wacht
+
+Update {n} mods?
+{n} mods bijwerken?
 
 Updates
 Updates
@@ -1818,8 +4407,17 @@ Updates en gegevens
 Updates and patch notes for the games you own.
 Updates en patchnotes van je games.
 
+Updates by itself once it is open
+Werkt zichzelf bij als het open is
+
 Updates only
 Alleen updates
+
+Updating your modpack…
+Je modpack bijwerken…
+
+Updating…
+Bijwerken…
 
 Use
 Gebruiken
@@ -1830,11 +4428,23 @@ Controller gebruiken
 Use fewer resources
 Minder van de pc gebruiken
 
+Use it
+Gebruiken
+
+Use the form 1.21.1.
+Gebruik de vorm 1.21.1.
+
 Use this
 Gebruiken
 
+Used
+Gebruikt
+
 Using a lot right now
 Gebruiken nu veel
+
+Usually needed to join their world.
+Meestal nodig om hun wereld in te gaan.
 
 Version
 Versie
@@ -1842,14 +4452,44 @@ Versie
 Versions that fit
 Passende versies
 
+Very large
+Heel groot
+
+Very likely
+Heel waarschijnlijk
+
 Vibration
 Trilling
+
+View
+Bekijken
+
+Violet
+Violet
 
 Visible
 Zichtbaar
 
+Volume
+Volume
+
+Wait a moment
+Even wachten
+
+Wait for green
+Wacht op groen
+
+Waiting
+Wacht
+
 Waiting on Steam
 Wachten op Steam
+
+Waiting…
+Wachten…
+
+Warning
+Waarschuwing
 
 Warnings and errors
 Waarschuwingen en fouten
@@ -1878,6 +4518,12 @@ Dragen
 Website
 Website
 
+Websites and apps you pin show up here
+Websites en apps die je vastmaakt verschijnen hier
+
+Websites open in your default browser.
+Websites openen in je standaardbrowser.
+
 What changed
 Wat er veranderde
 
@@ -1890,17 +4536,47 @@ Wat Epic en Steam nu weggeven.
 What mod updates change
 Wat mod-updates veranderen
 
+What should it be like?
+Hoe moet het zijn?
+
+What SleekHub does when you start this game
+Wat SleekHub doet als je dit spel start
+
 What to do
 Wat te doen
+
+What to play tonight
+Wat vanavond te spelen
+
+What to try
+Wat je kunt proberen
+
+What you get
+Wat je krijgt
+
+What you have on Steam and what is left.
+Wat je op Steam hebt en wat er nog over is.
 
 What's new
 Wat is er nieuw
 
+Wheel click
+Klik met het wiel
+
+Wheel up / down
+Wiel omhoog / omlaag
+
 When
 Wanneer
 
+When a newly installed game is added.
+Als een nieuw geïnstalleerd spel is toegevoegd.
+
 When I close my game
 Als ik mijn game sluit
+
+When Steam has finished downloading
+Als Steam klaar is met downloaden
 
 Where are this game's saves?
 Waar staan de saves van deze game?
@@ -1911,20 +4587,38 @@ Hoe ver ben je in deze game?
 Where do you watch it?
 Waar kijk je het?
 
+Where it plays
+Waar het klinkt
+
+Where it was first shown
+Waar het eerst te zien was
+
 Which launchers
 Welke launchers
 
 Which version do you play?
 Welke versie speel je?
 
+White
+Wit
+
 Who is coming?
 Wie komt er?
+
+Why did it crash?
+Waarom crashte het?
 
 Why is it slow?
 Waarom is het traag?
 
+Why it is listed
+Waarom het hier staat
+
 Will it update?
 Lukt de update?
+
+Win + Alt + Print Screen takes one with the Xbox Game Bar.
+Win + Alt + Print Screen maakt er een met de Xbox Game Bar.
 
 Window and startup
 Venster en opstarten
@@ -1932,11 +4626,35 @@ Venster en opstarten
 Windows Debloater
 Windows opschonen
 
+Windows did not allow this
+Windows stond dit niet toe
+
+Windows did not end it.
+Windows heeft het niet beëindigd.
+
+Windows did not hand out this list.
+Windows gaf deze lijst niet.
+
 Windows features
 Windows-onderdelen
 
+Windows lists no drives here.
+Windows toont hier geen schijven.
+
+Windows Settings did not open
+Windows-instellingen gingen niet open
+
+Windows settings that matter for games
+Windows-instellingen die tellen voor spellen
+
 Windows System Restore
 Windows Systeemherstel
+
+Windows updates
+Windows-updates
+
+Wine
+Wijnrood
 
 Winner
 Winnaar
@@ -1944,11 +4662,23 @@ Winnaar
 Wishlist
 Verlanglijst
 
+With their settings
+Met hun instellingen
+
+Working…
+Bezig…
+
 World
 Wereld
 
+World backed up
+Back-up van wereld gemaakt
+
 World map
 Wereldkaart
+
+World restored
+Wereld hersteld
 
 Worlds
 Werelden
@@ -1956,14 +4686,59 @@ Werelden
 Worlds and servers
 Werelden en servers
 
+Year
+Jaar
+
+Yellow
+Geel
+
+Yesterday
+Gisteren
+
 yesterday
 gisteren
+
+You
+Jij
+
+You are up to date
+Je bent helemaal bij
+
+You can still start it yourself.
+Je kunt het nog steeds zelf starten.
+
+You choose what to close. Nothing is closed for you.
+Jij kiest wat dichtgaat. Er wordt niets voor je gesloten.
+
+You chose it.
+Jouw keuze.
+
+You do not have it
+Je hebt het niet
+
+You get a message two minutes before.
+Je krijgt twee minuten van tevoren een bericht.
+
+You have it, but it is turned off
+Je hebt het, maar het staat uit
+
+You have the same mods
+Jullie hebben dezelfde mods
+
+You have them all.
+Je hebt ze allemaal.
+
+You own it, not installed
+In je bezit, niet geïnstalleerd
 
 Your data
 Jouw gegevens
 
 Your drives
 Je schijven
+
+Your drives could not be read
+Je schijven konden niet worden gelezen
 
 Your game
 Jouw game
@@ -1977,11 +4752,50 @@ Jouw installaties
 Your library is empty
 Je bibliotheek is leeg
 
+Your list is saved
+Je lijst is opgeslagen
+
+Your mods are back as they were
+Je mods zijn weer zoals ze waren
+
+Your month
+Jouw maand
+
 Your name
 Jouw naam
 
+Your own link
+Je eigen link
+
+Your own picture, colours, font and size.
+Je eigen afbeelding, kleuren, lettertype en grootte.
+
 Your own video files
 Je eigen videobestanden
+
+Your own world stays as it is. The server gets a copy.
+Je eigen wereld blijft zoals hij is. De server krijgt een kopie.
+
+Your PC
+Jouw pc
+
+Your PC goes to sleep after your game
+Je pc gaat na je spel in slaapstand
+
+Your PC turns off after the downloads
+Je pc gaat uit na de downloads
+
+Your PC turns off after your game
+Je pc gaat uit na je spel
+
+Your price
+Jouw prijs
+
+Your router
+Je router
+
+Your settings were not saved
+Je instellingen zijn niet opgeslagen
 
 Your shows on Netflix and other services in one list.
 Je series op Netflix en andere diensten in één lijst.
@@ -2027,6 +4841,9 @@ Jouw jaar
 
 {n} selected
 {n} geselecteerd
+
+{n} unknown
+{n} onbekend
 
 {n} updates
 {n} updates

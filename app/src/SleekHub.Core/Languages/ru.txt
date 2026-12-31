@@ -1,5 +1,8 @@
 # Russian. English, then the translation, then an empty line. Texts that are not here show in English.
 
+1 app starts with Windows
+1 программа запускается с Windows
+
 1 day
 1 день
 
@@ -9,11 +12,17 @@
 1 game
 1 игра
 
+1 hour
+1 час
+
 1 hour ago
 1 час назад
 
 1 item
 1 элемент
+
+1 layer
+1 слой
 
 1 mod
 1 мод
@@ -21,26 +30,83 @@
 1 update
 1 обновление
 
+1.5 hours
+1,5 часа
+
+15 minutes
+15 минут
+
+2 hours
+2 часа
+
+2.  You add the files here.
+2.  Добавьте файлы здесь.
+
+3 hours
+3 часа
+
+3.  Tick who is coming, and you see what you can all play.
+3.  Отметьте, кто будет, и увидите, во что можете играть все.
+
 30 days
 30 дней
+
+30 minutes
+30 минут
 
 30 minutes more
 Ещё 30 минут
 
+4 hours
+4 часа
+
+45 minutes
+45 минут
+
+6 hours
+6 часов
+
 7 days
 7 дней
+
+8085 unless you changed it there.
+8085, если вы там не меняли.
 
 90 days
 90 дней
 
+A colour code such as #4F9BFF
+Код цвета, например #4F9BFF
+
+A folder opens with the skin selected
+Откроется папка с выбранным скином
+
 A friend invited you
 Вас пригласил друг
+
+A game no longer in the library
+Игра, которой больше нет в библиотеке
 
 A key is saved
 Ключ сохранён
 
+A mod that others here need is missing.
+Не хватает мода, который нужен другим.
+
+A name for it, such as Before or After cleaning up
+Название, например До или После очистки
+
+A new world
+Новый мир
+
 A reasonable number.
 Это нормально.
+
+A removed game
+Удалённая игра
+
+A touch of colour in the page and the cards.
+Немного цвета на странице и карточках.
 
 About
 О моде
@@ -54,6 +120,9 @@ About the licence
 About the pack
 О сборке
 
+About the same
+Примерно так же
+
 Above 80°
 Выше 80°
 
@@ -66,8 +135,17 @@ Above 90°
 Above 95°
 Выше 95°
 
+Accent colour
+Цвет акцента
+
 Accidental double clicks
 Случайные двойные нажатия
+
+Achievements
+Достижения
+
+Action
+Действие
 
 Add
 Добавить
@@ -78,8 +156,17 @@ Add a friend's list
 Add a game
 Добавить игру
 
+Add a game by hand
+Добавить игру вручную
+
 Add a mod file
 Добавить файл мода
+
+Add as a file
+Добавить файлом
+
+Add friends' game lists
+Добавить списки игр друзей
 
 Add from a file
 Добавить из файла
@@ -87,8 +174,29 @@ Add from a file
 Add game
 Добавить игру
 
+Add it
+Добавить
+
 Add key
 Добавить ключ
+
+Add mod files
+Добавить файлы модов
+
+Add skins
+Добавить скины
+
+Add sounds
+Добавить звуки
+
+Add the practice file?
+Добавить файл тренировки?
+
+Add them with the command: whitelist add NAME
+Добавьте их командой: whitelist add NAME
+
+Add to favourites
+В избранное
 
 Add what is missing
 Добавить недостающее
@@ -96,8 +204,26 @@ Add what is missing
 Added
 Добавлено
 
+Added by you or your PC's maker.
+Добавлено вами или производителем ПК.
+
+Added, but turned off
+Добавлено, но выключено
+
 Address
 Адрес
+
+Address copied
+Адрес скопирован
+
+Adds sleekhub_practice.cfg, so one short command is enough
+Добавляет sleekhub_practice.cfg, и хватает одной короткой команды
+
+Adverts and suggestions, nothing removed
+Реклама и советы, ничего не удаляется
+
+After
+После
 
 After a time
 Через некоторое время
@@ -105,11 +231,20 @@ After a time
 Airing
 Выходит
 
+Airing now
+Сейчас выходит
+
 All
 Все
 
 All categories
 Все категории
+
+All evening
+Весь вечер
+
+All games
+Все игры
 
 All games together
 Все игры вместе
@@ -123,11 +258,35 @@ All pictures
 All platforms
 Все платформы
 
+All recognised mods are up to date.
+Все распознанные моды обновлены.
+
+All round
+Универсально
+
+All subjects
+Все темы
+
+All the money, buy anywhere
+Все деньги, покупка везде
+
+Also show games that are no longer installed
+Показывать и удалённые игры
+
+An hour
+Час
+
 Anime page
 Страница аниме
 
+Another installation of yours
+Другая ваша установка
+
 Another one
 Другую
+
+Any font installed on this PC.
+Любой шрифт на этом ПК.
 
 Any sale
 Любая скидка
@@ -138,8 +297,41 @@ App on this PC
 Appearance
 Внешний вид
 
+Applied
+Применено
+
+Applied and checked.
+Применено и проверено.
+
+Applied, restart Windows to finish
+Применено, перезапустите Windows
+
+Applied. Restart Windows to finish.
+Применено. Перезапустите Windows для завершения.
+
+Applies when you open SleekHub yourself.
+Действует, когда вы открываете SleekHub сами.
+
+Apply
+Применить
+
+Apply this change?
+Применить это изменение?
+
+Applying changes…
+Применяем изменения…
+
 Apps
 Приложения
+
+Asked to close…
+Попросили закрыться…
+
+Asking GitHub…
+Спрашиваем GitHub…
+
+Average on days played
+В среднем за игровой день
 
 Back
 Назад
@@ -153,6 +345,9 @@ Back up after playing
 Back up now
 Создать копию сейчас
 
+Back up the saves of every game
+Копировать сохранения всех игр
+
 Back up worlds after playing
 Копировать миры после игры
 
@@ -162,26 +357,83 @@ Background
 Background apps
 Фоновые приложения
 
+Background colour
+Цвет фона
+
+Background picture
+Фоновая картинка
+
+Backing up
+Копирование
+
+Backing up…
+Создаём копию…
+
 Backup
 Резервная копия
+
+Backup made.
+Копия создана.
+
+Backup restored
+Копия восстановлена
+
+Backup saved
+Копия сохранена
 
 Backups
 Резервные копии
 
+Before
+До
+
 Before and after
 До и после
+
+Best match
+Лучшее совпадение
 
 Best month
 Лучший месяц
 
+Beta only
+Только бета
+
+Big covers, made for a controller (F11)
+Большие обложки, удобно с геймпадом (F11)
+
+Biggest
+Самые большие
+
+Blossom
+Цветение
+
+Blue
+Синий
+
+Blur
+Размытие
+
 Both
 Обе
+
+Bots that fight back
+Боты, которые отвечают
+
+Bots that stand still
+Боты, которые стоят
 
 Break reminder
 Напоминание о перерыве
 
+Brings back games you removed from SleekHub.
+Возвращает игры, которые вы убрали из SleekHub.
+
 Brings SleekHub forward, ready to type a game.
 Выводит SleekHub вперёд, можно сразу вводить игру.
+
+Brown
+Коричневый
 
 Browse
 Обзор
@@ -192,20 +444,53 @@ Browse for a program
 Browse modpacks
 Обзор сборок
 
+Build the second portal here. The height stays the same.
+Постройте второй портал здесь. Высота та же.
+
+Build your own
+Собрать свой
+
+Busy
+Занято
+
+Buttons, switches and charts.
+Кнопки, переключатели и графики.
+
 Can be undone
 Можно отменить
 
 Cancel
 Отмена
 
+Cancelled
+Отменено
+
+Cannot be undone from SleekHub
+Нельзя отменить из SleekHub
+
+Cannot tell
+Неизвестно
+
+Captures
+Записи
+
+Categories
+Категории
+
 Categories, separated by commas
 Категории через запятую
+
+Category
+Категория
 
 Change
 Изменить
 
 Change it
 Изменить
+
+Change the power plan
+Сменить схему питания
 
 Change the refresh rate
 Изменить частоту обновления
@@ -234,14 +519,68 @@ Check now
 Check prices
 Проверить цены
 
+Checking for updates…
+Ищем обновления…
+
+Checking optional services…
+Проверяем необязательные службы…
+
+Checking optional Windows features…
+Проверяем необязательные функции Windows…
+
+Checking promotions and suggestions…
+Проверяем рекламу и советы…
+
+Checking the power plan…
+Проверяем схему питания…
+
+Checking your PC…
+Проверяем ваш ПК…
+
+Checking…
+Проверяем…
+
 Choose
 Выбрать
+
+Choose a background picture
+Выберите фоновую картинку
+
+Choose a backup
+Выберите копию
+
+Choose a cover
+Выберите обложку
 
 Choose a folder
 Выбрать папку
 
+Choose a Minecraft version.
+Выберите версию Minecraft.
+
+Choose a picture
+Выбрать картинку
+
+Choose a service
+Выберите сервис
+
 Choose a video
 Выберите видео
+
+Choose an app
+Выберите программу
+
+Choose at least half a second
+Выберите хотя бы полсекунды
+
+Choose at least one day
+Выберите хотя бы один день
+
+Choose at least one launcher
+Выберите хотя бы один лаунчер
+
+Choose at least one launcher.
+Выберите хотя бы один лаунчер.
 
 Choose cover
 Выбрать обложку
@@ -249,11 +588,44 @@ Choose cover
 Choose folder
 Выбрать папку
 
+Choose from 1 to 1000.
+Выберите от 1 до 1000.
+
 Choose how long you want to play each week.
 Решите, сколько играть каждую неделю.
 
+Choose Manage, then Files
+Выберите Управление, затем Файлы
+
+Choose Manage, then Move game folder
+Выберите Управление, затем Переместить папку игры
+
+Choose Prism Launcher
+Выберите Prism Launcher
+
+Choose sounds
+Выберите звуки
+
+Choose the game
+Выберите игру
+
+Choose the game's program.
+Выберите программу игры.
+
+Choose the other installation first.
+Сначала выберите другую установку.
+
+Choose your USB stick or a folder
+Выберите флешку или папку
+
+Clean
+Чисто
+
 Clean up
 Очистить
+
+Cleanup
+Очистка
 
 Cleanup Center
 Центр очистки
@@ -264,8 +636,23 @@ Clear
 Clear filters
 Сбросить фильтры
 
+Click here and press the keys
+Нажмите сюда, затем клавиши
+
+Click the box and press the keys. Backspace turns it off.
+Нажмите на поле и затем клавиши. Backspace отключает.
+
 Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
 Щёлкните поле и нажмите клавиши. Backspace отключает. Внутри SleekHub поиск всегда на Ctrl+K.
+
+Click the keyboard, then press your keys.
+Нажмите на клавиатуру, затем свои клавиши.
+
+Click to start
+Нажмите, чтобы начать
+
+Click whoever won. Clicking the other one corrects it.
+Нажмите на победителя. Нажатие на другого исправит.
 
 Clicks
 Нажатия
@@ -276,17 +663,59 @@ Clips
 Close
 Закрыть
 
+Close Counter-Strike first
+Сначала закройте Counter-Strike
+
+Close Prism Launcher first
+Сначала закройте Prism Launcher
+
 Close results
 Закрыть результаты
+
+Close the game first.
+Сначала закройте игру.
+
+Close your game first
+Сначала закройте свою игру
+
+Co-op, Story, Finished
+Кооператив, Сюжет, Пройдено
+
+Code copied
+Код скопирован
 
 Collapse
 Свернуть
 
+Collapse or expand the sidebar (Ctrl+B)
+Свернуть или развернуть боковую панель (Ctrl+B)
+
 Color
 Цвет
 
+Color as a number
+Цвет числом
+
+Colour
+Цвет
+
+Colour code
+Код цвета
+
+Colours and background
+Цвета и фон
+
 Coming next
 Скоро
+
+Command
+Команда
+
+Command copied
+Команда скопирована
+
+Commands copied
+Команды скопированы
 
 Compare
 Сравнить
@@ -297,8 +726,17 @@ Compare it with
 Compare your pack with a friend's and get what is missing.
 Сравните свою сборку со сборкой друга и получите недостающее.
 
+Comparing again…
+Сравниваем снова…
+
+Comparing…
+Сравниваем…
+
 Connection test
 Проверка соединения
+
+Console
+Консоль
 
 Continue
 Продолжить
@@ -315,23 +753,65 @@ Copied
 Copy
 Копировать
 
+Copy address
+Копировать адрес
+
+Copy as commands
+Копировать командами
+
 Copy code
 Копировать код
+
+Copy for Discord
+Копировать для Discord
+
+Copy its code
+Копировать код
+
+Copy launch options
+Копировать параметры запуска
 
 Copy list
 Копировать список
 
+Copy the commands
+Копировать команды
+
 Copy to
 Копировать в
+
+Copy to a stick
+Копировать на флешку
 
 Copy to another instance
 Копировать в другую установку
 
+Copy watch command
+Копировать команду просмотра
+
 Copy what is shown
 Копировать показанное
 
+Copying and comparing. Big games take a while.
+Копирование и сверка. Большие игры занимают время.
+
+Copying the modpack…
+Копируем сборку…
+
+Copying…
+Копируем…
+
+Could not be undone
+Не удалось отменить
+
+Could not check everything
+Проверить удалось не всё
+
 CPU temperature
 Температура процессора
+
+Crashes
+Вылеты
 
 Create
 Создать
@@ -339,11 +819,23 @@ Create
 Create a restore point first
 Сначала создавать точку восстановления
 
+Crosshair code
+Код прицела
+
+Crosshair code from a friend or a pro, old or new
+Код прицела от друга или про, старый или новый
+
+Crosshair saved
+Прицел сохранён
+
 Crosshairs
 Прицелы
 
 Crosshairs, practice setups, settings and demos.
 Прицелы, тренировки, настройки и демо.
+
+CurseForge accepted the key.
+CurseForge принял ключ.
 
 Cut or shrink
 Обрезать или сжать
@@ -351,23 +843,59 @@ Cut or shrink
 Cut recordings and shrink them to fit Discord.
 Обрезайте записи и сжимайте их для Discord.
 
+Cyan
+Голубой
+
 Dark
 Тёмная
+
+Dark background
+Тёмный фон
 
 Dashboard and monitoring
 Главная и мониторинг
 
+Day by day
+По дням
+
+Daylight
+День
+
 Days played
 Дней с игрой
+
+Days with a game
+Дней с игрой
+
+Debloater
+Очистка Windows
 
 Delete
 Удалить
 
+Delete backup
+Удалить копию
+
+Delete permanently
+Удалить навсегда
+
 Delete the list
 Удалить список
 
+Delete the list?
+Удалить список?
+
+Delete these files?
+Удалить эти файлы?
+
 Delete this backup
 Удалить эту копию
+
+Delete this backup?
+Удалить эту копию?
+
+Delete this screenshot?
+Удалить этот скриншот?
 
 Delete this server
 Удалить этот сервер
@@ -375,11 +903,32 @@ Delete this server
 Details
 Подробности
 
+Different version
+Другая версия
+
 Difficulty
 Сложность
 
+Dimension
+Измерение
+
+Discord with Nitro
+Discord с Nitro
+
+Discord with Nitro Basic
+Discord с Nitro Basic
+
+Discord without Nitro
+Discord без Nitro
+
 Discover
 Обзор
+
+Disk activity
+Активность диска
+
+Dismiss
+Закрыть
 
 Display settings
 Параметры экрана
@@ -390,14 +939,44 @@ Do not turn off
 Done
 Готово
 
+Dot in the middle
+Точка в центре
+
+Down
+Вниз
+
+Download
+Скачать
+
 Download covers and website icons
 Загружать обложки и значки сайтов
+
+Download it from its page
+Скачать с его страницы
+
+Downloads
+Загрузки
 
 Drive health
 Состояние дисков
 
+Drive or folder
+Диск или папка
+
+Driver
+Драйвер
+
+Drives
+Диски
+
 Duplicates
 Дубликаты
+
+Dynamic
+Динамический
+
+Dynamic quadrant
+Динамический квадрант
 
 Each one uses memory from the moment you sign in.
 Каждое занимает память с момента входа.
@@ -405,14 +984,59 @@ Each one uses memory from the moment you sign in.
 Earlier
 Раньше
 
+Easy
+Легко
+
 Edit details
 Изменить данные
+
+Ember
+Угли
+
+Emptied the Recycle Bin
+Корзина очищена
 
 Empty
 Очистить
 
+Empty the Recycle Bin?
+Очистить корзину?
+
+End it
+Завершить
+
+End it anyway
+Всё равно завершить
+
+End it, losing unsaved work
+Завершить, несохранённое пропадёт
+
+End this server first
+Сначала завершите этот сервер
+
+End this server?
+Завершить этот сервер?
+
+Ended
+Завершён
+
+Enlarged
+Увеличено
+
+Enter
+Войти
+
+Enter a web address such as netflix.com.
+Введите адрес сайта, например netflix.com.
+
+Episode {n}
+Серия {n}
+
 Episodes
 Серии
+
+Episodes not loaded yet
+Серии ещё не загружены
 
 Errors
 Ошибки
@@ -438,11 +1062,23 @@ Every 90 minutes
 Every hour
 Каждый час
 
+Every letter is in use.
+Все буквы заняты.
+
+Every pack in the folder
+Все паки в папке
+
 Every screenshot from every game in one place.
 Все скриншоты из всех игр в одном месте.
 
 Every second
 Каждую секунду
+
+Every try
+Каждая попытка
+
+Everyone has these
+Это есть у всех
 
 Everything
 Всё
@@ -450,11 +1086,35 @@ Everything
 Everything checked looks fine.
 Всё, что проверено, в порядке.
 
+Everything is listed in the Restore Center.
+Всё записано в Центре восстановления.
+
+Everything is sorted
+Всё разложено
+
+Exact change
+Точное изменение
+
+Exact changes
+Точные изменения
+
 Experience
 Опыт
 
+Fade it into the background
+Растворить в фоне
+
 Failed
 Ошибка
+
+Failed, nothing changed
+Не удалось, ничего не изменилось
+
+Failed.
+Не удалось.
+
+Failing
+Отказывает
 
 Favourite
 Избранное
@@ -462,8 +1122,14 @@ Favourite
 Favourites
 Избранное
 
+Files in this folder
+Файлы в этой папке
+
 Files nothing needs any more.
 Файлы, которые больше никому не нужны.
+
+Final
+Финал
 
 Find
 Найти
@@ -471,10 +1137,16 @@ Find
 Find a game in your library
 Найти игру в библиотеке
 
+Find a game on Steam
+Найти игру в Steam
+
 Find a game on Steam to add
 Найдите игру в Steam
 
 Find a series
+Найти сериал
+
+Find a show
 Найти сериал
 
 Find an anime
@@ -482,6 +1154,9 @@ Find an anime
 
 Find automatically
 Найти автоматически
+
+Find duplicate files
+Найти повторяющиеся файлы
 
 Find duplicates
 Найти дубликаты
@@ -510,20 +1185,68 @@ Find the bad mod
 Find the games you and your friends all own.
 Найдите игры, которые есть у вас и у всех друзей.
 
+Find the mod that crashes the game?
+Найти мод, из-за которого вылетает игра?
+
 Finding games
 Поиск игр
+
+Finding out what is needed…
+Выясняем, что нужно…
+
+Finding out what they need…
+Выясняем, что им нужно…
+
+Finish finding the bad mod first
+Сначала закончите поиск плохого мода
+
+Finish in Prism Launcher
+Закончить в Prism Launcher
+
+Finish the search first
+Сначала закончите поиск
 
 Finished
 Завершено
 
+Finished games
+Пройденные игры
+
+Finished, with problems
+Готово, но с проблемами
+
 Folder
 Папка
+
+Follow recoil
+Следовать за отдачей
+
+Font
+Шрифт
+
+For when the game crashes and nothing says why
+Когда игра вылетает и причина не видна
 
 Forget folder
 Забыть папку
 
+Forget this set
+Забыть этот набор
+
+Forward
+Вперёд
+
+Found
+Найдено
+
+Found automatically
+Найдено автоматически
+
 Found on Steam
 Найдено в Steam
+
+Free
+Бесплатно
 
 Free games
 Бесплатные игры
@@ -531,17 +1254,29 @@ Free games
 Free now
 Бесплатно сейчас
 
+Free space
+Свободное место
+
 Free up space
 Освободить место
 
+Friends see the names and addresses
+Друзья видят имена и адреса
+
 From level
 С уровня
+
+From Steam's own files on this PC
+Из файлов самого Steam на этом ПК
 
 Full beacon
 Полный маяк
 
 Full screen
 Полный экран
+
+Game
+Игра
 
 Game Launcher
 Запуск игр
@@ -555,11 +1290,17 @@ Game news
 Game night
 Игровой вечер
 
+Game settings and controls
+Настройки игры и управление
+
 Games
 Игры
 
 Games by size
 Игры по размеру
+
+Games you play show up here
+Игры, в которые вы играете, появятся здесь
 
 Games, pins, pages and actions
 Игры, закладки, страницы и действия
@@ -573,8 +1314,14 @@ Gaming profile
 Gaming profiles
 Игровые профили
 
+Gap
+Зазор
+
 General
 Общие
+
+Get
+Получить
 
 Get a key
 Получить ключ
@@ -591,8 +1338,53 @@ Get more
 Get Prism Launcher
 Скачать Prism Launcher
 
+Get their skin
+Взять скин
+
+Getting ready
+Подготовка
+
+GitHub did not answer in time.
+GitHub не ответил вовремя.
+
+Give the game a name.
+Дайте игре имя.
+
+Give the modpack a name.
+Дайте сборке имя.
+
+Gives every game its own folder in Videos
+Каждой игре своя папка в Видео
+
+Go
+Перейти
+
+Go back
+Назад
+
+Go back to the plain look?
+Вернуть простой вид?
+
+Go back to the previous versions?
+Вернуть прежние версии?
+
+Go back to this
+Вернуться к этому
+
+Go back to this backup?
+Вернуться к этой копии?
+
+Going back
+Возврат
+
+Gold
+Золото
+
 Good to know
 Полезно знать
+
+Got it
+Понятно
 
 GPU temperature
 Температура видеокарты
@@ -603,14 +1395,50 @@ Graphics
 Graphics driver
 Драйвер видеокарты
 
+Graphite
+Графит
+
+Grass background
+Фон с травой
+
+Green
+Зелёный
+
+Grenades refill too.
+Гранаты тоже пополняются.
+
+Group
+Группа
+
+Half an hour
+Полчаса
+
 Handy extras for your games, Minecraft and this PC.
 Полезные мелочи для игр, Minecraft и этого ПК.
+
+Hard
+Сложно
+
+Health comes back
+Здоровье восстанавливается
+
+Healthy
+Исправен
 
 Heat warning
 Предупреждение о нагреве
 
 Held right now
 Сейчас нажато
+
+Hide the numbers
+Скрыть числа
+
+Hide them
+Скрыть
+
+Higher risk
+Выше риск
 
 Highest
 Максимум
@@ -624,8 +1452,14 @@ Home
 Host your world for friends without port forwarding.
 Откройте свой мир друзьям без проброса портов.
 
+How about this one?
+Как насчёт этой?
+
 How big may it be?
 Какой максимальный размер?
+
+How each mod is set up
+Как настроен каждый мод
 
 How fast do you click when it turns green?
 Как быстро вы нажмёте, когда загорится зелёный?
@@ -639,11 +1473,29 @@ How it works
 How to move it
 Как перенести
 
+How to use it
+Как пользоваться
+
 How your drives are doing, and when they will be full.
 Как себя чувствуют диски и когда они заполнятся.
 
+I have
+У меня есть
+
+I have it
+Есть
+
+I want to hear it too
+Я тоже хочу слышать
+
 Import a modpack file
 Импортировать файл сборки
+
+Import a modpack or instance
+Импорт сборки или экземпляра
+
+In progress
+В процессе
 
 In use
 Используется
@@ -657,23 +1509,77 @@ Include
 Install
 Установить
 
+Installation
+Установка
+
+Installed
+Установлено
+
+Installed by Windows Update
+Установлено Windows Update
+
+Installed here
+Установлено здесь
+
+Installed or last updated on this day
+Установлено или обновлено в этот день
+
+Internet
+Интернет
+
+Invite from a friend
+Приглашение от друга
+
 Is it your Wi-Fi, your provider or the game?
 Дело в Wi-Fi, провайдере или игре?
 
 Is your screen running as fast as it can?
 Работает ли экран на полной скорости?
 
+It could not be reinstalled
+Не удалось переустановить
+
 It crashed
 Игра вылетела
+
+It did not open
+Не открылось
+
+It does not work
+Не работает
+
+It does work
+Работает
+
+It goes to the Recycle Bin.
+Отправится в корзину.
+
+It has no files to download.
+Нет файлов для загрузки.
 
 It is your world
 Это ваш мир
 
+It starts with the updates
+С обновлениями запускается
+
 It works
 Работает
 
+Its file is missing
+Файла нет
+
+Its sensors pause too.
+Его датчики тоже на паузе.
+
+Its size could not be read.
+Не удалось узнать размер.
+
 Join
 Войти
+
+Join with this invite
+Войти по этому приглашению
 
 just now
 только что
@@ -684,6 +1590,12 @@ Keep an eye on changes
 Keep it off
 Оставить выключенным
 
+Keep my settings of now
+Оставить мои текущие настройки
+
+Keep one
+Оставить одну
+
 Keep running in the notification area
 Продолжать работу в области уведомлений
 
@@ -693,20 +1605,53 @@ Keep the same aim when you change games.
 Keep your skins together and see them before you wear them.
 Храните скины вместе и смотрите их до того, как надеть.
 
+Kept on this PC only.
+Хранится только на этом ПК.
+
 Key conflicts
 Конфликты клавиш
+
+Key removed from this PC.
+Ключ удалён с этого ПК.
 
 Keyboard
 Клавиатура
 
+Keys
+Клавиши
+
 Keys that worked
 Сработавшие клавиши
+
+Keys to stop all sounds
+Клавиши, чтобы остановить все звуки
+
+Lagoon
+Лагуна
 
 Language
 Язык
 
+Large
+Крупный
+
 Large files
 Большие файлы
+
+Last 3 months
+Последние 3 месяца
+
+Last 30 days
+Последние 30 дней
+
+Last 7 days
+Последние 7 дней
+
+Last played
+Последняя игра
+
+Last year
+Прошлый год
 
 Later
 Позже
@@ -717,14 +1662,38 @@ Launch options
 Launch options (optional)
 Параметры запуска (необязательно)
 
+Launch options copied
+Параметры запуска скопированы
+
 Launchers on this PC
 Лаунчеры на этом ПК
+
+Leave
+Выйти
+
+Leave as it is
+Оставить как есть
+
+Leave everything as it is, so the result is about now.
+Оставьте всё как есть, чтобы результат был о настоящем.
 
 Leave full screen
 Выйти из полного экрана
 
+Leave it without a key
+Оставить без клавиши
+
+Leave my modpack as it is
+Оставить мою сборку как есть
+
+Left
+Слева
+
 Left stick
 Левый стик
+
+Left to get
+Осталось
 
 Left trigger
 Левый триггер
@@ -735,6 +1704,9 @@ Left:
 Length
 Длина
 
+Length unknown
+Длина неизвестна
+
 Less time
 Меньше времени
 
@@ -744,14 +1716,38 @@ Less while minimised or hidden.
 Library
 Библиотека
 
+LibreHardwareMonitor port
+Порт LibreHardwareMonitor
+
+Life used
+Износ
+
 Light
 Светлая
+
+Lime
+Лайм
+
+Limit removed
+Лимит снят
 
 Line
 Строка
 
+Link saved
+Ссылка сохранена
+
 Linked portals
 Связанные порталы
+
+List as a picture
+Список картинкой
+
+List heavy background apps first
+Сначала тяжёлые фоновые программы
+
+List saved
+Список сохранён
 
 Little to clean up
 Очищать почти нечего
@@ -759,8 +1755,14 @@ Little to clean up
 Load more
 Загрузить ещё
 
+Loading…
+Загрузка…
+
 Location
 Расположение
+
+Log copied
+Лог скопирован
 
 Log file
 Файл журнала
@@ -786,11 +1788,44 @@ Look inside
 Look now
 Проверить сейчас
 
+Looking at apps, features and settings…
+Смотрим программы, функции и настройки…
+
+Looking at startup apps…
+Смотрим автозагрузку…
+
+Looking at your installations…
+Смотрим ваши установки…
+
+Looking for games…
+Ищем игры…
+
+Looking for unused preinstalled apps…
+Ищем ненужные предустановленные программы…
+
+Looking for updates…
+Ищем обновления…
+
+Looking up the mods…
+Ищем сведения о модах…
+
+Looking up the versions…
+Ищем версии…
+
+Looking up your mods…
+Ищем сведения о ваших модах…
+
+Lost on the way
+Потеряно в пути
+
 Low disk space
 Мало места на диске
 
 Low risk
 Низкий риск
+
+Made for players only
+Только для плееров
 
 Made from
 На основе
@@ -801,17 +1836,53 @@ Main screen
 Make a tournament
 Создать турнир
 
+Make it
+Создать
+
+Make it yours
+Сделайте своим
+
 Make teams
 Составить команды
 
 Make the server
 Создать сервер
 
+Makes all of SleekHub smaller or bigger.
+Делает весь SleekHub меньше или больше.
+
+Making the instance…
+Создаём экземпляр…
+
+Many routers ignore this test
+Многие роутеры не отвечают на этот тест
+
 Map
 Карта
 
+Mark seen
+Отметить просмотренным
+
+Marked Finished by you
+Отмечены вами как пройденные
+
+Marks where every shot hits.
+Показывает, куда попал каждый выстрел.
+
+Match
+Выровнять
+
+Match 1 mod
+Выровнять 1 мод
+
 Match a friend
 Сравниться с другом
+
+Match the ticked mods
+Выровнять отмеченные моды
+
+Maximise
+Развернуть
 
 Measure again
 Измерить снова
@@ -825,6 +1896,12 @@ Measure this moment
 Measure your PC, optimize, and see what it really did.
 Измерьте ПК, оптимизируйте и увидьте реальный результат.
 
+Measuring did not work
+Измерить не удалось
+
+Measuring temporary files…
+Считаем временные файлы…
+
 Measuring…
 Измерение…
 
@@ -834,17 +1911,32 @@ Memory
 Memory has room
 Памяти достаточно
 
+Memory in use
+Занято памяти
+
 Memory is nearly full
 Память почти заполнена
+
+Menu
+Меню
 
 Microsoft's documentation
 Документация Microsoft
 
+Midnight
+Полночь
+
 Minecraft calculator
 Калькулятор Minecraft
 
+Minecraft is starting with the updates
+Minecraft запускается с обновлениями
+
 Minecraft version
 Версия Minecraft
+
+Minimise
+Свернуть
 
 Minimise SleekHub
 Сворачивать SleekHub
@@ -852,14 +1944,32 @@ Minimise SleekHub
 Mix fair teams or run a small knockout cup.
 Соберите равные команды или устройте небольшой кубок.
 
+Mod list copied
+Список модов скопирован
+
 Mod loader
 Загрузчик модов
+
+Mod problems
+Проблемы модов
 
 Mod sets
 Наборы модов
 
+Mod settings
+Настройки модов
+
 Mod updates
 Обновления модов
+
+Monitor
+Монитор
+
+Monitoring
+Мониторинг
+
+Month
+Месяц
 
 Month by month
 По месяцам
@@ -870,11 +1980,17 @@ More time
 Most at once
 Больше всего сразу
 
+Most downloaded
+По загрузкам
+
 Most played
 Чаще всего
 
 Most played games, longest session and best month.
 Любимые игры, самая долгая сессия и лучший месяц.
+
+Most players
+Максимум игроков
 
 Mouse
 Мышь
@@ -888,8 +2004,14 @@ Mouse sensitivity
 Move
 Переместить
 
+Move it
+Переместить
+
 Move the pointer in here
 Наведите сюда указатель
+
+Move them
+Переместить
 
 Move this game to another drive
 Перенести игру на другой диск
@@ -900,11 +2022,29 @@ Move to Recycle Bin
 Move to the Recycle Bin
 Переместить в корзину
 
+Moves on to the next episode
+Переходит к следующей серии
+
+Moving…
+Перемещаем…
+
+Muted
+Без звука
+
 My crosshairs
 Мои прицелы
 
 My files
 Мои файлы
+
+My modpack
+Моя сборка
+
+My own picture
+Моя картинка
+
+My server
+Мой сервер
 
 Name
 Название
@@ -912,11 +2052,32 @@ Name
 Name (optional)
 Название (необязательно)
 
+Name for the copy
+Имя копии
+
+Name for this crosshair
+Имя этого прицела
+
+Name for this one
+Имя для этого
+
+Name the mods that are on right now
+Назовите включённые сейчас моды
+
+Name, such as Ranked
+Имя, например Ranked
+
 Names of mods, games and web pages stay as their authors wrote them.
 Названия модов, игр и страниц остаются такими, как их написали авторы.
 
 Names the program that holds your PC up.
 Называет программу, которая тормозит ваш ПК.
+
+Needed by a mod you have
+Нужен вашему моду
+
+Needed by the mod you chose
+Нужен выбранному моду
 
 Nether to Overworld
 Из Нижнего мира в Верхний
@@ -924,8 +2085,17 @@ Nether to Overworld
 Network
 Сеть
 
+Neutral
+Нейтральный
+
 Never
 Никогда
+
+Never run out of ammo
+Патроны не кончаются
+
+Never, as far as SleekHub knows
+Никогда, насколько известно SleekHub
 
 New DPI, if it changes
 Новый DPI, если меняется
@@ -933,11 +2103,23 @@ New DPI, if it changes
 New games
 Новые игры
 
+New key
+Новая клавиша
+
 New modpack
 Новая сборка
 
+New name
+Новое имя
+
 New server
 Новый сервер
+
+New this month
+Новое в этом месяце
+
+Newest
+Новые
 
 News
 Новости
@@ -951,17 +2133,56 @@ Next (right arrow)
 Next episode
 Следующая серия
 
+Next picture
+Следующая картинка
+
+No active network connection.
+Нет активного подключения к сети.
+
+No answer
+Нет ответа
+
+No app has that name.
+Нет программы с таким именем.
+
 No backups of this world yet.
 Копий этого мира пока нет.
+
+No bots
+Без ботов
+
+No clear trend
+Нет ясной тенденции
 
 No controller found
 Контроллер не найден
 
+No crashes in the last 30 days
+Нет вылетов за последние 30 дней
+
+No date yet
+Даты пока нет
+
+No duplicates over 1 MB.
+Нет повторов больше 1 МБ.
+
+No episode number found
+Номер серии не найден
+
+No episodes known yet
+Серии пока неизвестны
+
 No files over 100 MB.
 Нет файлов больше 100 МБ.
 
+No freeze time at the start either.
+И в начале тоже без заморозки.
+
 No game has a profile yet.
 Ни у одной игры нет профиля.
+
+No games found
+Игры не найдены
 
 No games found yet
 Игры пока не найдены
@@ -972,11 +2193,38 @@ No games match
 No games match.
 Нет подходящих игр.
 
+No installed games with a folder of their own were found.
+Не найдено установленных игр со своей папкой.
+
+No large temporary files were found.
+Больших временных файлов нет.
+
 No limit
 Без лимита
 
+No logs yet. They appear after the game has run once.
+Логов пока нет. Они появятся после первого запуска игры.
+
+No Minecraft installations were found.
+Установки Minecraft не найдены.
+
+No Minecraft worlds were found.
+Миры Minecraft не найдены.
+
+No missing, duplicate or conflicting mods found.
+Нет недостающих, повторных или конфликтующих модов.
+
+No mod loader
+Без загрузчика модов
+
 No mods installed
 Моды не установлены
+
+No mods, plain Minecraft
+Без модов, чистый Minecraft
+
+No more games to suggest
+Больше нечего предложить
 
 No more reminders about this one
 Больше не напоминать об этой
@@ -984,11 +2232,35 @@ No more reminders about this one
 No notes.
 Нет описания.
 
+No opponent, goes through
+Без соперника, проходит дальше
+
 No pictures match
 Нет подходящих снимков
 
+No playtime recorded
+Игровое время не записано
+
+No price
+Нет цены
+
+No price right now
+Сейчас цены нет
+
+No reading yet
+Данных пока нет
+
+No recognised mods
+Нет распознанных модов
+
 No recordings found
 Записи не найдены
+
+No removed games
+Нет удалённых игр
+
+No router found
+Роутер не найден
 
 No saved servers.
 Нет сохранённых серверов.
@@ -1002,8 +2274,23 @@ No screenshots yet
 No servers yet
 Серверов пока нет
 
+No single mod is to blame
+Ни один мод не виноват сам по себе
+
 No skins yet
 Скинов пока нет
+
+No sounds yet
+Звуков пока нет
+
+No top line (T shape)
+Без верхней линии (форма T)
+
+No two actions fight over a key here.
+Здесь действия не спорят за клавиши.
+
+No updates found.
+Обновлений не найдено.
 
 No worlds yet.
 Миров пока нет.
@@ -1011,41 +2298,170 @@ No worlds yet.
 Nobody
 Никого
 
+None
+Нет
+
 None installed.
 Ничего не установлено.
+
+None installed. Shaders need a mod such as Iris or OptiFine.
+Ничего не установлено. Шейдерам нужен мод вроде Iris или OptiFine.
+
+None of these can be fetched
+Ничего из этого нельзя скачать
 
 None yet.
 Пока ничего нет.
 
+None yet. You can back up while people play.
+Пока нет. Копию можно сделать и во время игры.
+
+Normal
+Обычно
+
+Not a CS2 demo, or damaged
+Не демо CS2 или повреждено
+
+Not added
+Не добавлено
+
 Not available
 Недоступно
+
+Not checked
+Не проверено
+
+Not done after all
+Всё-таки не сделано
+
+Not every file was added
+Добавлены не все файлы
+
+Not every mod was downloaded
+Скачаны не все моды
+
+Not filling up
+Не заполняется
+
+Not now
+Не сейчас
+
+Not out yet
+Ещё не вышла
+
+Not played this week
+Не играли на этой неделе
 
 Not played yet
 Ещё не играли
 
+Not reported
+Не сообщается
+
+Not right now
+Не сейчас
+
+Not saved yet
+Ещё не сохранено
+
+Not started
+Не запущено
+
+Not supported
+Не поддерживается
+
+Not today
+Не сегодня
+
+Not yet
+Пока нет
+
 Notes
 Заметки
+
+Nothing big, but this may play a part
+Не главное, но может влиять
+
+Nothing changed since the last look
+С прошлого раза ничего не изменилось
+
+Nothing could be added by itself
+Само ничего не добавилось
+
+Nothing else uses this key.
+Эту клавишу больше ничто не занимает.
+
+Nothing finished yet
+Пока ничего не закончено
+
+Nothing found that fits.
+Ничего подходящего.
 
 Nothing has changed.
 Ничего не изменилось.
 
+Nothing has to be downloaded.
+Скачивать ничего не нужно.
+
 Nothing here
 Здесь пусто
+
+Nothing in this time.
+За это время ничего.
+
+Nothing is airing
+Ничего не выходит
+
+Nothing is being given away at the moment.
+Сейчас ничего не раздают.
+
+Nothing is chosen yet
+Пока ничего не выбрано
+
+Nothing is coming up
+Впереди ничего нет
+
+Nothing is older than 30 days
+Нет ничего старше 30 дней
 
 Nothing matches.
 Ничего не найдено.
 
+Nothing new to copy
+Нового для копирования нет
+
 Nothing on your wishlist yet
 Список желаемого пуст
+
+Nothing optional opens at sign-in.
+Ничего лишнего при входе не открывается.
+
+Nothing planned
+Ничего не запланировано
+
+Nothing played
+Не играли
+
+Nothing played this week yet.
+На этой неделе ещё не играли.
 
 Nothing recorded in this time
 За это время ничего не записано
 
+Nothing recorded this month yet
+В этом месяце пока ничего не записано
+
 Nothing recorded this year yet
 В этом году пока ничего не записано
 
+Nothing recorded yet
+Пока ничего не записано
+
 Nothing selected
 Ничего не выбрано
+
+nothing set
+ничего не задано
 
 Nothing starts with Windows.
 С Windows ничего не запускается.
@@ -1053,14 +2469,41 @@ Nothing starts with Windows.
 Nothing to change
 Менять нечего
 
+Nothing to continue yet
+Продолжать пока нечего
+
+Nothing to open
+Нечего открыть
+
+Nothing to pick from
+Не из чего выбрать
+
 Nothing to remove here.
 Здесь нечего удалять.
+
+Nothing was added
+Ничего не добавлено
+
+Nothing was changed
+Ничего не изменено
+
+Nothing was copied
+Ничего не скопировано
+
+Nothing was saved.
+Ничего не сохранено.
 
 Notifications
 Уведомления
 
 Now
 Сейчас
+
+now
+сейчас
+
+Now!
+Сейчас!
 
 Number of items
 Количество предметов
@@ -1071,17 +2514,59 @@ Number of teams
 Off
 Выкл.
 
+Off, but possible
+Выключено, но возможно
+
 Offer beta and alpha versions
 Предлагать бета- и альфа-версии
+
+Ok
+Ок
+
+Olive
+Оливковый
+
+On
+Вкл
+
+On a break
+Перерыв
+
+One copy stays
+Одна копия остаётся
+
+One name on each line.
+По одному имени в строке.
+
+Only cuts
+Только обрезка
+
+Only for people who know they need it.
+Только для тех, кто знает, что это нужно.
+
+Only one of you is missing these
+Их нет только у одного из вас
 
 Only players I allow
 Только разрешённые игроки
 
+Only players I allow can join (whitelist)
+Входят только те, кого я разрешу (whitelist)
+
 Only promotions
 Только реклама
 
+Only SSDs report this.
+Это сообщают только SSD.
+
+Only they have
+Есть только у них
+
 Only what can be undone
 Только обратимое
+
+Only you have
+Есть только у вас
 
 Open
 Открыть
@@ -1089,14 +2574,35 @@ Open
 Open a friend's list
 Открыть список друга
 
+Open a friend's mod list
+Открыть список модов друга
+
+Open a theme
+Открыть тему
+
+Open both
+Открыть оба
+
 Open Cleanup
 Открыть очистку
 
 Open folder
 Открыть папку
 
+Open game page
+Открыть страницу игры
+
+Open Get mods to find some on Modrinth and CurseForge.
+Откройте Скачать моды, чтобы найти их на Modrinth и CurseForge.
+
+Open in my player
+Открыть в моём плеере
+
 Open in player
 Открыть в плеере
+
+Open in Prism
+Открыть в Prism
 
 Open in Steam
 Открыть в Steam
@@ -1107,8 +2613,14 @@ Open in the Photos app
 Open in your browser
 Открыть в браузере
 
+Open in your own player
+Открыть в своём плеере
+
 Open it
 Открыть
+
+Open it in Steam
+Открыть в Steam
 
 Open its page
 Открыть страницу
@@ -1125,6 +2637,9 @@ Open library
 Open on
 Открывать на
 
+Open page
+Открыть страницу
+
 Open Prism
 Открыть Prism
 
@@ -1137,11 +2652,17 @@ Open Sleek Host
 Open SleekHub
 Открыть SleekHub
 
+Open the game in the EA app
+Открыть игру в приложении EA
+
 Open the instances folder
 Открыть папку установок
 
 Open the mods folder
 Открыть папку модов
+
+Open the monitor
+Открыть монитор
 
 Open the save folder
 Открыть папку сохранений
@@ -1158,14 +2679,59 @@ Open world folder
 Open your launchers at a set time so games update.
 Открывает лаунчеры в заданное время, чтобы игры обновились.
 
+Opening the new version…
+Открываем новую версию…
+
+Opens in your browser
+Откроется в вашем браузере
+
+Opens the shop page in your browser
+Открывает страницу магазина в браузере
+
+Opens the shop's page in your browser
+Открывает страницу магазина в вашем браузере
+
+Opens the show's page on AniList
+Открывает страницу сериала на AniList
+
+Opens the show's page on TVmaze
+Открывает страницу сериала на TVmaze
+
 Opens when you sign in
 Открывается при входе
+
+Optimizer
+Оптимизатор
 
 Optional pages
 Дополнительные страницы
 
 Optional services
 Необязательные службы
+
+or another of yours
+или другую вашу
+
+Or pick one
+Или выберите
+
+Or type a player's name, yours too
+Или введите имя игрока, можно своё
+
+Orange
+Оранжевый
+
+Other
+Другое
+
+Other games Windows knows about
+Другие игры, известные Windows
+
+Outline
+Обводка
+
+Output
+Выход
 
 Overview
 Обзор
@@ -1182,8 +2748,20 @@ Packs
 Page
 Страница
 
+Paper
+Бумага
+
 Paste
 Вставить
+
+Paste a crosshair code
+Вставьте код прицела
+
+Paste it into the game's console to watch this demo
+Вставьте в консоль игры, чтобы посмотреть это демо
+
+Paste the invite here, or the whole message it came in.
+Вставьте сюда приглашение или всё сообщение целиком.
 
 Paste your API key
 Вставьте ключ API
@@ -1194,17 +2772,35 @@ Pause while hidden
 PC Optimizer
 Оптимизация ПК
 
+Peaceful
+Мирно
+
 Per day
 За день
 
 Performance Monitor
 Производительность
 
+Pick a game for me
+Выбрать игру за меня
+
 Pick for me
 Выбрать за меня
 
 Pick for us
 Выбрать за нас
+
+Pick one yourself below.
+Выберите ниже сами.
+
+Pick the new place
+Выберите новое место
+
+Picture
+Картинка
+
+Picture saved
+Картинка сохранена
 
 Pictures, description and versions
 Картинки, описание и версии
@@ -1215,11 +2811,29 @@ Pin a website or app
 Pin website
 Закрепить сайт
 
+Pink
+Розовый
+
 Pinned
 Закреплённое
 
+Pinned app
+Закреплённая программа
+
+Pinned website
+Закреплённый сайт
+
+Plain look
+Простой вид
+
+Plain Minecraft, no mods
+Чистый Minecraft, без модов
+
 Planned
 В планах
+
+Platform
+Платформа
 
 Play
 Играть
@@ -1233,8 +2847,14 @@ Play together
 Played
 Сыграно
 
+Played this week
+Играли на этой неделе
+
 Played {0}
 Сыграно: {0}
+
+Player's name
+Имя игрока
 
 Players
 Игроки
@@ -1251,6 +2871,9 @@ Playtime
 Playtime tracking is off
 Учёт времени в играх выключен
 
+Port
+Порт
+
 Portal coordinates, stacks, levels, fuel and beacons.
 Координаты порталов, стаки, уровни, топливо и маяки.
 
@@ -1260,11 +2883,29 @@ Power plan
 Power plan while playing
 План питания во время игры
 
+Power saver is on
+Включена экономия энергии
+
 Practice
 Тренировка
 
+Practice file added
+Файл тренировки добавлен
+
+Press Change drive
+Нажмите Сменить диск
+
+Press Ctrl+V in Discord to send it.
+Нажмите Ctrl+V в Discord, чтобы отправить.
+
 Press F2 in Minecraft to take one.
 Нажмите F2 в Minecraft, чтобы сделать снимок.
+
+Press Move install folder
+Нажмите Переместить папку установки
+
+Press Move next to Installation
+Нажмите Переместить рядом с Установкой
 
 Press the keys
 Нажмите клавиши
@@ -1275,14 +2916,56 @@ Previous
 Previous (left arrow)
 Назад (стрелка влево)
 
+Previous picture
+Предыдущая картинка
+
+Previous versions are back
+Прежние версии вернулись
+
+Price not checked yet
+Цена ещё не проверена
+
+Prism Launcher was not found
+Prism Launcher не найден
+
+Prism's default
+Как в Prism
+
+Probably part of it
+Вероятно, часть причины
+
 Processor
 Процессор
+
+Processor while idle
+Процессор в покое
+
+Profile
+Профиль
+
+Program
+Программа
+
+Program or link
+Программа или ссылка
 
 Programs
 Программы
 
+Programs running
+Запущенные программы
+
+Programs that open when you sign in.
+Программы, которые открываются при входе.
+
+Progress changed
+Прогресс изменён
+
 Promotions
 Реклама
+
+Put back
+Вернуть
 
 Put it into every modpack
 Добавить во все сборки
@@ -1290,26 +2973,56 @@ Put it into every modpack
 Put Sleek Host into every modpack
 Добавлять Sleek Host во все сборки
 
+Quarter-finals
+Четвертьфинал
+
 Quick Optimize
 Быстрая оптимизация
 
 Quit
 Выход
 
+Reached
+Получено
+
+Reaction field
+Поле реакции
+
 Reaction test
 Тест реакции
+
+Read
+Чтение
 
 Read it
 Прочитать
 
+Read the world again
+Прочитать мир заново
+
 Read what is new before you update.
 Прочитайте, что нового, перед обновлением.
+
+Reading Minecraft's versions…
+Читаем версии Minecraft…
+
+Reading your installations…
+Читаем ваши установки…
 
 Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
 Вдвое реже читает датчики, отключает анимацию, держит меньше картинок в памяти и раньше отдыхает, когда скрыт.
 
+Ready
+Готово
+
 Ready to play
 Можно играть
+
+Real size
+Реальный размер
+
+Recent
+Недавние
 
 Recent games
 Недавние игры
@@ -1320,17 +3033,29 @@ Recently added
 Recently played
 Недавно запускали
 
+Recently updated
+Недавно обновлены
+
 Recommended
 Рекомендуемые
 
 Recycle Bin
 Корзина
 
+Recycle Bin emptied
+Корзина очищена
+
+Red
+Красный
+
 Reduce motion
 Меньше анимации
 
 Refresh
 Обновить
+
+Refresh rate
+Частота обновления
 
 Refresh rate now
 Частота обновления сейчас
@@ -1347,6 +3072,9 @@ Remind me
 Remove
 Удалить
 
+Remove from favourites
+Убрать из избранного
+
 Remove from SleekHub
 Убрать из SleekHub
 
@@ -1359,8 +3087,17 @@ Remove this limit
 Removed games
 Убранные игры
 
+Removing the copy…
+Удаляем копию…
+
 Rename
 Переименовать
+
+Replace
+Заменить
+
+Reports a second
+Отчётов в секунду
 
 Reset
 Сбросить
@@ -1371,6 +3108,9 @@ Resolution
 Resource packs
 Наборы ресурсов
 
+Restart Windows to finish.
+Перезапустите Windows для завершения.
+
 Restore
 Восстановить
 
@@ -1380,11 +3120,23 @@ Restore as new world
 Restore Center
 Центр восстановления
 
+Restoring
+Восстановление
+
+Restoring…
+Восстанавливаем…
+
+Reversible
+Обратимо
+
 Review
 Посмотреть
 
 Review and apply
 Просмотреть и применить
+
+Right
+Справа
 
 Right stick
 Правый стик
@@ -1395,8 +3147,26 @@ Right trigger
 Right:
 Правый:
 
+Room for years
+Места на годы
+
+Rose
+Роза
+
+Rounds of an hour
+Раунды по часу
+
+Run
+Запустить
+
+Running
+Работает
+
 Running programs
 Запущенные программы
+
+Running, nobody on it
+Работает, никого нет
 
 Safety
 Безопасность
@@ -1407,6 +3177,12 @@ Same as before
 Same as Windows
 Как в Windows
 
+Same quality
+То же качество
+
+Sand background
+Песочный фон
+
 Save
 Сохранить
 
@@ -1415,6 +3191,9 @@ Save a backup
 
 Save a copy
 Сохранить копию
+
+Save a SleekHub backup
+Сохранить копию SleekHub
 
 Save as a picture
 Сохранить как картинку
@@ -1434,8 +3213,44 @@ Save picture
 Save the file
 Сохранить файл
 
+Save the mod list as a picture
+Сохранить список модов картинкой
+
+Save the modpack
+Сохранить сборку
+
+Save this crosshair
+Сохранить этот прицел
+
+Save this modpack as one file for friends
+Сохранить эту сборку одним файлом для друзей
+
+Save this theme
+Сохранить эту тему
+
+Save this view
+Сохранить этот вид
+
+Save your game list
+Сохранить свой список игр
+
+Save your mod list
+Сохранить свой список модов
+
+Saved
+Сохранено
+
+Saved. It counts from the next start
+Сохранено. Действует со следующего запуска
+
 Saves
 Сохранения
+
+Saves restored
+Сохранения восстановлены
+
+Saving and stopping
+Сохраняем и останавливаем
 
 Scaling
 Масштаб
@@ -1449,14 +3264,23 @@ Scan again
 Scan finished
 Сканирование завершено
 
+Scan for games
+Искать игры
+
 Scan now
 Сканировать
 
 Scan when SleekHub opens
 Сканировать при запуске SleekHub
 
+Scans and explains. Nothing changes until you confirm.
+Проверяет и объясняет. Ничего не меняется без вашего согласия.
+
 Screen check
 Проверка экрана
+
+Screenshot copied
+Скриншот скопирован
 
 Screenshots
 Скриншоты
@@ -1482,8 +3306,29 @@ Search installed apps
 Search installed mods
 Поиск установленных модов
 
+Search results
+Результаты поиска
+
+Search screenshots
+Поиск по скриншотам
+
+Search shortcut
+Клавиши поиска
+
+Search SleekHub
+Поиск в SleekHub
+
+Season
+Сезон
+
+Season seen
+Сезон просмотрен
+
 See a world from above without opening the game.
 Посмотрите на мир сверху, не открывая игру.
+
+See background apps
+Смотреть фоновые программы
 
 See how much memory each modpack should have.
 Узнайте, сколько памяти нужно каждой сборке.
@@ -1494,8 +3339,29 @@ See this world from above
 See what is filling your drive
 Узнать, что занимает диск
 
+See what is using it
+Смотреть, что её занимает
+
 See what was installed or updated since your PC ran well.
 Узнайте, что установлено или обновлено с тех пор, как ПК работал хорошо.
+
+See where grenades go
+Видно, куда летят гранаты
+
+See whether this pack has enough
+Проверить, хватает ли этой сборке
+
+See which mods are ready for another Minecraft version
+Узнать, какие моды готовы к другой версии Minecraft
+
+See-through cards
+Прозрачные карточки
+
+Seen
+Просмотрено
+
+Segoe UI (usual)
+Segoe UI (обычный)
 
 Select
 Выбрать
@@ -1512,6 +3378,9 @@ Select none
 Select older than 30 days
 Выбрать старше 30 дней
 
+Semi-finals
+Полуфинал
+
 Send
 Отправить
 
@@ -1523,6 +3392,9 @@ Sensors
 
 Series
 Сериалы
+
+Server list
+Список серверов
 
 Server maker
 Создание сервера
@@ -1539,6 +3411,18 @@ Session summaries
 Set a limit
 Задать лимит
 
+Set a limit for all games
+Задать лимит для всех игр
+
+Set in Steam now
+Сейчас задано в Steam
+
+Set name
+Задать имя
+
+Set the Minecraft version first
+Сначала задайте версию Minecraft
+
 Set these in Windows
 Настройте это в Windows
 
@@ -1551,6 +3435,12 @@ Set your price
 Settings
 Настройки
 
+Settings did not open
+Параметры не открылись
+
+Settings saved
+Настройки сохранены
+
 Shaders
 Шейдеры
 
@@ -1560,14 +3450,26 @@ Share
 Share my list
 Поделиться списком
 
+Share this modpack
+Поделиться этой сборкой
+
+Share your game list
+Поделиться своим списком игр
+
 Shortcut that works anywhere
 Сочетание, работающее везде
+
+Should be 0%
+Должно быть 0%
 
 Show
 Показать
 
 Show as a list
 Показать списком
+
+Show bullet impacts
+Показывать следы пуль
 
 Show file
 Показать файл
@@ -1596,11 +3498,29 @@ Show more
 Show on Home
 Показывать на главной
 
+Show others
+Показать другие
+
 Show removed games
 Показать убранные игры
 
 Show the file
 Показать файл
+
+Show the log
+Показать лог
+
+Show the numbers
+Показать числа
+
+Show them
+Показать
+
+Shows the flight path and a small picture of where it lands.
+Показывает траекторию и картинку места падения.
+
+Shows what is waiting
+Показывает, что ждёт
 
 Shut down
 Выключить
@@ -1611,8 +3531,41 @@ Shut down or sleep after a time, a download or your game.
 Single games
 Отдельные игры
 
+Single items
+По одному предмету
+
+Size
+Размер
+
 Skins
 Скины
+
+Sky
+Небо
+
+Sky background
+Фон с небом
+
+Slate
+Сланец
+
+Sleek Host was not added
+Sleek Host не добавлен
+
+Sleek Host was not removed
+Sleek Host не удалён
+
+SleekHub cannot tell whether it started
+SleekHub не может понять, запустилось ли
+
+SleekHub found nothing worth touching.
+SleekHub не нашёл ничего стоящего.
+
+SleekHub is on your stick
+SleekHub на вашей флешке
+
+SleekHub is still counting its playtime.
+SleekHub ещё считает время этой игры.
 
 SleekHub on your PC
 SleekHub на вашем ПК
@@ -1620,14 +3573,50 @@ SleekHub на вашем ПК
 SleekHub updates
 Обновления SleekHub
 
+SleekHub was not copied
+SleekHub не скопирован
+
+SleekHub was not updated
+SleekHub не обновлён
+
+SleekHub will not delete this
+SleekHub это не удалит
+
+SleekHub's own
+Как у SleekHub
+
 Sleep
 Спящий режим
+
+Slower uses less processor time.
+Медленнее, зато меньше нагрузка на процессор.
+
+Slower, for longer battery life.
+Медленнее, зато батарея держит дольше.
+
+Small
+Мелкий
+
+So your own grenades do not end the round.
+Чтобы ваши гранаты не закончили раунд.
+
+Some files could not be put back
+Некоторые файлы не удалось вернуть
 
 Some trade-offs
 Есть минусы
 
 Something went wrong
 Что-то пошло не так
+
+Sort by
+Сортировать
+
+Sort into folders
+Разложить по папкам
+
+Soundboard
+Звуковая панель
 
 Space
 Место
@@ -1638,8 +3627,23 @@ Space in use, day by day
 Stacks and fuel
 Стаки и топливо
 
+Stacks of 16
+Стопки по 16
+
+Stacks of 64
+Стопки по 64
+
+Star a game and it shows up here
+Отметьте игру звездой, и она появится здесь
+
 Start
 Запустить
+
+Start episode 1
+Начать серию 1
+
+Start from one of these
+Начните с одной из этих
 
 Start minimised
 Запускать свёрнутым
@@ -1647,8 +3651,17 @@ Start minimised
 Start over
 Начать заново
 
+Start the copy again
+Запустить копию снова
+
 Start the game
 Запустите игру
+
+Start the keyboard over
+Начать клавиатуру заново
+
+Start the mouse over
+Начать мышь заново
 
 Start watching
 Начать смотреть
@@ -1656,17 +3669,59 @@ Start watching
 Start with Windows
 Запускать вместе с Windows
 
+Starting
+Запуск
+
+Starting the copy…
+Запускаем копию…
+
+Starting…
+Запускаем…
+
+Starts with
+Запускается с
+
+Starts with Windows
+Запускается с Windows
+
 Startup
 Автозагрузка
 
 Startup apps
 Автозагрузка
 
+Static
+Статичный
+
+Static quadrant
+Статичный квадрант
+
+Static square
+Статичный квадрат
+
+Status
+Статус
+
+Steam account
+Аккаунт Steam
+
+Steam did not open
+Steam не открылся
+
 Stick drift
 Дрейф стиков
 
+Still running
+Ещё работает
+
+Still running from before
+Ещё работает с прошлого раза
+
 Stop
 Остановить
+
+Stop all
+Остановить всё
 
 Stop and put all mods back
 Остановить и вернуть все моды
@@ -1674,14 +3729,56 @@ Stop and put all mods back
 Stop starting
 Не запускать
 
+Stop the server first
+Сначала остановите сервер
+
+Stop the server?
+Остановить сервер?
+
+Stopped
+Остановлено
+
+Stopped by an error.
+Остановлен из-за ошибки.
+
+Stopped by you
+Остановлено вами
+
+Stopped early
+Остановлено раньше
+
+Stopped.
+Остановлено.
+
+Stopped. Nothing was left behind.
+Остановлено. Ничего не осталось.
+
+Stopping
+Останавливаем
+
 Storage
 Диск
 
 Storage map
 Карта диска
 
+Store app
+Приложение Store
+
 Store apps
 Приложения из Store
+
+Store apps in the background
+Приложения Store в фоне
+
+Store apps that may run while closed.
+Приложения Store, которые могут работать закрытыми.
+
+Store apps, in Windows Settings
+Приложения Store, в параметрах Windows
+
+Strength
+Сила
 
 Strong
 Сильная
@@ -1689,8 +3786,38 @@ Strong
 Style
 Стиль
 
+Subject
+Тема
+
+Surface
+Поверхность
+
+Switch
+Сменить
+
+Switch list
+Сменить список
+
+Switched on for
+Включено для
+
 System health
 Состояние системы
+
+System Restore did not open
+Восстановление системы не открылось
+
+Take it off the board
+Убрать с панели
+
+Take its colours
+Взять её цвета
+
+Take SleekHub along
+Взять SleekHub с собой
+
+Teal
+Бирюзовый
 
 Teams and tournaments
 Команды и турниры
@@ -1698,11 +3825,17 @@ Teams and tournaments
 Tell me about
 Сообщать мне о
 
+Tell me about any sale
+Сообщать о любой скидке
+
 Tell me about new episodes
 Сообщать о новых сериях
 
 Tell me about sales
 Сообщать о скидках
+
+Temperature
+Температура
 
 Temporary files
 Временные файлы
@@ -1719,8 +3852,332 @@ Test your gear
 Testing…
 Проверка…
 
+Tests the updates on a copy of the modpack
+Проверяет обновления на копии сборки
+
+Text
+Текст
+
+That does not look like Prism Launcher
+Это не похоже на Prism Launcher
+
+That file does not exist.
+Такого файла нет.
+
+That folder cannot be used
+Эта папка не подходит
+
+That installation could not be read.
+Не удалось прочитать эту установку.
+
+That is not a Minecraft version
+Это не версия Minecraft
+
+That is not a price
+Это не цена
+
+That is the key it has now.
+Эта клавиша уже стоит.
+
+That number of players cannot be used
+Такое число игроков не подходит
+
+That port cannot be used
+Этот порт не подходит
+
+That was a guess
+Это было наугад
+
+The address was not copied
+Адрес не скопирован
+
+The backup is in the Recycle Bin.
+Копия в корзине.
+
+The backup was not deleted
+Копия не удалена
+
+The backup was not saved
+Копия не сохранена
+
+The buy menu stays open the whole round.
+Меню покупки открыто весь раунд.
+
+The chosen output, not connected now
+Выбранный выход, сейчас не подключён
+
+The clipboard is busy
+Буфер обмена занят
+
+The console shows what the server says once it starts.
+Консоль покажет слова сервера после запуска.
+
+The controller did not answer
+Геймпад не ответил
+
+The copy did not start
+Копия не запустилась
+
+The copy is in the Recycle Bin.
+Копия в корзине.
+
+The copy was not deleted
+Копия не удалена
+
+The copy was not made
+Копия не создана
+
+The copy was not renamed
+Копия не переименована
+
+The demo was not deleted
+Демо не удалено
+
+The demo was not renamed
+Демо не переименовано
+
+The end date is on its page
+Дата окончания есть на странице
+
+The episodes could not be loaded yet.
+Серии пока не удалось загрузить.
+
+The file goes to the Recycle Bin.
+Файл отправится в корзину.
+
+The file itself is still there.
+Сам файл остался на месте.
+
+The folder did not open
+Папка не открылась
+
+The game I played last
+Игра, в которую я играл последней
+
+The key was not changed
+Клавиша не изменена
+
+The key was not put back
+Клавиша не возвращена
+
+The limit was not saved
+Лимит не сохранён
+
+The list could not be read
+Не удалось прочитать список
+
+The list was not copied
+Список не скопирован
+
+The list was not saved
+Список не сохранён
+
+The log did not open
+Лог не открылся
+
+The log does not say which mod it was.
+В логе не сказано, какой это был мод.
+
+The missing mods were not added
+Недостающие моды не добавлены
+
+The modpack's page did not open
+Страница сборки не открылась
+
+The mods were not changed
+Моды не изменены
+
+The mods were not matched
+Моды не выровнены
+
+The mods were not put back
+Моды не возвращены
+
+The page did not open
+Страница не открылась
+
+The picture did not open
+Картинка не открылась
+
+The picture was not copied
+Картинка не скопирована
+
+The picture was not marked
+Картинка не отмечена
+
+The picture was not saved
+Картинка не сохранена
+
+The picture was not used
+Картинка не использована
+
+The practice file was not written
+Файл тренировки не записан
+
+The Recycle Bin did not open
+Корзина не открылась
+
+The Recycle Bin was not emptied
+Корзина не очищена
+
+The report names no usual cause.
+В отчёте нет обычной причины.
+
+The same
+Так же
+
+The saves were not backed up
+Сохранения не скопированы
+
+The saves were not restored
+Сохранения не восстановлены
+
+The scan did not finish
+Проверка не завершилась
+
+The scan stopped
+Проверка остановилась
+
+The screenshot was not deleted
+Скриншот не удалён
+
+The server did not start
+Сервер не запустился
+
+The server does not stop
+Сервер не останавливается
+
+The server was not deleted
+Сервер не удалён
+
+The server was not ended
+Сервер не завершён
+
+The setting was not changed
+Настройка не изменена
+
+The setting was not put back
+Настройка не возвращена
+
+The settings did not open
+Настройки не открылись
+
+The settings were not changed
+Настройки не изменены
+
+The settings were not saved
+Настройки не сохранены
+
+The show did not open
+Сериал не открылся
+
+The site no longer lists it.
+Сайт его больше не показывает.
+
+The skin was not deleted
+Скин не удалён
+
+The skin was not renamed
+Скин не переименован
+
+The Store did not open
+Store не открылся
+
+The theme was not opened
+Тема не открыта
+
+The theme was not saved
+Тема не сохранена
+
+The two were not compared
+Сравнить не удалось
+
+The update stopped
+Обновление остановилось
+
+The updates break this modpack
+Обновления ломают эту сборку
+
+The usual speakers
+Обычные колонки
+
+The video did not open
+Видео не открылось
+
+The video was not copied
+Видео не скопировано
+
+The video was not saved
+Видео не сохранено
+
+The videos are back where they were
+Видео вернулись на место
+
+The world was not backed up
+Копия мира не создана
+
+The world was not restored
+Мир не восстановлен
+
 Theme
 Тема
+
+Theme applied
+Тема применена
+
+Theme saved
+Тема сохранена
+
+Themes
+Темы
+
+There are no mods to check
+Нет модов для проверки
+
+There are no mods to show
+Нет модов для показа
+
+There are no videos in this folder.
+В этой папке нет видео.
+
+There is no game that all of you own.
+Нет игры, которая есть у всех вас.
+
+There is no place to put them yet
+Пока некуда их положить
+
+There is nothing to compare
+Нечего сравнивать
+
+There is nothing to save yet
+Пока нечего сохранять
+
+They come in
+Они идут
+
+They look for updates by themselves.
+Они сами ищут обновления.
+
+Thickness
+Толщина
+
+This cannot be installed here
+Здесь это не установить
+
+This cannot be undone from SleekHub.
+Из SleekHub это не отменить.
+
+This drive does not report it.
+Этот диск не сообщает.
+
+This file is no longer there.
+Этого файла больше нет.
+
+this installation
+эта установка
+
+This instance has none
+У этого экземпляра нет
 
 This language is not complete yet. What is missing shows in English.
 Этот язык ещё не готов полностью. Недостающее показано на английском.
@@ -1728,14 +4185,32 @@ This language is not complete yet. What is missing shows in English.
 This PC
 Этот ПК
 
+This picture has no strong colour
+В этой картинке нет яркого цвета
+
 This week
 На этой неделе
 
 Tick all but the oldest
 Отметить все, кроме самых старых
 
+Tick something to copy.
+Отметьте, что скопировать.
+
+Time
+Время
+
+Time played
+Время в игре
+
+To get by hand
+Нужно добыть вручную
+
 To level
 До уровня
+
+To smelt them all you need
+Чтобы всё переплавить, нужно
 
 To the internet
 До интернета
@@ -1743,8 +4218,26 @@ To the internet
 To your router
 До роутера
 
+Today
+Сегодня
+
+Tomorrow
+Завтра
+
+Too early
+Слишком рано
+
+Too early to say
+Пока рано судить
+
+Tool
+Инструмент
+
 Tools
 Инструменты
+
+Top and left
+Сверху и слева
 
 Total
 Всего
@@ -1755,17 +4248,32 @@ Track playtime
 Try again
 Повторить
 
+Try the updates
+Проверить обновления
+
+Try them first
+Сначала проверить
+
 Turn a modpack into a server for your friends.
 Превратите сборку в сервер для друзей.
 
 Turn it back on
 Включить снова
 
+Turn off
+Выключить
+
 Turn off later
 Выключить позже
 
+Turn on
+Включить
+
 Turn this mod on or off
 Включить или выключить мод
+
+Turned off in Task Manager
+Отключено в диспетчере задач
 
 Turns off page and hover animations.
 Отключает анимацию страниц и наведения.
@@ -1773,26 +4281,95 @@ Turns off page and hover animations.
 Twice a second
 Дважды в секунду
 
+Two hours
+Два часа
+
+Type a command, such as op Steve
+Введите команду, например op Steve
+
+Type a game's name and press Enter to play it
+Введите название игры и нажмите Enter, чтобы играть
+
+Type a whole number above 0.
+Введите целое число больше 0.
+
+Type whole numbers.
+Введите целые числа.
+
+Under 1 ms
+Меньше 1 мс
+
 Under a minute
 Меньше минуты
+
+Under a minute left
+Осталось меньше минуты
 
 Undo
 Отменить
 
+Undo earlier changes in the Restore Center
+Отменить прежние изменения в Центре восстановления
+
 Undo everything
 Отменить всё
+
+Undone
+Отменено
+
+Undone, restart Windows to finish
+Отменено, перезапустите Windows
+
+Ungrouped
+Без группы
+
+Uninstall in Epic
+Удалить в Epic
+
+Uninstall in itch
+Удалить в itch
+
+Uninstall in Steam
+Удалить в Steam
+
+Uninstall in Windows
+Удалить в Windows
 
 Uninstalled
 Удалённые
 
+Unknown
+Неизвестно
+
+Unknown map
+Неизвестная карта
+
+unknown version
+неизвестная версия
+
 Untick all
 Снять все отметки
+
+Unused apps and promotions with little downside
+Ненужные программы и реклама, почти без минусов
+
+Up
+Вверх
+
+Up  Down
+Вверх  Вниз
+
+Up to date
+Обновлено
 
 Upcoming
 Скоро
 
 Update
 Обновить
+
+Update 1 mod?
+Обновить 1 мод?
 
 Update all
 Обновить все
@@ -1803,11 +4380,23 @@ Update everything
 Update in Prism
 Обновить в Prism
 
+Update Minecraft mods
+Обновить моды Minecraft
+
+Update my modpack
+Обновить мою сборку
+
 Update night
 Вечер обновлений
 
 Update speed
 Частота обновления данных
+
+Update waiting
+Ждёт обновления
+
+Update {n} mods?
+Обновить моды: {n}?
 
 Updates
 Обновления
@@ -1818,8 +4407,17 @@ Updates and data
 Updates and patch notes for the games you own.
 Обновления и описания патчей для ваших игр.
 
+Updates by itself once it is open
+Обновляется сам, когда открыт
+
 Updates only
 Только обновления
+
+Updating your modpack…
+Обновляем вашу сборку…
+
+Updating…
+Обновляем…
 
 Use
 Использовать
@@ -1830,11 +4428,23 @@ Use a controller
 Use fewer resources
 Меньше нагружать ПК
 
+Use it
+Использовать
+
+Use the form 1.21.1.
+Пишите в виде 1.21.1.
+
 Use this
 Использовать
 
+Used
+Занято
+
 Using a lot right now
 Сейчас сильно нагружают
+
+Usually needed to join their world.
+Обычно нужен, чтобы войти в их мир.
 
 Version
 Версия
@@ -1842,14 +4452,44 @@ Version
 Versions that fit
 Подходящие версии
 
+Very large
+Очень крупный
+
+Very likely
+Очень вероятно
+
 Vibration
 Вибрация
+
+View
+Смотреть
+
+Violet
+Фиолетовый
 
 Visible
 Видимость
 
+Volume
+Громкость
+
+Wait a moment
+Подождите немного
+
+Wait for green
+Ждите зелёного
+
+Waiting
+Ожидание
+
 Waiting on Steam
 Ждут в Steam
+
+Waiting…
+Ждём…
+
+Warning
+Внимание
 
 Warnings and errors
 Предупреждения и ошибки
@@ -1878,6 +4518,12 @@ Wear it
 Website
 Сайт
 
+Websites and apps you pin show up here
+Закреплённые сайты и программы появятся здесь
+
+Websites open in your default browser.
+Сайты открываются в вашем браузере.
+
 What changed
 Что изменилось
 
@@ -1890,17 +4536,47 @@ What Epic and Steam give away right now.
 What mod updates change
 Что меняют обновления модов
 
+What should it be like?
+Каким он должен быть?
+
+What SleekHub does when you start this game
+Что SleekHub делает при запуске этой игры
+
 What to do
 Что сделать
+
+What to play tonight
+Во что поиграть вечером
+
+What to try
+Что попробовать
+
+What you get
+Что вы получите
+
+What you have on Steam and what is left.
+Что у вас есть в Steam и что осталось.
 
 What's new
 Что нового
 
+Wheel click
+Нажатие колеса
+
+Wheel up / down
+Колесо вверх / вниз
+
 When
 Когда
 
+When a newly installed game is added.
+Когда добавлена новая установленная игра.
+
 When I close my game
 Когда я закрою игру
+
+When Steam has finished downloading
+Когда Steam закончит загрузку
 
 Where are this game's saves?
 Где сохранения этой игры?
@@ -1911,20 +4587,38 @@ Where are you with this game?
 Where do you watch it?
 Где вы его смотрите?
 
+Where it plays
+Где звучит
+
+Where it was first shown
+Где показали впервые
+
 Which launchers
 Какие лаунчеры
 
 Which version do you play?
 В какую версию вы играете?
 
+White
+Белый
+
 Who is coming?
 Кто придёт?
+
+Why did it crash?
+Почему она вылетела?
 
 Why is it slow?
 Почему тормозит?
 
+Why it is listed
+Почему это в списке
+
 Will it update?
 Обновится ли?
+
+Win + Alt + Print Screen takes one with the Xbox Game Bar.
+Win + Alt + Print Screen делает его через Xbox Game Bar.
 
 Window and startup
 Окно и запуск
@@ -1932,11 +4626,35 @@ Window and startup
 Windows Debloater
 Очистка Windows
 
+Windows did not allow this
+Windows не разрешила
+
+Windows did not end it.
+Windows не завершила.
+
+Windows did not hand out this list.
+Windows не выдала этот список.
+
 Windows features
 Компоненты Windows
 
+Windows lists no drives here.
+Windows не показывает здесь дисков.
+
+Windows Settings did not open
+Параметры Windows не открылись
+
+Windows settings that matter for games
+Настройки Windows, важные для игр
+
 Windows System Restore
 Восстановление системы Windows
+
+Windows updates
+Обновления Windows
+
+Wine
+Вино
 
 Winner
 Победитель
@@ -1944,11 +4662,23 @@ Winner
 Wishlist
 Список желаемого
 
+With their settings
+С их настройками
+
+Working…
+Работаем…
+
 World
 Мир
 
+World backed up
+Копия мира создана
+
 World map
 Карта мира
+
+World restored
+Мир восстановлен
 
 Worlds
 Миры
@@ -1956,14 +4686,59 @@ Worlds
 Worlds and servers
 Миры и серверы
 
+Year
+Год
+
+Yellow
+Жёлтый
+
+Yesterday
+Вчера
+
 yesterday
 вчера
+
+You
+Вы
+
+You are up to date
+У вас последняя версия
+
+You can still start it yourself.
+Вы всё равно можете запустить сами.
+
+You choose what to close. Nothing is closed for you.
+Вы выбираете, что закрыть. Само ничего не закроется.
+
+You chose it.
+Вы выбрали.
+
+You do not have it
+У вас этого нет
+
+You get a message two minutes before.
+За две минуты придёт сообщение.
+
+You have it, but it is turned off
+Есть, но выключен
+
+You have the same mods
+У вас одинаковые моды
+
+You have them all.
+У вас есть все.
+
+You own it, not installed
+Куплена, не установлена
 
 Your data
 Ваши данные
 
 Your drives
 Ваши диски
+
+Your drives could not be read
+Не удалось прочитать ваши диски
 
 Your game
 Ваша игра
@@ -1977,11 +4752,50 @@ Your installations
 Your library is empty
 Ваша библиотека пуста
 
+Your list is saved
+Ваш список сохранён
+
+Your mods are back as they were
+Ваши моды снова как были
+
+Your month
+Ваш месяц
+
 Your name
 Ваше имя
 
+Your own link
+Своя ссылка
+
+Your own picture, colours, font and size.
+Своя картинка, цвета, шрифт и размер.
+
 Your own video files
 Ваши видеофайлы
+
+Your own world stays as it is. The server gets a copy.
+Ваш мир останется как есть. Сервер получит копию.
+
+Your PC
+Ваш ПК
+
+Your PC goes to sleep after your game
+ПК уснёт после игры
+
+Your PC turns off after the downloads
+ПК выключится после загрузок
+
+Your PC turns off after your game
+ПК выключится после игры
+
+Your price
+Ваша цена
+
+Your router
+Ваш роутер
+
+Your settings were not saved
+Ваши настройки не сохранены
 
 Your shows on Netflix and other services in one list.
 Ваши сериалы с Netflix и других сервисов в одном списке.
@@ -2027,6 +4841,9 @@ Your year
 
 {n} selected
 Выбрано: {n}
+
+{n} unknown
+неизвестно: {n}
 
 {n} updates
 обновлений: {n}
