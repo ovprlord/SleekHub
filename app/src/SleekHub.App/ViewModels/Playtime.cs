@@ -43,7 +43,7 @@ public sealed partial class PlaytimeViewModel(ShellViewModel shell) : PageViewMo
         Games = [.. s.Games.Take(20).Select(g =>
         {
             var game = games.GetValueOrDefault(g.GameId);
-            return new PlayedGame(game?.Title ?? "A game no longer in the library", game?.EffectiveCover ?? game?.IconPath, Format.Playtime(g.Played), Format.Count(g.Sessions, "session"), 100 * g.Played.TotalSeconds / most,
+            return new PlayedGame(game?.Title ?? "A game no longer in the library", game?.EffectiveCover ?? game?.Icon, Format.Playtime(g.Played), Format.Count(g.Sessions, "session"), 100 * g.Played.TotalSeconds / most,
                 game is null ? null : new RelayCommand(() => Shell.Actions.Open(game)));
         })];
         Total = Format.Playtime(s.Total);

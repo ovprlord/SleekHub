@@ -16,7 +16,7 @@ public sealed partial class InstanceUpdates(Game game, MinecraftTarget target, I
     public IReadOnlyList<string> Files => files;
     public string Name => game.Title;
     public string? Cover => game.EffectiveCover;
-    public string? Icon => game.IconPath;
+    public string? Icon => game.Icon;
     [ObservableProperty] public partial string Status { get; set; } = "Waiting";
     [ObservableProperty] public partial string? Problem { get; set; }
     [ObservableProperty] public partial bool Working { get; set; }

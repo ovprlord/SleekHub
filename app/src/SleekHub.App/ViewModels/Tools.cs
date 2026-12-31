@@ -440,7 +440,7 @@ public sealed partial class PackMemoryViewModel(ShellViewModel shell) : PageView
             var (mb, own) = PackMemory.Read(p, x);
             return (x, PackMemory.Advise(mods, mb, own, ram));
         })).ToList());
-        Items = [.. list.OrderByDescending(i => i.Item2.ShouldChange).ThenByDescending(i => i.x.LastLaunchUtc ?? DateTime.MinValue).Select(i => new PackMemoryItem(i.x, i.Item2, S.Library.Games.FirstOrDefault(g => g.Platform == GamePlatform.Prism && g.InstallDir is { } d && Path.GetFullPath(d).StartsWith(Path.GetFullPath(i.x.Dir), StringComparison.OrdinalIgnoreCase))?.IconPath ?? i.x.IconPath, this) { Before = _before.GetValueOrDefault(i.x.Dir) })];
+        Items = [.. list.OrderByDescending(i => i.Item2.ShouldChange).ThenByDescending(i => i.x.LastLaunchUtc ?? DateTime.MinValue).Select(i => new PackMemoryItem(i.x, i.Item2, S.Library.Games.FirstOrDefault(g => g.Platform == GamePlatform.Prism && g.InstallDir is { } d && Path.GetFullPath(d).StartsWith(Path.GetFullPath(i.x.Dir), StringComparison.OrdinalIgnoreCase))?.Icon ?? i.x.IconPath, this) { Before = _before.GetValueOrDefault(i.x.Dir) })];
         Nothing = Items.Count == 0 ? "No Prism Launcher instances were found. The official launcher keeps this setting under Installations › Edit › More options." : null;
         Summary = $"This PC has {Format.Bytes(ram)}. These are rules of thumb: heavy shaders and big texture packs can want a little more.";
         Busy = false;

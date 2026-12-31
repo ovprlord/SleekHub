@@ -3,6 +3,7 @@
     <!-- Index 0 is swapped when the theme changes. -->
     <ResourceDictionary Source="Themes/Dark.xaml"/>
     <ResourceDictionary Source="Themes/Icons.xaml"/>
+    <ResourceDictionary Source="Themes/Logos.xaml"/>
     <ResourceDictionary Source="Themes/Controls.xaml"/>
     <ResourceDictionary Source="Views/Shared.xaml"/>
     <ResourceDictionary Source="Views/Dialogs.xaml"/>

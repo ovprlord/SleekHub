@@ -87,7 +87,7 @@ public sealed partial class BigScreenViewModel : ObservableObject
             0 => [.. games.Where(g => g.LastPlayedUtc is not null || running.Contains(g.Id)).OrderByDescending(g => running.Contains(g.Id)).ThenByDescending(g => g.LastPlayedUtc).Take(20).Select(Game)],
             1 => [.. games.OrderBy(g => g.Title, StringComparer.CurrentCultureIgnoreCase).Select(Game)],
             2 => [.. games.Where(g => g.Favorite).OrderBy(g => g.Title, StringComparer.CurrentCultureIgnoreCase).Select(Game)],
-            _ => [.. s.Pins.All().Select(p => new BigItem("p" + p.Id, p.Title, null, p.IconPath, p.IsWebsite ? "Opens in your browser" : "App on this PC", false, false, () => _shell.Actions.Start(p.Launch, p.Title), null, null))],
+            _ => [.. s.Pins.All().Select(p => new BigItem("p" + p.Id, p.Title, null, p.Icon, p.IsWebsite ? "Opens in your browser" : "App on this PC", false, false, () => _shell.Actions.Start(p.Launch, p.Title), null, null))],
         };
         Selected = Items.FirstOrDefault(i => i.Key == keep) ?? Items.FirstOrDefault();
         Empty = Items.Count > 0 ? "" : _tab switch { 0 => "Games you play show up here", 1 => "No games found yet", 2 => "Star a game and it shows up here", _ => "Websites and apps you pin show up here" };

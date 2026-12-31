@@ -28,8 +28,8 @@ public sealed partial class NavEntry(string key, string label, string icon, Acti
     public string Key => key;
     public string Label => label;
     public string Icon => icon;
-    /// <summary>The name of the group that starts with this page.</summary>
-    public string? Group => key == "Optimizer" ? "This PC" : null;
+    /// <summary>The pages that look after Windows. They sit together under "This PC".</summary>
+    public bool OfPc => key is "Optimizer" or "Debloater" or "Monitor" or "Cleanup" or "Restore";
     [ObservableProperty] public partial bool Selected { get; set; }
     [RelayCommand] private void Go() => go(key);
 }
@@ -40,8 +40,13 @@ public sealed partial class ShellViewModel : ObservableObject
     public GameActions Actions { get; }
     public DialogService Dialogs => S.Dialogs;
     public ToastService Toasts => S.Toasts;
-    [ObservableProperty, NotifyPropertyChangedFor(nameof(NavTop)), NotifyPropertyChangedFor(nameof(NavEnd))] public partial IReadOnlyList<NavEntry> Nav { get; private set; } = [];
-    public IEnumerable<NavEntry> NavTop => Nav.Where(n => n.Key != "Settings");
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(NavTop)), NotifyPropertyChangedFor(nameof(NavPc)), NotifyPropertyChangedFor(nameof(NavEnd))] public partial IReadOnlyList<NavEntry> Nav { get; private set; } = [];
+    public IEnumerable<NavEntry> NavTop => Nav.Where(n => n.Key != "Settings" && !n.OfPc);
+    public IEnumerable<NavEntry> NavPc => Nav.Where(n => n.OfPc);
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(PcHere))] public partial bool PcOpen { get; private set; }
+    /// <summary>One of the PC pages is open while their list is not showing.</summary>
+    public bool PcHere => (!PcOpen || IsCollapsed) && NavPc.Any(n => n.Selected);
+    [RelayCommand] private void TogglePc() { PcOpen = !PcOpen; S.Settings.Update(x => x.SidebarPcOpen = PcOpen); }
     /// <summary>Settings stays at the bottom, away from the pages.</summary>
     public IEnumerable<NavEntry> NavEnd => Nav.Where(n => n.Key == "Settings");
     private readonly Dictionary<string, PageViewModel> _pages = [];
@@ -88,10 +93,10 @@ public sealed partial class ShellViewModel : ObservableObject
         Navigate(Nav[(i + Nav.Count) % Nav.Count].Key);
     }
     [ObservableProperty] public partial bool CanGoBack { get; private set; }
-    [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed))] public partial bool Collapsed { get; set; }
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed)), NotifyPropertyChangedFor(nameof(PcHere))] public partial bool Collapsed { get; set; }
     /// <summary>Set by a small window. The sidebar then folds by itself, without changing the saved choice.</summary>
-    [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed))] public partial bool Narrow { get; set; }
-    [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed))] private partial bool OpenWhileNarrow { get; set; }
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed)), NotifyPropertyChangedFor(nameof(PcHere))] public partial bool Narrow { get; set; }
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed)), NotifyPropertyChangedFor(nameof(PcHere))] private partial bool OpenWhileNarrow { get; set; }
     public bool IsCollapsed => Narrow ? !OpenWhileNarrow : Collapsed;
     partial void OnNarrowChanged(bool value) => OpenWhileNarrow = false;
     [ObservableProperty] public partial string? NowPlaying { get; private set; }
@@ -111,6 +116,7 @@ public sealed partial class ShellViewModel : ObservableObject
         S = s;
         Actions = new GameActions(this);
         Collapsed = s.Settings.Current.SidebarCollapsed;
+        PcOpen = s.Settings.Current.SidebarPcOpen;
         FillNav();
         s.Settings.Changed += () => Application.Current?.Dispatcher.InvokeAsync(FillNav);
         s.Library.RunningChanged += () => Application.Current?.Dispatcher.InvokeAsync(UpdatePlaying);
@@ -173,6 +179,8 @@ public sealed partial class ShellViewModel : ObservableObject
     {
         if (Page != p) { Page?.Leave(); Page = p; p.Enter(); if (Resting || Big is not null) p.Rest(); }
         foreach (var n in Nav) n.Selected = n.Key == p.Section;
+        if (NavPc.Any(n => n.Selected)) PcOpen = true;
+        OnPropertyChanged(nameof(PcHere));
         CanGoBack = _back.Count > 0;
     }
 

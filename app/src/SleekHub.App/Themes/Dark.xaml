@@ -24,4 +24,10 @@
   <SolidColorBrush x:Key="Scrim" Color="#B3060807"/>
   <SolidColorBrush x:Key="Chrome" Color="#0C0F0E"/>
   <SolidColorBrush x:Key="CoverShade" Color="#D9080A09"/>
+  <!-- Laid over whatever is behind, so buttons and fields always match the background, a picture included -->
+  <LinearGradientBrush x:Key="Button" StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#1FFFFFFF" Offset="0"/><GradientStop Color="#0FFFFFFF" Offset="1"/></LinearGradientBrush>
+  <LinearGradientBrush x:Key="ButtonEdge" StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#38FFFFFF" Offset="0"/><GradientStop Color="#14FFFFFF" Offset="1"/></LinearGradientBrush>
+  <SolidColorBrush x:Key="Field" Color="#0DFFFFFF"/>
+  <SolidColorBrush x:Key="FieldEdge" Color="#1FFFFFFF"/>
+  <SolidColorBrush x:Key="AccentWash" Color="#213DDC84"/>
 </ResourceDictionary>

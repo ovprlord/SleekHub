@@ -77,12 +77,14 @@ public sealed partial class GameItem : ObservableObject
 
     public string Title => Game.Title;
     public string? Cover => Game.EffectiveCover;
-    public string? Icon => Game.IconPath;
+    public string? Icon => Game.Icon;
     private string? _wide;
     private bool _looked;
     /// <summary>A wide picture for behind the title: Steam's own from this PC. Only on a plain dark theme: it is usually dark, and must not fight with a light page or the user's own picture.</summary>
     public string? Wide { get { if (!_looked) (_looked, _wide) = (true, _shell.S.Steam.FindWide(Game)); return _shell.S.Looks is { Dark: true, Picture: null } ? _wide : null; } }
     public string Platform => PlatformInfo.Name(Game.Platform);
+    /// <summary>The launcher it came from, or for Minecraft its mod loader.</summary>
+    public string? Logo => Game.Platform is GamePlatform.Minecraft or GamePlatform.Prism ? Marks.Loader(Game.Subtitle) : Marks.Name(Game.Platform);
     public string Details => Game.Subtitle is { Length: > 0 } s && Game.Platform is GamePlatform.Prism or GamePlatform.Minecraft ? s : Platform;
     public string PlaytimeText => Running ? "Playing now" : Game.Playtime > TimeSpan.Zero ? Format.Playtime(Game.Playtime) : Game.LastPlayedUtc is null ? "Not played yet" : "Played";
     public string LastPlayedText => Running ? "Playing now" : Game.LastPlayedUtc is { } d ? $"Played {Format.Ago(d)}" : "Not played yet";

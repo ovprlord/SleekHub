@@ -128,4 +128,4 @@ dotnet test tests/SleekHub.Core.Tests       # any OS
 dotnet test tests/SleekHub.Windows.Tests    # Windows; changes the machine only if SLEEKHUB_CHANGE_MACHINE=1
 ```
 
-Icons: [Lucide](https://lucide.dev), ISC licence. WebP pictures: [SkiaSharp](https://github.com/mono/SkiaSharp), MIT licence. SleekHub is not affiliated with Microsoft, Valve, Epic Games, Mojang, Prism Launcher, Modrinth or CurseForge.
+Icons: [Lucide](https://lucide.dev), ISC licence. Logos of launchers and websites: [Simple Icons](https://simpleicons.org), CC0; they are trademarks of their owners and only show where something comes from. The signs for Minecraft, Prism Launcher and the mod loaders are our own drawings. WebP pictures: [SkiaSharp](https://github.com/mono/SkiaSharp), MIT licence. SleekHub is not affiliated with Microsoft, Valve, Epic Games, Mojang, Prism Launcher, Modrinth or CurseForge.

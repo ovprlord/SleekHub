@@ -11,7 +11,7 @@ public static class ModPicture
 {
     private static SolidColorBrush C(uint c) { var b = new SolidColorBrush(Color.FromRgb((byte)(c >> 16), (byte)(c >> 8), (byte)c)); b.Freeze(); return b; }
 
-    public static void Save(string file, string title, string line, ImageSource? cover, IReadOnlyList<(string Name, ImageSource? Icon)> mods)
+    public static void Save(string file, string title, string line, ImageSource? cover, string? mark, IReadOnlyList<(string Name, ImageSource? Icon)> mods)
     {
         // Many mods need more columns, or the picture gets too tall for a chat to show.
         const int left = 60, top = 200, row = 62;
@@ -25,16 +25,17 @@ public static class ModPicture
         RenderOptions.SetBitmapScalingMode(v, BitmapScalingMode.HighQuality);
         using (var dc = v.RenderOpen())
         {
-            Brush white = C(0xF2F4F3), soft = C(0x9AA3A0), green = C(0x3ECF8E), card = C(0x1E2224);
+            SolidColorBrush white = C(0xF2F4F3), soft = C(0x9AA3A0), green = C(0x3ECF8E), card = C(0x1E2224);
             FormattedText T(string s, double size, Brush b, bool bold, double max) => new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface(new FontFamily("Segoe UI Variable Display, Segoe UI, Inter"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, b, 1)
                 { MaxTextWidth = max, MaxLineCount = 1, Trimming = TextTrimming.CharacterEllipsis };
-            void Icon(ImageSource? i, string name, Rect r, double round)
+            void Icon(ImageSource? i, string name, Rect r, double round, string? sign = null)
             {
                 dc.DrawRoundedRectangle(card, null, r, round, round);
                 if (i is null)
                 {
-                    var t = T(name.FirstOrDefault(char.IsLetterOrDigit) is var c and not '\0' ? char.ToUpper(c, CultureInfo.CurrentCulture).ToString() : "?", r.Height * 0.46, soft, true, r.Width);
-                    dc.DrawText(t, new Point(r.X + (r.Width - t.Width) / 2, r.Y + (r.Height - t.Height) / 2));
+                    dc.PushClip(new RectangleGeometry(r, round, round));
+                    Stand.Tile(dc, r, name, sign, null, green.Color, false, new FontFamily("Segoe UI Variable Display, Segoe UI, Inter"), 1);
+                    dc.Pop();
                     return;
                 }
                 var k = Math.Max(r.Width / i.Width, r.Height / i.Height);
@@ -43,7 +44,7 @@ public static class ModPicture
                 dc.Pop();
             }
             dc.DrawRectangle(C(0x0E1011), null, new Rect(0, 0, w, h));
-            Icon(cover, title, new Rect(left, 56, 104, 104), 18);
+            Icon(cover, title, new Rect(left, 56, 104, 104), 18, mark);
             dc.DrawText(T(title, 46, white, true, w - left * 2 - 130), new Point(left + 130, 62));
             dc.DrawText(T(line, 24, green, true, w - left * 2 - 130), new Point(left + 130, 122));
             for (var i = 0; i < mods.Count; i++)

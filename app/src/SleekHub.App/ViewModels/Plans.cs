@@ -17,7 +17,7 @@ public sealed partial class PlanItem(PlanRow r, PlannerViewModel owner) : Observ
     public Game Game => r.Game;
     public string Title => r.Game.Title;
     public string? Cover => r.Game.EffectiveCover;
-    public string? Icon => r.Game.IconPath;
+    public string? Icon => r.Game.Icon;
     public double Percent => 100 * r.Part;
     public bool Known => r.Minutes is not null;
     public string Text => r.Over ? $"{Format.Playtime(r.Game.Playtime)} played, so you may be through" : r.Left is { } l ? $"About {Hours(l)} left" + (r.Done is { } d ? $", done around {d.ToString("d MMMM", CultureInfo.CurrentCulture)}" : "")
@@ -97,7 +97,7 @@ public sealed partial class SpaceAdviceItem(SpaceRow r, SpaceAdviceViewModel own
     public SpaceRow Row => r;
     public string Title => r.Game.Title;
     public string? Cover => r.Game.EffectiveCover;
-    public string? Icon => r.Game.IconPath;
+    public string? Icon => r.Game.Icon;
     public string Size => Format.Bytes(r.Bytes);
     public string Details => string.Join("  ·  ", PlatformInfo.Name(r.Game.Platform), r.Never ? $"Never played, added {Format.Ago(r.Game.AddedUtc)}" : $"Played {Format.Ago(r.Game.LastPlayedUtc!.Value)}", r.Game.InstallDir is { } d ? Path.GetPathRoot(d)?.TrimEnd('\\') ?? "" : "");
     [ObservableProperty] public partial bool Pick { get; set; }

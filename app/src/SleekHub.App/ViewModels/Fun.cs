@@ -58,7 +58,7 @@ public sealed partial class GameNightViewModel(ShellViewModel shell) : PageViewM
         {
             var g = byTitle.GetValueOrDefault(GameNight.Plain(c.Title));
             var missing = people.Select(p => p.Item1).Except(c.Owners).FirstOrDefault();
-            return new(g?.Title ?? c.Title, g?.EffectiveCover, g?.IconPath, missing is null ? g is { Installed: true } ? "Installed here" : "You own it, not installed" : missing == "You" ? "You do not have it" : $"{missing} does not have it", missing is null, g is null ? null : new RelayCommand(() => Shell.Actions.Open(g)));
+            return new(g?.Title ?? c.Title, g?.EffectiveCover, g?.Icon, missing is null ? g is { Installed: true } ? "Installed here" : "You own it, not installed" : missing == "You" ? "You do not have it" : $"{missing} does not have it", missing is null, g is null ? null : new RelayCommand(() => Shell.Actions.Open(g)));
         }
         Everyone = [.. all.Where(c => c.Owners.Count == people.Count).Select(Item)];
         Almost = [.. all.Where(c => c.Owners.Count < people.Count).Select(Item)];
@@ -345,7 +345,7 @@ public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(
         var done = S.Backlog.All().Values.Count(s => s.Status == PlayStatus.Finished && s.SinceUtc.ToLocalTime().Year == Year);
         Extra = $"You played {Format.Count(r.Games.Count, "game")} in {Format.Count(r.Sessions, "session")}, most of it on {System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetDayName(r.FavouriteDay!.Value)}s." + (done > 0 ? $" You finished {done}." : "");
         Since = $"Counted by SleekHub since {r.Since!.Value:d MMMM yyyy}. Hours from before that are not included.";
-        Top = [.. r.Games.Take(5).Select((g, i) => new YearGame(i + 1, Name(g.GameId), games.GetValueOrDefault(g.GameId)?.EffectiveCover, games.GetValueOrDefault(g.GameId)?.IconPath, Format.Playtime(g.Played)))];
+        Top = [.. r.Games.Take(5).Select((g, i) => new YearGame(i + 1, Name(g.GameId), games.GetValueOrDefault(g.GameId)?.EffectiveCover, games.GetValueOrDefault(g.GameId)?.Icon, Format.Playtime(g.Played)))];
         Bars = [.. r.Months.Select(m => new Bar(Month(m.Month), m.Played.TotalMinutes, m.Played > TimeSpan.Zero ? Format.Playtime(m.Played) : "Nothing played"))];
     }
 
@@ -434,7 +434,7 @@ public sealed partial class UpdateNightViewModel : PageViewModel
         if (steam is null) { (Pending, PendingText) = ([], "Steam was not found. Other launchers do not tell anyone which updates are waiting, so SleekHub can only open them."); return; }
         var l = await Task.Run(() => SteamUpdates.Find(steam));
         var games = S.Library.Games.Where(g => g.Platform == GamePlatform.Steam).ToDictionary(g => g.PlatformId);
-        Pending = [.. l.Select(u => new PendingItem(u.Title, u.Bytes is { } b ? $"{Format.Bytes(b)} left to download{(u.Started ? ", already started" : "")}" : "Update waiting", games.GetValueOrDefault(u.AppId)?.EffectiveCover, games.GetValueOrDefault(u.AppId)?.IconPath, new RelayCommand(() => Shell.Actions.Try(() => GameLauncher.OpenUri("steam://open/downloads"), "Steam did not open"))))];
+        Pending = [.. l.Select(u => new PendingItem(u.Title, u.Bytes is { } b ? $"{Format.Bytes(b)} left to download{(u.Started ? ", already started" : "")}" : "Update waiting", games.GetValueOrDefault(u.AppId)?.EffectiveCover, games.GetValueOrDefault(u.AppId)?.Icon, new RelayCommand(() => Shell.Actions.Try(() => GameLauncher.OpenUri("steam://open/downloads"), "Steam did not open"))))];
         PendingText = l.Count == 0 ? "All Steam games are up to date, as far as Steam has noticed. It only finds new updates while it is open." : l.Sum(x => x.Bytes ?? 0) is > 0 and var sum ? $"{Format.Count(l.Count, "game")}, {Format.Bytes(sum)} to download" : Format.Count(l.Count, "game");
     }
 

@@ -7,6 +7,7 @@ namespace SleekHub.Core.Data;
 public sealed record Pin(long Id, string Title, LaunchSpec Launch, string? IconPath)
 {
     public bool IsWebsite => Launch.Kind == LaunchKind.Uri;
+    public string? Icon => IconPath ?? (IsWebsite ? Marks.Site(Launch.Target) : null);
 }
 
 public sealed class PinStore(Database db)

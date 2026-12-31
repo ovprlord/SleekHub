@@ -433,7 +433,7 @@ public sealed partial class MinecraftViewModel : ObservableObject
         {
             var icons = await Task.WhenAll(on.Select(m => m.Icon is { } i ? Controls.ImageLoader.LoadAsync(i, 96) : Task.FromResult<System.Windows.Media.ImageSource?>(null)));
             var cover = (_game.IconPath ?? _game.EffectiveCover) is { } c ? await Controls.ImageLoader.LoadAsync(c, 256) : null;
-            Controls.ModPicture.Save(d.FileName, _game.Title, $"{string.Join(" ", new[] { Target.Loader, Target.MinecraftVersion }.Where(x => x is not null))}  ·  {Controls.Words.Say(Format.Count(on.Count, "mod"))}".TrimStart(' ', '·'), cover, [.. on.Select((m, i) => (m.Name, icons[i]))]);
+            Controls.ModPicture.Save(d.FileName, _game.Title, $"{string.Join(" ", new[] { Target.Loader, Target.MinecraftVersion }.Where(x => x is not null))}  ·  {Controls.Words.Say(Format.Count(on.Count, "mod"))}".TrimStart(' ', '·'), cover, Controls.Stand.IsMark(_game.Icon) ? _game.Icon : null, [.. on.Select((m, i) => (m.Name, icons[i]))]);
             S.Toasts.Show("Picture saved", null, ToastKind.Success, "Open", () => _shell.Actions.Try(() => Shell.OpenPicture(d.FileName), "The picture did not open"));
         }
         catch (Exception e) when (SafeIo.IsExpected(e)) { S.Toasts.Error("The picture was not saved", e); }

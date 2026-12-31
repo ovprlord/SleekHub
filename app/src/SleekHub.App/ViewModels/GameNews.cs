@@ -16,7 +16,7 @@ public sealed partial class FeedItem(GameNews n, Game g, GameNewsViewModel owner
     public string Title => n.Title;
     public string Where => $"{g.Title}  ·  {Format.Ago(n.DateUtc)}";
     public string? Cover => g.EffectiveCover;
-    public string? Icon => g.IconPath;
+    public string? Icon => g.Icon;
     public IReadOnlyList<DocBlock> Text => n.Text;
     public bool HasText => n.Text.Count > 0;
     public bool HasLink => n.Url.Length > 0;

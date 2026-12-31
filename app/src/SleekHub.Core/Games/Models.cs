@@ -49,6 +49,8 @@ public sealed class Game
     public string? CoverUrl { get; set; }
     public string? IconPath { get; set; }
     public string? Subtitle { get; set; }
+    /// <summary>Its own icon. Minecraft without one gets the sign of its mod loader, which the app draws itself.</summary>
+    public string? Icon => IconPath ?? (Platform is GamePlatform.Minecraft or GamePlatform.Prism ? Marks.Prefix + Marks.Loader(Subtitle) : null);
     public string? Group { get; set; }
     public string? Notes { get; set; }
     public long? SizeBytes { get; set; }

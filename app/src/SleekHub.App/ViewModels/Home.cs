@@ -16,7 +16,7 @@ public sealed partial class PinItem(Pin pin, ShellViewModel shell, Action change
 {
     public Pin Pin => pin;
     public string Title => pin.Title;
-    public string? Icon => pin.IconPath;
+    public string? Icon => pin.Icon;
     public string Hint => pin.IsWebsite ? $"Open {(Uri.TryCreate(pin.Launch.Target, UriKind.Absolute, out var u) ? u.Host : pin.Title)} in your browser" : $"Open {pin.Title}";
     [RelayCommand] private void Open() => shell.Actions.Start(pin.Launch, pin.Title);
     [RelayCommand] private void Remove() { shell.S.Pins.Remove(pin.Id); changed(); }
@@ -136,10 +136,10 @@ public sealed partial class HomeViewModel : PageViewModel
         var hero = played.FirstOrDefault() ?? games.OrderByDescending(g => g.Favorite).ThenByDescending(g => g.AddedUtc).FirstOrDefault();
         Hero = hero is null ? null : _cache.For(hero);
         HeroLabel = Hero is null ? "" : Hero.Running ? "Playing now" : played.Count > 0 ? "Continue playing" : "Ready to play";
-        var recent = _cache.For(played.Skip(1).Take(6));
+        var recent = _cache.For(played.Skip(1).Take(9));
         if (!recent.SequenceEqual(Recent)) Recent = recent;
         var seen = recent.Append(Hero).ToHashSet();
-        var added = _cache.For(games.OrderByDescending(g => g.AddedUtc).Take(12)).Where(g => !seen.Contains(g)).Take(6).ToList();
+        var added = _cache.For(games.OrderByDescending(g => g.AddedUtc).Take(18)).Where(g => !seen.Contains(g)).Take(9).ToList();
         if (!added.SequenceEqual(Added)) Added = added;
     }
 

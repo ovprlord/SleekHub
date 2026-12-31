@@ -18,7 +18,7 @@ public sealed partial class SetupItem(PlaySetup p, Game? game, SetupsViewModel o
     public PlaySetup Setup => p;
     public string Name => p.Name;
     public string? Cover => game?.EffectiveCover;
-    public string? Icon => game?.IconPath;
+    public string? Icon => game?.Icon;
     public string Details => string.Join("  ·  ", new[] { game?.Title, p.Apps.Count > 0 ? string.Join(", ", p.Apps.Select(a => a.Name)) : null, p.Master is { } m ? $"Volume {m}%" : null }.OfType<string>());
     [RelayCommand] private Task Start() => SetupsViewModel.StartAsync(owner.Shell, p);
     [RelayCommand] private void Edit() => owner.Shell.Open(new SetupEditViewModel(owner.Shell, p));

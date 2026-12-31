@@ -29,8 +29,8 @@ public partial class MainWindow : Window
         DataContextChanged += (_, _) =>
         {
             if (DataContext is not ShellViewModel vm) return;
-            vm.Narrow = Width / _scale < 1120;
-            SizeChanged += (_, e) => vm.Narrow = e.NewSize.Width / _scale < 1120;
+            Room(vm, Width);
+            SizeChanged += (_, e) => Room(vm, e.NewSize.Width);
             Side.Width = vm.IsCollapsed ? 68 : 248;
             Labels(vm.IsCollapsed);
             vm.PropertyChanged += (_, e) => { if (e.PropertyName == nameof(vm.IsCollapsed) && _shown != vm.IsCollapsed) Slide(vm.IsCollapsed); if (e.PropertyName == nameof(vm.Big)) FullScreen(vm.Big is not null); };
@@ -69,7 +69,31 @@ public partial class MainWindow : Window
         if (by == _scale) return;
         _scale = by;
         Body.LayoutTransform = BigLayer.LayoutTransform = Asked.LayoutTransform = by == 1 ? System.Windows.Media.Transform.Identity : new System.Windows.Media.ScaleTransform(by, by);
-        if (DataContext is ShellViewModel vm) vm.Narrow = ActualWidth / by < 1120;
+        if (DataContext is ShellViewModel vm) Room(vm, ActualWidth);
+    }
+
+    private bool _tight;
+    /// <summary>What changes with the window's width: the sidebar folds, pages get smaller margins and a dialog never gets wider than the window.</summary>
+    private void Room(ShellViewModel vm, double width)
+    {
+        var w = width / _scale;
+        vm.Narrow = w < 1040;
+        Asked.MaxWidth = Math.Max(300, w - 40);
+        if (w < 820 == _tight) return;
+        _tight = !_tight;
+        foreach (var k in new[] { "PadHead", "PadPage", "PadFill", "PadDetail" }) Resources.Remove(k);
+        if (!_tight) return;
+        (Resources["PadHead"], Resources["PadPage"], Resources["PadFill"], Resources["PadDetail"]) = (new Thickness(18, 10, 18, 0), new Thickness(18, 0, 4, 0), new Thickness(18, 14, 8, 14), new Thickness(18, 10, 14, 0));
+    }
+
+    /// <summary>With the sidebar folded there is no room for a list, so it opens beside the icon.</summary>
+    private void OnPc(object s, RoutedEventArgs e)
+    {
+        if (DataContext is not ShellViewModel vm) return;
+        if (!vm.IsCollapsed) { vm.TogglePcCommand.Execute(null); return; }
+        var m = new System.Windows.Controls.ContextMenu { PlacementTarget = PcBtn, Placement = System.Windows.Controls.Primitives.PlacementMode.Right, HorizontalOffset = 8 };
+        foreach (var n in vm.NavPc) { var i = new System.Windows.Controls.MenuItem { Header = n.Label, Command = n.GoCommand }; Ui.SetIcon(i, n.Icon); m.Items.Add(i); }
+        m.IsOpen = true;
     }
 
     private void FitScreen()

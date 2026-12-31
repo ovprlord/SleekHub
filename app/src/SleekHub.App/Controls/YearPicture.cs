@@ -19,7 +19,7 @@ public static class YearPicture
         RenderOptions.SetBitmapScalingMode(v, BitmapScalingMode.HighQuality);
         using (var dc = v.RenderOpen())
         {
-            Brush white = C(0xF2F4F3), soft = C(0x9AA3A0), green = C(0x3ECF8E), card = C(0x181B1D);
+            SolidColorBrush white = C(0xF2F4F3), soft = C(0x9AA3A0), green = C(0x3ECF8E), card = C(0x181B1D);
             void Text(string s, double x, double yy, double size, Brush b, bool bold = false, double max = W - 160)
             {
                 var t = new FormattedText(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface(new FontFamily("Segoe UI Variable Display, Segoe UI, Inter"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, b, 1) { MaxTextWidth = max, MaxLineCount = 1, Trimming = TextTrimming.CharacterEllipsis };
@@ -45,9 +45,9 @@ public static class YearPicture
                 }
                 else
                 {
-                    var words = top[i].Title.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-                    var t = new FormattedText(string.Concat(words.Take(2).Select(w => char.ToUpper(w[0], CultureInfo.CurrentCulture))), CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface(new FontFamily("Segoe UI Variable Display, Segoe UI, Inter"), FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal), i == 0 ? 96 : 26, soft, 1);
-                    dc.DrawText(t, new Point(r.X + (r.Width - t.Width) / 2, r.Y + (r.Height - t.Height) / 2));
+                    dc.PushClip(g);
+                    Stand.Cover(dc, r, top[i].Title, Stand.IsMark(top[i].Icon) ? top[i].Icon : null, null, false, green.Color, false, new FontFamily("Segoe UI Variable Display, Segoe UI, Inter"), 1);
+                    dc.Pop();
                 }
                 if (i == 0) { Text("1  " + top[i].Title, 80, 740, 32, white, true, W - 160); Text(top[i].Time, 80, 786, 26, soft); }
                 else { Text($"{i + 1}  {top[i].Title}", 516, r.Y + 14, 28, white, true, W - 596); Text(top[i].Time, 516, r.Y + 54, 24, soft); }

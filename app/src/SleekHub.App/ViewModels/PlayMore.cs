@@ -35,7 +35,7 @@ public sealed partial class TonightViewModel(ShellViewModel shell) : PageViewMod
     {
         var sessions = S.Games.SessionsSince(DateTime.UtcNow.AddYears(-2));
         _shown = Tonight.Pick(S.Library.Games, sessions, S.Backlog.All(), Minutes, DateTime.UtcNow, _skip, id => _chance.TryGetValue(id, out var c) ? c : _chance[id] = Random.Shared.NextDouble());
-        Picks = [.. _shown.Select(p => p.Game is var g ? new TonightItem(g.Title, g.EffectiveCover, g.IconPath, p.Why, g.Playtime > TimeSpan.Zero ? Format.Playtime(g.Playtime) : "Not played yet",
+        Picks = [.. _shown.Select(p => p.Game is var g ? new TonightItem(g.Title, g.EffectiveCover, g.Icon, p.Why, g.Playtime > TimeSpan.Zero ? Format.Playtime(g.Playtime) : "Not played yet",
             new AsyncRelayCommand(() => Shell.Actions.PlayAsync(g)), new RelayCommand(() => Shell.Open(new GameDetailViewModel(Shell, g))), new RelayCommand(() => { _skip.Add(g.Id); Show(); })) : null!)];
         Nothing = Picks.Count == 0;
     }
@@ -97,7 +97,7 @@ public sealed partial class MonthViewModel(ShellViewModel shell) : PageViewModel
         DaysNote = Format.Count(r.Sessions, "session");
         Finished = r.Finished.ToString();
         NewGames = r.New.Count == 0 ? null : string.Join(", ", r.New.Take(8).Select(Name));
-        Top = [.. r.Games.Take(5).Select((g, i) => new YearGame(i + 1, Name(g.GameId), games.GetValueOrDefault(g.GameId)?.EffectiveCover, games.GetValueOrDefault(g.GameId)?.IconPath, Format.Playtime(g.Played)))];
+        Top = [.. r.Games.Take(5).Select((g, i) => new YearGame(i + 1, Name(g.GameId), games.GetValueOrDefault(g.GameId)?.EffectiveCover, games.GetValueOrDefault(g.GameId)?.Icon, Format.Playtime(g.Played)))];
         Bars = [.. r.Days.Select(d => new Bar($"{d.Day:d MMM}", d.Played.TotalMinutes, d.Played > TimeSpan.Zero ? Format.Playtime(d.Played) : "Nothing played"))];
     }
     [RelayCommand]
@@ -152,7 +152,7 @@ public sealed partial class CrashesViewModel(ShellViewModel shell, Game? only = 
         try
         {
             foreach (var n in CrashNotes.Make(WindowsCrashes.Since(back), games))
-                l.Add(new(n.Game!.Title, n.Game.EffectiveCover, n.Game.IconPath, When(n.Event.AtUtc), n.Reason.Title, n.Reason.Meaning, n.Reason.Try,
+                l.Add(new(n.Game!.Title, n.Game.EffectiveCover, n.Game.Icon, When(n.Event.AtUtc), n.Reason.Title, n.Reason.Meaning, n.Reason.Try,
                     string.Join("  ·  ", new[] { n.Event.App, n.Event.Module, n.Event.Code }.Where(x => !string.IsNullOrEmpty(x)).Distinct()), n.Event.AtUtc, "Open game page", Ui(() => shell.Open(new GameDetailViewModel(shell, n.Game)))));
         }
         catch (IOException e) { problem = e.Message; }
@@ -165,7 +165,7 @@ public sealed partial class CrashesViewModel(ShellViewModel shell, Game? only = 
                     var found = GameLogs.Read(f.Path).Findings;
                     // The report's own headline is technical. A finding that knows what it means is better.
                     var best = found.FirstOrDefault(x => !x.Title.StartsWith("Crash:", StringComparison.Ordinal)) ?? found.FirstOrDefault();
-                    l.Add(new(g.Title, g.EffectiveCover, g.IconPath, When(f.ModifiedUtc), best?.Title ?? "Minecraft crashed without a reason SleekHub knows", best?.Advice ?? "The report names no usual cause.",
+                    l.Add(new(g.Title, g.EffectiveCover, g.Icon, When(f.ModifiedUtc), best?.Title ?? "Minecraft crashed without a reason SleekHub knows", best?.Advice ?? "The report names no usual cause.",
                         best is null || best.Title.StartsWith("Crash:", StringComparison.Ordinal) ? ["Use Find the bad mod on the pack's Mods tab. It finds the mod by turning halves off."] : [], best?.Evidence is { Length: > 0 } ev ? ev.Length > 160 ? ev[..160] + "…" : ev : f.Name, f.ModifiedUtc, "Show the log",
                         Ui(() => shell.Open(new GameDetailViewModel(shell, g) { Tab = "Logs" }))));
                 }
@@ -204,7 +204,7 @@ public sealed partial class AchievementsViewModel(ShellViewModel shell) : PageVi
         var l = await Task.Run(() => games.AsParallel().WithDegreeOfParallelism(2).Select(g => (Game: g, List: For(S, g))).Where(x => x.List is not null).ToList());
         // Nearly done first, untouched ones after that, finished ones last.
         Items = [.. l.OrderBy(x => x.List!.Done == x.List.All.Count).ThenByDescending(x => (double)x.List!.Done / x.List.All.Count).ThenBy(x => x.Game.Title, StringComparer.CurrentCultureIgnoreCase)
-            .Select(x => new AchievedGame(x.Game.Title, x.Game.EffectiveCover, x.Game.IconPath, x.List!.Done, x.List.All.Count, new RelayCommand(() => Shell.Open(new GameAchievementsViewModel(Shell, x.Game)))))];
+            .Select(x => new AchievedGame(x.Game.Title, x.Game.EffectiveCover, x.Game.Icon, x.List!.Done, x.List.All.Count, new RelayCommand(() => Shell.Open(new GameAchievementsViewModel(Shell, x.Game)))))];
         if (l.Count > 0) Summary = $"{l.Sum(x => x.List!.Done)} reached in {Format.Count(l.Count, "game")}, {l.Count(x => x.List!.Done == x.List.All.Count)} of them complete";
         else Nothing = games.Count == 0 ? "There are no Steam games in your library." : "Steam has not saved any achievements on this PC yet. It does so for a game once you play it or open its page in Steam.";
         Busy = false;

@@ -18,7 +18,7 @@ public sealed partial class HostItem(Game game, MinecraftTarget target, string? 
     public IReadOnlyList<HostFile> Files => files;
     public string Name => game.Title;
     public string? Cover => game.EffectiveCover;
-    public string? Icon => game.IconPath;
+    public string? Icon => game.Icon;
     public bool Fits => whyNot is null;
     public bool Added => files.Count > 0;
     /// <summary>One file, turned on and as new as the one SleekHub has.</summary>

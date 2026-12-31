@@ -12,7 +12,8 @@ namespace SleekHub.App.ViewModels;
 public sealed partial class LauncherItem(InstalledLauncher l, int games, ShellViewModel shell) : ObservableObject
 {
     public string Name => l.Name;
-    public string? Icon => l.Launch.Kind == LaunchKind.Executable ? l.Launch.Target : null;
+    /// <summary>The logo, sharp at any size. A launcher without one shows the icon of its program.</summary>
+    public string? Icon => Marks.Name(l.Platform) is { } n ? Marks.Prefix + n : l.Launch.Kind == LaunchKind.Executable ? l.Launch.Target : null;
     public string Details => games == 0 ? "No games found" : Format.Count(games, "game");
     [RelayCommand] private void Open() => shell.Actions.Start(l.Launch, l.Name);
 }

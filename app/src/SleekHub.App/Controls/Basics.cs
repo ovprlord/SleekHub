@@ -76,7 +76,7 @@ public static class Ui
 }
 
 /// <summary>A stroked line icon from Themes/Icons.xaml, drawn on a 24-unit grid.</summary>
-public sealed class Icon : FrameworkElement
+public class Icon : FrameworkElement
 {
     public static readonly DependencyProperty KindProperty = DependencyProperty.Register(nameof(Kind), typeof(string), typeof(Icon), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
     public static readonly DependencyProperty ForegroundProperty = DependencyProperty.Register(nameof(Foreground), typeof(Brush), typeof(Icon), new FrameworkPropertyMetadata(Brushes.White, FrameworkPropertyMetadataOptions.AffectsRender));
@@ -96,6 +96,41 @@ public sealed class Icon : FrameworkElement
         dc.PushTransform(new ScaleTransform(s, s));
         dc.DrawGeometry(Filled ? Foreground : null, pen, g);
         dc.Pop(); dc.Pop();
+    }
+}
+
+/// <summary>The small sign of a launcher, mod loader or website, in the colour of the text beside it. Takes no room when it is not known.</summary>
+public sealed class Logo : FrameworkElement
+{
+    public static readonly DependencyProperty KindProperty = DependencyProperty.Register(nameof(Kind), typeof(string), typeof(Logo), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsMeasure | FrameworkPropertyMetadataOptions.AffectsRender));
+    public static readonly DependencyProperty ForegroundProperty = DependencyProperty.Register(nameof(Foreground), typeof(Brush), typeof(Logo), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
+    public string? Kind { get => (string?)GetValue(KindProperty); set => SetValue(KindProperty, value); }
+    public Brush? Foreground { get => (Brush?)GetValue(ForegroundProperty); set => SetValue(ForegroundProperty, value); }
+    public double Size { get; set; } = 13;
+    /// <summary>Room to the text after it.</summary>
+    public double Gap { get; set; } = 6;
+    public Logo() { SetResourceReference(ForegroundProperty, "Text2"); VerticalAlignment = VerticalAlignment.Center; }
+    protected override Size MeasureOverride(Size s) => Stand.Known(Kind) ? new(Size + Gap, Size) : new(0, 0);
+    protected override void OnRender(DrawingContext dc) { if (Stand.Known(Kind)) Stand.Plain(dc, Kind!, new Rect(0, (ActualHeight - Size) / 2, Size, Size), Foreground is SolidColorBrush b ? b.Color : Colors.Gray); }
+}
+
+/// <summary>The picture of an empty page: its icon in soft rings of the theme's colour.</summary>
+public sealed class Emblem : Icon
+{
+    private static readonly DependencyProperty WashProperty = DependencyProperty.Register("Wash", typeof(Brush), typeof(Emblem), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
+    public Emblem() { SetResourceReference(WashProperty, "AccentWash"); SetResourceReference(ForegroundProperty, "Accent"); }
+    protected override void OnRender(DrawingContext dc)
+    {
+        var r = Math.Min(ActualWidth, ActualHeight) / 2;
+        if (r <= 0 || string.IsNullOrEmpty(Kind) || TryFindResource("Icon." + Kind) is not Geometry g) return;
+        var c = new Point(ActualWidth / 2, ActualHeight / 2);
+        var wash = (Brush?)GetValue(WashProperty);
+        dc.PushOpacity(0.45); dc.DrawEllipse(wash, null, c, r, r); dc.Pop();
+        dc.DrawEllipse(wash, null, c, r * 0.7, r * 0.7);
+        var s = r * 0.66 / 24;
+        dc.PushTransform(new MatrixTransform(s, 0, 0, s, c.X - 12 * s, c.Y - 12 * s));
+        dc.DrawGeometry(null, new Pen(Foreground, 1.8 / s) { StartLineCap = PenLineCap.Round, EndLineCap = PenLineCap.Round, LineJoin = PenLineJoin.Round }, g);
+        dc.Pop();
     }
 }
 
@@ -121,6 +156,7 @@ public static class ImageLoader
 
     public static async Task<ImageSource?> LoadAsync(string path, int width, CancellationToken ct = default)
     {
+        if (Stand.IsMark(path)) return null; // drawn, not loaded
         if (TryCached(path, width) is { } hit) return hit;
         await Gate.WaitAsync(ct);
         try
@@ -246,8 +282,7 @@ public static class ImageLoader
 }
 
 /// <summary>
-/// Artwork with rounded corners. Without a picture it draws a quiet tile from the item's own icon or initials,
-/// so games with no cover still look deliberate.
+/// Artwork with rounded corners. Without a picture, Stand draws one from the item's own icon, sign or initials.
 /// </summary>
 public sealed class Artwork : FrameworkElement
 {
@@ -258,6 +293,9 @@ public sealed class Artwork : FrameworkElement
     public static readonly DependencyProperty RadiusProperty = DependencyProperty.Register(nameof(Radius), typeof(double), typeof(Artwork), new FrameworkPropertyMetadata(10.0, FrameworkPropertyMetadataOptions.AffectsRender));
     public static readonly DependencyProperty ShowTitleProperty = DependencyProperty.Register(nameof(ShowTitle), typeof(bool), typeof(Artwork), new FrameworkPropertyMetadata(false, FrameworkPropertyMetadataOptions.AffectsRender));
     public static readonly DependencyProperty DimProperty = DependencyProperty.Register(nameof(Dim), typeof(double), typeof(Artwork), new FrameworkPropertyMetadata(0.0, FrameworkPropertyMetadataOptions.AffectsRender));
+    /// <summary>What to draw when there is no picture: one of the app's icons, or a mod loader. Without it, the initials.</summary>
+    public static readonly DependencyProperty MarkProperty = DependencyProperty.Register(nameof(Mark), typeof(string), typeof(Artwork), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
+    public string? Mark { get => (string?)GetValue(MarkProperty); set => SetValue(MarkProperty, value); }
     public string? Source { get => (string?)GetValue(SourceProperty); set => SetValue(SourceProperty, value); }
     public string? IconSource { get => (string?)GetValue(IconSourceProperty); set => SetValue(IconSourceProperty, value); }
     public string Title { get => (string)GetValue(TitleProperty); set => SetValue(TitleProperty, value); }
@@ -271,13 +309,13 @@ public sealed class Artwork : FrameworkElement
 
     // The colours of the theme, held so that a new theme is painted straight away.
     private static DependencyProperty Theme(string name) => DependencyProperty.Register(name, typeof(Brush), typeof(Artwork), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
-    private static readonly DependencyProperty BackBrush = Theme("BackBrush"), InkBrush = Theme("InkBrush"), QuietBrush = Theme("QuietBrush"), LineBrush = Theme("LineBrush"), ToneBrush = Theme("ToneBrush");
+    private static readonly DependencyProperty BackBrush = Theme("BackBrush"), LineBrush = Theme("LineBrush"), ToneBrush = Theme("ToneBrush");
     private ImageSource? _img, _icon;
     private int _gen, _width;
 
     public Artwork()
     {
-        SetResourceReference(BackBrush, "Raised"); SetResourceReference(InkBrush, "Text"); SetResourceReference(QuietBrush, "Text2"); SetResourceReference(LineBrush, "Border"); SetResourceReference(ToneBrush, "Accent");
+        SetResourceReference(BackBrush, "Raised"); SetResourceReference(LineBrush, "Border"); SetResourceReference(ToneBrush, "Accent");
         Loaded += (_, _) => Reload(); RenderOptions.SetBitmapScalingMode(this, BitmapScalingMode.HighQuality);
     }
     protected override void OnRenderSizeChanged(SizeChangedInfo i) { base.OnRenderSizeChanged(i); if (Wanted() != _width) Reload(); }
@@ -290,7 +328,7 @@ public sealed class Artwork : FrameworkElement
         if (!IsLoaded || ActualWidth < 1) return;
         var gen = ++_gen;
         _width = Wanted();
-        var (src, ico) = (Source, IconSource);
+        var (src, ico) = (Stand.IsMark(Source) ? null : Source, Stand.IsMark(IconSource) ? null : IconSource);
         _img = src is null ? null : ImageLoader.TryCached(src, _width);
         _icon = ico is null ? null : ImageLoader.TryCached(ico, 128);
         InvalidateVisual();
@@ -331,53 +369,21 @@ public sealed class Artwork : FrameworkElement
         }
         else
         {
-            // A game without a picture gets a cover in a shade of the theme's colour, always the same one.
-            var cover = r.Height > r.Width * 1.2;
-            dc.DrawRectangle(cover ? Own() : (Brush)GetValue(BackBrush), null, r);
-            var size = Math.Min(r.Width, r.Height) * (ShowTitle ? 0.42 : 0.62);
-            var cy = ShowTitle ? r.Height * 0.4 : r.Height / 2;
-            if (_icon is { } ic) dc.DrawImage(ic, new Rect((r.Width - size) / 2, cy - size / 2, size, size));
-            else if (Title.Length > 0 && !(cover && ShowTitle))
-            {
-                var initials = string.Concat(Title.Split([' ', ':', '-'], StringSplitOptions.RemoveEmptyEntries).Where(w => char.IsLetterOrDigit(w[0])).Take(2).Select(w => char.ToUpper(w[0], CultureInfo.CurrentCulture)));
-                var t = Write(initials, Math.Max(9, size * (ShowTitle ? 0.62 : 0.56)), cover ? InkBrush : QuietBrush, FontWeights.SemiBold, r.Width);
-                dc.DrawText(t, new Point((r.Width - t.WidthIncludingTrailingWhitespace) / 2, cy - t.Height / 2));
-            }
-            if (ShowTitle && cover && r.Width > 90)
-            {
-                var pad = r.Width * 0.09;
-                var t = Write(Title, Math.Clamp(r.Width * 0.125, 13.5, 30), InkBrush, FontWeights.Bold, r.Width - 2 * pad);
-                t.MaxLineCount = _icon is null ? 5 : 3; t.Trimming = TextTrimming.CharacterEllipsis;
-                dc.DrawText(t, new Point(pad, r.Height - pad - t.Height));
-            }
+            // Without a picture it gets one of its own. With no title either, this is only a backdrop.
+            static Color Of(object? b) => b is SolidColorBrush s ? s.Color : Colors.Gray;
+            var back = Of(GetValue(BackBrush));
+            var light = back.R + back.G + back.B > 384;
+            var mark = Stand.IsMark(Source) ? Source : Stand.IsMark(IconSource) ? IconSource : Mark;
+            var font = (FontFamily)FindResource("FontDisplay");
+            var dip = VisualTreeHelper.GetDpi(this).PixelsPerDip;
+            if (string.IsNullOrEmpty(Title) && mark is null && _icon is null) dc.DrawRectangle((Brush)GetValue(BackBrush), null, r);
+            else if (r.Height > r.Width * 1.2) Stand.Cover(dc, r, Title ?? "", mark, _icon, ShowTitle, Of(GetValue(ToneBrush)), light, font, dip);
+            else Stand.Tile(dc, r, Title ?? "", mark, _icon, Of(GetValue(ToneBrush)), light, font, dip);
         }
         if (Dim > 0) dc.DrawRectangle(new LinearGradientBrush(Color.FromArgb((byte)(255 * Dim), 8, 10, 9), Color.FromArgb((byte)(90 * Dim), 8, 10, 9), 0), null, r);
         dc.Pop();
         if (Edge) dc.DrawRoundedRectangle(null, new Pen((Brush)GetValue(LineBrush), 1), Rect.Inflate(r, -0.5, -0.5), Radius, Radius);
     }
-
-    private LinearGradientBrush Own()
-    {
-        static Color Of(object? b) => b is SolidColorBrush s ? s.Color : Colors.Gray;
-        var tone = Of(GetValue(ToneBrush));
-        var accent = new Core.Rgb(tone.R, tone.G, tone.B);
-        var back = Of(GetValue(BackBrush));
-        var light = back.R + back.G + back.B > 384;
-        var h = 0u;
-        foreach (var c in Title) h = h * 31 + char.ToLowerInvariant(c);
-        double hue = (accent.Hue + h % 100 + 310) % 360, soft = Math.Min(1, (Math.Max(tone.R, Math.Max(tone.G, tone.B)) - Math.Min(tone.R, Math.Min(tone.G, tone.B))) / 90.0);
-        Color At(double hue, double s, double l)
-        {
-            byte F(double n) { var k = (n + hue / 30) % 12; return (byte)Math.Round(255 * (l - s * soft * Math.Min(l, 1 - l) * Math.Max(-1, Math.Min(Math.Min(k - 3, 9 - k), 1)))); }
-            return Color.FromRgb(F(0), F(8), F(4));
-        }
-        var b = new LinearGradientBrush(At(hue, light ? 0.5 : 0.34, light ? 0.9 : 0.30), At((hue + 24) % 360, light ? 0.42 : 0.36, light ? 0.76 : 0.10), new Point(1, 0), new Point(0.1, 1));
-        b.Freeze();
-        return b;
-    }
-
-    private FormattedText Write(string s, double size, DependencyProperty brush, FontWeight w, double max) =>
-        new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("FontDisplay"), FontStyles.Normal, w, FontStretches.Normal), size, (Brush)GetValue(brush), VisualTreeHelper.GetDpi(this).PixelsPerDip) { MaxTextWidth = Math.Max(1, max) };
 }
 
 public sealed class ToVisibility : IValueConverter

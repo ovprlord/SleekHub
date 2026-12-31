@@ -149,7 +149,7 @@ public sealed partial class GameSpaceItem(Game g, GameSpaceViewModel owner) : Ob
     public Game Game => g;
     public string Title => g.Title;
     public string? Cover => g.EffectiveCover;
-    public string? Icon => g.IconPath;
+    public string? Icon => g.Icon;
     public string Details => string.Join("  ·  ", PlatformInfo.Name(g.Platform), g.LastPlayedUtc is { } d ? "Played " + Format.Ago(d) : "Not played yet", g.Playtime > TimeSpan.Zero ? Format.Playtime(g.Playtime) + " in all" : "No playtime recorded");
     [ObservableProperty, NotifyPropertyChangedFor(nameof(Size))] public partial long? Bytes { get; set; } = g.SizeBytes is > 0 ? g.SizeBytes : null;
     public string Size => Bytes is { } b ? Format.Bytes(b) : "Measuring…";

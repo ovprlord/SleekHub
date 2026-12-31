@@ -91,7 +91,7 @@ public sealed partial class PlayLimitsViewModel(ShellViewModel shell) : PageView
             if (!have.TryGetValue(l.GameId, out var i))
             {
                 var g = games.GetValueOrDefault(l.GameId);
-                i = new LimitItem(l.GameId, l.GameId == PlayLimits.Everything ? "All games together" : g!.Title, g?.EffectiveCover ?? g?.IconPath, this);
+                i = new LimitItem(l.GameId, l.GameId == PlayLimits.Everything ? "All games together" : g!.Title, g?.EffectiveCover ?? g?.Icon, this);
             }
             i.Show(l);
             return i;
@@ -114,7 +114,7 @@ public sealed partial class PlayLimitsViewModel(ShellViewModel shell) : PageView
         var pick = (q.Length > 0
             ? games.Where(g => g.Title.Contains(q, StringComparison.CurrentCultureIgnoreCase)).OrderBy(g => g.Title, StringComparer.CurrentCultureIgnoreCase)
             : games.Where(g => played.ContainsKey(g.Id)).OrderByDescending(g => played[g.Id])).Take(8).ToList();
-        var next = pick.Select(g => new LimitChoice(g.Title, g.EffectiveCover ?? g.IconPath, played.TryGetValue(g.Id, out var t) ? $"{Say(t)} this week" : "Not played this week", new RelayCommand(() => { Query = ""; Set(g.Id, FirstLimit); }))).ToList();
+        var next = pick.Select(g => new LimitChoice(g.Title, g.EffectiveCover ?? g.Icon, played.TryGetValue(g.Id, out var t) ? $"{Say(t)} this week" : "Not played this week", new RelayCommand(() => { Query = ""; Set(g.Id, FirstLimit); }))).ToList();
         if (!next.Select(c => (c.Title, c.Details)).SequenceEqual(Choices.Select(c => (c.Title, c.Details)))) Choices = next;
         ChoicesTitle = q.Length > 0 ? "Found" : "Played this week";
         NoChoices = pick.Count > 0 ? null : q.Length > 0 ? $"No game without a limit matches \"{q}\"." : "Search for a game to give it a limit. Games you play this week show up here by themselves.";

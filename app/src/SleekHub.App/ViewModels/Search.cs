@@ -25,9 +25,9 @@ public sealed partial class SearchDialog : DialogBase
     {
         var s = shell.S;
         foreach (var g in s.Library.Games.Where(g => g is { Hidden: false, Installed: true }).OrderByDescending(g => g.LastPlayedUtc ?? DateTime.MinValue).ThenBy(g => g.Title))
-            _all.Add(new(g.Title, PlatformInfo.Name(g.Platform), g.EffectiveCover ?? g.IconPath, null, "Play", () => _ = shell.Actions.PlayAsync(g), () => shell.Actions.Open(g), g.Subtitle ?? ""));
+            _all.Add(new(g.Title, PlatformInfo.Name(g.Platform), g.EffectiveCover ?? g.Icon, null, "Play", () => _ = shell.Actions.PlayAsync(g), () => shell.Actions.Open(g), g.Subtitle ?? ""));
         foreach (var p in s.Pins.All())
-            _all.Add(new(p.Title, p.IsWebsite ? "Pinned website" : "Pinned app", p.IconPath, p.IsWebsite ? "globe" : "app-window", "Open", () => shell.Actions.Start(p.Launch, p.Title)));
+            _all.Add(new(p.Title, p.IsWebsite ? "Pinned website" : "Pinned app", p.Icon, p.IsWebsite ? "globe" : "app-window", "Open", () => shell.Actions.Start(p.Launch, p.Title)));
         foreach (var (key, label, icon) in shell.Wanted)
             _all.Add(new(label, "Page", null, icon, "Go", () => shell.Navigate(key)));
         void Do(string title, string icon, string words, Action a) => _all.Add(new(title, "Action", null, icon, "Run", a, Extra: words));

@@ -73,6 +73,8 @@ $failed = @()
 # -Last picks the front-most match, for a dialog button that shares its name with a window button. The window's own X is never meant: a dialog's Close can be greyed out for a moment.
 function Click([string]$name, [int]$wait = 1500, [switch]$Last) {
     $e = $null
+    # The pages about this PC are in a group of the sidebar that starts closed and stays open once it was used.
+    if ($name -in 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center' -and -not ($win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $name))) | Where-Object { -not $_.Current.IsOffscreen })) { Click 'This PC' 600 }
     for ($i = 0; $i -lt 20 -and -not $e; $i++) {
         $cond = if ($name.EndsWith('*')) { New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Button) } else { New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $name) }
         $all = $win.FindAll($scope::Descendants, $cond) | Where-Object { $_.Current.Name -like $name }
@@ -310,6 +312,7 @@ if ($Part -in 'all', 'languages') {
 function Middle([string]$name) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $name))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.ControlType.ProgrammaticName -ne 'ControlType.Text' } | Select-Object -First 1; if (-not $e) { throw "No $name" }; $r = $e.Current.BoundingRectangle; , @([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)) }
 function At($p, [int]$wait = 1500) { [void][Mouse]::SetCursorPos($p[0], $p[1]); Start-Sleep -Milliseconds 60; [Mouse]::mouse_event(2, 0, 0, 0, 0); [Mouse]::mouse_event(4, 0, 0, 0, 0); Start-Sleep -Milliseconds $wait }
 Click 'Settings' 2000
+Click 'This PC' 800
 $at = @{}; foreach ($n in 'Home', 'Game Library', 'Tools', 'PC Optimizer', 'Settings', 'Language') { $at[$n] = Middle $n }
 $codes = 'windows', 'en', 'pt', 'es', 'ru', 'fr', 'de', 'it', 'pl', 'tr', 'uk', 'nl', 'id', 'zh', 'ja', 'ko'
 foreach ($c in $codes[2..15]) {
@@ -341,6 +344,11 @@ Click 'Home' 1000
 function Usage([string]$what, [int]$seconds = 15) {
     $proc.Refresh(); $cpu = $proc.TotalProcessorTime.TotalMilliseconds; Start-Sleep $seconds; $proc.Refresh()
     "$what CPU $([Math]::Round(($proc.TotalProcessorTime.TotalMilliseconds - $cpu) / ($seconds * 1000) / [Environment]::ProcessorCount * 100, 3))% of the PC, MEMORY $([int]($proc.PrivateMemorySize64 / 1MB)) MB private, $([int]($proc.WorkingSet64 / 1MB)) MB working set"
+}
+if ($Part -in 'all', 'pages') {
+$size = $win.GetCurrentPattern([Windows.Automation.TransformPattern]::Pattern); $was = $win.Current.BoundingRectangle
+foreach ($w in 560, 900) { $size.Resize($w, 780); Start-Sleep 2; Shot "home-$w"; Click 'Game Library' 2000; Shot "library-$w"; Click 'Game Launcher' 2000; Shot "launcher-$w"; Click 'Tools' 2000; Shot "tools-$w"; Click 'Home' 1500 }
+$size.Resize($was.Width, $was.Height); Start-Sleep 1
 }
 Usage 'IDLE'
 Click 'Minimise' 26000

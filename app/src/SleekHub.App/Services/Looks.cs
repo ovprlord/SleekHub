@@ -79,6 +79,7 @@ public sealed class Looks(AppServices s)
             void Put(string k, Rgb c, double alpha = 1) { var b = new SolidColorBrush(Color.FromArgb((byte)Math.Round(255 * alpha), c.R, c.G, c.B)); b.Freeze(); own[k] = b; }
             foreach (var (k, c) in made) Put(k, c);
             if (made.ContainsKey("Surface")) Put("Solid", C("Surface"));
+            if (made.ContainsKey("Accent")) Put("AccentWash", C("Accent"), 0.13);
             if (see) foreach (var k in SeeThrough) Put(k, C(k), 1 - l.Glass / 100.0);
             if (l.Font.Length > 0) own["Font"] = own["FontDisplay"] = new FontFamily(l.Font + ", Segoe UI Variable Text, Segoe UI");
             var all = Application.Current.Resources.MergedDictionaries;

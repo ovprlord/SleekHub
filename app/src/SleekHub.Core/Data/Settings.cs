@@ -16,6 +16,8 @@ public sealed class AppSettings
     /// <summary>The Anime page. Null, before anyone chose: only there for someone who already follows a show in it.</summary>
     public bool? ShowAnime { get; set; }
     public bool SidebarCollapsed { get; set; }
+    /// <summary>Whether the pages under "This PC" are listed in the sidebar.</summary>
+    public bool SidebarPcOpen { get; set; }
     public bool ReduceMotion { get; set; }
     /// <summary>Slower readings, no animation and a smaller picture cache.</summary>
     public bool SaveResources { get; set; }
