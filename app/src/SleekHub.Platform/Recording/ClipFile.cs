@@ -139,12 +139,23 @@ public static unsafe class ClipFile
         public Reader(string file, uint stream = 0xFFFFFFFD)
         {
             First = stream;
+
             Start();
             Check(MFCreateSourceReaderFromURL(file, 0, out _r));
             Check(((delegate* unmanaged<nint, uint, int, int>)Fn(_r, 4))(_r, 0xFFFFFFFE, 0));
             Check(((delegate* unmanaged<nint, uint, int, int>)Fn(_r, 4))(_r, First, 1));
             var t = SoundType(Pcm, 192000, 4);
             try { Check(((delegate* unmanaged<nint, uint, uint*, nint, int>)Fn(_r, 7))(_r, First, null, t)); } finally { Release(ref t); }
+        }
+        /// <summary>What Windows would play of a file: for each stream, whether it is on.</summary>
+        internal static string Chosen(string file)
+        {
+            Start();
+            nint r = 0;
+            Check(MFCreateSourceReaderFromURL(file, 0, out r));
+            var l = new List<string>();
+            try { for (uint i = 0; ; i++) { int on; if (((delegate* unmanaged<nint, uint, int*, int>)Fn(r, 3))(r, i, &on) < 0) break; l.Add(on != 0 ? "on" : "off"); } } finally { Release(ref r); }
+            return string.Join(" ", l);
         }
         public void Read(Span<short> to)
         {

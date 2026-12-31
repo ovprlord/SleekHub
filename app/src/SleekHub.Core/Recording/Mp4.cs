@@ -22,6 +22,8 @@ public sealed class Mp4Track
     public required byte[] Format { get; init; }
     /// <summary>What an encoder puts before the first real sound, in the units of the track. Players leave it out.</summary>
     public long Lead { get; init; }
+    /// <summary>Tracks with the same number, other than 0, are there to choose one from.</summary>
+    public ushort Group { get; init; }
     public required IReadOnlyList<Mp4Sample> Samples { get; init; }
     public required Func<Mp4Sample, ReadOnlyMemory<byte>> Load { get; init; }
     /// <summary>How long the last sample lasts.</summary>
@@ -158,7 +160,7 @@ public static class Mp4
         var minf = new Box("minf").Add(t.Video ? new Box("vmhd").U32(1).Zero(8) : new Box("smhd").Zero(8)).Add(new Box("dinf").Add(new Box("dref").U32(0).U32(1).Add(new Box("url ").U32(1)))).Add(stbl);
         var mdia = new Box("mdia").Add(new Box("mdhd").U32(0x01000000).U64(0).U64(0).U32(t.Scale).U64(length).U16(0x55C4).U16(0))
             .Add(new Box("hdlr").U32(0).U32(0).Raw(t.Video ? "vide"u8 : "soun"u8).Zero(12).Raw(name).B(0)).Add(minf);
-        var trak = new Box("trak").Add(new Box("tkhd").U32(t.On ? 3u : 2u).U32(0).U32(0).U32(id).U32(0).U32(ms).Zero(8).U16(0).U16((ushort)(t.Video ? 0 : 1)).U16((ushort)(t.Video ? 0 : 0x100)).U16(0).Raw(Unity).U32(t.Width << 16).U32(t.Height << 16));
+        var trak = new Box("trak").Add(new Box("tkhd").U32(t.On ? 3u : 2u).U32(0).U32(0).U32(id).U32(0).U32(ms).Zero(8).U16(0).U16(t.Group).U16((ushort)(t.Video ? 0 : 0x100)).U16(0).Raw(Unity).U32(t.Width << 16).U32(t.Height << 16));
         if (t.Lead + late > 0) trak.Add(new Box("edts").Add(new Box("elst").U32(0).U32(1).U32(ms).U32((uint)(t.Lead + late)).U32(0x10000)));
         return trak.Add(mdia).Add(new Box("udta").Add(new Box("name").Raw(name)));
     }
