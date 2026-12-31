@@ -46,7 +46,8 @@ public sealed partial class SettingsViewModel : PageViewModel
     public IReadOnlyList<Toggle> Safety { get; }
     public IReadOnlyList<Toggle> Updates { get; }
     public static IReadOnlyList<KeyValuePair<string, int>> Intervals { get; } = [new("Twice a second", 500), new("Every second", 1000), new("Every 2 seconds", 2000), new("Every 5 seconds", 5000)];
-    public IReadOnlyList<KeyValuePair<string, string>> StartPages { get; } = [.. ShellViewModel.Sections.Select(x => new KeyValuePair<string, string>(x.Label, x.Key))];
+    public IReadOnlyList<KeyValuePair<string, string>> StartPages => [.. Shell.Wanted.Select(x => new KeyValuePair<string, string>(x.Label, x.Key))];
+    public IReadOnlyList<Toggle> Pages { get; }
 
     [ObservableProperty] public partial string DataSize { get; private set; } = "";
     [ObservableProperty] public partial string UpdateText { get; private set; } = "";
@@ -61,6 +62,9 @@ public sealed partial class SettingsViewModel : PageViewModel
     public string DataDir => S.DataDir;
     public string SystemInfo => $"{System.Runtime.InteropServices.RuntimeInformation.OSDescription.Trim()}, {System.Runtime.InteropServices.RuntimeInformation.FrameworkDescription}";
     public AppTheme Theme { get => C.Theme; set { S.Settings.Update(s => s.Theme = value); OnPropertyChanged(); } }
+    public IReadOnlyList<Core.Text.Phrases.Language> Languages { get; } = [new("", "Same as Windows"), .. Core.Text.Phrases.All];
+    public string Language { get => C.Language; set { if (value is null) return; S.Settings.Update(s => s.Language = value); OnPropertyChanged(); OnPropertyChanged(nameof(LanguageNote)); } }
+    public string? LanguageNote => Core.Text.Phrases.All.First(l => l.Code == Core.Text.Phrases.Pick(C.Language, System.Globalization.CultureInfo.CurrentUICulture.Name)).Whole ? null : "This language is not complete yet. What is missing shows in English.";
     public int Interval { get => C.MonitorIntervalMs; set { S.Settings.Update(s => s.MonitorIntervalMs = value); OnPropertyChanged(); } }
     public string StartPage { get => C.StartPage; set { S.Settings.Update(s => s.StartPage = value); OnPropertyChanged(); } }
     public string LhmPort
@@ -78,6 +82,11 @@ public sealed partial class SettingsViewModel : PageViewModel
         General = [T("Reduce motion", "Turns off page and hover animations.", s => s.ReduceMotion, (s, v) => s.ReduceMotion = v),
             T("Use a controller", "Xbox-style controllers, while SleekHub is in front. The menu button opens the full-screen view; F11 does too.", s => s.UseController, (s, v) => s.UseController = v),
             T("Keep running in the notification area", "Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.", s => s.CloseToTray, (s, v) => s.CloseToTray = v)];
+        Pages = [new("Anime page", "Keeps track of anime you watch on Crunchyroll, Netflix and other services, or from your own files. Off means it is gone from the sidebar and search, asks no website and sends no reminders. Your list is kept.", () => S.ShowAnime, v =>
+            {
+                S.Settings.Update(s => { s.ShowAnime = v; if (!v && s.StartPage == "Anime") s.StartPage = "Home"; });
+                OnPropertyChanged(nameof(StartPages)); OnPropertyChanged(nameof(StartPage));
+            })];
         Startup = [new("Start with Windows", "Off by default. SleekHub opens quietly in the notification area.", () => AppServices.StartsWithWindows, v =>
             {
                 try { AppServices.StartsWithWindows = v; } catch (Exception e) when (SafeIo.IsExpected(e)) { S.Toasts.Error("Windows did not allow this", e); }

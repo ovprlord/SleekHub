@@ -90,6 +90,18 @@ public sealed class SelfUpdateTests : IDisposable
     }
 
     [Fact]
+    public void The_program_behind_a_link_is_the_one_replaced()
+    {
+        var exe = _b.File("old", "package", "SleekHub.exe"); var link = Path.Combine(Path.GetDirectoryName(_b.File("x", "links", "other"))!, "sleekhub.exe");
+        Assert.Equal(exe, SelfUpdate.Real(exe));
+        Assert.Equal("missing.exe", SelfUpdate.Real("missing.exe"));
+        try { File.CreateSymbolicLink(link, exe); } catch (Exception e) when (OperatingSystem.IsWindows() && e is IOException or UnauthorizedAccessException) { return; } // Windows may not allow links
+        Assert.Equal(exe, SelfUpdate.Real(link));
+        SelfUpdate.Swap(SelfUpdate.Real(link), _b.File("new", "package", "SleekHub.exe.new"));
+        Assert.Equal("new", File.ReadAllText(link));
+    }
+
+    [Fact]
     public async Task A_full_or_missing_release_page_is_explained()
     {
         _web.Routes["releases/latest"] = (_, _) => new(System.Net.HttpStatusCode.Forbidden);

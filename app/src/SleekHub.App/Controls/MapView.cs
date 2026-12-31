@@ -100,7 +100,7 @@ public sealed class MapView : FrameworkElement
     private (double X, double Z) Block(Point p) => (_x + (p.X - ActualWidth / 2) / _scale, _z + (p.Y - ActualHeight / 2) / _scale);
     private int Step => _scale >= 0.75 ? 1 : _scale >= 0.35 ? 2 : 4;
 
-    private FormattedText Txt(string s, Brush b, double size = 12) => new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal), size, b, VisualTreeHelper.GetDpi(this).PixelsPerDip);
+    private FormattedText Txt(string s, Brush b, double size = 12) => new(Words.Say(s), CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal), size, b, VisualTreeHelper.GetDpi(this).PixelsPerDip);
 
     protected override void OnRender(DrawingContext dc)
     {

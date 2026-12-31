@@ -33,7 +33,7 @@ public sealed class LineChart : FrameworkElement
     protected override void OnMouseLeave(MouseEventArgs e) { _hover = null; InvalidateVisual(); }
 
     private Brush B(string k) => (Brush)FindResource(k);
-    private FormattedText Txt(string s, string brush, double size = 11, bool bold = false) => new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight,
+    private FormattedText Txt(string s, string brush, double size = 11, bool bold = false) => new(Words.Say(s), CultureInfo.CurrentUICulture, FlowDirection.LeftToRight,
         new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, B(brush), VisualTreeHelper.GetDpi(this).PixelsPerDip);
 
     private static double NiceMax(double m)
@@ -151,7 +151,7 @@ public sealed class DayBars : FrameworkElement
     }
     protected override void OnMouseLeave(MouseEventArgs e) { _hot = -1; InvalidateVisual(); }
 
-    private FormattedText Txt(string s, string brush, double size = 11, bool bold = false) => new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight,
+    private FormattedText Txt(string s, string brush, double size = 11, bool bold = false) => new(Words.Say(s), CultureInfo.CurrentUICulture, FlowDirection.LeftToRight,
         new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, (Brush)FindResource(brush), VisualTreeHelper.GetDpi(this).PixelsPerDip);
 
     protected override void OnRender(DrawingContext dc)
@@ -268,7 +268,7 @@ public sealed class Treemap : FrameworkElement
         static byte Mix(byte a, byte b, double k) => (byte)(a + (b - a) * Math.Min(1, k));
     }
 
-    private FormattedText Text(string s, double size, bool bold, double max) => new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, (Brush)FindResource("Text"), VisualTreeHelper.GetDpi(this).PixelsPerDip)
+    private FormattedText Text(string s, double size, bool bold, double max) => new(Words.Say(s), CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, (Brush)FindResource("Text"), VisualTreeHelper.GetDpi(this).PixelsPerDip)
         { MaxTextWidth = Math.Max(1, max), MaxLineCount = 1, Trimming = TextTrimming.CharacterEllipsis };
 
     private static void Layout(List<Tile> items, Rect area, double total)

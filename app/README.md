@@ -29,7 +29,7 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Full screen and controller | Big covers, started with F11 or the controller's menu button. A controller works everywhere in SleekHub |
 | Pages of other games | Save backups with restore, screenshots from Steam, Game Bar and recorders, Steam news |
 | Minecraft pages | Turn mods on and off, install and update from Modrinth and CurseForge, for one installation or all at once, pages with pictures, description and every version, roll an update back, find missing or duplicate mods and add the missing ones, copy mods and settings to another installation, save mod sets and switch between them, resource packs and shaders, worlds with backups, servers with players online and ping, screenshots, and logs with the likely cause of a crash explained |
-| Anime | Crunchyroll and Netflix shows in one list. Continue opens the next episode on the right service in your own browser, with air times, reminders and your own video files |
+| Anime | Off until you turn it on in Settings. Crunchyroll and Netflix shows in one list. Continue opens the next episode on the right service in your own browser, with air times, reminders and your own video files |
 | Counter-Strike | Reads old and new crosshair codes with a pixel preview, turns old codes into ones CS2 takes, and makes practice setups. Keeps named copies of your settings, lists your demos and explains launch options |
 | Tools: games | Wishlist with Steam prices, games you and your friends all own, cutting and shrinking recordings, your year in games as a picture, opening launchers at a set time so games update, every screenshot from every game in one place, weekly play limits with a friendly reminder, one feed of updates and news for your Steam games |
 | Tools: Minecraft | Make a server from a modpack and run it with console, players and backups, see a world from above, a skin collection, how much memory each pack should have, which mods share a key, what mod updates change before you install them, hosting your world for friends with the Sleek Host mod, matching your mods to a friend's |
@@ -41,6 +41,8 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Cleanup Center | Temporary files, Recycle Bin, a map of your drive, large files, duplicate files, installed games by size |
 | Restore Center | Everything SleekHub changed, with undo |
 | Everywhere | Ctrl+K finds any game, pin, page or action. A shortcut of your choice can open the same search from any app. Right-click the taskbar icon for recent games. Optional reminders for breaks, heat and low disk space. Backup of SleekHub's own data to one file |
+| More tools | Turn the PC off later, carry mouse sensitivity to another game, a reaction test, a Minecraft calculator, and fair teams with a tournament bracket |
+| Languages | English, Portuguese (Brazil) and Spanish in full. Partly in Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean |
 
 ## Every kind of change it can make to Windows
 
@@ -89,6 +91,8 @@ SleekHub runs without administrator rights. When a confirmed change needs them, 
 - **Update night** opens launchers and nothing more. Only Steam leaves a note about which updates are waiting.
 - **Moving a game** is done by its launcher. SleekHub shows the way, and says so when a launcher has no such option.
 - **Counter-Strike**: SleekHub never touches the running game. It only writes while the game is closed: your own settings when you restore a copy, and `sleekhub_practice.cfg` if you ask for it. Sizes from CS:GO-era crosshair codes are close, not exact. Steam Cloud can bring back older settings. Launch options are copied, not written.
+- **Languages**: the translations were made by AI and no native speaker has checked them yet. In the partly translated languages, longer explanations are in English.
+- **Turn off later** asks Windows to shut down normally. A program with unsaved work can hold that up, on purpose.
 - **Anime**: Crunchyroll and Netflix do not share what you watched, so episodes are marked by hand. Netflix opens on the show, not the episode, and its shows differ by country. SleekHub plays your own files with the codecs Windows has, without subtitles or a choice of sound language; use your own player for those.
 - **AniList** supplies the show details through its free public API. It receives your searches and the numbers of the shows you follow, and no account. The API is free for non-commercial use only.
 - **Play limits** only remind you, once a week for each limit. They never close or block a game. Only games SleekHub recognises count, and only while it is open or resting in the notification area.

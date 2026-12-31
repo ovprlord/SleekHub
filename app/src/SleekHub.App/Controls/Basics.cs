@@ -371,7 +371,7 @@ public sealed class EqualsConverter : IValueConverter
     public object ConvertBack(object? v, Type t, object? p, CultureInfo c)
     {
         if (v is not true || p is null) return Binding.DoNothing;
-        return t.IsEnum ? Enum.Parse(t, p.ToString()!) : p;
+        return t.IsEnum ? Enum.Parse(t, p.ToString()!) : t == typeof(bool) ? p.ToString() == "True" : p;
     }
 }
 

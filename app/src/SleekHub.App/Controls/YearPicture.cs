@@ -27,8 +27,8 @@ public static class YearPicture
             }
             dc.DrawRectangle(C(0x0E1011), null, new Rect(0, 0, W, H));
             dc.DrawRectangle(green, null, new Rect(80, 80, 56, 6));
-            Text($"My {y.Year} in games", 80, 104, 64, white, true);
-            Text($"{y.Total} played", 80, 190, 34, green, true);
+            Text(Words.Say($"My {y.Year} in games"), 80, 104, 64, white, true);
+            Text(Words.Say($"{y.Total} played"), 80, 190, 34, green, true);
             var top = y.Top.Take(5).ToList();
             for (var i = 0; i < top.Count; i++)
             {
@@ -57,9 +57,9 @@ public static class YearPicture
             {
                 var x = 80 + i * 313;
                 dc.DrawRoundedRectangle(card, null, new Rect(x, 870, 294, 170), 18, 18);
-                Text(facts[i].Item1, x + 24, 892, 22, soft, false, 250);
-                Text(facts[i].Item2, x + 24, 926, 42, white, true, 250);
-                Text(facts[i].Item3, x + 24, 990, 20, soft, false, 250);
+                Text(Words.Say(facts[i].Item1 ?? ""), x + 24, 892, 22, soft, false, 250);
+                Text(Words.Say(facts[i].Item2 ?? ""), x + 24, 926, 42, white, true, 250);
+                Text(Words.Say(facts[i].Item3 ?? ""), x + 24, 990, 20, soft, false, 250);
             }
             // Twelve months
             var most = Math.Max(1, y.Bars.Max(b => b.Minutes));

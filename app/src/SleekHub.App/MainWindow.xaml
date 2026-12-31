@@ -14,17 +14,17 @@
         <DockPanel Margin="12,0,12,14">
           <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Height="62" Margin="9,0,0,0">
             <Path Data="M194,0 L525,0 441,79 205,79 145,138 406,138 484,209 362,324 0,324 80,247 335,247 387,197 163,197 72,116 Z" Fill="{DynamicResource Text}" Stretch="Uniform" Width="28" VerticalAlignment="Center"/>
-            <TextBlock Text="SleekHub" Style="{StaticResource T.Section}" VerticalAlignment="Center" Margin="13,0,0,0"/></StackPanel>
+            <c:Words Text="SleekHub" Style="{StaticResource T.Section}" VerticalAlignment="Center" Margin="13,0,0,0"/></StackPanel>
           <Button x:Name="SearchBtn" DockPanel.Dock="Top" Style="{StaticResource B.Ghost}" c:Ui.Icon="search" HorizontalContentAlignment="Left" Command="{Binding SearchCommand}" ToolTip="Search everything (Ctrl+K)" AutomationProperties.Name="Search" Content="Search" Padding="16,0,0,0" Margin="0,0,0,8"/>
           <StackPanel DockPanel.Dock="Bottom">
             <Button Style="{StaticResource B.Card}" Command="{Binding OpenPlayingCommand}" Visibility="{Binding NowPlaying, Converter={StaticResource Show}}" Margin="0,0,0,8" ToolTip="{Binding NowPlaying}">
               <Border Background="{DynamicResource AccentSoft}" CornerRadius="10" Padding="15,10"><DockPanel><c:Icon Kind="gamepad-2" Width="18" Height="18" Foreground="{DynamicResource Accent}"/>
-                <StackPanel Margin="13,0,0,0"><TextBlock Text="Playing now" Style="{StaticResource T.Small}"/><TextBlock Text="{Binding NowPlaying}" Style="{StaticResource T.Strong}"/></StackPanel></DockPanel></Border></Button>
+                <StackPanel Margin="13,0,0,0"><c:Words Text="Playing now" Style="{StaticResource T.Small}"/><TextBlock Text="{Binding NowPlaying}" Style="{StaticResource T.Strong}"/></StackPanel></DockPanel></Border></Button>
             <Button x:Name="CollapseBtn" Style="{StaticResource B.Ghost}" c:Ui.Icon="panel-left" HorizontalContentAlignment="Left" Command="{Binding ToggleSidebarCommand}" ToolTip="Collapse or expand the sidebar (Ctrl+B)" Content="Collapse" Padding="16,0,0,0"/></StackPanel>
           <ScrollViewer><ItemsControl ItemsSource="{Binding Nav}" Focusable="False"><ItemsControl.ItemTemplate><DataTemplate>
             <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" c:Ui.Icon="{Binding Icon}" IsChecked="{Binding Selected, Mode=OneWay}" Command="{Binding GoCommand}" AutomationProperties.Name="{Binding Label}">
               <RadioButton.ToolTip><ToolTip Content="{Binding Label}" Placement="Right" Visibility="{Binding DataContext.IsCollapsed, Source={x:Reference Side}, Converter={StaticResource Show}}"/></RadioButton.ToolTip>
-              <TextBlock Text="{Binding Label}"/></RadioButton></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></ScrollViewer>
+              <c:Words Text="{Binding Label}"/></RadioButton></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></ScrollViewer>
         </DockPanel></Border>
       <c:PageHost Grid.Column="1" Content="{Binding Shown}" Margin="0,38,0,0" Focusable="False"/>
     </Grid>
@@ -34,7 +34,7 @@
     <!-- Dialog layer -->
     <Border x:Name="Layer" Background="{DynamicResource Scrim}" Visibility="{Binding Dialogs.Current, Converter={StaticResource Show}}" KeyboardNavigation.TabNavigation="Cycle" FocusManager.IsFocusScope="True" Focusable="True" FocusVisualStyle="{x:Null}">
       <Border Background="{DynamicResource Surface}" BorderBrush="{DynamicResource BorderStrong}" BorderThickness="1" CornerRadius="16" Margin="30,50" HorizontalAlignment="Center" VerticalAlignment="Center" Width="{Binding Dialogs.Current.Width}">
-        <DockPanel Margin="26,22,26,22"><TextBlock DockPanel.Dock="Top" Text="{Binding Dialogs.Current.Title}" Style="{StaticResource T.Page}" FontSize="20" TextWrapping="Wrap" Margin="0,0,0,12"/>
+        <DockPanel Margin="26,22,26,22"><c:Words DockPanel.Dock="Top" Text="{Binding Dialogs.Current.Title}" Style="{StaticResource T.Page}" FontSize="20" TextWrapping="Wrap" Margin="0,0,0,12"/>
           <ContentControl Content="{Binding Dialogs.Current}" Focusable="False"/></DockPanel></Border></Border>
 
     <!-- Toasts -->
@@ -42,7 +42,7 @@
       <Border Background="{DynamicResource Raised}" BorderBrush="{DynamicResource BorderStrong}" BorderThickness="1" CornerRadius="12" Padding="16,13" Margin="0,8,0,0" AutomationProperties.LiveSetting="Polite">
         <DockPanel><c:Icon x:Name="Ic" Kind="{Binding Icon}" Width="18" Height="18" Foreground="{DynamicResource Accent}" VerticalAlignment="Top" Margin="0,1,12,0"/>
           <Button DockPanel.Dock="Right" Style="{StaticResource B.Ghost}" MinHeight="24" Padding="4,0" c:Ui.Icon="x" Command="{Binding CloseCommand}" VerticalAlignment="Top" AutomationProperties.Name="Dismiss"/>
-          <StackPanel><TextBlock Text="{Binding Title}" Style="{StaticResource T.Strong}" TextWrapping="Wrap"/><TextBlock Text="{Binding Text}" Style="{StaticResource T.Body}" Margin="0,3,0,0" Visibility="{Binding Text, Converter={StaticResource Show}}"/>
+          <StackPanel><c:Words Text="{Binding Title}" Style="{StaticResource T.Strong}" TextWrapping="Wrap"/><c:Words Text="{Binding Text}" Style="{StaticResource T.Body}" Margin="0,3,0,0" Visibility="{Binding Text, Converter={StaticResource Show}}"/>
             <Button Style="{StaticResource B.Link}" HorizontalAlignment="Left" Content="{Binding ActionText}" Command="{Binding ActCommand}" Visibility="{Binding ActionText, Converter={StaticResource Show}}"/></StackPanel></DockPanel></Border>
       <DataTemplate.Triggers><DataTrigger Binding="{Binding Kind}" Value="Error"><Setter TargetName="Ic" Property="Foreground" Value="{DynamicResource Danger}"/></DataTrigger></DataTemplate.Triggers></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
 

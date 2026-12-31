@@ -79,6 +79,11 @@ public static class SteamUpdates
             if (SafeIo.ReadText(acf) is { } t && Parse(t) is { } p) l.Add(p);
         return [.. l.OrderBy(x => x.Title, StringComparer.CurrentCultureIgnoreCase)];
     }
+    /// <summary>Whether Steam is in the middle of a download or install. Updates that only wait for their turn do not count, since they can wait for days.</summary>
+    public static bool Busy(string steam) => SteamScanner.LibraryFolders(steam).SelectMany(lib => SafeIo.Files(Path.Combine(lib, "steamapps"), "appmanifest_*.acf")).Any(f => SafeIo.ReadText(f) is { } t && Downloading(t));
+    public static bool Downloading(string acf) =>
+        // Running, paused or started; then preallocating, downloading, staging, committing.
+        int.TryParse(Text.Vdf.Parse(acf)["AppState"]?.Str("StateFlags"), out var f) && (f & (256 | 512 | 1024 | 0x80000 | 0x100000 | 0x200000 | 0x400000)) != 0;
     public static PendingUpdate? Parse(string acf)
     {
         var app = Text.Vdf.Parse(acf)["AppState"];

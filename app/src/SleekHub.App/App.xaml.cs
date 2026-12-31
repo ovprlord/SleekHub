@@ -57,15 +57,16 @@ public partial class App : Application
             if (Mutex.TryOpenExisting(OwnFolder.Before + InstanceName[OwnFolder.Name.Length..], out var old))
             {
                 old.Dispose();
-                MessageBox.Show("SleekOS is now called SleekHub, and the old one is still open.\n\nRight-click its icon next to the clock, choose Quit, and start SleekHub again.", "SleekHub", MessageBoxButton.OK, MessageBoxImage.Information);
+                MessageBox.Show(Words.Say("SleekOS is now called SleekHub, and the old one is still open.\n\nRight-click its icon next to the clock, choose Quit, and start SleekHub again."), "SleekHub", MessageBoxButton.OK, MessageBoxImage.Information);
                 Shutdown(0);
                 return;
             }
         }
+        Words.Use(""); // until the settings are read
         try { _s = new AppServices(data); }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or Microsoft.Data.Sqlite.SqliteException)
         {
-            MessageBox.Show($"SleekHub could not open its data folder, so it cannot start.\n\n{ex.Message}", "SleekHub", MessageBoxButton.OK, MessageBoxImage.Error);
+            MessageBox.Show(Words.Say($"SleekHub could not open its data folder, so it cannot start.\n\n{ex.Message}"), "SleekHub", MessageBoxButton.OK, MessageBoxImage.Error);
             Shutdown(1);
             return;
         }
@@ -77,6 +78,7 @@ public partial class App : Application
         ImageLoader.ExeIcon = ArtworkService.ExeIcon;
         ImageLoader.VideoPicture = ArtworkService.VideoPicture;
         _keys = new Hotkeys();
+        if (e.Args.Contains("--untranslated")) Words.Check((code, text) => _s.Log.Info($"UNTRANSLATED {code} {text.Replace("\n", "\\n")}"));
         ApplySettings();
         _s.Settings.Changed += () => Dispatcher.InvokeAsync(ApplySettings);
         SystemEvents.UserPreferenceChanged += (_, a) => { if (a.Category == UserPreferenceCategory.General) Dispatcher.InvokeAsync(ApplySettings); };
@@ -102,7 +104,7 @@ public partial class App : Application
         _s.Restart = () => Restart(data);
         WatchUpdates();
         if (after >= 0) _s.Toasts.Show($"SleekHub is now version {AppServices.Version}", null, ToastKind.Success);
-        if (Environment.ProcessPath is { } exe) _ = Task.Run(async () => { await Task.Delay(5000); SelfUpdate.Tidy(exe); });
+        if (Environment.ProcessPath is { } exe) _ = Task.Run(async () => { await Task.Delay(5000); SelfUpdate.Tidy(SelfUpdate.Real(exe)); });
     }
 
     private void WireLibrary()
@@ -114,6 +116,7 @@ public partial class App : Application
         WatchTools();
         WatchAnime();
         WatchLimits();
+        WatchOff();
         WatchSeries();
         WatchChanges();
         lib.BreakDue += (g, t) => Notify("Time for a short break?", $"You have been playing {g.Title} for {Format.Playtime(t)}.");
@@ -179,7 +182,7 @@ public partial class App : Application
     {
         try
         {
-            if (!_s.Settings.Current.NotifyAnime) return;
+            if (!_s.Settings.Current.NotifyAnime || !_s.ShowAnime) return;
             if (_s.Anime.TakeNews(DateTime.UtcNow) is { Count: > 0 } l)
                 Notify(l.Count == 1 ? $"{l[0].Show.Info.Title}: episode {l[0].Episode} is airing" : $"{l.Count} shows have a new episode", l.Count == 1 ? $"{l[0].Show.Where} may add it a little later." : string.Join(", ", l.Select(x => x.Show.Info.Title)));
             // Twice a day when all is well, and no more than hourly when AniList does not answer.
@@ -190,6 +193,28 @@ public partial class App : Application
         catch (OperationCanceledException) { }
         catch (Exception e) { _s.Log.Error("Anime", e); } // nothing may escape a timer
     }, null, TimeSpan.FromSeconds(70), TimeSpan.FromMinutes(5));
+
+    private Timer? _offTimer;
+    /// <summary>Does what was set under "Turn off later". It sleeps while nothing is set.</summary>
+    private void WatchOff()
+    {
+        var o = _s.Off;
+        _offTimer = new Timer(_ =>
+        {
+            try
+            {
+                var step = o.Tick(DateTime.UtcNow, o.When != OffWhen.Time && _s.StillBusy(o.When));
+                var sleep = o.How == OffHow.Sleep;
+                if (step == OffStep.Warn) Notify(sleep ? "Your PC goes to sleep soon" : "Your PC turns off soon", "In one to two minutes. To stop it, open SleekHub and press Do not turn off, or use the SleekHub icon by the clock.");
+                if (step != OffStep.Go) return;
+                _s.Log.Info(sleep ? "Putting the PC to sleep, as set by the user" : "Turning the PC off, as set by the user");
+                if (sleep) SleekHub.Platform.PcOff.Sleep(); else SleekHub.Platform.PcOff.ShutDown();
+            }
+            catch (Exception e) { _s.Log.Error("Turn off later", e); Notify("Your PC could not be turned off", e.Message); } // nothing may escape a timer
+        }, null, Timeout.Infinite, Timeout.Infinite);
+        var on = false;
+        o.Changed += () => { if (o.On == on) return; on = o.On; _offTimer?.Change(on ? 1000 : Timeout.Infinite, on ? 5000 : Timeout.Infinite); };
+    }
 
     private Timer? _limitTimer;
     private bool _limitsMayMove = true;
@@ -264,7 +289,7 @@ public partial class App : Application
 
     private void Notify(string title, string text) => Dispatcher.InvokeAsync(() =>
     {
-        if (_window is { IsActive: true }) _s.Toasts.Show(title, text); else _tray?.Notify(title, text);
+        if (_window is { IsActive: true }) _s.Toasts.Show(title, text); else _tray?.Notify(Words.Say(title), Words.Say(text));
     });
 
     private Timer? _updateTimer;
@@ -286,7 +311,7 @@ public partial class App : Application
     /// <summary>The new program is already in this one's place. If it does not start, the old one goes back.</summary>
     private void Restart(string? data)
     {
-        var exe = Environment.ProcessPath!;
+        var exe = SelfUpdate.Real(Environment.ProcessPath!);
         var start = new System.Diagnostics.ProcessStartInfo(exe) { UseShellExecute = false, WorkingDirectory = Path.GetDirectoryName(exe)! };
         foreach (var a in new[] { "--updated", Environment.ProcessId.ToString() }) start.ArgumentList.Add(a);
         if (data is not null) { start.ArgumentList.Add("--data"); start.ArgumentList.Add(data); }
@@ -364,7 +389,8 @@ public partial class App : Application
         void Add(string text, string icon, Action a) { var i = new MenuItem { Header = text }; Ui.SetIcon(i, icon); i.Click += (_, _) => a(); m.Items.Add(i); }
         Add("Open SleekHub", "app-window", ShowWindow);
         foreach (var g in _s.Library.Games.Where(g => g is { Hidden: false, Installed: true, LastPlayedUtc: not null }).OrderByDescending(g => g.LastPlayedUtc).Take(4))
-            Add("Play " + g.Title, "play", () => PlayFromOutside(g.Id));
+            Add($"Play {g.Title}", "play", () => PlayFromOutside(g.Id));
+        if (_s.Off.On) Add("Do not turn off the PC", "circle-x", _s.Off.Stop);
         Add("Quit", "power", Quit);
         m.IsOpen = true;
         if (PresentationSource.FromVisual(m) is System.Windows.Interop.HwndSource src) TrayIcon.BringForward(src.Handle); // so clicking elsewhere closes it
@@ -391,7 +417,7 @@ public partial class App : Application
         _jump = key;
         var list = new System.Windows.Shell.JumpList();
         foreach (var g in recent)
-            list.JumpItems.Add(new System.Windows.Shell.JumpTask { Title = g.Title, Description = $"Play {g.Title}", ApplicationPath = exe, Arguments = $"--play {g.Id}", CustomCategory = "Recent games", IconResourcePath = g.ExePath is { } x && File.Exists(x) ? x : exe });
+            list.JumpItems.Add(new System.Windows.Shell.JumpTask { Title = g.Title, Description = Words.Say($"Play {g.Title}"), ApplicationPath = exe, Arguments = $"--play {g.Id}", CustomCategory = Words.Say("Recent games"), IconResourcePath = g.ExePath is { } x && File.Exists(x) ? x : exe });
         try { System.Windows.Shell.JumpList.SetJumpList(this, list); list.Apply(); }
         catch (Exception e) when (e is System.Runtime.InteropServices.COMException or InvalidOperationException or UnauthorizedAccessException) { _s.Log.Error("Taskbar list", e); }
     }
@@ -430,6 +456,7 @@ public partial class App : Application
         var s = _s.Settings.Current;
         void Key(int id, string? keys, Action run) { if (_keys?.Set(id, keys, run) == false) _s.Toasts.Show($"{keys} is taken", "Another app already uses that shortcut. Pick a different one in Settings › General.", ToastKind.Error); }
         Key(1, s.SearchHotkey, () => { ShowWindow(); _ = SearchDialog.ShowAsync(_shell); });
+        if (Words.Use(s.Language) && _window is not null) Words.Refresh(_window);
         ImageLoader.KeepBytes = (s.SaveResources ? 4L : 16) << 20;
         Ui.ReduceMotion = s.ReduceMotion || s.SaveResources || !SystemParameters.ClientAreaAnimation;
         var want = s.Theme == AppTheme.System ? SystemIsLight() ? AppTheme.Light : AppTheme.Dark : s.Theme;
@@ -501,6 +528,7 @@ public partial class App : Application
             _animeTimer?.Dispose();
             _changeTimer?.Dispose();
             _seriesTimer?.Dispose();
+            _offTimer?.Dispose();
             _limitTimer?.Dispose();
             _freeTimer?.Dispose();
             _updateTimer?.Dispose();

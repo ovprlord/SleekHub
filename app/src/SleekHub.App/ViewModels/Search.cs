@@ -1,5 +1,6 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using SleekHub.App.Controls;
 using SleekHub.App.Services;
 using SleekHub.Core.Games;
 
@@ -27,7 +28,7 @@ public sealed partial class SearchDialog : DialogBase
             _all.Add(new(g.Title, PlatformInfo.Name(g.Platform), g.EffectiveCover ?? g.IconPath, null, "Play", () => _ = shell.Actions.PlayAsync(g), () => shell.Actions.Open(g), g.Subtitle ?? ""));
         foreach (var p in s.Pins.All())
             _all.Add(new(p.Title, p.IsWebsite ? "Pinned website" : "Pinned app", p.IconPath, p.IsWebsite ? "globe" : "app-window", "Open", () => shell.Actions.Start(p.Launch, p.Title)));
-        foreach (var (key, label, icon) in ShellViewModel.Sections)
+        foreach (var (key, label, icon) in shell.Wanted)
             _all.Add(new(label, "Page", null, icon, "Go", () => shell.Navigate(key)));
         void Do(string title, string icon, string words, Action a) => _all.Add(new(title, "Action", null, icon, "Run", a, Extra: words));
         Do("Playtime", "chart-column", "stats statistics hours history", () => shell.Open(new PlaytimeViewModel(shell)));
@@ -48,9 +49,9 @@ public sealed partial class SearchDialog : DialogBase
     private void Find()
     {
         var words = Query.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-        bool Has(string t, string w) => t.Contains(w, StringComparison.CurrentCultureIgnoreCase);
+        bool Has(string t, string w) => t.Contains(w, StringComparison.CurrentCultureIgnoreCase) || Words.Say(t).Contains(w, StringComparison.CurrentCultureIgnoreCase);
         // Titles that start with what was typed come first, then words inside the title, then everything else that matches.
-        int Rank(SearchHit h) => words.Length == 0 ? 0 : h.Title.StartsWith(Query.Trim(), StringComparison.CurrentCultureIgnoreCase) ? 0
+        int Rank(SearchHit h) => words.Length == 0 ? 0 : Words.Say(h.Title).StartsWith(Query.Trim(), StringComparison.CurrentCultureIgnoreCase) || h.Title.StartsWith(Query.Trim(), StringComparison.CurrentCultureIgnoreCase) ? 0
             : h.Title.Split(' ').Any(t => t.StartsWith(words[0], StringComparison.CurrentCultureIgnoreCase)) ? 1 : words.All(w => Has(h.Title, w)) ? 2 : 3;
         Hits = [.. _all.Where(h => words.All(w => Has(h.Title, w) || Has(h.Kind, w) || Has(h.Extra, w))).OrderBy(Rank).Take(words.Length == 0 ? 8 : 30)];
         Selected = Hits.FirstOrDefault();

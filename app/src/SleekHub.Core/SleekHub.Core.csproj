@@ -4,6 +4,7 @@
     <RootNamespace>SleekHub.Core</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Languages/*.txt" LogicalName="Languages.%(Filename).txt" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.*" />
   </ItemGroup>
 </Project>

@@ -128,7 +128,7 @@ public sealed class ClipPlayer : DockPanel
             foreach (var x in new[] { a, b }) dc.DrawRoundedRectangle(B("AccentStrong"), null, new Rect(x - 5, 0, 10, 32), 4, 4);
             var at = X(Math.Clamp(_p.Position, 0, _p.Length));
             dc.DrawRectangle(B("Text"), null, new Rect(at - 1, 2, 2, 28));
-            FormattedText T(string s) => new(s, System.Globalization.CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, FontWeights.Normal, FontStretches.Normal), 12, B("Text2"), VisualTreeHelper.GetDpi(this).PixelsPerDip);
+            FormattedText T(string s) => new(Words.Say(s), System.Globalization.CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("Font"), FontStyles.Normal, FontWeights.Normal, FontStretches.Normal), 12, B("Text2"), VisualTreeHelper.GetDpi(this).PixelsPerDip);
             var (l, r) = (T(ClipViewModel.T(_p.Start)), T(ClipViewModel.T(_p.End)));
             var lx = Math.Clamp(a - l.Width / 2, 0, Math.Max(0, ActualWidth - l.Width - r.Width - 10));
             dc.DrawText(l, new Point(lx, 35));

@@ -7,6 +7,10 @@ public enum AppTheme { Dark, Light, System }
 public sealed class AppSettings
 {
     public AppTheme Theme { get; set; } = AppTheme.Dark;
+    /// <summary>A code such as "pt". Empty follows Windows.</summary>
+    public string Language { get; set; } = "";
+    /// <summary>The Anime page. Null, before anyone chose: only there for someone who already follows a show in it.</summary>
+    public bool? ShowAnime { get; set; }
     public bool SidebarCollapsed { get; set; }
     public bool ReduceMotion { get; set; }
     /// <summary>Slower readings, no animation and a smaller picture cache.</summary>
@@ -57,6 +61,9 @@ public sealed class AppSettings
     public HashSet<DayOfWeek> UpdateNightDays { get; set; } = [DayOfWeek.Friday];
     public HashSet<string> UpdateNightLaunchers { get; set; } = ["Steam"];
     public DateTime? UpdateNightLast { get; set; }
+
+    /// <summary>The user's quickest reaction in the reaction test, in milliseconds. 0 is none yet.</summary>
+    public int BestReaction { get; set; }
 
     public bool UseController { get; set; } = true;
     public bool ControllerTold { get; set; }

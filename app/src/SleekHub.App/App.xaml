@@ -19,6 +19,7 @@
     <ResourceDictionary Source="Views/WhatChanged.xaml"/>
     <ResourceDictionary Source="Views/InputTest.xaml"/>
     <ResourceDictionary Source="Views/Screens.xaml"/>
+    <ResourceDictionary Source="Views/MoreTools.xaml"/>
     <ResourceDictionary Source="Views/GameNews.xaml"/>
     <ResourceDictionary Source="Views/KeyConflicts.xaml"/>
     <ResourceDictionary Source="Views/ModNews.xaml"/>

@@ -95,6 +95,12 @@ public sealed partial class SelfUpdate(HttpClient http)
         finally { Drop(zip); if (!done) Drop(fresh); }
     }
 
+    /// <summary>The program file itself. WinGet starts SleekHub through a link, and replacing the link would leave the old program behind it.</summary>
+    public static string Real(string exe)
+    {
+        try { return File.ResolveLinkTarget(exe, true)?.FullName ?? exe; }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { return exe; }
+    }
     public static string Before(string exe) => exe + ".old";
 
     /// <summary>Puts the new program in the old one's place. Windows lets a running program be renamed, though not replaced. If the second step fails, the first is taken back.</summary>

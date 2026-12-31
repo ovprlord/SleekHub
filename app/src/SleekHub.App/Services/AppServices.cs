@@ -52,6 +52,8 @@ public sealed class AppServices : IAsyncDisposable
     public PcInventory Inventory { get; }
     public SleekHub.Core.Monitoring.PcChanges PcChanges { get; }
     public Core.Anime.AnimeStore Anime { get; }
+    /// <summary>Whether the Anime page is there at all. Without it nothing asks AniList and no reminder comes, but the list is kept.</summary>
+    public bool ShowAnime => Settings.Current.ShowAnime ?? Anime.All().Count > 0;
     public Core.Series.SeriesStore Series { get; }
     public Backlog Backlog { get; }
     public GameNight GameNight { get; }
@@ -69,6 +71,9 @@ public sealed class AppServices : IAsyncDisposable
     public static string Country { get; } = GetCountry();
     private static string GetCountry() { try { return new System.Globalization.RegionInfo(System.Globalization.CultureInfo.CurrentCulture.Name).TwoLetterISORegionName is { Length: 2 } c ? c : "US"; } catch (ArgumentException) { return "US"; } }
     public IReadOnlyList<JavaHome> Javas() => JavaFinder.Find(Paths, Prism.FindInstalls().Select(i => i.DataDir));
+    public OffTimer Off { get; } = new();
+    /// <summary>Whether what the user waits for before turning off is still going on.</summary>
+    public bool StillBusy(OffWhen w) => w switch { OffWhen.Game => Library.Running.Count > 0, OffWhen.Downloads => Steam.FindSteam() is { } p && SteamUpdates.Busy(p), _ => true };
     public DialogService Dialogs { get; } = new();
     public ToastService Toasts { get; } = new();
 
@@ -176,7 +181,7 @@ public sealed class AppServices : IAsyncDisposable
     public async Task InstallUpdateAsync(Release r, IProgress<double> progress, CancellationToken ct)
     {
         if (WhyNotReplace() is { } no) throw new IOException(no);
-        var exe = Environment.ProcessPath!;
+        var exe = SelfUpdate.Real(Environment.ProcessPath!);
         var fresh = await Task.Run(() => Updates.FetchAsync(r, exe, progress, ct), ct);
         try
         {

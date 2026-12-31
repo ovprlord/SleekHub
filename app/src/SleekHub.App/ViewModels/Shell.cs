@@ -38,7 +38,7 @@ public sealed partial class ShellViewModel : ObservableObject
     public GameActions Actions { get; }
     public DialogService Dialogs => S.Dialogs;
     public ToastService Toasts => S.Toasts;
-    public IReadOnlyList<NavEntry> Nav { get; }
+    [ObservableProperty] public partial IReadOnlyList<NavEntry> Nav { get; private set; } = [];
     private readonly Dictionary<string, PageViewModel> _pages = [];
     private readonly Stack<PageViewModel> _back = new();
 
@@ -79,8 +79,8 @@ public sealed partial class ShellViewModel : ObservableObject
     /// <summary>To the next or previous entry of the sidebar.</summary>
     public void StepSection(int by)
     {
-        var i = Array.FindIndex(Sections, s => s.Key == Page?.Section) + by;
-        Navigate(Sections[(i + Sections.Length) % Sections.Length].Key);
+        var i = Nav.ToList().FindIndex(s => s.Key == Page?.Section) + by;
+        Navigate(Nav[(i + Nav.Count) % Nav.Count].Key);
     }
     [ObservableProperty] public partial bool CanGoBack { get; private set; }
     [ObservableProperty, NotifyPropertyChangedFor(nameof(IsCollapsed))] public partial bool Collapsed { get; set; }
@@ -106,8 +106,20 @@ public sealed partial class ShellViewModel : ObservableObject
         S = s;
         Actions = new GameActions(this);
         Collapsed = s.Settings.Current.SidebarCollapsed;
-        Nav = [.. Sections.Select(x => new NavEntry(x.Key, x.Label, x.Icon, Navigate))];
+        FillNav();
+        s.Settings.Changed += () => Application.Current?.Dispatcher.InvokeAsync(FillNav);
         s.Library.RunningChanged += () => Application.Current?.Dispatcher.InvokeAsync(UpdatePlaying);
+    }
+
+    /// <summary>The pages this user wants to have. Anime can be left out.</summary>
+    public IEnumerable<(string Key, string Label, string Icon)> Wanted => Sections.Where(x => x.Key != "Anime" || S.ShowAnime);
+    private void FillNav()
+    {
+        var want = Wanted.ToList();
+        if (want.Select(x => x.Key).SequenceEqual(Nav.Select(n => n.Key))) return;
+        if (Page?.Section == "Anime" && want.All(x => x.Key != "Anime")) Navigate("Home");
+        if (want.All(x => x.Key != "Anime")) _pages.Remove("Anime");
+        Nav = [.. want.Select(x => new NavEntry(x.Key, x.Label, x.Icon, Navigate) { Selected = x.Key == Page?.Section })];
     }
 
     partial void OnCollapsedChanged(bool value) { if (S.Settings.Current.SidebarCollapsed != value) S.Settings.Update(x => x.SidebarCollapsed = value); }
@@ -135,7 +147,7 @@ public sealed partial class ShellViewModel : ObservableObject
     [RelayCommand]
     public void Navigate(string key)
     {
-        var p = Get(key);
+        var p = Get(key == "Anime" && !S.ShowAnime ? "Home" : key);
         _back.Clear();
         Show(p);
     }

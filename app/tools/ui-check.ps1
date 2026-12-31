@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -49,7 +49,7 @@ if ($env:CI) {
 
 $data = Join-Path ([IO.Path]::GetTempPath()) ("sleekhub-ui-" + [guid]::NewGuid().ToString('N'))
 $sw = [Diagnostics.Stopwatch]::StartNew()
-$proc = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data -PassThru
+$proc = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data, '--untranslated' -PassThru
 $auto = [Windows.Automation.AutomationElement]; $scope = [Windows.Automation.TreeScope]
 $win = $null
 while (-not $win -and $sw.Elapsed.TotalSeconds -lt 60) {
@@ -107,7 +107,7 @@ if ($Part -eq 'update') {
     exit 0
 }
 if ($Part -in 'all', 'pages') {
-foreach ($p in 'Game Library', 'Game Launcher', 'Tools', 'Anime', 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center', 'Settings') { Click $p $(if ($p -match 'Debloater|Monitor|Optimizer') { 9000 } else { 3000 }); Shot ($p -replace ' ', '-').ToLower() }
+foreach ($p in 'Game Library', 'Game Launcher', 'Tools', 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center', 'Settings') { Click $p $(if ($p -match 'Debloater|Monitor|Optimizer') { 9000 } else { 3000 }); Shot ($p -replace ' ', '-').ToLower() }
 Click 'Game Launcher'; Click 'Fabric Sample' 2500; Click 'Get mods' 6000; Shot 'get-mods'; Click 'Logs' 2000; Shot 'logs'
 Click 'Screenshots' 2500; Shot 'screenshots'
 Click 'Mods' 2000; Click 'Mod sets' 1000; [Windows.Forms.SendKeys]::SendWait('All on{ENTER}'); Start-Sleep 1; Shot 'mod-sets'; Click 'Close' 1000 -Last
@@ -169,9 +169,33 @@ Tool 'Screen check' 2500; Shot 'screens'
 Tool 'Game news' 5000; Shot 'game-news'; Tool 'Key conflicts' 3000; Shot 'key-conflicts'; Tool 'What mod updates change' 7000; Shot 'mod-news'
 Tool 'Play together' 2500; Shot 'play-together'; Tool 'Match a friend' 2500; Shot 'match'
 Tool 'Counter-Strike' 2500; Shot 'cs'; Click 'Save this crosshair' 1500; Shot 'cs-saved'; Click 'Practice' 1000; Shot 'cs-practice'; Click 'Demos' 1000; Shot 'cs-demos'; Click 'Launch options' 1000; Shot 'cs-launch'
+# The Anime page is only there for someone who wants it.
+if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Anime')))) { $failed += 'Anime shown without being asked for' }
+Click 'Settings' 1500; Click 'General' 800; Click 'Anime page' 1200; Shot 'anime-turned-on'
 Click 'Anime' 2500; Click 'Discover' 9000; Shot 'anime-discover'; Click 'Netflix' 2500; Shot 'anime-netflix'; Click 'All' 1500
 Click 'Find an anime' 500; [Windows.Forms.SendKeys]::SendWait('frieren{ENTER}'); Start-Sleep 6; Shot 'anime-search'; Click 'Frieren*' 3000; Shot 'anime-show'; Click 'Start watching' 2000; Shot 'anime-started'
 Click 'Anime' 2000; Click 'Continue' 1500; Shot 'anime-continue'; Click 'Airing' 1500; Shot 'anime-airing'
+Tool 'Turn off later' 2000; Shot 'turn-off'; Click 'Start' 1500; Shot 'turn-off-on'; Click 'Do not turn off' 1500
+Tool 'Mouse sensitivity' 1500; Shot 'sensitivity'
+Tool 'Minecraft calculator' 1500; Click 'Nether to Overworld' 500; Click 'X' 300; [Windows.Forms.SendKeys]::SendWait('^a-125'); Start-Sleep 1; Shot 'calculator'
+Tool 'Teams and tournaments' 1500; Click 'Players' 400; [Windows.Forms.SendKeys]::SendWait('Ana{ENTER}Ben{ENTER}Cem{ENTER}Dee{ENTER}Eva'); Start-Sleep 1; Click 'Make teams' 800; Shot 'teams'; Click 'Make a tournament' 800; Shot 'bracket'
+Tool 'Reaction test' 1200; Click 'Reaction field' 300; Shot 'reaction-wait'; Click 'Reaction field' 300; Shot 'reaction-early'
+Click 'Settings' 1500; Click 'Anime page' 1500; Shot 'anime-turned-off'
+if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Discover')))) { $failed += 'Anime still there' }
+}
+if ($Part -in 'all', 'languages') {
+# Buttons are found by where they stand in English, since their names change with the language.
+function Middle([string]$name) { $e = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $name))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.ControlType.ProgrammaticName -ne 'ControlType.Text' } | Select-Object -First 1; if (-not $e) { throw "No $name" }; $r = $e.Current.BoundingRectangle; , @([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)) }
+function At($p, [int]$wait = 1500) { [void][Mouse]::SetCursorPos($p[0], $p[1]); Start-Sleep -Milliseconds 60; [Mouse]::mouse_event(2, 0, 0, 0, 0); [Mouse]::mouse_event(4, 0, 0, 0, 0); Start-Sleep -Milliseconds $wait }
+Click 'Settings' 2000
+$at = @{}; foreach ($n in 'Home', 'Game Library', 'Tools', 'PC Optimizer', 'Settings', 'Language') { $at[$n] = Middle $n }
+$codes = 'windows', 'en', 'pt', 'es', 'ru', 'fr', 'de', 'it', 'pl', 'tr', 'uk', 'nl', 'id', 'zh', 'ja', 'ko'
+foreach ($c in $codes[2..15]) {
+    At $at['Settings'] 1200; At $at['Language'] 500; [Windows.Forms.SendKeys]::SendWait("{HOME}{DOWN $($codes.IndexOf($c))}{ENTER}"); Start-Sleep 1; Shot "$c-settings"
+    At $at['Tools'] 1200; Shot "$c-tools"
+    if ($c -in 'pt', 'es', 'ru', 'de', 'ja') { At $at['Home'] 1500; Shot "$c-home"; At $at['Game Library'] 1500; Shot "$c-library"; At $at['PC Optimizer'] 6000; Shot "$c-optimizer" }
+}
+At $at['Settings'] 1200; At $at['Language'] 500; [Windows.Forms.SendKeys]::SendWait('{HOME}{DOWN}{ENTER}'); Start-Sleep 1; Shot 'en-again'
 }
 if ($Part -in 'all', 'tools') {
 Tool 'Why is it slow?' 9000; Shot 'slow'
@@ -202,7 +226,8 @@ Usage 'RESTING'
 $win.GetCurrentPattern([Windows.Automation.WindowPattern]::Pattern).SetWindowVisualState('Normal'); Start-Sleep 2; Shot 'after-rest'
 Click 'Close' 4000
 if (-not $proc.HasExited) { $failed += 'closing'; Stop-Process -Id $proc.Id }
-"--- app log ---"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 80
+"--- not translated ---"; Get-Content "$data\logs\sleekhub.log" | Select-String 'UNTRANSLATED pt (.*)$' | ForEach-Object { "UNTR $($_.Matches[0].Groups[1].Value)" } | Sort-Object -Unique
+"--- app log ---"; Get-Content "$data\logs\sleekhub.log" | Where-Object { $_ -notmatch 'UNTRANSLATED' } | Select-Object -Last 80
 $sw.Restart(); $again = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data -PassThru; [void]$again.WaitForInputIdle(30000)
 "SECOND START $([int]$sw.ElapsedMilliseconds) ms"; Start-Sleep 2; Stop-Process -Id $again.Id
 # After an update: the new copy waits until the old one is gone, then opens.

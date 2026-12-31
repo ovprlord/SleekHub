@@ -8,7 +8,7 @@ chevron-right chevron-down clock refresh-cw power moon sun box boxes pickaxe ser
 external-link list tag bell database monitor battery-charging app-window minus square copy ellipsis eye eye-off layers user link pin pin-off scroll-text puzzle
 package-plus circle-arrow-up microchip joystick lock key-round square-pen archive archive-restore chart-column dices keyboard list-checks gift share-2 bug maximize-2
 users trophy clapperboard calendar-clock map shirt wifi scale pause layout-grid scissors terminal flag
-crosshair tv calendar-days film clipboard-paste circle-play compass bookmark""".split()
+crosshair tv calendar-days film clipboard-paste circle-play compass bookmark calculator mouse-pointer-click timer move-horizontal""".split()
 def f(e, k, d=0.0): return float(e.get(k, d))
 def n(x): return f"{x:.4g}"
 def shape(e):

@@ -49,7 +49,7 @@ public sealed partial class EpisodePlayer : ContentControl
     {
         Focusable = false;
         _time.SetResourceReference(StyleProperty, "T.Small");
-        var vol = new TextBlock { Text = "Volume", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(16, 0, 8, 0) };
+        var vol = new Words { Text = "Volume", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(16, 0, 8, 0) };
         vol.SetResourceReference(StyleProperty, "T.Small");
         var bar = new DockPanel();
         foreach (var (e, d) in new (FrameworkElement, Dock)[] { (_play, Dock.Left), (_time, Dock.Left), (_full, Dock.Right), (_volume, Dock.Right), (vol, Dock.Right) }) { DockPanel.SetDock(e, d); bar.Children.Add(e); }
