@@ -104,6 +104,17 @@ function Shot([string]$name) {
     }
 }
 
+# Windows' own Open and Save windows take a moment longer on a busy machine, and text typed too early goes nowhere.
+function WaitDialog {
+    $t = [Diagnostics.Stopwatch]::StartNew(); $c = New-Object Windows.Automation.PropertyCondition($auto::ClassNameProperty, '#32770')
+    while ($t.Elapsed.TotalSeconds -lt 30) {
+        $d = $win.FindFirst($scope::Children, $c); if (-not $d) { $d = $auto::RootElement.FindFirst($scope::Children, $c) }
+        if ($d) { "DIALOG '$($d.Current.Name)' after $($t.ElapsedMilliseconds) ms"; Start-Sleep 1; return }
+        Start-Sleep -Milliseconds 100
+    }
+    $script:failed += 'no file window'; 'DIALOG missing'
+}
+
 # The whole screen, for what is not part of SleekHub's window.
 function Full([string]$name) { $keep = $script:win; $script:win = $auto::RootElement; try { Shot $name } finally { $script:win = $keep } }
 
@@ -179,9 +190,9 @@ Click 'Cleanup Center' 1500; Click 'Games' 2500; Shot 'games-size'; Click 'Dupli
 Click 'Move 1 file to the Recycle Bin (2.9 MB)' 1000; Shot 'duplicates-ask'; Click 'Move to Recycle Bin' 3000 -Last; Shot 'duplicates-done'
 "VIDEOS $((Get-ChildItem "$HOME\Videos" -Recurse -File -Name) -join ' | ')"
 $bak = Join-Path ([IO.Path]::GetTempPath()) "ui-$([guid]::NewGuid().ToString('N')).sleekhub"
-Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Save a backup' 2500; [Windows.Forms.SendKeys]::SendWait("$bak{ENTER}"); Start-Sleep 3; Shot 'backup-saved'
+Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Save a backup' 100; WaitDialog; [Windows.Forms.SendKeys]::SendWait("$bak{ENTER}"); Start-Sleep 3; Shot 'backup-saved'
 "BACKUP $(if (Test-Path $bak) { (Get-Item $bak).Length } else { $failed += 'backup file'; 'missing' })"
-Click 'Restore' 2500; [Windows.Forms.SendKeys]::SendWait("$bak{ENTER}"); Start-Sleep 3; Shot 'restore-ask'; Click 'Replace' 3000 -Last; Shot 'restored'
+Click 'Restore' 100; WaitDialog; [Windows.Forms.SendKeys]::SendWait("$bak{ENTER}"); Start-Sleep 3; Shot 'restore-ask'; Click 'Replace' 3000 -Last; Shot 'restored'
 Click 'General' 1000; Click 'Search shortcut' 500; [Windows.Forms.SendKeys]::SendWait('^%j'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('^%j'); Start-Sleep 1; Shot 'shortcut'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1
 [Windows.Forms.SendKeys]::SendWait('^k'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('clean'); Start-Sleep 1; Shot 'search'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2; Shot 'search-went'
 Click 'Home' 2000; Click 'Quick Optimize' 12000; Shot 'quick-optimize'
