@@ -468,8 +468,14 @@ A word about last month when a new one begins.
 A world copied while it is being saved can come out broken.
 保存中にコピーしたワールドは壊れることがあります。
 
+A world was not backed up
+バックアップできなかったワールドがあります
+
 About
 概要
+
+About as much as in {0}
+{0} とほぼ同じ
 
 About SleekHub
 SleekHub について
@@ -482,6 +488,9 @@ About the pack
 
 About the same
 ほぼ同じ
+
+About {0}
+{0} について
 
 About {0} left
 残り約 {0}
@@ -597,8 +606,17 @@ Add to favourites
 Add what is missing
 足りないものを追加
 
+Add {0} {1}
+{0} {1} を追加
+
+Add {0}, which one of these needs
+{0} を追加（どれかに必要）
+
 Added
 追加済み
+
+Added by you
+自分で追加
 
 Added by you or your PC's maker.
 自分または PC メーカーが追加したもの。
@@ -609,8 +627,14 @@ Prism に追加しました
 Added to Prism Launcher next to what is there.
 Prism Launcher の今あるものと並べて追加します。
 
+Added {0}
+{0} を追加しました
+
 Added, but turned off
 追加済み、ただしオフ
+
+Added, version {0}
+追加しました（バージョン {0}）
 
 Adding modpacks…
 Mod パックを追加中…
@@ -621,8 +645,23 @@ Address
 Address copied
 アドレスをコピーしました
 
+Address not found
+アドレスが見つかりません
+
 Adds sleekhub_practice.cfg, so one short command is enough
 sleekhub_practice.cfg を追加し、短いコマンド 1 つで済みます
+
+Advancements
+進捗
+
+Adventure
+冒険
+
+Adventure and RPG
+冒険と RPG
+
+Advertising ID
+広告 ID
 
 Adverts and suggestions, nothing removed
 広告とおすすめ、削除されるものはありません
@@ -635,6 +674,9 @@ After a game closes, show how long you played.
 
 After a time
 一定時間後
+
+After playing
+遊んだ後
 
 After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
 ゲームを閉じると、セーブが変わったフォルダーを探してコピーします。外れることもあるので、結果はゲームの「セーブ」タブで確認できます。自分で設定したものはそのままです。
@@ -681,8 +723,26 @@ All subjects
 All the money, buy anywhere
 お金は最大、どこでも購入
 
+All users
+すべてのユーザー
+
+All {0}
+すべての {0}
+
+All {0} mods are ready for {1}
+{0} 個の Mod すべてが {1} に対応
+
 Also show games that are no longer installed
 アンインストール済みのゲームも表示
+
+Also used by
+ほかで使用中
+
+Also worked:
+こちらも成功：
+
+Also worked: {t}
+こちらも成功：{t}
 
 Always this loud
 いつもこの音量
@@ -702,8 +762,17 @@ An older part of DirectX is missing
 An older Visual C++ is missing
 古い Visual C++ がありません
 
+and {n} more
+ほか {n} 件
+
+AniList sent an unexpected reply.
+AniList から予期しない応答がありました。
+
 Anime page
 アニメのページ
+
+Another game is in the same folder.
+同じフォルダーに別のゲームがあります。
 
 Another installation of yours
 自分の別のインストール
@@ -750,14 +819,23 @@ Applies when you open SleekHub yourself.
 Apply
 適用
 
+Apply these {n} changes?
+この {n} 件の変更を適用しますか？
+
 Apply this change?
 この変更を適用しますか？
+
+Apply {n} changes
+{n} 件の変更を適用
 
 Applying changes…
 変更を適用中…
 
 Apps
 アプリ
+
+Armor, Tools, and Weapons
+防具、道具、武器
 
 As long as this file is here, SleekHub keeps its data in the folder beside it.
 このファイルがある間、SleekHub はデータを隣のフォルダーに保存します。
@@ -768,11 +846,17 @@ Ask your friends for theirs.
 Asked to close…
 終了を依頼しました…
 
+Asking about {0}…
+{0} を問い合わせ中…
+
 Asking GitHub…
 GitHub に確認中…
 
 Asking Modrinth and CurseForge about each mod…
 Modrinth と CurseForge に各 Mod を確認中…
+
+Asking Mojang about this version
+このバージョンを Mojang に確認中
 
 Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
 起動時と 1 日 1 回、GitHub に確認します。「更新」を押すまで何もダウンロードしません。
@@ -780,8 +864,17 @@ Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you 
 Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
 Steam、Epic、GOG、ピンしたサイトに問い合わせます。オフにすると、この PC にある画像だけを使います。
 
+Attack or destroy
+攻撃する/壊す
+
+Automatic
+自動
+
 Average on days played
 遊んだ日の平均
+
+Average {0}, highest {1}
+平均 {0}、最高 {1}
 
 Back
 戻る
@@ -798,11 +891,17 @@ Back up now
 Back up the saves of every game
 全ゲームのセーブをバックアップ
 
+Back up what matters on that drive
+そのドライブの大事なものをバックアップ
+
 Back up worlds after playing
 プレイ後にワールドをバックアップ
 
 Background
 バックグラウンド
+
+Background activity
+バックグラウンドの動作
 
 Background apps
 バックグラウンドアプリ
@@ -813,8 +912,14 @@ Background colour
 Background picture
 背景画像
 
+Background recording
+バックグラウンド録画
+
 Backing up
 バックアップ中
+
+Backing up, {0}%
+バックアップ中、{0}%
 
 Backing up…
 バックアップ中…
@@ -837,6 +942,12 @@ Backup saved
 Backups
 バックアップ
 
+Backups of {0}
+{0} のバックアップ
+
+Balanced
+バランス
+
 Before
 前
 
@@ -845,6 +956,12 @@ Before and after
 
 Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
 管理者権限が必要な変更の前に作成します。Windows では 24 時間に 1 回、システムの保護がオンのときだけです。
+
+Before {0} starts
+{0} の起動前
+
+Belongs to an installed app
+インストール済みアプリのもの
 
 Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
 最新 5 件に加えて、自動分を 1 週間は 1 日 1 件、2 か月は週 1 件残します。容量が増えます。
@@ -867,6 +984,21 @@ Big games you have not touched for months.
 Biggest
 大きい順
 
+Bing Search
+Bing 検索
+
+Biomes
+バイオーム
+
+Blaze rod
+ブレイズロッド
+
+Block of coal
+石炭ブロック
+
+Blocks
+ブロック
+
 Blossom
 花
 
@@ -879,11 +1011,17 @@ Blur
 Both
 両方
 
+Both say {0}, but the files differ
+どちらも {0} ですがファイルが違います
+
 Bots that fight back
 反撃する bot
 
 Bots that stand still
 立っているだけの bot
+
+Brave cache
+Brave のキャッシュ
 
 Break reminder
 休憩のお知らせ
@@ -930,6 +1068,9 @@ Buttons, switches and charts.
 By cable
 有線接続
 
+By cable, varies by {n1} ms
+有線、ばらつき {n1} ms
+
 By time of day
 時間帯で切り替え
 
@@ -939,11 +1080,20 @@ By {0}
 Can be undone
 元に戻せます
 
+Can be undone in the Restore Center
+復元センターで元に戻せます
+
 Cancel
 キャンセル
 
 Cancelled
 キャンセルしました
+
+Cancelled.
+キャンセルしました。
+
+Candy Crush and other King games
+Candy Crush などの King のゲーム
 
 Cannot be undone from SleekHub
 SleekHub からは元に戻せません
@@ -954,6 +1104,15 @@ Cannot tell
 Captures
 録画
 
+Card games with adverts.
+広告付きのカードゲーム。
+
+Cartoon
+アニメ調
+
+Catalog
+カタログ
+
 Categories
 カテゴリ
 
@@ -963,8 +1122,14 @@ Categories, separated by commas
 Category
 カテゴリ
 
+Challenging
+高難度
+
 Change
 変更
+
+Change camera view
+視点の切り替え
 
 Change it
 変更
@@ -984,11 +1149,32 @@ Change the session
 Change your pack, and friends are asked if they want the same.
 パックを変えると、友だちに同じにするか確認が届きます。
 
+Change {0}
+{0} を変更
+
+Change {0} from {1} to {2}
+{0} を {1} から {2} に変更
+
+Change {0}?
+{0} を変更しますか？
+
+Changed
+変更済み
+
+Changed from version {0} to {1}
+バージョン {0} から {1} に変更
+
+Changed, now version {0}
+変更済み、現在 {0}
+
 changelog mods updates release notes
 変更点 Mod 更新 リリースノート
 
 changes timeline installed updated driver new
 変更 履歴 インストール 更新 ドライバー 新着
+
+Chat and meetings.
+チャットと会議。
 
 Check again
 再確認
@@ -1014,6 +1200,9 @@ Check now
 Check prices
 価格を確認
 
+Check the API key in Settings.
+設定で API キーを確認してください。
+
 Check the files in Steam
 Steam でファイルを確認
 
@@ -1035,8 +1224,14 @@ Checking promotions and suggestions…
 Checking the power plan…
 電源プランを確認中…
 
+Checking what {0} needs…
+{0} に必要なものを確認中…
+
 Checking your PC…
 PC を確認中…
+
+Checking {0} of {n1}…
+{0} / {n1} を確認中…
 
 Checking…
 確認中…
@@ -1131,11 +1326,17 @@ Choose the game. SleekHub looks for the usual reasons and changes nothing by its
 Choose the other installation first.
 先にもう一方のインストールを選んでください。
 
+Choose the save folder first.
+先にセーブのフォルダーを選んでください。
+
 Choose where to keep the list
 一覧の保存先を選ぶ
 
 Choose your USB stick or a folder
 USB メモリまたはフォルダーを選ぶ
+
+Cinematic camera
+シネマティックカメラ
 
 Clean
 きれい
@@ -1143,11 +1344,20 @@ Clean
 Clean up
 掃除する
 
+Clean {0}
+{0} を掃除
+
+Cleaning {0}…
+{0} を掃除中…
+
 Cleanup
 クリーンアップ
 
 Cleanup Center
 クリーンアップ
+
+cleanup space disk
+掃除 空き容量 ディスク
 
 Clear
 クリア
@@ -1160,6 +1370,9 @@ Click a picture to open it. Right-click to copy, find or delete it.
 
 Click a sound, or give it keys that work during a game. Playing it again stops it.
 音をクリックするか、ゲーム中に使えるキーを割り当てます。もう一度鳴らすと止まります。
+
+Click here and press a key
+ここをクリックしてキーを押す
 
 Click here and press the keys
 ここをクリックしてキーを押す
@@ -1194,6 +1407,9 @@ Close Counter-Strike first
 Close it afterwards
 終わったら閉じる
 
+Close other programs before playing
+遊ぶ前にほかのプログラムを閉じる
+
 Close Prism Launcher first
 先に Prism Launcher を閉じてください
 
@@ -1209,11 +1425,26 @@ Close them for one try: {0}.
 Close your game first
 先にゲームを閉じてください
 
+Close {0} first
+先に {0} を閉じてください
+
+Closed the connection
+接続が閉じられました
+
+Closed {0}
+{0} を閉じました
+
+Closes a known security weakness.
+既知のセキュリティ上の弱点をふさぎます。
+
 Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
 ウィンドウを閉じても終了せずに隠れるので、プレイ時間は記録され続けます。
 
 Co-op, Story, Finished
 協力、ストーリー、クリア済み
+
+Coal or charcoal
+石炭または木炭
 
 Code copied
 コードをコピーしました
@@ -1242,6 +1473,9 @@ Colours and background
 Colours of the game I played last
 最後に遊んだゲームの色
 
+Combat
+戦闘
+
 Coming next
 近日
 
@@ -1269,6 +1503,9 @@ Compare your month with friends by swapping a small file.
 Compare your pack with a friend's and get what is missing.
 友達のパックと比べて、足りないものを入手します。
 
+Compared with {0}, {1} {2}.
+{0} と比べて {1} {2}。
+
 Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
 1 MB を超えるファイルを名前ではなく中身で比べます。Windows、アプリとそのデータ、ゲームは意図的にコピーを持つため除きます。
 
@@ -1280,6 +1517,9 @@ Compares the way to your router with the way to the internet, so you know which 
 
 Comparing again…
 もう一度比較中…
+
+Comparing, {0}%
+比較中、{0}%
 
 Comparing…
 比較中…
@@ -1296,6 +1536,9 @@ Console
 Continue
 続ける
 
+Continue episode {0}
+第 {0} 話の続き
+
 Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
 リンクが分かれば「続き」で Crunchyroll の該当話を開きます。Netflix には話ごとの公開リンクがないため、作品ページを開きます。
 
@@ -1305,14 +1548,26 @@ Continue opens the show on the service you choose. SleekHub cannot tell whether 
 Continue playing
 続きをプレイ
 
+Continue {1}
+{1} を続ける
+
 Controller
 コントローラー
+
+controller gamepad big picture tv couch
+コントローラー ゲームパッド テレビ ソファ
+
+Controller ready
+コントローラー準備完了
 
 Coordinates, codes or anything you want to find again.
 座標、コードなど、あとで見つけたいもの。
 
 Copied
 コピーしました
+
+Copied {n} to {1}.
+{n} 件を {1} にコピーしました。
 
 Copy
 コピー
@@ -1328,6 +1583,9 @@ Copy code
 
 Copy for Discord
 Discord 用にコピー
+
+Copy from {0}
+{0} からコピー
 
 Copy it here first, for example with a USB drive. Then go through it from top to bottom.
 まず USB メモリなどでここにコピーします。そのあと上から順に進めてください。
@@ -1362,11 +1620,20 @@ Copy what is shown
 Copying and comparing. Big games take a while.
 コピーして照合します。大きなゲームは時間がかかります。
 
+Copying mods and settings
+Mod と設定をコピー中
+
+Copying the modpack, {0}%
+Mod パックをコピー中、{0}%
+
 Copying the modpack…
 modpack をコピー中…
 
 Copying…
 コピー中…
+
+Cosmetic
+見た目
 
 Could not be undone
 元に戻せませんでした
@@ -1374,14 +1641,29 @@ Could not be undone
 Could not check everything
 一部を確認できませんでした
 
+Could not reserve enough space
+十分な領域を確保できませんでした
+
+Could not save:
+保存できませんでした：
+
+Could not save: {t}
+保存できませんでした：{t}
+
 Counted by SleekHub while it was running.
 SleekHub の起動中に数えたものです。
 
 Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
 この PC に Counter-Strike 2 が見つかりません。クロスヘア、練習コマンド、起動オプションは使えます。設定とデモは Steam で入れると表示されます。
 
+covers playtime
+カバー プレイ時間
+
 CPU temperature
 プロセッサの温度
+
+Crash dumps and error reports
+クラッシュダンプとエラーレポート
 
 Crashes
 クラッシュ
@@ -1391,6 +1673,9 @@ Create
 
 Create a restore point first
 先に復元ポイントを作成
+
+Creative
+クリエイティブ
 
 Crosshair code
 クロスヘアコード
@@ -1422,6 +1707,9 @@ CurseForge の無料キーはアプリではなく個人に発行されます。
 CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
 CurseForge はキーのあるアプリにしか答えません。無料で 1 分ほどで取れます。Modrinth はキー不要です。
 
+CurseForge sent an unexpected reply.
+CurseForge から予期しない応答がありました。
+
 Cut or shrink
 切り取り/縮小
 
@@ -1443,6 +1731,9 @@ Dark from
 Dashboard and monitoring
 ホームと監視
 
+Data
+データ
+
 Day by day
 日ごと
 
@@ -1458,8 +1749,20 @@ Days with a game
 Debloater
 Debloater
 
+Debug key
+デバッグキー
+
+Debug screen
+デバッグ画面
+
 Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
 週に遊ぶ時間を決めます。達したら一度だけ知らせ、ゲームを閉じることはありません。
+
+Decoration
+装飾
+
+Default
+既定
 
 Delete
 削除
@@ -1494,8 +1797,29 @@ Delete this server
 Delete {0}?
 {0} を削除しますか？
 
+Delete {n}
+{n} 件を削除
+
+Delete {n} files in {1}
+{1} の {n} ファイルを削除
+
+Description
+説明
+
+Desktop
+デスクトップ
+
+Desktop automation tool.
+デスクトップ自動化ツール。
+
 Details
 詳細
+
+Details are in the log.
+詳細はログにあります。
+
+Did not answer like a Minecraft server
+Minecraft サーバーの応答ではありません
 
 Different games
 遊んだ本数
@@ -1508,6 +1832,15 @@ Difficulty
 
 Dimension
 ディメンション
+
+Discontinued developer dashboard.
+提供終了の開発者用ダッシュボード。
+
+Discontinued maps app.
+提供終了の地図アプリ。
+
+Discord cache
+Discord のキャッシュ
 
 Discord with Nitro
 Discord（Nitro あり）
@@ -1530,11 +1863,26 @@ disk ssd smart wear space forecast
 Dismiss
 閉じる
 
+Display refresh rate
+画面のリフレッシュレート
+
 Display settings
 ディスプレイ設定
 
+Distance
+距離
+
+Do not let {0} run in the background.
+{0} をバックグラウンドで動かさない。
+
 Do not turn off
 電源を切らない
+
+Do not turn off the PC
+PC の電源を切らないでください
+
+Documents
+ドキュメント
 
 Done
 完了
@@ -1557,17 +1905,38 @@ Download covers and website icons
 Download it from its page
 専用ページからダウンロード
 
+Downloaded Maps Manager
+ダウンロードした地図の管理
+
+Downloading the server from
+サーバーのダウンロード元
+
+Downloading {0}…
+{0} をダウンロード中…
+
+Downloading, {n}%
+ダウンロード中、{n}%
+
 Downloads
 ダウンロード
 
 Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
 Mojang と Mod ローダーのサイトからサーバーのファイルをダウンロードします。1 分から数分かかります。
 
+Drag the ends to choose what to keep
+両端をドラッグして残す部分を選ぶ
+
 Drag to move the map, scroll to zoom.
 ドラッグで移動、スクロールで拡大縮小。
 
 Draw fast circles for the report rate, turn the wheel both ways, and press every button.
 素早く円を描いてレポートレートを測り、ホイールを両方向に回し、すべてのボタンを押します。
+
+Dried kelp block
+乾燥した昆布ブロック
+
+Drive
+ドライブ
 
 Drive health
 ドライブの状態
@@ -1578,8 +1947,17 @@ Drive or folder
 Driver
 ドライバー
 
+Driver file
+ドライバーファイル
+
 Drives
 ドライブ
+
+Drop item
+アイテムを捨てる
+
+Duplicate, {0}, {1}
+重複、{0}、{1}
 
 Duplicates
 重複
@@ -1605,6 +1983,15 @@ Easy
 Edit details
 詳細を編集
 
+Edit {0}
+{0} を編集
+
+Education
+教育
+
+Elevated worker failed
+管理者権限の補助が失敗しました
+
 Ember
 残り火
 
@@ -1613,6 +2000,9 @@ Emptied the Recycle Bin
 
 Empty
 空にする
+
+Empty message.
+空のメッセージです。
 
 Empty the Recycle Bin?
 ごみ箱を空にしますか？
@@ -1644,8 +2034,20 @@ End this server?
 Ended
 終了
 
+Ends in 1 hour
+1 時間後に終了
+
+Ends in {n} hours
+{n} 時間後に終了
+
+English
+英語
+
 Enlarged
 拡大中
+
+Enough time to start something new.
+新しいものを始めるのに十分な時間です。
 
 Enter
 入る
@@ -1653,17 +2055,47 @@ Enter
 Enter a web address such as netflix.com.
 netflix.com のようなアドレスを入力してください。
 
+Entities
+エンティティ
+
+Epic Games web cache
+Epic Games の Web キャッシュ
+
+Epic manifest
+Epic マニフェスト
+
 epic steam giveaway deals
 epic steam 無料ゲーム 配布 セール
 
+Episode {0}
+第 {0} 話
+
+Episode {0} is not out yet
+第 {0} 話はまだ公開されていません
+
+Episode {0} watched
+第 {0} 話を視聴済み
+
 Episode {n}
 エピソード {n}
+
+Episode {n} airs {1}
+第 {n} 話は {1} 放送
 
 Episodes
 エピソード
 
 Episodes not loaded yet
 エピソードはまだ読み込まれていません
+
+Equipment
+装備
+
+Error:
+エラー：
+
+Error: {t}
+エラー：{t}
 
 Errors
 エラー
@@ -1722,6 +2154,9 @@ Everything changes as you move it. Nothing here makes text hard to read.
 Everything checked looks fine.
 確認した項目はすべて問題ありません。
 
+Everything else
+その他すべて
+
 Everything here was played in that time, or is a favourite.
 どれもその期間に遊んだか、お気に入りです。
 
@@ -1746,6 +2181,15 @@ Exact changes
 Experience
 経験値
 
+Extra Large
+特大
+
+Fabric sent an unexpected reply.
+Fabric から予期しない応答がありました。
+
+Facebook apps
+Facebook のアプリ
+
 Fade it into the background
 背景になじませる
 
@@ -1761,6 +2205,9 @@ Failed.
 Failing
 故障しかけています
 
+Fantasy
+ファンタジー
+
 Favourite
 お気に入り
 
@@ -1769,6 +2216,24 @@ Favourites
 
 Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
 お気に入りは提案しません。SleekHub は何も削除せず、ランチャーか Windows がアンインストールします。
+
+Feedback Hub
+フィードバック Hub
+
+Fewer legacy parts installed.
+古い部品が減ります。
+
+Fewer notifications.
+通知が減ります。
+
+Fewer personalised promotions.
+パーソナライズされた宣伝が減ります。
+
+Fewer promotions on the lock screen.
+ロック画面の宣伝が減ります。
+
+File Explorer
+エクスプローラー
 
 Files in this folder
 このフォルダーのファイル
@@ -1866,6 +2331,9 @@ Finish the search first
 Finish this one first
 まずこれをクリア
 
+Finish what is open first.
+先に開いているものを終えてください。
+
 Finished
 完了
 
@@ -1874,6 +2342,12 @@ Finished games
 
 Finished, with problems
 完了（問題あり）
+
+Firefox cache
+Firefox のキャッシュ
+
+First shown on {0}
+初放送 {0}
 
 Fix the memory
 メモリを直す
@@ -1890,6 +2364,15 @@ Follow recoil
 Font
 フォント
 
+Food
+食べ物
+
+For modded games
+Mod 入りのゲーム向け
+
+For slow PCs
+低スペック PC 向け
+
 For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
 「続き」にある作品が対象です。SleekHub の起動中、放送時刻を 1 日 2 回 AniList に確認します。
 
@@ -1898,6 +2381,9 @@ For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates 
 
 For when the game crashes and nothing says why
 ゲームが落ちて理由がわからないとき
+
+Forge or NeoForge
+Forge または NeoForge
 
 Forget folder
 フォルダーを忘れる
@@ -1913,6 +2399,9 @@ Found
 
 Found automatically
 自動で検出
+
+Found it: {0}
+見つかりました：{0}
 
 Found on Steam
 Steam で見つかりました
@@ -1932,8 +2421,20 @@ Free space
 Free up space
 空き容量を増やす
 
+Frees up to {0}.
+最大 {0} 空きます。
+
+Frees up to {n}.
+最大 {n} 空きます。
+
+Friend
+友だち
+
 Friend challenge
 友だちチャレンジ
+
+Friend's pack
+友だちのパック
 
 Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
 ボイスチャットで友だちに聞かせるには仮想オーディオケーブルが必要です。そこへ再生し、Discord でマイクに選びます。SleekHub は入れません。
@@ -1943,6 +2444,12 @@ Friends see the names and addresses
 
 friends together common owned multiplayer
 友だち 一緒 共通 マルチプレイ
+
+From "{0}" ({1}) to "{2}" ({3})
+「{0}」（{1}）から「{2}」（{3}）へ
+
+from 1 game
+1 本のゲームから
 
 From level
 開始レベル
@@ -1959,11 +2466,29 @@ From your installed games: what fits the time, what you started and what you wan
 from your pins
 ピンから
 
+From {0}
+{0} から
+
+from {n} games
+{n} 本のゲームから
+
 Full beacon
 最大のビーコン
 
+Full in about 1 week
+約 1 週間でいっぱいに
+
+Full in about {n} weeks
+約 {n} 週間でいっぱいに
+
+Full processor speed when needed.
+必要なときに CPU が最大速度で動きます。
+
 Full screen
 全画面
+
+Full screen (F)
+全画面 (F)
 
 Game
 ゲーム
@@ -1974,11 +2499,20 @@ Game Launcher
 Game Library
 ゲームライブラリ
 
+Game mechanics
+ゲームの仕組み
+
+Game Mode
+ゲーム モード
+
 Game news
 ゲームニュース
 
 Game night
 ゲームナイト
+
+Game recording
+ゲームの録画
 
 Game sessions
 ゲームセッション
@@ -1997,6 +2531,9 @@ Epic と Steam が配布中のゲーム。期間中に受け取ればずっと�
 
 Games marked Finished or Stopped are left out, and so is what you turned down.
 「クリア」「やめた」にしたゲームと、断ったものは出ません。
+
+Games of {0}
+{0} のゲーム
 
 Games you mark as Want to play or Playing show up here.
 「遊びたい」「プレイ中」にしたゲームがここに出ます。
@@ -2031,6 +2568,9 @@ Get
 Get a key
 キーを取得
 
+Get Help
+問い合わせ
+
 Get it
 入手
 
@@ -2055,6 +2595,9 @@ Get the launcher
 Get their skin
 この人のスキンを取得
 
+Get {0}?
+{0} を入手しますか？
+
 Getting ready
 準備中
 
@@ -2070,6 +2613,9 @@ Give the game a name.
 Give the modpack a name.
 modpack に名前を付けてください。
 
+Give {0} {1}?
+{0} に {1} を割り当てますか？
+
 Gives every game its own folder in Videos
 ビデオの中にゲームごとのフォルダーを作ります
 
@@ -2084,6 +2630,9 @@ Go back to the plain look?
 
 Go back to the previous versions?
 前のバージョンに戻しますか？
+
+Go back to the saves from {0}?
+{0} のセーブに戻しますか？
 
 Go back to this
 これに戻す
@@ -2109,6 +2658,9 @@ Gold
 Good to know
 知っておくと便利
 
+Google Chrome cache
+Google Chrome のキャッシュ
+
 Got it
 了解
 
@@ -2123,6 +2675,12 @@ graphics card
 
 Graphics driver
 グラフィックドライバー
+
+graphics driver
+グラフィックドライバー
+
+Graphics settings
+グラフィック設定
 
 Graphite
 グラファイト
@@ -2148,6 +2706,18 @@ Handy extras for your games, Minecraft and this PC.
 Hard
 むずかしい
 
+Hard disk
+ハードディスク
+
+Hardware monitor
+ハードウェア モニター
+
+has it
+持っている
+
+have it
+持っている
+
 Have this show as files? SleekHub plays them, remembers where you stopped and marks them as seen. It cannot show subtitles or switch the sound language, so use your own player for files that need that.
 作品のファイルがあれば再生し、位置を覚え、視聴済みにします。字幕と音声の切り替えはできないので、必要なら自分のプレーヤーを使ってください。
 
@@ -2160,14 +2730,23 @@ Healthy
 Heat warning
 高温の警告
 
+Heavy on the PC
+PC に重い
+
 Held right now
 押しているキー
+
+Hide the interface
+UI を隠す
 
 Hide the numbers
 数値を隠す
 
 Hide them
 隠す
+
+High performance
+高パフォーマンス
 
 Higher risk
 リスク高め
@@ -2178,6 +2757,9 @@ Highest
 Highest at this size
 このサイズでの最高値
 
+Highlight players (spectator)
+プレイヤーを強調表示（観戦）
+
 Home
 ホーム
 
@@ -2186,6 +2768,33 @@ host multiplayer minecraft hosting
 
 Host your world for friends without port forwarding.
 ポート開放なしで友達をワールドに招待します。
+
+Hotbar slot 1
+ホットバー 1
+
+Hotbar slot 2
+ホットバー 2
+
+Hotbar slot 3
+ホットバー 3
+
+Hotbar slot 4
+ホットバー 4
+
+Hotbar slot 5
+ホットバー 5
+
+Hotbar slot 6
+ホットバー 6
+
+Hotbar slot 7
+ホットバー 7
+
+Hotbar slot 8
+ホットバー 8
+
+Hotbar slot 9
+ホットバー 9
 
 hours
 時間
@@ -2268,6 +2877,12 @@ Mod パックのファイルを読み込む
 Import a modpack or instance
 modpack またはインスタンスを読み込む
 
+in 1 day {n1} h
+1 日 {n1} 時間後
+
+in all
+合計
+
 In place
 配置済み
 
@@ -2280,17 +2895,44 @@ In the game's backups
 In use
 使用中
 
+in use
+使用中
+
 In your library
 ライブラリにあります
+
+In {0}: {1} in 1 game
+{0}：1 本で {1}
+
+In {0}: {1} in {n2} games
+{0}：{n2} 本で {1}
+
+in {n} days {n1} h
+{n} 日 {n1} 時間後
+
+in {n} h {n1} min
+{n} 時間 {n1} 分後
+
+in {n} min
+{n} 分後
 
 Include
 含める
 
+Incompatible mods found
+相性の悪い Mod が見つかりました
+
 Install
 インストール
 
+Install "{0}" from Get mods.
+「Mod を探す」から「{0}」を入れてください。
+
 Install a game in any launcher and it appears here by itself. You can also add one by hand.
 どのランチャーで入れてもここに自動で出ます。手動でも追加できます。
+
+Install into {0}?
+{0} にインストールしますか？
 
 Install it
 インストール
@@ -2301,11 +2943,17 @@ Install it and open it once. Then the modpacks have a place to go.
 Install this one yourself
 これは自分で入れてください
 
+Install {n} files
+{n} ファイルをインストール
+
 Installation
 インストール
 
 Installed
 インストール済み
+
+Installed and turned on
+インストールしてオンにしました
 
 Installed by Windows Update
 Windows Update が入れたもの
@@ -2316,8 +2964,26 @@ Installed here
 Installed or last updated on this day
 この日にインストールまたは更新
 
+Installed, version {0}
+インストール済み（{0}）
+
+Instances
+インスタンス
+
+Instances in {0}
+{0} のインスタンス
+
 Internet
 インターネット
+
+Introductory tips for Windows.
+Windows の入門ヒント。
+
+Invalid backup location.
+バックアップ先が正しくありません。
+
+Invalid power plan.
+電源プランが正しくありません。
 
 Invite from a friend
 友達からの招待
@@ -2337,6 +3003,9 @@ It crashed
 It crashed {0}
 クラッシュ：{0}
 
+It crashed {0}: {1}
+クラッシュ {0}：{1}
+
 It did not open
 開きませんでした
 
@@ -2345,6 +3014,9 @@ It does not work
 
 It does work
 機能する
+
+It froze and was closed
+固まって閉じられました
 
 It goes back to what it was, unless you changed it yourself in between.
 途中で自分で変えていなければ、元の値に戻ります。
@@ -2367,6 +3039,12 @@ It has too little memory
 It is a draw so far
 今のところ引き分け
 
+It is in {0}.
+{0} にあります。
+
+It is one of your favourites.
+お気に入りの 1 本です。
+
 It is still open in the background
 まだ裏で開いています
 
@@ -2378,6 +3056,9 @@ It needs the least time of all your unfinished games.
 
 It noted: {0} This mostly means that an older Visual C++ is missing.
 記録：{0} たいていは古い Visual C++ がないという意味です。
+
+It only serves advertising.
+広告のためだけのものです。
 
 It opened and crashed
 開いてから落ちました
@@ -2394,8 +3075,20 @@ It starts with the updates
 It took away or blocked {0}. Look in its history before you allow anything: only allow it when you are sure where the game came from.
 {0} が削除またはブロックされました。許可する前に履歴を確認し、入手元が確かなときだけ許可してください。
 
+It uses Prism's default, normally
+Prism の既定値を使用、通常は
+
+It uses {0} now.
+今は {0} を使っています。
+
+it was changed since the scan
+スキャン後に変わりました
+
 It works
 動いた
+
+It would land outside the installation.
+インストール先の外に置かれてしまいます。
 
 It would write its own copy of this setting back.
 自分が持つこの設定のコピーを書き戻してしまいます。
@@ -2424,11 +3117,17 @@ Its size could not be read.
 Its volume
 その音量
 
+Java did not start.
+Java が起動しませんでした。
+
 Join
 参加
 
 Join with this invite
 この招待で参加
+
+Jump
+ジャンプ
 
 just now
 たった今
@@ -2451,6 +3150,9 @@ Keep older world backups too
 Keep one
 1 つ残す
 
+Keep one and turn the others off.
+1 つ残してほかはオフにしてください。
+
 Keep running in the notification area
 通知領域で動き続ける
 
@@ -2472,11 +3174,17 @@ Key conflicts
 Key removed from this PC.
 キーをこの PC から削除しました。
 
+Key {0}
+キー {0}
+
 keybinds controls minecraft keys clash
 キー 操作 マイクラ 競合
 
 Keyboard
 キーボード
+
+Keyboard test
+キーボードテスト
 
 Keys
 キー
@@ -2492,6 +3200,9 @@ Keys to stop all sounds
 
 Keys, mouse, sound, crosshair and video, as Counter-Strike keeps them on this PC. Handy before you try someone else's, or for more than one way to play.
 Counter-Strike がこの PC に保存しているキー、マウス、音、クロスヘア、映像の設定。他の人の設定を試す前や、使い分けに便利です。
+
+Kitchen sink
+全部入り
 
 lag stutter freeze busy hang
 ラグ カクつき フリーズ 重い
@@ -2520,14 +3231,26 @@ Last 7 days
 Last changed in {0}
 最終変更 {0}
 
+Last day to get it free
+無料で入手できる最終日
+
 Last played
 最後に遊んだ
+
+Last seven days
+この 7 日間
 
 Last year
 昨年
 
 Later
 後で
+
+Latest release
+最新リリース
+
+Latest snapshot
+最新スナップショット
 
 Launch options
 起動オプション
@@ -2544,6 +3267,9 @@ Launch options do not make the game faster. Many lists online promise frames, bu
 Launchers on this PC
 この PC のランチャー
 
+Lava bucket
+溶岩入りバケツ
+
 Leave
 退出
 
@@ -2556,14 +3282,29 @@ Leave everything as it is, so the result is about now.
 Leave full screen
 全画面を終了
 
+Leave full screen (Esc)
+全画面を終了 (Esc)
+
 Leave it without a key
 キーなしのままにする
 
 Leave my modpack as it is
 自分の modpack はそのままにする
 
+Leave out controller support
+コントローラー対応を外す
+
 Left
 左
+
+Left Ctrl
+左 Ctrl
+
+Left mouse
+左クリック
+
+Left out: {0}
+除外：{0}
 
 Left stick
 左スティック
@@ -2574,8 +3315,14 @@ Left to get
 Left trigger
 左トリガー
 
+Left Windows
+左 Windows
+
 Left:
 左:
+
+Left: {t}
+左：{t}
 
 Length
 長さ
@@ -2586,11 +3333,23 @@ Length unknown
 Less time
 時間を減らす
 
+Less time for {0}
+{0} の時間を減らす
+
 Less while minimised or hidden.
 最小化中や隠れているときは減ります。
 
+Level
+レベル
+
+Libraries
+ライブラリ
+
 Library
 ライブラリ
+
+library find
+ライブラリ 検索
 
 LibreHardwareMonitor port
 LibreHardwareMonitor のポート
@@ -2603,6 +3362,12 @@ Light
 
 Light from
 ライトの開始
+
+Light on the PC
+PC に軽い
+
+Lightweight
+軽量
 
 Lime
 ライム
@@ -2631,6 +3396,9 @@ List as a picture
 List heavy background apps first
 重いバックグラウンドアプリを先に表示
 
+List players
+プレイヤー一覧
+
 List saved
 リストを保存しました
 
@@ -2643,11 +3411,17 @@ Little to clean up
 Load again
 もう一度読み込む
 
+Load hotbar
+ホットバーを読み込む
+
 Load more
 さらに読み込む
 
 Loading…
 読み込み中…
+
+Local disk
+ローカル ディスク
 
 Location
 場所
@@ -2688,6 +3462,9 @@ Look it up
 Look now
 今すぐ見る
 
+Looking at 1 mod…
+1 個の Mod を確認中…
+
 Looking at apps, features and settings…
 アプリ、機能、設定を確認中…
 
@@ -2699,6 +3476,9 @@ Looking at what can go along…
 
 Looking at your installations…
 インストールを確認中…
+
+Looking at {n} mods…
+{n} 個の Mod を確認中…
 
 Looking for games on this PC…
 この PC のゲームを探しています…
@@ -2721,6 +3501,12 @@ Looking up the versions…
 Looking up your mods…
 自分の MOD を調べています…
 
+Looking up {0} of {n1}…
+{0} / {n1} を検索中…
+
+Looking up {0}…
+{0} を調べています…
+
 Lost on the way
 途中で失われた分
 
@@ -2729,6 +3515,12 @@ Low disk space
 
 Low risk
 低リスク
+
+Lower the graphics settings
+グラフィック設定を下げる
+
+Lower the texture quality in the game
+ゲーム内のテクスチャ品質を下げる
 
 Made a nice one?
 いいものができましたか？
@@ -2739,14 +3531,23 @@ Made by itself
 Made by you
 自分で作成
 
+Made by you, or before a restore
+自分で作成、または復元の前に作成
+
 Made for players only
 プレーヤー専用
 
 Made from
 作成元
 
+Made from {0} {1}
+{0} {1} から作成
+
 Made on {0}, with {1}, {2} and {3}
 {0} に作成、{1}、{2}、{3} 入り
+
+Magic
+魔法
 
 Main screen
 メイン画面
@@ -2756,6 +3557,9 @@ Make a session
 
 Make a tournament
 大会を作る
+
+Make a {0} copy
+{0} のコピーを作成
 
 Make it
 作成
@@ -2775,11 +3579,17 @@ Make the file
 Make the server
 サーバーを作る
 
+Make {0}?
+{0} を作成しますか？
+
 Makes all of SleekHub smaller or bigger.
 SleekHub 全体を小さく、または大きくします。
 
 Makes one small file. Friends get the same mods, versions and loader. Your worlds, account and logs are never included, and mods that are off are left out.
 小さなファイルを 1 つ作ります。友だちは同じ Mod、バージョン、ローダーになります。ワールド、アカウント、ログは入らず、オフの Mod も除きます。
+
+Makes {0} the active power plan.
+{0} を使用中の電源プランにします。
 
 Making the instance…
 インスタンスを作成中…
@@ -2823,8 +3633,17 @@ Match a friend
 Match the ticked mods
 チェックした MOD をそろえる
 
+Match {0} mods
+{0} の Mod を合わせる
+
+Max
+最大
+
 Maximise
 最大化
+
+McAfee (promotion)
+McAfee（宣伝）
 
 Measure again
 もう一度測定
@@ -2859,11 +3678,20 @@ Measuring…
 Memory
 メモリ
 
+Memory card
+メモリーカード
+
+Memory Compression
+メモリ圧縮
+
 Memory has room
 メモリに余裕があります
 
 Memory in use
 使用中のメモリ
+
+Memory is almost full
+メモリがほぼいっぱいです
 
 Memory is nearly full
 メモリがほぼいっぱいです
@@ -2871,8 +3699,17 @@ Memory is nearly full
 Menu
 メニュー
 
+Microsoft Edge cache
+Microsoft Edge のキャッシュ
+
+Microsoft Teams (personal)
+Microsoft Teams（個人用）
+
 Microsoft's documentation
 Microsoft のドキュメント
+
+Middle mouse
+中クリック
 
 Midnight
 真夜中
@@ -2880,8 +3717,17 @@ Midnight
 Minecraft calculator
 Minecraft 計算機
 
+Minecraft cannot use that key
+Minecraft ではそのキーを使えません
+
+Minecraft for Windows
+Windows 版 Minecraft
+
 Minecraft is starting with the updates
 更新後の Minecraft が起動します
+
+Minecraft ran out of memory
+Minecraft のメモリが足りなくなりました
 
 Minecraft servers on this PC, made from your packs with the official files. They run as long as SleekHub does.
 自分のパックと公式ファイルで作る、この PC の Minecraft サーバー。SleekHub の起動中だけ動きます。
@@ -2898,6 +3744,9 @@ Minecraft のバージョン
 minecraft world overview
 マイクラ ワールド 概要
 
+Minecraft wrote a crash report
+Minecraft がクラッシュレポートを書きました
+
 Minimise
 最小化
 
@@ -2910,8 +3759,17 @@ Missing mods, conflicts, old mods and memory in one check.
 Missing mods, conflicts, old mods, memory and keys in one look. Nothing changes until you press a button.
 不足 Mod、競合、古い Mod、メモリ、キーを一度に確認。ボタンを押すまで何も変わりません。
 
+Missing startup entry name.
+スタートアップ項目の名前がありません。
+
 Mix fair teams or run a small knockout cup.
 公平なチーム分けや小さな勝ち抜き戦に。
+
+Mixed Reality Portal
+Mixed Reality ポータル
+
+Mobs
+モブ
 
 Mod list copied
 MOD リストをコピーしました
@@ -2934,8 +3792,20 @@ Mod の更新
 Modpack health
 Mod パックの診断
 
+Modrinth lists it for players only
+Modrinth ではプレイヤー専用です
+
+Modrinth sent an unexpected reply.
+Modrinth から予期しない応答がありました。
+
 mods same compare sync friend modpack
 Mod 同じ 比較 同期 友だち パック
+
+Mojang does not list Minecraft {0}.
+Mojang の一覧に Minecraft {0} がありません。
+
+Mojang sent an unexpected reply.
+Mojang から予期しない応答がありました。
 
 Monitor
 モニター
@@ -2949,11 +3819,17 @@ Month
 Month by month
 月ごと
 
+More than one copy of {0}
+{0} のコピーが複数あります
+
 More themes
 ほかのテーマ
 
 More time
 時間を増やす
+
+More time for {0}
+{0} の時間を増やす
 
 Most at once
 同時押しの最大
@@ -2982,8 +3858,17 @@ Mouse DPI
 Mouse sensitivity
 マウス感度
 
+Mouse test
+マウステスト
+
 Move
 移動
+
+Move 1 file to the Recycle Bin ({1})
+1 ファイルをごみ箱に移動（{1}）
+
+Move 1 video to the Recycle Bin?
+1 本の動画をごみ箱に移動しますか？
 
 Move it
 移動
@@ -3012,17 +3897,50 @@ Move to Recycle Bin
 Move to the Recycle Bin
 ごみ箱へ移動
 
+Move {0}
+{0} を移動
+
+Move {0} into folders by game?
+{0} をゲームごとのフォルダーに移しますか？
+
+Move {0} to the Recycle Bin?
+{0} をごみ箱に移動しますか？
+
+Move {0} to {1}
+{0} を {1} に移動
+
+Move {n} files to the Recycle Bin ({1})
+{n} ファイルをごみ箱に移動（{1}）
+
+Move {n} videos to the Recycle Bin?
+{n} 本の動画をごみ箱に移動しますか？
+
+Moved {0} to the Recycle Bin
+{0} をごみ箱に移動しました
+
 Moves on to the next episode
 次のエピソードに進む
 
+Movies & TV
+映画 & テレビ
+
 Moving…
 移動中…
+
+Multiplayer
+マルチプレイ
+
+Mute
+ミュート
 
 Muted
 ミュート
 
 Muted in Windows
 Windows でミュート中
+
+My crosshair
+自分のクロスヘア
 
 My crosshairs
 マイクロスヘア
@@ -3038,6 +3956,12 @@ My own picture
 
 My server
 自分のサーバー
+
+My settings
+自分の設定
+
+My {0} in games
+{0} のゲーム記録
 
 Name
 名前
@@ -3069,11 +3993,29 @@ Mod、ゲーム、ウェブページの名前は作者が書いたまま表示�
 Names the program that holds your PC up.
 PC を遅くしているプログラムを教えます。
 
+NBT data has too many entries.
+NBT データの項目が多すぎます。
+
+NBT data is truncated.
+NBT データが途中で切れています。
+
+NBT nesting is too deep.
+NBT の入れ子が深すぎます。
+
+NBT root is not a compound.
+NBT の最上位の型が正しくありません。
+
 Needed by a mod you have
 持っている MOD に必要
 
 Needed by the mod you chose
 選んだ MOD に必要
+
+Needed by {0}.
+{0} に必要です。
+
+netflix add
+netflix 追加
 
 netflix tv shows movies watch list series disney prime
 netflix ドラマ 映画 視聴 リスト disney prime
@@ -3088,6 +4030,9 @@ Neutral
 ニュートラル
 
 Never
+なし
+
+never
 なし
 
 Never played, added {0}
@@ -3110,6 +4055,9 @@ New games
 
 New key
 新しいキー
+
+New key for {0}
+{0} の新しいキー
 
 New modpack
 新しい Mod パック
@@ -3141,6 +4089,9 @@ Newest
 News
 ニュース
 
+News feed app.
+ニュースアプリ。
+
 news patch notes updates steam feed
 ニュース パッチノート 更新 steam
 
@@ -3155,6 +4106,9 @@ Next episode
 
 Next picture
 次の画像
+
+Next track
+次の曲
 
 No active network connection.
 有効なネットワーク接続がありません。
@@ -3176,6 +4130,9 @@ bot なし
 
 No clear trend
 はっきりした傾向なし
+
+No connection
+接続なし
 
 No controller found
 コントローラーが見つかりません
@@ -3210,6 +4167,9 @@ No game
 No game has a profile yet.
 プロファイルのあるゲームはまだありません。
 
+No game without a limit matches "{0}".
+「{0}」に合う上限なしのゲームはありません。
+
 No games found
 ゲームが見つかりません
 
@@ -3225,14 +4185,32 @@ No games match.
 No installed games with a folder of their own were found.
 専用フォルダーのあるインストール済みゲームは見つかりませんでした。
 
+No key
+キーなし
+
 No large temporary files were found.
 大きな一時ファイルはありません。
 
 No limit
 制限なし
 
+No loader
+ローダーなし
+
 No logs yet. They appear after the game has run once.
 まだログはありません。ゲームを一度起動すると表示されます。
+
+No longer installed:
+もうインストールなし：
+
+No longer installed: {t}
+もうインストールなし：{t}
+
+no longer lists
+一覧になし
+
+No longer starts with Windows
+Windows と一緒に起動しなくなりました
 
 No Minecraft installation here has a mod loader with mods in it.
 Mod ローダーと Mod の入った Minecraft がありません。
@@ -3255,6 +4233,9 @@ No missing, duplicate or conflicting mods found.
 No mod loader
 MOD ローダーなし
 
+no mod loader
+Mod ローダーなし
+
 No mods installed
 Mod はありません
 
@@ -3267,11 +4248,17 @@ No more games to suggest
 No more reminders about this one
 これはもう知らせない
 
+No new promotional apps.
+宣伝用アプリが新しく入らなくなります。
+
 No notes.
 説明はありません。
 
 No opponent, goes through
 相手なし、次へ進む
+
+no permission
+権限なし
 
 No pictures match
 一致する画像がありません
@@ -3288,6 +4275,9 @@ No price right now
 No Prism Launcher instances were found. The official launcher keeps this setting under Installations › Edit › More options.
 Prism Launcher のインスタンスがありません。公式ランチャーでは Installations › Edit › More options にあります。
 
+No reading
+値なし
+
 No reading yet
 まだ測定値なし
 
@@ -3299,6 +4289,9 @@ No recordings found
 
 No removed games
 外したゲームはありません
+
+No result was returned for this change.
+この変更の結果が返ってきませんでした。
 
 No router found
 ルーターが見つかりません
@@ -3324,8 +4317,14 @@ No single mod is to blame
 No skins yet
 スキンはまだありません
 
+no sound
+音なし
+
 No sounds yet
 まだ音はありません
+
+No status
+状態なし
 
 No top line (T shape)
 上の線なし（T 型）
@@ -3335,6 +4334,12 @@ No two actions fight over a key here.
 
 No updates found.
 更新は見つかりませんでした。
+
+No Windows restore point:
+Windows の復元ポイントなし：
+
+No Windows restore point: {t}
+Windows の復元ポイントなし：{t}
 
 No worlds yet.
 ワールドはまだありません。
@@ -3372,6 +4377,15 @@ Normal
 Not a CS2 demo, or damaged
 CS2 のデモではないか、壊れています
 
+Not a CurseForge project.
+CurseForge のプロジェクトではありません。
+
+Not a readable WebP picture.
+読み取れる WebP 画像ではありません。
+
+Not a valid package family name.
+パッケージ ファミリ名が正しくありません。
+
 Not added
 追加されていません
 
@@ -3386,6 +4400,12 @@ Not available
 
 Not checked
 未確認
+
+Not copied:
+コピーできず：
+
+Not copied: {t}
+コピーできず：{t}
 
 Not done after all
 結局終わっていませんでした
@@ -3428,6 +4448,9 @@ Not played yet
 
 Not reported
 報告なし
+
+Not reversible: files are deleted
+元に戻せません：ファイルを削除します
 
 Not right now
 今はできません
@@ -3474,8 +4497,14 @@ Nothing else uses this key.
 Nothing finished yet
 まだクリアなし
 
+Nothing for {0} so far. You have {1}.
+{0} 用はまだありません。現在 {1}。
+
 Nothing found that fits.
 合うものが見つかりません。
+
+Nothing found{0}
+見つかりません{0}
 
 Nothing has changed.
 変更はありません。
@@ -3485,6 +4514,9 @@ Nothing has to be downloaded.
 
 Nothing here
 何もありません
+
+Nothing here fits {0}.
+{0} に合うものがありません。
 
 Nothing here needs attention. Optional services are on demand already, the power plan is fine and there is little to clean.
 対応が必要なものはありません。任意のサービスは必要時のみ、電源プランも問題なく、掃除するものもわずかです。
@@ -3516,6 +4548,9 @@ Nothing makes a sound now
 Nothing matches.
 見つかりません。
 
+Nothing needs these files any more.
+もう使われていないファイルです。
+
 Nothing new to copy
 新しくコピーするものはありません
 
@@ -3537,8 +4572,14 @@ Nothing planned
 Nothing played
 プレイなし
 
+Nothing played in {0} yet.
+{0} はまだ遊んでいません。
+
 Nothing played this week yet.
 今週はまだ遊んでいません。
+
+Nothing popular on {0} this season
+今期 {0} の人気作はありません
 
 Nothing recorded in this time
 この期間の記録はありません
@@ -3618,6 +4659,27 @@ Number of items
 Number of teams
 チーム数
 
+Numpad *
+テンキー *
+
+Numpad +
+テンキー +
+
+Numpad -
+テンキー -
+
+Numpad .
+テンキー .
+
+Numpad Enter
+テンキー Enter
+
+of an unknown version
+バージョン不明
+
+of {0}
+/ {0}
+
 Off
 オフ
 
@@ -3627,14 +4689,32 @@ Off by default. SleekHub opens quietly in the notification area.
 Off means only full releases, unless a mod has nothing else.
 オフなら正式版だけを使います。ほかにない Mod は例外です。
 
+Off now, with {0}, which needs it.
+オフにしました。これが必要な {0} もオフです。
+
 Off, but possible
 オフ（オンにできます）
 
 Offer beta and alpha versions
 ベータ版とアルファ版も表示
 
+Offline
+オフライン
+
+Offset
+ずれ
+
 Ok
 OK
+
+Old 3D printing app.
+古い 3D 印刷アプリ。
+
+Old contacts app.
+古い連絡先アプリ。
+
+older version
+古いバージョン
 
 Olive
 オリーブ
@@ -3648,11 +4728,20 @@ On a break
 On top of what the game itself uses, if you play on this PC too
 この PC でも遊ぶ場合、ゲーム自体の分に加えて必要です
 
+on {0}
+{0} で
+
+On {d}
+{d}
+
 One a day for a week, one a week for two months.
 1 週間は 1 日 1 件、2 か月は週 1 件。
 
 One button opens your game, your voice chat and your music, and sets the volume. It goes back when you stop playing.
 ボタン 1 つでゲーム、ボイスチャット、音楽を開き、音量も合わせます。終わると元に戻ります。
+
+One click
+ワンクリック
 
 One copy stays
 1 つは残ります
@@ -3674,6 +4763,9 @@ One thing stops it
 
 One year
 1 年
+
+Only .exe files can be launched.
+起動できるのは .exe ファイルだけです。
 
 Only adds what the other one does not have. Nothing there is overwritten.
 相手にないものだけを追加し、上書きはしません。
@@ -3704,6 +4796,9 @@ Only players I allow can join (whitelist)
 
 Only promotions
 広告のみ
+
+Only secure web pages are opened.
+開けるのは安全な Web ページだけです。
 
 Only send pictures you made yourself or may share.
 自分で作った画像か、共有してよい画像だけを送ってください。
@@ -3753,8 +4848,14 @@ Open again now
 Open both
 両方を開く
 
+Open chat
+チャットを開く
+
 Open Cleanup
 クリーンアップを開く
+
+Open command
+コマンドを開く
 
 Open folder
 フォルダーを開く
@@ -3813,6 +4914,12 @@ Open notes
 Open on
 最初に開くページ
 
+Open on {0}
+{0} で開く
+
+Open or close inventory
+インベントリの開閉
+
 Open page
 ページを開く
 
@@ -3833,6 +4940,9 @@ SleekHub を開く
 
 Open Task Manager
 タスク マネージャーを開く
+
+Open the console at the start
+起動時にコンソールを開く
 
 Open the file
 ファイルを開く
@@ -3879,11 +4989,23 @@ Open your friends' months
 Open your launchers at a set time so games update.
 決まった時間にランチャーを開き、ゲームを更新します。
 
+Open {0}
+{0} を開く
+
+Open {0} in your browser
+ブラウザーで {0} を開く
+
 Opening the backup…
 バックアップを開いています…
 
 Opening the new version…
 新しいバージョンを開いています…
+
+Opening {0}
+{0} を開いています
+
+Opening {0} so your games can update.
+ゲームを更新するため {0} を開いています。
 
 Opening…
 開いています…
@@ -3924,6 +5046,9 @@ Optional pages
 Optional services
 任意のサービス
 
+Optional Windows features
+Windows のオプション機能
+
 or another of yours
 または自分の別の名前
 
@@ -3939,26 +5064,53 @@ Orange
 Other
 その他
 
+Other captures
+その他のキャプチャ
+
 Other games Windows knows about
 Windows が知っているほかのゲーム
+
+Other Steam games
+その他の Steam ゲーム
+
+Other videos
+その他の動画
 
 Outline
 縁取り
 
+Outlook (new)
+Outlook（新）
+
 Output
 出力
+
+Outside the cleanup folder.
+掃除するフォルダーの外です。
 
 Over Wi-Fi
 Wi-Fi 接続
 
+Over Wi-Fi, varies by {n1} ms
+Wi-Fi、ばらつき {n1} ms
+
 Overview
 概要
+
+Overworld
+オーバーワールド
 
 Overworld to Nether
 オーバーワールドからネザー
 
 Pack memory
 パックのメモリ
+
+Package
+パッケージ
+
+Packages
+パッケージ
 
 Packing your library…
 ライブラリをまとめています…
@@ -3974,6 +5126,12 @@ Page
 
 Paper
 紙
+
+Part of a game
+ゲームの一部
+
+Part of Windows
+Windows の一部
 
 Passwords and logins are not in the file. Your CurseForge key is tied to this Windows account, so type it in again on the new PC.
 パスワードやログインは含みません。CurseForge のキーはこの Windows アカウント専用なので、新しい PC で入れ直してください。
@@ -3999,6 +5157,12 @@ Steam の General › Launch options に貼ってください。Steam がメモ�
 Paste your API key
 API キーを貼り付け
 
+Pause
+一時停止
+
+Pause stream
+配信を一時停止
+
 Pause while hidden
 隠れている間は一時停止
 
@@ -4008,14 +5172,23 @@ PC 最適化
 Peaceful
 ピースフル
 
+People
+People
+
 Per day
 1 日あたり
 
 Per game: power plan, and a look at heavy background apps before it starts.
 ゲームごとに電源プランと、起動前に重い常駐アプリの確認。
 
+Performance
+パフォーマンス
+
 Performance Monitor
 パフォーマンス
+
+Photo Realistic
+写真のようにリアル
 
 Pick a day and see the world as it was. Going back adds the old world next to yours.
 日を選ぶとその時のワールドが見られます。戻すと、今のワールドの隣に追加されます。
@@ -4023,11 +5196,17 @@ Pick a day and see the world as it was. Going back adds the old world next to yo
 Pick a game for me
 ゲームを選んでもらう
 
+Pick block
+ブロック選択
+
 Pick for me
 おまかせで選ぶ
 
 Pick for us
 おまかせで選ぶ
+
+Pick on hotbar (spectator)
+ホットバーで選択（観戦）
 
 Pick one of your modpacks and SleekHub makes a matching server from it: right version, right loader, and without the mods that only work for players.
 パックを選ぶと、同じバージョンとローダーでサーバーを作ります。プレイヤー側専用の Mod は除きます。
@@ -4043,6 +5222,9 @@ Picture
 
 Picture saved
 画像を保存しました
+
+Picture too large.
+画像が大きすぎます。
 
 Pictures taken with Steam, the Xbox Game Bar or your graphics card's recorder. Right-click one to copy, find or delete it.
 Steam、Xbox Game Bar、グラフィックカードの録画ソフトで撮った画像。右クリックでコピー、場所の表示、削除。
@@ -4080,8 +5262,14 @@ Places
 Plain look
 シンプルな見た目
 
+Plain Minecraft
+素の Minecraft
+
 Plain Minecraft, no mods
 普通の Minecraft、MOD なし
+
+Planks or logs
+板材または原木
 
 Planned
 見る予定
@@ -4110,6 +5298,12 @@ Play sounds with a key, also through a virtual cable.
 Play together
 一緒に遊ぶ
 
+Play {0}
+{0} をプレイ
+
+Playable, not perfect
+遊べますが完ぺきではありません
+
 Played
 プレイ済み
 
@@ -4119,11 +5313,17 @@ Played this week
 Played {0}
 プレイ時間 {0}
 
+Player
+プレイヤー
+
 Player's name
 プレイヤー名
 
 Players
 プレイヤー
+
+Playing
+プレイ中
 
 Playing now
 プレイ中
@@ -4134,6 +5334,9 @@ Playing with friends
 Playing without mods? Sleek Host also works as a window of its own, for joining and for sharing.
 Mod なしで遊ぶ場合も、Sleek Host は単独のウィンドウとして参加と共有に使えます。
 
+Plays video files and purchased films.
+動画ファイルと購入した映画を再生します。
+
 Playtime
 プレイ時間
 
@@ -4143,17 +5346,32 @@ Playtime tracking is off
 Plug one in or turn it on, and it appears here by itself. Windows shows Xbox-style controllers this way. A PlayStation or Switch controller usually only appears if a program such as Steam presents it as one.
 つなぐか電源を入れると自動で出ます。Windows では Xbox 型として見えるものが対象です。PlayStation や Switch のものは、Steam などが変換したときだけ出るのがふつうです。
 
+Popular this season, {0}
+今期の人気、{0}
+
 Port
 ポート
 
 Portal coordinates, stacks, levels, fuel and beacons.
 ポータル座標、スタック、レベル、燃料、ビーコン。
 
+Position
+位置
+
+Power
+電源
+
 Power plan
 電源プラン
 
 Power plan while playing
 プレイ中の電源プラン
+
+Power saver
+省電力
+
+Power saver is active
+省電力モードがオンです
 
 Power saver is on
 省電力がオンです
@@ -4163,6 +5381,21 @@ Practice
 
 Practice file added
 練習ファイルを追加しました
+
+Preinstalled apps
+プリインストールアプリ
+
+Preinstalled promotional app.
+プリインストールの宣伝用アプリ。
+
+Preinstalled promotional game.
+プリインストールの宣伝用ゲーム。
+
+Prepares models for 3D printing.
+3D 印刷用のモデルを準備します。
+
+Press a key
+キーを押してください
 
 Press Change drive
 「ドライブの変更」を押す
@@ -4191,6 +5424,9 @@ Previous (left arrow)
 Previous picture
 前の画像
 
+Previous track
+前の曲
+
 Previous versions are back
 前のバージョンに戻りました
 
@@ -4202,6 +5438,9 @@ price sale steam want discount
 
 Prices come straight from Steam. No account needed.
 価格は Steam から直接取得します。アカウントは不要です。
+
+prism curseforge key modrinth backup
+prism curseforge キー modrinth バックアップ
 
 Prism Launcher is not here yet
 Prism Launcher がまだありません
@@ -4215,6 +5454,9 @@ Prism のパックは Prism 側で更新します。ウィンドウで Edit を�
 Prism's default
 Prism の既定
 
+Prism's version list
+Prism のバージョン一覧
+
 Probably part of it
 原因の一部と思われます
 
@@ -4226,6 +5468,9 @@ Processor while idle
 
 Profile
 プロフィール
+
+Profiles
+プロファイル
 
 Program
 プログラム
@@ -4254,8 +5499,23 @@ Programs that some games do not like are open
 Progress changed
 進み具合を変更しました
 
+Promotional LinkedIn shortcut.
+LinkedIn の宣伝用ショートカット。
+
 Promotions
 広告
+
+Promotions and suggestions
+宣伝とおすすめ
+
+Properties
+プロパティ
+
+protected folder
+保護されたフォルダー
+
+Push to talk
+プッシュ トゥ トーク
 
 Put back
 戻す
@@ -4290,8 +5550,17 @@ Putting back saves…
 Quarter-finals
 準々決勝
 
+Quests
+クエスト
+
+Quick actions
+クイック操作
+
 Quick Optimize
 クイック最適化
+
+Quilt sent an unexpected reply.
+Quilt から予期しない応答がありました。
 
 Quit
 終了
@@ -4299,8 +5568,14 @@ Quit
 ram allocate minecraft prism java
 メモリ 割り当て マイクラ prism java
 
+random surprise choose
+ランダム おまかせ 選ぶ
+
 Reached
 獲得済み
+
+Reached, {0} over
+到達、{0} 超過
 
 Reaction field
 反応エリア
@@ -4350,11 +5625,17 @@ Reads sensors half as often, turns off animation, keeps fewer pictures in memory
 Ready
 準備完了
 
+Ready for online games
+オンラインゲームの準備完了
+
 Ready to play
 プレイできます
 
 Real size
 実際のサイズ
+
+Realistic
+リアル
 
 Recent
 最近
@@ -4398,6 +5679,9 @@ Refresh rate now
 Refresh rate of your monitor, only if fullscreen picks a lower one. Leave it empty otherwise.
 画面のリフレッシュレート。全画面で低くなるときだけ入れ、ふだんは空のままに。
 
+Registry
+レジストリ
+
 Reinstall
 再インストール
 
@@ -4406,6 +5690,9 @@ Reload
 
 Remind me
 知らせる
+
+Remote Registry
+リモート レジストリ
 
 Remove
 削除
@@ -4416,17 +5703,38 @@ Remove from favourites
 Remove from SleekHub
 SleekHub から削除
 
+Remove from {0}
+{0} から外す
+
 Remove key
 キーを削除
 
 Remove or switch off what you do not use. Defender, Firewall, Windows Update, the Store and drivers are never offered.
 使わないものを削除またはオフに。Defender、ファイアウォール、Windows Update、ストア、ドライバーは対象になりません。
 
+Remove Sleek Host from {0}?
+{0} から Sleek Host を外しますか？
+
+Remove the limit for {0}
+{0} の上限をなくす
+
 Remove this limit
 この制限を削除
 
+Remove {0} from SleekHub?
+SleekHub から {0} を外しますか？
+
+Remove {0}?
+{0} を削除しますか？
+
+Removed
+削除しました
+
 Removed games
 削除したゲーム
+
+Removed, was version {0}
+削除済み（{0} でした）
 
 Removing the copy…
 コピーを削除中…
@@ -4434,11 +5742,17 @@ Removing the copy…
 Rename
 名前を変更
 
+Rename {0}
+{0} の名前を変更
+
 Replace
 置き換える
 
 Replace what SleekHub knows with this backup?
 SleekHub のデータをこのバックアップで置き換えますか？
+
+Report a problem
+問題を報告
 
 Reports a second
 1 秒あたりのレポート
@@ -4473,6 +5787,9 @@ Restoring
 Restoring…
 復元中…
 
+Retail Demo Service
+店頭デモ サービス
+
 Reversible
 元に戻せる
 
@@ -4488,14 +5805,26 @@ review recap wrapped stats
 Right
 右
 
+Right Ctrl
+右 Ctrl
+
+Right mouse
+右クリック
+
 Right stick
 右スティック
 
 Right trigger
 右トリガー
 
+Right Windows
+右 Windows
+
 Right:
 右:
+
+Right: {t}
+右：{t}
 
 Room for years
 何年分もの余裕
@@ -4503,11 +5832,17 @@ Room for years
 Rose
 ローズ
 
+Round {n}
+ラウンド {n}
+
 Rounds of an hour
 1 時間のラウンド
 
 Run
 実行
+
+Run autoexec.cfg at the start
+起動時に autoexec.cfg を実行
 
 Running
 動作中
@@ -4515,8 +5850,23 @@ Running
 Running programs
 実行中のプログラム
 
+Running since {0}
+{0} から稼働中
+
+Running, 1 player
+稼働中、1 人
+
 Running, nobody on it
 動作中、誰もいません
+
+Running, {n} players
+稼働中、{n} 人
+
+Runs as fast as it can at this size
+この解像度での最高速度です
+
+Runs at {0} Hz and could do {1} Hz
+{0} Hz で動作中、{1} Hz まで可能
 
 Safety
 安全
@@ -4548,11 +5898,17 @@ SleekHub のバックアップを保存
 Save as a picture
 画像として保存
 
+Save changes to {0}
+変更を {0} に保存
+
 Save everything for the new PC
 新しい PC 用にすべて保存
 
 Save folder
 セーブフォルダー
+
+Save hotbar
+ホットバーを保存
 
 Save link
 リンクを保存
@@ -4608,11 +5964,32 @@ Saved
 Saved as you change it. SleekHub never changes the game's own files or settings.
 変えるとすぐ保存されます。ゲームのファイルや設定は変えません。
 
+Saved as {0} ({1}).
+{0} として保存しました（{1}）。
+
+Saved by itself
+自動で保存
+
+Saved by itself {1}, 1 file
+自動保存 {1}、1 ファイル
+
+Saved by itself {1}, {n2} files
+自動保存 {1}、{n2} ファイル
+
+Saved {1}, 1 file
+{1} を保存、1 ファイル
+
+Saved {1}, {n2} files
+保存 {1}、{n2} ファイル
+
 Saved. It counts from the next start
 保存しました。次回起動から有効です
 
 Saves
 セーブ
+
+Saves a few seconds at the start.
+起動が数秒速くなります。
 
 saves and settings
 セーブと設定
@@ -4655,6 +6032,9 @@ Scans and explains. Nothing changes until you confirm.
 
 Screen check
 画面のチェック
+
+Screen {n}
+画面 {n}
 
 Screenshot copied
 スクリーンショットをコピーしました
@@ -4706,6 +6086,12 @@ Season
 
 Season seen
 シーズンを視聴済み
+
+Season {0}
+シーズン {0}
+
+season {0}, episode {1}
+シーズン {0} 第 {1} 話
 
 Security software and drivers are shown but locked. Stopping an app here does not uninstall it.
 セキュリティソフトとドライバーは表示だけで変更できません。ここで止めてもアンインストールはされません。
@@ -4788,6 +6174,9 @@ Select older than 30 days
 Semi-finals
 準決勝
 
+Semi-realistic
+ややリアル
+
 Send
 送信
 
@@ -4803,11 +6192,17 @@ Send it in, and it can be here for everybody. A person looks at each one first.
 Send the file to your friends. It holds your name, your hours and your five most played games.
 ファイルを友だちに送ってください。名前、時間、よく遊んだ 5 本が入っています。
 
+Sends feedback to Microsoft.
+Microsoft にフィードバックを送ります。
+
 Sensitivity
 感度
 
 Sensors
 センサー
+
+sensors temperature dashboard
+センサー 温度 ダッシュボード
 
 Series
 ドラマ
@@ -4818,11 +6213,20 @@ Server list
 Server maker
 サーバー作成
 
+Server tools
+サーバー用ツール
+
+Server Utility
+サーバーユーティリティ
+
 Servers
 サーバー
 
 Services
 サービス
+
+Services may only be set to Manual.
+サービスは「手動」にしか設定できません。
 
 Session summaries
 セッションのまとめ
@@ -4835,6 +6239,9 @@ Set a limit
 
 Set a limit for all games
 全ゲームに上限を設定
+
+Set a limit for {0}
+{0} の上限を設定
 
 Set in Steam now
 今 Steam で設定中
@@ -4854,6 +6261,12 @@ PC の音量を決める
 Set these in Windows
 Windows で設定するもの
 
+Set to {0}
+{0} に設定しました
+
+Set to {0}, the same as {1}.
+{1} と同じ {0} に設定しました。
+
 Set up a game
 ゲームを設定
 
@@ -4869,6 +6282,9 @@ Settings did not open
 Settings saved
 設定を保存しました
 
+Settings: {0}
+設定：{0}
+
 Shaders
 シェーダー
 
@@ -4883,6 +6299,9 @@ Share this modpack
 
 Share your game list
 自分のゲームリストを共有
+
+shared key
+重複キー
 
 Shared modpack
 共有パック
@@ -4938,6 +6357,9 @@ Show others
 Show removed games
 削除したゲームを表示
 
+Show stream commercials
+配信の広告を表示
+
 Show the file
 ファイルを表示
 
@@ -4952,6 +6374,15 @@ Show the numbers
 
 Show them
 表示する
+
+Showing the {n} largest
+大きいもの {n} 件を表示
+
+Showing what fits {0}
+{0} に合うものを表示中
+
+Shows less than its full {0} × {1}
+本来の {0} × {1} より小さい表示です
 
 Shows the flight path and a small picture of where it lands.
 軌道と、落ちる場所の小さな画像を表示します。
@@ -4971,6 +6402,12 @@ Shut down
 Shut down or sleep after a time, a download or your game.
 時間、ダウンロード、ゲームの後に電源を切るかスリープします。
 
+Simple
+シンプル
+
+since the last look
+前回から
+
 Single games
 ゲームごと
 
@@ -4986,14 +6423,26 @@ Size
 Skins
 スキン
 
+Skip the intro video
+オープニング動画を飛ばす
+
 Sky
 空
 
 Sky background
 空の背景
 
+Skype has been shut down.
+Skype は終了しました。
+
 Slate
 スレート
+
+Sleek Host did not open.
+Sleek Host が開きませんでした。
+
+Sleek Host was added
+Sleek Host を追加しました
 
 Sleek Host was not added
 Sleek Host は追加されませんでした
@@ -5007,8 +6456,14 @@ sleek host ワールド 友だち 招待 マルチプレイ lan
 SleekHub asks Windows for a restore point first, and saves each original setting.
 まず Windows に復元ポイントを頼み、元の設定をすべて保存します。
 
+SleekHub cannot make {0} servers.
+SleekHub では {0} サーバーを作れません。
+
 SleekHub cannot tell whether it started
 起動したかどうか SleekHub にはわかりません
+
+SleekHub changes
+SleekHub の変更
 
 SleekHub copies the modpack without its worlds, updates the copy and starts it. Your own modpack is only updated once you have seen that it works.
 ワールドを除いてパックをコピーし、コピーを更新して起動します。動くと確かめてから本物を更新します。
@@ -5022,6 +6477,9 @@ SleekHub が開き直せませんでした
 SleekHub does not know where this game keeps its saves. Many games leave them on the PC or keep them online, but not all do.
 このゲームのセーブの場所が分かりません。PC やオンラインに残るゲームが多いですが、すべてではありません。
 
+SleekHub does not open {0}: links.
+SleekHub は {0}: リンクを開きません。
+
 SleekHub downloads the pack and Prism Launcher installs it as a new instance.
 SleekHub がダウンロードし、Prism Launcher が新しいインスタンスとして入れます。
 
@@ -5033,6 +6491,9 @@ SleekHub has not seen you play lately, so it gives no dates.
 
 SleekHub has to stay open, resting in the notification area is enough. No program is forced to close, so one with unsaved work can keep the PC on. Only Steam says when its downloads are done, and a paused download counts as not done.
 SleekHub は開いたままに（通知領域で可）。強制終了はしないので、未保存の作業があると電源が切れないことがあります。ダウンロード完了が分かるのは Steam だけで、一時停止中は未完了と見なします。
+
+SleekHub is now version {0}
+SleekHub はバージョン {0} になりました
 
 SleekHub is on your stick
 SleekHub を USB メモリに入れました
@@ -5064,8 +6525,14 @@ SleekHub reads the program file, the drive and what Windows noted. It cannot see
 SleekHub sets a remembered volume once, when the program first makes a sound. If you change it afterwards, yours stays.
 覚えた音量は、最初に音が出たときに一度だけ設定します。あとで変えたらそのままです。
 
+SleekHub shortcuts
+SleekHub のショートカット
+
 SleekHub updates
 SleekHub の更新
+
+SleekHub video
+SleekHub の動画
 
 SleekHub was not copied
 SleekHub はコピーされませんでした
@@ -5082,6 +6549,9 @@ SleekHub works with codes and your own files, and never touches the running game
 SleekHub writes it again whenever your mods change. Give friends a link to the file.
 Mod が変わるたびに書き直します。友だちにファイルへのリンクを渡してください。
 
+SleekHub {0} is available
+SleekHub {0} があります
+
 SleekHub's own
 SleekHub の色
 
@@ -5097,6 +6567,9 @@ SleekHub のサイトの応答に時間がかかりすぎました。
 Sleep
 スリープ
 
+Slow to respond
+応答が遅い
+
 Slower uses less processor time.
 遅いほどプロセッサの負荷が減ります。
 
@@ -5109,14 +6582,32 @@ Small
 SmartScreen can hold it back without a message. If you trust where it came from, tick Unblock under Properties.
 SmartScreen がメッセージなしで止めることがあります。入手元を信頼できるなら、プロパティで「許可する」にチェックしてください。
 
+SMB 1.0 file sharing
+SMB 1.0 ファイル共有
+
+Sneak
+スニーク
+
 So your own grenades do not end the round.
 自分のグレネードでラウンドが終わらないように。
+
+Social interactions
+ソーシャル
+
+Some checks could not run:
+実行できなかった確認：
+
+Some checks could not run: {t}
+実行できなかった確認：{t}
 
 Some files could not be put back
 一部のファイルを戻せませんでした
 
 Some games close without telling Windows anything. Those cannot show up here.
 Windows に何も伝えず終わるゲームもあり、それはここに出ません。
+
+Some of what you send gets lost
+送ったデータの一部が失われています
 
 Some trade-offs
 欠点もあります
@@ -5126,6 +6617,12 @@ Windows で次の設定になっています：{0}。新しいゲームはこれ
 
 Something went wrong
 問題が発生しました
+
+Something went wrong with the graphics
+グラフィックで問題が起きました
+
+Something went wrong with the sound
+音で問題が起きました
 
 Sort by
 並べ替え
@@ -5142,11 +6639,26 @@ Sort recordings by game, cut them and shrink them to fit Discord.
 Soundboard
 サウンドボード
 
+Source code
+ソースコード
+
 Space
 容量
 
 Space in use, day by day
 日ごとの使用容量
+
+Spawn
+スポーン地点
+
+Spectator
+スペクテイター
+
+Spectator effects
+観戦者の発光表示
+
+Sprint
+ダッシュ
 
 Stacks and fuel
 スタックと燃料
@@ -5172,8 +6684,14 @@ Start episode 1
 Start from one of these
 ここから 1 つ選んで始める
 
+Start it
+起動する
+
 Start minimised
 最小化して起動
+
+Start or stop stream
+配信の開始/停止
 
 Start over
 最初から
@@ -5196,14 +6714,26 @@ Start watching
 Start with Windows
 Windows と一緒に起動
 
+Start {1}
+{1} を起動
+
 Starting
 起動中
 
 Starting the copy…
 コピーを起動中…
 
+Starting {0}
+{0} を起動中
+
 Starting…
 起動中…
+
+Starts automatically
+自動で起動
+
+Starts automatically, running now
+自動で起動、現在動作中
 
 Starts with
 一緒に起動
@@ -5211,11 +6741,23 @@ Starts with
 Starts with Windows
 Windows と一緒に起動
 
+Starts with Windows ({0})
+Windows と一緒に起動（{0}）
+
+Starts with Windows now
+Windows と一緒に起動するようになりました
+
 Startup
 スタートアップ
 
 Startup apps
 スタートアップアプリ
+
+Startup folder
+スタートアップ フォルダー
+
+Startup folder (all users)
+スタートアップ フォルダー（全員）
 
 Static
 固定
@@ -5226,14 +6768,29 @@ Static quadrant
 Static square
 固定の四角
 
+stats statistics hours history
+統計 時間 履歴
+
 Status
 状態
 
 Steam account
 Steam アカウント
 
+Steam account {0}
+Steam アカウント {0}
+
 Steam did not open
 Steam が開きませんでした
+
+Steam found nothing for "{0}".
+Steam で「{0}」は見つかりませんでした。
+
+Steam game
+Steam ゲーム
+
+Steam web cache
+Steam の Web キャッシュ
 
 Stick drift
 スティックのドリフト
@@ -5243,6 +6800,9 @@ Still running
 
 Still running from before
 前からまだ動作中
+
+Still working
+処理中です
 
 Stop
 停止
@@ -5265,14 +6825,23 @@ Stop the server first
 Stop the server?
 サーバーを停止しますか？
 
+Stop your Minecraft server first.
+先に Minecraft サーバーを止めてください。
+
 Stopped
 停止
+
+stopped at {d}
+{d} で停止
 
 Stopped by an error.
 エラーで停止しました。
 
 Stopped by you
 自分で停止したもの
+
+Stopped by you {0}
+自分で停止 {0}
 
 Stopped early
 途中で停止
@@ -5286,8 +6855,14 @@ Stopped. Nothing was left behind.
 Stopping
 停止中
 
+Stopping your server
+サーバーを停止しています
+
 Stops reading sensors when the window is not visible.
 ウィンドウが見えない間はセンサーを読みません。
+
+Stops Windows showing tips and tricks.
+Windows のヒント表示を止めます。
 
 Storage
 ストレージ
@@ -5310,8 +6885,20 @@ Store apps in the background
 Store apps that may run while closed.
 閉じていても動けるストアアプリ。
 
+Store apps that start with Windows
+Windows と一緒に起動する Store アプリ
+
 Store apps, in Windows Settings
 ストアアプリ（Windows の設定内）
+
+Store pages. Games are not affected.
+ストアのページです。ゲームに影響はありません。
+
+Strafe left
+左に移動
+
+Strafe right
+右に移動
 
 Streaming services do not share what you watched with other apps, so press Watched after an episode.
 配信サービスは視聴履歴を他のアプリに渡さないので、見終えたら「視聴済み」を押してください。
@@ -5322,8 +6909,14 @@ Strength
 Strong
 強
 
+Structures
+構造物
+
 Style
 スタイル
+
+Style {0}, from the code
+スタイル {0}（コードより）
 
 Subject
 テーマ
@@ -5334,11 +6927,23 @@ Such as Evening with friends
 Surface
 表面
 
+Survival
+サバイバル
+
+Swap item with offhand
+オフハンドと持ち替え
+
 Switch
 切り替え
 
 Switch list
 リストを切り替える
+
+Switch to the Balanced power plan
+バランスの電源プランに切り替える
+
+Switch {0} to {1}?
+{0} を {1} に切り替えますか？
 
 Switched on for
 オンの対象
@@ -5346,11 +6951,20 @@ Switched on for
 Switches back when the game closes. Balanced suits most PCs, and gains from High performance are usually small.
 ゲームを閉じると戻ります。多くの PC は「バランス」で十分で、「高パフォーマンス」の効果はたいていわずかです。
 
+System
+システム
+
+System file
+システムファイル
+
 System health
 システムの状態
 
 System Restore did not open
 システムの復元が開きませんでした
+
+Tailored suggestions
+あなた向けの提案
 
 Take it off the board
 ボードから外す
@@ -5376,6 +6990,9 @@ Take over the library first.
 Take over the library from your old PC?
 古い PC のライブラリを引き継ぎますか？
 
+Take screenshot
+スクリーンショットを撮る
+
 Take SleekHub along
 SleekHub を持ち歩く
 
@@ -5391,11 +7008,23 @@ Takes about ten seconds. Close games and browsers first, both times, or you comp
 Taking over your library…
 ライブラリを引き継いでいます…
 
+Task lists.
+タスクの一覧。
+
 Teal
 ティール
 
+Team {n}
+チーム {n}
+
 Teams and tournaments
 チームと大会
+
+Tech
+工業
+
+Technology
+テクノロジー
 
 Tell me about
 知らせる内容
@@ -5408,6 +7037,12 @@ Tell me about new episodes
 
 Tell me about sales
 セールを知らせる
+
+Tell me at {n} or less
+{n} 以下で知らせる
+
+Telnet client
+Telnet クライアント
 
 Temperature
 温度
@@ -5433,6 +7068,12 @@ modpack のコピーで更新を試します
 Text
 文字
 
+TFTP client
+TFTP クライアント
+
+That app is part of Windows.
+Windows の一部のアプリです。
+
 That did not work
 うまくいきませんでした
 
@@ -5451,14 +7092,41 @@ That file is far too big for one month.
 That file is far too large for one month.
 1 か月分としてはファイルが大きすぎます。
 
+That file is gone.
+そのファイルはもうありません。
+
 That file is not a mod list from SleekHub.
 SleekHub の Mod 一覧ではありません。
+
+That file is not in a Startup folder.
+スタートアップ フォルダーのファイルではありません。
+
+That file no longer exists.
+そのファイルはもうありません。
+
+That folder belongs to Windows.
+Windows のフォルダーです。
 
 That folder cannot be used
 そのフォルダーは使えません
 
+That folder does not exist.
+そのフォルダーはありません。
+
+That folder is not a complete world.
+完全なワールドのフォルダーではありません。
+
+That folder no longer exists.
+そのフォルダーはもうありません。
+
 That installation could not be read.
 そのインストールを読み取れませんでした。
+
+That is not a folder.
+フォルダーではありません。
+
+That is not a game list from SleekHub.
+SleekHub のゲーム一覧ではありません。
 
 That is not a link SleekHub can use
 このリンクは使えません
@@ -5469,17 +7137,35 @@ Minecraft のバージョンではありません
 That is not a month from SleekHub.
 SleekHub の月データではありません。
 
+That is not a picture.
+画像ではありません。
+
 That is not a price
 価格ではありません
 
 That is not a program
 プログラムではありません
 
+That is not a server address.
+サーバーアドレスではありません。
+
+That is not a valid server address.
+サーバーアドレスが正しくありません。
+
+That is not a video.
+動画ではありません。
+
 That is not a web address
 Web アドレスではありません
 
+That is not a world folder name.
+ワールドのフォルダー名ではありません。
+
 That is the key it has now.
 すでにそのキーです。
+
+That is the price you were waiting for.
+待っていた価格になりました。
 
 That is too short to be a CurseForge key.
 CurseForge のキーにしては短すぎます。
@@ -5487,26 +7173,56 @@ CurseForge のキーにしては短すぎます。
 That is your own file
 自分のファイルです
 
+That key cannot be used.
+そのキーは使えません。
+
+That list is not an approved setting.
+許可された設定ではありません。
+
 That number of players cannot be used
 その人数は使えません
 
 That port cannot be used
 そのポートは使えません
 
+That program has already closed.
+そのプログラムはもう閉じています。
+
+That service is not installed.
+そのサービスは入っていません。
+
+That version cannot be used.
+そのバージョンは使えません。
+
 That was a guess
 推測でした
+
+That was your play time for this week
+今週のプレイ時間はここまでです
 
 The address was not copied
 アドレスはコピーされませんでした
 
+The administrator helper did not start.
+管理者用の補助が起動しませんでした。
+
 The anti-cheat is switched off
 アンチチートがオフです
+
+The app is no longer installed.
+アプリはもう入っていません。
 
 The authors' own notes for every version between yours and the new one.
 今の版から新しい版までの、作者による更新内容です。
 
+The backup did not come out complete.
+バックアップが完全ではありません。
+
 The backup from {0} goes to the Recycle Bin.
 {0} のバックアップをごみ箱に移します。
+
+The backup has no level.dat.
+バックアップに level.dat がありません。
 
 The backup is added as a new world next to the one you have. Your world now stays as it is.
 今のワールドの隣に新しいワールドとして追加します。今のものは変わりません。
@@ -5528,6 +7244,15 @@ The channel under a title is where it was first shown. TVmaze does not know whic
 
 The check did not finish
 確認が終わりませんでした
+
+The check did not finish:
+確認が終わりませんでした：
+
+The check did not finish: {t}
+確認が終わりませんでした：{t}
+
+The chosen output is not connected
+選んだ出力先がつながっていません
 
 The chosen output, not connected now
 選んだ出力（今は未接続）
@@ -5568,6 +7293,24 @@ The demo was not deleted
 The demo was not renamed
 デモの名前は変わりませんでした
 
+The disk is busy
+ディスクが忙しい状態です
+
+the download failed (error {0})
+ダウンロード失敗（エラー {0}）
+
+The download failed (error {0}).
+ダウンロードに失敗しました（エラー {0}）。
+
+The download took too long. Try again.
+ダウンロードに時間がかかりすぎました。もう一度試してください。
+
+the download was interrupted
+ダウンロードが中断されました
+
+The drive is full
+ドライブがいっぱいです
+
 The drive is nearly full
 ドライブがほぼいっぱいです
 
@@ -5576,6 +7319,9 @@ The drive {0} is full
 
 The drive {0} is not there
 ドライブ {0} がありません
+
+The End
+ジ・エンド
 
 The end date is on its page
 終了日はページに書かれています
@@ -5586,11 +7332,26 @@ The episodes could not be loaded yet.
 The file from your old PC
 古い PC のファイル
 
+The file goes to the Recycle Bin ({0}).
+ファイルをごみ箱に移します（{0}）。
+
 The file goes to the Recycle Bin.
 ファイルはごみ箱に移動します。
 
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 ファイルに入るのはゲーム名と入力した名前だけです。プレイ時間や PC の情報は含みません。
+
+The file is larger than it says.
+ファイルが表記より大きいです。
+
+the file is outside this installation
+このインストールの外のファイルです
+
+The file is outside this installation.
+このインストールの外のファイルです。
+
+the file is outside this instance
+このインスタンスの外のファイルです
 
 The file itself is still there.
 ファイル自体は残っています。
@@ -5607,6 +7368,12 @@ The file was not opened
 The file was not saved
 ファイルを保存できませんでした
 
+The file was not saved.
+ファイルを保存できませんでした。
+
+The file you have, {0}, works on both.
+手元の {0} は両方で使えます。
+
 The folder did not open
 フォルダーが開きませんでした
 
@@ -5615,6 +7382,12 @@ the game
 
 The game and the programs stay as they are. Only this session goes.
 ゲームとプログラムはそのままで、このセッションだけを消します。
+
+The game closed unexpectedly
+ゲームが突然終了しました
+
+The game damaged its own memory
+ゲームが自分のメモリを壊しました
 
 The game I played last
 最後に遊んだゲーム
@@ -5631,6 +7404,9 @@ The game is made for another kind of processor
 The game is not installed
 ゲームがインストールされていません
 
+The game is still where it was.
+ゲームは元の場所のままです。
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 {0} が必要です。数年前のパッケージに含まれ、Microsoft が今も配布しています。{1} 版を選んでください。
 
@@ -5639,6 +7415,15 @@ The game needs {0}. That is part of a free package from Microsoft. Install the {
 
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 {0} が必要です。Windows には入っていません。Microsoft の無料 DirectX パッケージ（2010 年 6 月）で、今の DirectX に加えて入ります。
+
+The game stopped itself
+ゲームが自分で終了しました
+
+The game's cfg folder was not found.
+ゲームの cfg フォルダーが見つかりません。
+
+The game's files could not be read
+ゲームのファイルを読めませんでした
 
 The game's folder is gone
 ゲームのフォルダーがありません
@@ -5649,8 +7434,20 @@ The game's program is damaged
 The game's program is missing
 ゲームのプログラムがありません
 
+The graphics card is at its limit
+グラフィックボードが限界です
+
+The graphics card is very hot
+グラフィックボードがとても熱いです
+
+The graphics card stopped answering
+グラフィックボードが応答しなくなりました
+
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 インターネット側は Cloudflare の 1.1.1.1 と Google の 8.8.8.8 に問い合わせます。ゲームのサーバーはもっと遠いことがあり、数値はふつう高くなります。ダウンロード速度は測りません。
+
+The itch.io library could not be read.
+itch.io のライブラリを読めませんでした。
 
 The key was not changed
 キーは変わりませんでした
@@ -5660,6 +7457,18 @@ The key was not put back
 
 The land is the same as now
 地形は今と同じです
+
+The last six months of 1 Steam game
+Steam ゲーム 1 本の直近 6 か月
+
+The last six months of {0}.
+{0} の直近 6 か月。
+
+The last six months of {n} Steam games
+Steam ゲーム {n} 本の直近 6 か月
+
+The launch link is not valid.
+起動用リンクが正しくありません。
 
 The launcher did not open
 ランチャーが開きませんでした
@@ -5715,17 +7524,29 @@ Minecraft Launcher は全バージョンの Mod を 1 つのフォルダーに�
 The missing mods were not added
 不足している MOD は追加されませんでした
 
+The mod does not support {0}.
+Mod が {0} に対応していません。
+
+The mod inside SleekHub is damaged.
+SleekHub 内の Mod が壊れています。
+
 The mod was not turned off
 Mod をオフにできませんでした
 
 The mod was not turned on
 Mod をオンにできませんでした
 
+The modpack
+Mod パック
+
 The modpack's page did not open
 modpack のページが開きませんでした
 
 The modpacks need {0}.
 Mod パックには {0} 必要です。
+
+The Modrinth library could not be read.
+Modrinth のライブラリを読めませんでした。
 
 The mods were not changed
 MOD は変更されませんでした
@@ -5736,11 +7557,26 @@ MOD はそろいませんでした
 The mods were not put back
 MOD は戻りませんでした
 
+The new place is inside the old one.
+新しい場所が古い場所の中にあります。
+
+The newest 40 of {n}.
+{n} 件中の新しい 40 件。
+
 The old world is back
 古いワールドを戻しました
 
+The older personal version of Teams.
+古い個人用 Teams。
+
+The original value was not saved.
+元の値が保存されていません。
+
 The page did not open
 ページが開きませんでした
+
+The page of {0} did not open
+{0} のページが開きませんでした
 
 The picture did not open
 画像が開きませんでした
@@ -5760,11 +7596,23 @@ The picture was not used
 The practice file was not written
 練習ファイルは書き込まれませんでした
 
+The previous folder is still at {0}.
+前のフォルダーは {0} に残っています。
+
+The processor is busy
+CPU が忙しい状態です
+
+The processor is very hot
+CPU がとても熱いです
+
 The Recycle Bin did not open
 ごみ箱が開きませんでした
 
 The Recycle Bin was not emptied
 ごみ箱は空になりませんでした
+
+The registry key could not be opened.
+レジストリ キーを開けませんでした。
 
 The report names no usual cause.
 レポートによくある原因はありません。
@@ -5772,11 +7620,32 @@ The report names no usual cause.
 The same
 同じ
 
+The same mod is installed twice
+同じ Mod が 2 つ入っています
+
+the same picture size
+同じ画面サイズ
+
 The same volume as in Windows. Tick a program, and it gets that volume each time it opens.
 Windows と同じ音量です。チェックすると、開くたびにその音量になります。
 
+The save folder is empty.
+セーブのフォルダーは空です。
+
+The saved list is not valid.
+保存した一覧が正しくありません。
+
+The saved original value is damaged.
+保存した元の値が壊れています。
+
+The saved startup entry is not valid.
+保存したスタートアップ項目が正しくありません。
+
 The saves belong to games that this SleekHub does not know yet.
 この SleekHub がまだ知らないゲームのセーブです。
+
+The saves of {0} were not backed up
+{0} のセーブをバックアップできませんでした
 
 The saves were not backed up
 セーブはバックアップされませんでした
@@ -5808,6 +7677,9 @@ The server was not deleted
 The server was not ended
 サーバーは終了しませんでした
 
+The server was not made.
+サーバーを作れませんでした。
+
 The session has nothing to open yet.
 開くものがまだありません。
 
@@ -5826,6 +7698,9 @@ The settings were not changed
 The settings were not saved
 設定は保存されませんでした
 
+The shortcut is no longer there.
+ショートカットはもうありません。
+
 The show did not open
 作品が開きませんでした
 
@@ -5837,6 +7712,12 @@ The skin was not deleted
 
 The skin was not renamed
 スキンの名前は変わりませんでした
+
+The startup list could not be read:
+スタートアップ一覧を読めませんでした：
+
+The startup list could not be read: {t}
+スタートアップ一覧を読めませんでした：{t}
 
 The Store did not open
 ストアが開きませんでした
@@ -5852,6 +7733,9 @@ The theme was not opened
 
 The theme was not saved
 テーマは保存されませんでした
+
+The trouble is inside your home
+原因は家の中のネットワークです
 
 The two were not compared
 2 つは比較されませんでした
@@ -5877,6 +7761,12 @@ The video was not saved
 The videos are back where they were
 動画を元の場所に戻しました
 
+The Windows desktop
+Windows のデスクトップ
+
+The Windows drive is almost full
+Windows のドライブがほぼいっぱいです
+
 The world was not backed up
 ワールドはバックアップされませんでした
 
@@ -5895,6 +7785,9 @@ Theme applied
 Theme saved
 テーマを保存しました
 
+Themed
+テーマ付き
+
 Themes
 テーマ
 
@@ -5907,6 +7800,12 @@ There are no mods to show
 There are no videos in this folder.
 このフォルダーに動画はありません。
 
+There is already a demo called {n}.
+{n} という名前のデモはすでにあります。
+
+There is no file for episode {0}
+第 {0} 話のファイルがありません
+
 There is no game that all of you own.
 全員が持っているゲームはありません。
 
@@ -5918,6 +7817,12 @@ There is no other Minecraft installation to copy to. New modpack, in the Game La
 
 There is no place to put them yet
 まだ置く場所がありません
+
+There is no player called {0}.
+{0} というプレイヤーはいません。
+
+There is no {0} in the download.
+ダウンロードに {0} が入っていません。
 
 There is not enough room
 空きが足りません
@@ -5934,6 +7839,9 @@ There is nothing to save yet
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 考えられる原因であり、確実ではありません。記録を読むだけで何も変えません。
 
+These are promotions.
+宣伝です。
+
 These background apps are using a lot right now. Close any you do not need. SleekHub leaves the rest alone.
 これらの常駐アプリが今多く使っています。不要なものを閉じてください。ほかには触れません。
 
@@ -5945,6 +7853,9 @@ These only work in a match you host. Valve's servers and other people's ignore t
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 スタートアップ、容量、通知を整えます。遅い PC が速くなるわけではなく、フレームが増えるとも約束しません。
+
+They are in your library now.
+ライブラリに入りました。
 
 They cannot be checked for updates. If you do not remember where they came from, be careful with them.
 更新を確認できません。入手元を覚えていなければ注意してください。
@@ -5961,8 +7872,17 @@ They look for updates by themselves.
 Thickness
 太さ
 
+Third-party suggestions in Spotlight
+スポットライトの他社の提案
+
 This backup could not be opened. {0}
 このバックアップを開けませんでした。{0}
+
+This backup could not be read.
+このバックアップを読めませんでした。
+
+This backup is damaged.
+このバックアップは壊れています。
 
 This cannot be installed here
 ここにはインストールできません
@@ -5970,11 +7890,20 @@ This cannot be installed here
 This cannot be undone from SleekHub.
 SleekHub からは元に戻せません。
 
+This change cannot be undone.
+この変更は元に戻せません。
+
 This changes the memory setting in Prism's own file for this instance.
 このインスタンスのメモリ設定を Prism のファイルで変えます。
 
 This changes the memory setting in Prism's own file for this instance. Put back restores the old value as long as SleekHub stays open. You can always change it in Prism under Edit › Settings › Java.
 このインスタンスのメモリ設定を Prism のファイルで変えます。SleekHub を開いている間は元に戻せます。Prism の Edit › Settings › Java でいつでも変えられます。
+
+This copy is empty or gone.
+このコピーは空か、なくなっています。
+
+This copy is gone.
+このコピーはもうありません。
 
 This copy runs from a stick. Its data is in the folder beside it.
 このコピーは USB メモリから動いています。データは隣のフォルダーです。
@@ -5984,6 +7913,12 @@ This drive does not report it.
 
 This file contains something that points outside its folder.
 フォルダーの外を指すものが含まれています。
+
+This file could not be read:
+このファイルを読めませんでした：
+
+This file could not be read: {t}
+このファイルを読めませんでした：{t}
 
 This file is damaged.
 このファイルは壊れています。
@@ -5997,6 +7932,9 @@ This file was made by a newer SleekHub. Update this one first.
 This file was not made by SleekHub for moving to a new PC.
 SleekHub の引っ越し用ファイルではありません。
 
+This game
+このゲーム
+
 This game starts through {0}. Install it, or open it once if you just did.
 {0} から起動するゲームです。入れるか、入れたばかりなら一度開いてください。
 
@@ -6009,6 +7947,18 @@ This instance has none
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 スコープなしの視点用です。スコープは多くのゲームで別設定です。マウス加速はオフにしてください。丸めるゲームもあるので、それぞれで 1 回転して比べましょう。
 
+This is not a mod list from SleekHub.
+SleekHub の Mod 一覧ではありません。
+
+This is not a SleekHub backup.
+SleekHub のバックアップではありません。
+
+This is not a SleekHub theme.
+SleekHub のテーマではありません。
+
+This is not a test copy.
+お試し用のコピーではありません。
+
 This is the new PC
 これは新しい PC
 
@@ -6018,23 +7968,50 @@ This is the old PC
 This language is not complete yet. What is missing shows in English.
 この言語はまだ完成していません。足りない部分は英語で表示されます。
 
+This list names more than {n} mods.
+一覧の Mod が {n} 個を超えています。
+
 This modpack is no longer on this PC.
 この Mod パックはもうこの PC にありません。
+
+This needs Java {0} or newer
+Java {0} 以降が必要です
+
+This package is part of Windows.
+Windows の一部のパッケージです。
 
 This PC
 この PC
 
+This picture could not be opened.
+この画像を開けませんでした。
+
 This picture has no strong colour
 この画像には強い色がありません
+
+This puts back the files replaced {0}.
+{0} に置き換えたファイルを戻します。
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 このサーバーは前回から動いたままです。止めずに SleekHub が閉じたため、もう操作できません。遊ぶことはでき、ここで終了もできます。
 
+This version is no longer offered.
+このバージョンはもう配布されていません。
+
 This week
 今週
 
+This world could not be opened.
+このワールドを開けませんでした。
+
 Three months
 3 か月
+
+Through {d}
+{d} まで
+
+Thumbnail
+サムネイル
 
 Tick all but the oldest
 最も古いもの以外を選択
@@ -6045,8 +8022,14 @@ Tick something to copy.
 Time
 時間
 
+Time for a short break?
+少し休憩しませんか？
+
 Time played
 プレイ時間
+
+Tips
+ヒント
 
 Title of the note
 メモのタイトル
@@ -6075,6 +8058,9 @@ Today
 Tomorrow
 明日
 
+Tonight: {0}
+今夜：{0}
+
 Too early
 早すぎます
 
@@ -6101,6 +8087,12 @@ Total
 
 Track playtime
 プレイ時間を記録
+
+Traditional
+伝統的
+
+Transport
+輸送
 
 Try again
 もう一度
@@ -6132,8 +8124,23 @@ Turn off
 Turn off later
 後で電源を切る
 
+Turn off mods and overlays for one try
+Mod とオーバーレイを切って一度試す
+
+Turn off mods for one try
+Mod を切って一度試す
+
+Turn off:
+オフにする：
+
+Turn off: {t}
+オフにする：{t}
+
 Turn on
 オンにする
+
+Turn on {0}
+{0} をオンにする
 
 Turn this mod on or off
 この Mod をオン/オフ
@@ -6141,11 +8148,17 @@ Turn this mod on or off
 Turned off
 オフにしました
 
+Turned off here with {0}, they have {1}
+ここではオフ（{0}）、相手は {1}
+
 Turned off in Task Manager
 タスクマネージャーでオフ
 
 Turned on
 オンにしました
+
+Turned on: starts with Windows again
+オン：再び Windows と一緒に起動します
 
 Turning one off takes its games out of the library. Turn it back on and they return with their playtime.
 オフにするとそのゲームがライブラリから消えます。オンに戻すとプレイ時間ごと戻ります。
@@ -6153,17 +8166,41 @@ Turning one off takes its games out of the library. Turn it back on and they ret
 Turns off page and hover animations.
 ページとマウスを重ねたときの動きをオフにします。
 
+turns {n} off
+{n} 個をオフ
+
+turns {n} on
+{n} 個をオン
+
+turns {n} on, turns {n1} off
+{n} 個をオン、{n1} 個をオフ
+
+TVmaze found nothing for "{0}"
+TVmaze で「{0}」は見つかりませんでした
+
+TVmaze sent an unexpected reply.
+TVmaze から予期しない応答がありました。
+
 Twice a second
 1 秒に 2 回
 
 Two hours
 2 時間
 
+Two mods do not work together
+2 つの Mod が一緒に動きません
+
+Type
+種類
+
 Type a command, such as op Steve
 コマンドを入力（例：op Steve）
 
 Type a game's name and press Enter to play it
 ゲーム名を入力し、Enter で起動
+
+Type a name with letters or numbers.
+文字か数字で名前を入れてください。
 
 Type a number, such as 14.99, or leave it empty to hear about any sale.
 14.99 のように入れるか、空にするとどんなセールでも知らせます。
@@ -6198,17 +8235,41 @@ Under a minute left
 Undo
 元に戻す
 
+Undo any overclock
+オーバークロックを戻す
+
+Undo any overclock of the graphics card
+グラフィックボードのオーバークロックを戻す
+
 Undo earlier changes in the Restore Center
 以前の変更は復元センターで元に戻せます
 
 Undo everything
 すべて元に戻す
 
+Undo the update from {0}
+{0} の更新を元に戻す
+
+Undo {n} changes?
+{n} 件の変更を元に戻しますか？
+
+Undo “{0}”?
+「{0}」を元に戻しますか？
+
+Undo: {0} back to {1}
+元に戻す：{0} を {1} に
+
 Undone
 元に戻しました
 
 Undone, restart Windows to finish
 元に戻しました。Windows を再起動してください
+
+Unexpected message size.
+メッセージの大きさが想定外です。
+
+Unexpected policy value.
+ポリシーの値が想定外です。
 
 Ungrouped
 グループなし
@@ -6228,6 +8289,9 @@ Steam でアンインストール
 Uninstall in Windows
 Windows でアンインストール
 
+Uninstall {0} for the current user
+現在のユーザーから {0} をアンインストール
+
 Uninstall {0}?
 {0} をアンインストールしますか？
 
@@ -6237,17 +8301,35 @@ Uninstalled
 Unknown
 不明
 
+Unknown change type.
+不明な種類の変更です。
+
 Unknown map
 不明なマップ
+
+Unknown NBT tag {0}.
+不明な NBT タグ {0} です。
+
+Unknown service {0}
+不明なサービス {0}
 
 unknown version
 不明なバージョン
 
+Unnamed drive
+名前のないドライブ
+
 Unpin
 ピンを外す
 
+Unplug USB headsets for one try
+USB ヘッドセットを外して一度試す
+
 Untick all
 すべて解除
+
+Until {d}
+{d} まで
 
 Unused apps and promotions with little downside
 使わないアプリと宣伝、ほとんど害はありません
@@ -6294,11 +8376,38 @@ Update night
 Update speed
 更新間隔
 
+Update the game and Windows
+ゲームと Windows を更新する
+
+Update the program it belongs to
+元のプログラムを更新する
+
+Update to version {0}?
+バージョン {0} に更新しますか？
+
+Update to {0}
+{0} に更新
+
 Update waiting
 更新あり
 
+Update {0}
+{0} を更新
+
+Update {0} safely
+{0} を安全に更新
+
+Update {0}?
+{0} を更新しますか？
+
+Update {n}
+{n} 件を更新
+
 Update {n} mods?
 {n} 個の MOD を更新しますか？
+
+updated {0}
+更新 {0}
 
 Updates
 更新
@@ -6327,6 +8436,12 @@ modpack を更新中…
 Updating…
 更新中…
 
+USB drive
+USB ドライブ
+
+USB hard disk
+USB ハードディスク
+
 Use
 使う
 
@@ -6339,11 +8454,23 @@ Use fewer resources
 Use it
 使う
 
+Use item or place block
+アイテムを使う/ブロックを置く
+
 Use the form 1.21.1.
 1.21.1 の形で入力してください。
 
+Use the {0} power plan
+電源プラン {0} を使う
+
 Use this
 これを使う
+
+Use two of Ctrl, Alt, Shift
+Ctrl、Alt、Shift のうち 2 つを使ってください
+
+Use {0}?
+{0} を使いますか？
 
 Used
 使用中
@@ -6354,13 +8481,40 @@ Uses the strongest colour of the picture for buttons and backgrounds
 Using a lot right now
 今多く使っているもの
 
+Using {0}
+{0} を使用中
+
 Usually needed to join their world.
 相手のワールドに入るのに普通は必要です。
+
+Utility
+ユーティリティ
+
+Utility & QoL
+便利機能
 
 Value
 値
 
+Vanilla-like
+バニラ風
+
+Varies by {n} ms, worst {n1} ms
+ばらつき {n} ms、最悪 {n1} ms
+
 Version
+バージョン
+
+version update log data backup restore
+バージョン 更新 ログ データ バックアップ 復元
+
+Version {0} is available.
+バージョン {0} があります。
+
+Version {0} is the newest.
+バージョン {0} が最新です。
+
+Versions
 バージョン
 
 Versions that fit
@@ -6375,14 +8529,29 @@ Very likely
 Vibration
 振動
 
+Video
+動画
+
+Video editor.
+動画編集アプリ。
+
 video trim shrink discord recording record
 動画 切り取り 縮小 discord 録画
+
+Videos
+動画
 
 View
 表示
 
+Views 3D model files.
+3D モデルを表示します。
+
 Violet
 バイオレット
+
+Virtual drive
+仮想ドライブ
 
 Visible
 表示
@@ -6393,8 +8562,14 @@ Visual C++ がありません
 Volume
 音量
 
+Volume down
+音量を下げる
+
 Volume of the PC
 PC の音量
+
+Volume up
+音量を上げる
 
 Volume {0}%
 音量 {0}%
@@ -6414,6 +8589,15 @@ Steam で待機中
 Waiting…
 待っています…
 
+Walk backwards
+後退
+
+Walk forwards
+前進
+
+Want to play
+遊びたい
+
 Warning
 警告
 
@@ -6429,6 +8613,12 @@ Watch later
 Watch prices on Steam and hear about sales.
 Steam の価格を見守り、セールを知らせます。
 
+watched
+視聴済み
+
+Watched {0}
+視聴 {0}
+
 Watches everything that runs for six seconds and says what holds your PC up. Nothing is closed or changed.
 動いているものを 6 秒間見て、何が PC を遅くしているか伝えます。閉じたり変えたりはしません。
 
@@ -6441,8 +8631,20 @@ Watching…
 Weak
 弱
 
+Wear
+着る
+
 Wear it
 着る
+
+Wear {0}
+{0} を着る
+
+Weather
+天気
+
+Weather forecasts.
+天気予報。
 
 Website
 ウェブサイト
@@ -6495,6 +8697,9 @@ What this SleekHub knows is replaced: games, playtime, themes, pins, lists and n
 What to do
 何をするか
 
+What to keep
+残すもの
+
 What to play tonight
 今夜は何を遊ぶ？
 
@@ -6509,6 +8714,9 @@ Windows とドライブ自身の報告です。読むだけで何も変えませ
 
 What you get
 手に入るもの
+
+What you had before is saved as {0}.
+以前の内容は {0} として保存しました。
 
 What you have now is saved first as before-restore.sleekhub in SleekHub's data folder. Only use backups you made yourself: they decide what the Play buttons start.
 今のデータはまず before-restore.sleekhub として SleekHub のデータフォルダーに保存します。「プレイ」で起動するものを決めるので、自分で作ったバックアップだけを使ってください。
@@ -6567,6 +8775,9 @@ When the update check finds a newer version.
 When two actions share a key, often only one of them reacts, or both do at once.
 2 つの操作が同じキーだと、片方しか反応しないか、両方が同時に動くことがよくあります。
 
+When will {0} be full?
+{0} はいつ満杯になりますか？
+
 When your PC suddenly runs worse, look at what arrived just before.
 PC の調子が急に悪くなったら、直前に入ったものを見てください。
 
@@ -6581,6 +8792,9 @@ Where are you with this game?
 
 Where do you watch it?
 どこで見ていますか?
+
+Where does {0} keep its saves?
+{0} のセーブはどこにありますか？
 
 Where it is
 場所
@@ -6627,6 +8841,9 @@ Why it is listed
 Why won't it start?
 なぜ起動しない？
 
+Widgets board
+ウィジェット ボード
+
 Will it update?
 更新できる?
 
@@ -6636,8 +8853,23 @@ Win + Alt + Print Screen で Xbox Game Bar が撮影します。
 Window and startup
 ウィンドウと起動
 
+Windows cannot convert this video.
+Windows ではこの動画を変換できません。
+
+Windows cannot read this video.
+Windows ではこの動画を読めません。
+
+Windows could not convert this video.
+Windows がこの動画を変換できませんでした。
+
 Windows could not put the program together
 Windows がプログラムを組み立てられませんでした
+
+Windows could not start it:
+Windows が起動できませんでした：
+
+Windows could not start it: {t}
+Windows が起動できませんでした：{t}
 
 Windows Debloater
 Windows 整理
@@ -6648,6 +8880,12 @@ Windows が許可しませんでした
 Windows did not end it.
 Windows は終了しませんでした。
 
+Windows did not end it:
+Windows が終了しませんでした：
+
+Windows did not end it: {t}
+Windows が終了しませんでした：{t}
+
 Windows did not hand out this list.
 Windows がこのリストを出しませんでした。
 
@@ -6657,11 +8895,23 @@ SleekHub のあるフォルダーに書き込めません。SleekHub.exe を自�
 Windows does not share CPU temperature with normal apps. If you run LibreHardwareMonitor with its web server on, SleekHub reads it from there. SleekHub never installs a driver.
 Windows は CPU 温度を通常のアプリに渡しません。LibreHardwareMonitor を Web サーバー有効で動かすと、そこから読みます。ドライバーは一切入れません。
 
+Windows Fax and Scan
+Windows FAX とスキャン
+
 Windows features
 Windows の機能
 
 Windows gives apps no documented way to change these, so SleekHub takes you to the right page.
 アプリから変える公式の方法がないため、該当するページを開きます。
+
+Windows has been running for {n} days
+Windows が {n} 日間動いています
+
+Windows is saving power
+Windows が省電力中です
+
+Windows itself
+Windows 本体
 
 Windows itself, drivers, security software and running games are never listed.
 Windows 自体、ドライバー、セキュリティソフト、実行中のゲームは表示しません。
@@ -6669,11 +8919,35 @@ Windows 自体、ドライバー、セキュリティソフト、実行中のゲ
 Windows lists no drives here.
 ここにドライブは表示されていません。
 
+Windows Maps
+Windows マップ
+
 Windows marks the program as downloaded
 Windows がダウンロード品として扱っています
 
+Windows Media Player Network Sharing
+Windows Media Player のネットワーク共有
+
+Windows ran out of memory
+Windows のメモリが足りなくなりました
+
+Windows restore point created.
+Windows の復元ポイントを作成しました。
+
+Windows Search
+Windows Search
+
 Windows Security stopped a file of this game
 Windows セキュリティがファイルを止めました
+
+Windows Security's virus scan
+Windows セキュリティのウイルススキャン
+
+Windows services
+Windows のサービス
+
+Windows settings
+Windows の設定
 
 Windows Settings did not open
 Windows の設定が開きませんでした
@@ -6684,6 +8958,9 @@ Windows settings that matter for games
 Windows System Restore
 Windows のシステムの復元
 
+Windows tips
+Windows のヒント
+
 Windows updates
 Windows の更新
 
@@ -6692,6 +8969,15 @@ Windows was told to open {0} instead of the game. Tuning tools do that. Turn it 
 
 Windows will ask for administrator permission once, for these items only.
 これらの項目のためだけに、管理者権限を一度求められます。
+
+Windows will ask for permission.
+Windows が許可を求めます。
+
+Windows' compatibility check
+Windows の互換性チェック
+
+Windows' memory compression
+Windows のメモリ圧縮
 
 Windows' volume mixer did not open
 音量ミキサーが開きませんでした
@@ -6714,8 +9000,14 @@ With a dynamic refresh rate, Windows slows the screen down by itself while nothi
 With their settings
 相手の設定で
 
+With {n} more it needs.
+必要なもの {n} 個も一緒に。
+
 Without it SleekHub does not know how long you played, so no limit can be reached.
 これがないと遊んだ時間が分からず、上限は働きません。
+
+Work Folders client
+ワーク フォルダー クライアント
 
 Working…
 処理中…
@@ -6725,6 +9017,12 @@ World
 
 World backed up
 ワールドをバックアップしました
+
+World Gen
+ワールド生成
+
+World generation
+ワールド生成
 
 World map
 ワールドマップ
@@ -6741,6 +9039,9 @@ Worlds
 Worlds and servers
 ワールドとサーバー
 
+Writing the pack…
+パックを書き込み中…
+
 Year
 年
 
@@ -6756,6 +9057,9 @@ yesterday
 You
 自分
 
+You are in the middle of it.
+いま途中まで進んでいます。
+
 You are up to date
 最新の状態です
 
@@ -6768,14 +9072,32 @@ You choose what to close. Nothing is closed for you.
 You chose it.
 自分で選択。
 
+You closed {0}, which was using {1}.
+{1} 使っていた {0} を閉じました。
+
+You decide in Windows Settings
+Windows の設定で決められます
+
 You do not have it
 持っていません
+
+You finished {0}
+{0} をクリアしました
+
+You finished {0}.
+{0} をクリアしました。
 
 You get a message two minutes before.
 2 分前にお知らせします。
 
+You have been playing {0} for {1}.
+{0} を {1} 続けて遊んでいます。
+
 You have it, but it is turned off
 持っていますがオフです
+
+You have not played it much yet.
+まだあまり遊んでいません。
 
 You have the same mods
 同じ MOD を使っています
@@ -6783,20 +9105,56 @@ You have the same mods
 You have them all.
 すべて持っています。
 
+You have version {0}.
+お使いのバージョンは {0} です。
+
+You have {0}, they have {1}
+自分は {0}、相手は {1}
+
+You last played it {0}.
+最後に遊んだのは {0}。
+
+You need to agree to the EULA
+EULA への同意が必要です
+
 You own it, not installed
 所持、未インストール
 
 You play about {0} hours a week lately.
 最近は週におよそ {0} 時間遊んでいます。
 
+You played for {0}.
+{0} 遊びました。
+
+You played it this week.
+今週遊びました。
+
 You played the most
 いちばん遊んだのはあなたです
+
+You played {n} this week.
+今週は {n} 遊びました。
 
 You type the hours yourself, since no website lets other programs read theirs. Steam and SleekHub know how long you have played.
 ほかのプログラムに時間を読ませるサイトがないため、自分で入力します。遊んだ時間は Steam と SleekHub が分かります。
 
+You usually play it for {0}.
+いつもは {0} 遊びます。
+
+You wanted to play this.
+遊びたいと印を付けたゲームです。
+
+Your account
+あなたのアカウント
+
+Your best is {n} ms
+自己ベストは {n} ms
+
 Your collection, on this PC. SleekHub never asks for your Minecraft account.
 この PC にあるコレクションです。Minecraft のアカウントは求めません。
+
+Your country can get it a little later.
+国によっては少し遅れることがあります。
 
 Your Crunchyroll and Netflix shows in one list. Episodes play on the service itself, in your own browser.
 Crunchyroll と Netflix の作品を 1 つの一覧に。再生は各サービス上、ブラウザーで行います。
@@ -6818,6 +9176,9 @@ Your friends see it next to your numbers.
 
 Your game
 あなたのゲーム
+
+Your graphics card is at {n1}°
+グラフィックボードは {n1}° です
 
 Your installation
 あなたの環境
@@ -6843,6 +9204,9 @@ Your library, themes, saves and modpacks in one file. Games are listed, and inst
 Your list is saved
 リストを保存しました
 
+Your modpack was not changed.
+自分の Mod パックは変わっていません。
+
 Your mods are back as they were
 MOD を元の状態に戻しました
 
@@ -6858,6 +9222,12 @@ Your name
 Your own link
 自分のリンク
 
+Your own link is used for {0}.
+{0} には自分のリンクを使います。
+
+Your own modpack was not changed.
+元の Mod パックは変わっていません。
+
 Your own picture, colours, font and size.
 自分の画像、色、フォント、サイズ。
 
@@ -6870,8 +9240,17 @@ Your own world stays as it is. The server gets a copy.
 Your PC
 自分の PC
 
+Your PC could not be turned off
+PC の電源を切れませんでした
+
 Your PC goes to sleep after your game
 ゲームの後に PC をスリープします
+
+Your PC goes to sleep in {d}
+{d} 後に PC がスリープします
+
+Your PC goes to sleep soon
+まもなく PC がスリープします
 
 Your PC turns off after the downloads
 ダウンロード後に PC の電源を切ります
@@ -6879,8 +9258,17 @@ Your PC turns off after the downloads
 Your PC turns off after your game
 ゲームの後に PC の電源を切ります
 
+Your PC turns off in {d}
+{d} 後に PC の電源が切れます
+
+Your PC turns off soon
+まもなく PC の電源が切れます
+
 Your price
 希望価格
+
+Your processor is at {n1}°
+CPU は {n1}° です
 
 Your router
 自分のルーター
@@ -6894,17 +9282,50 @@ Your shows from every service in one list. Episodes play on the service itself, 
 Your shows on Netflix and other services in one list.
 Netflix などのドラマを一つの一覧に。
 
+your version
+自分のバージョン
+
+Your video files of {0}
+{0} の動画ファイル
+
 Your world as it is
 今のワールド
 
 Your year
 今年のまとめ
 
+Your {0} in games
+{0} のゲーム記録
+
+{0}  ·  {1} × {2}  ·  {3}  ·  no sound
+{0}  ·  {1} × {2}  ·  {3}  ·  音なし
+
+{0} (in use)
+{0}（使用中）
+
+{0} (no permission)
+{0}（権限なし）
+
 {0} / {1} in the Nether
 ネザーでは {0} / {1}
 
+{0} added
+{0} を追加しました
+
+{0} added since, left alone
+あとから追加された {0} はそのまま
+
+{0} and {n1} more
+{0} ほか {n1} 件
+
 {0} are left. Worlds, shaders and backups need room.
 残り {0}。ワールド、シェーダー、バックアップには空きが必要です。
+
+{0} at the quality it was recorded in
+{0}（録画時の画質）
+
+{0} backed up
+{0} をバックアップしました
 
 {0} can be cleaned
 {0} を掃除できます
@@ -6915,6 +9336,9 @@ Your year
 {0} cannot start because the service is disabled in Windows. The game does not open without it. Its launcher sets it right when it checks the game's files.
 Windows でサービスが無効のため {0} を起動できず、ゲームが開きません。ランチャーでファイルを確認すると直ります。
 
+{0} changed
+{0} が変わりました
+
 {0} checked.
 {0} を確認しました。
 
@@ -6924,26 +9348,143 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} chunks changed since
 それから {0} チャンク変化
 
+{0} copied
+{0} をコピーしました
+
+{0} could not be checked: {1}
+{0} を確認できませんでした：{1}
+
+{0} could not be checked: {t}
+{0} を確認できませんでした：{t}
+
+{0} could not be moved back
+{0} を元の場所に戻せませんでした
+
+{0} could not be scanned.
+{0} をスキャンできませんでした。
+
+{0} crashed
+{0} がクラッシュしました
+
+{0} Details are in the log.
+{0} 詳細はログにあります。
+
+{0} did not arrive the way it was.
+{0} が正しく届きませんでした。
+
 {0} did not come from a launcher that SleekHub can open.
 {0} は SleekHub で開けるランチャーのものではありません。
+
+{0} did not open
+{0} が開きませんでした
+
+{0} did not play
+{0} を再生できませんでした
+
+{0} did not start
+{0} が起動しませんでした
 
 {0} does not exist any more. The game was moved or removed.
 {0} はもうありません。ゲームが移動か削除されました。
 
+{0} does not have it
+{0} にはありません
+
+{0} does not work with {1}
+{0} は {1} と一緒に動きません
+
+{0} downloads
+{0} ダウンロード
+
+{0} finished, {n1} did not.
+{0} 完了、{n1} 件は未完了。
+
+{0} free, goes into {1}
+空き {0}、{1} に入ります
+
+{0} freed from 1 file.
+1 ファイルで {0} 空きました。
+
+{0} freed from {n1} files.
+{n1} ファイルで {0} 空きました。
+
+{0} freed.
+{0} 空きました。
+
 {0} from the game's folder is running. If you see no window, end it in Task Manager and try again.
 ゲームフォルダーの {0} が動いています。ウィンドウがなければタスク マネージャーで終了し、もう一度試してください。
+
+{0} goes to the Recycle Bin.
+{0} をごみ箱に移します。
+
+{0} has been running for {1}
+{0} は {1} 動いています
+
+{0} has no mods that are turned on.
+{0} にはオンの Mod がありません。
+
+{0} has no version for {1} {2}.
+{0} に {1} {2} 用のバージョンがありません。
+
+{0} has Sleek Host
+{0} に Sleek Host があります
 
 {0} has {1} now
 {0} は {1} になりました
 
+{0} holds more than this game.
+{0} にはこのゲーム以外も入っています。
+
 {0} hours
 {0} 時間
+
+{0} in a row at best
+最長 {0} 連続
 
 {0} in {1}. Press See what is different to compare.
 {1}：{0}。「違いを見る」で比べられます。
 
+{0} installed
+{0} をインストールしました
+
+{0} is almost full
+{0} はほぼいっぱいです
+
+{0} is back
+{0} を戻しました
+
+{0} is back where it was
+{0} を元の場所に戻しました
+
 {0} is finished
 {0} をクリアしました
+
+{0} is for a different loader
+{0} は別のローダー用です
+
+{0} is free to keep
+{0} が無料で手に入ります
+
+{0} is gone
+{0} はもうありません
+
+{0} is in use
+{0} は使用中です
+
+{0} is keeping the disk busy
+{0} がディスクを使っています
+
+{0} is keeping the graphics card busy
+{0} がグラフィックボードを使っています
+
+{0} is keeping the processor busy
+{0} が CPU を使っています
+
+{0} is left out
+{0} は対象外です
+
+{0} is moved
+{0} を移動しました
 
 {0} is not a complete Windows program. A download that broke off leaves files like this.
 {0} は不完全なプログラムです。途中で切れたダウンロードで残ります。
@@ -6951,17 +9492,56 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} is not complete in this file.
 このファイルの {0} は不完全です。
 
+{0} is not installed
+{0} は入っていません
+
 {0} is not on this PC
 この PC に {0} がありません
 
 {0} is not there. A cancelled update, a clean-up or a security program can cause that.
 {0} がありません。中止された更新、掃除、セキュリティソフトが原因かもしれません。
 
+{0} is now {1}
+{0} は {1} になりました
+
 {0} is off the list
 {0} をリストから外しました
 
 {0} is on
 {0} はオンです
+
+{0} is on {1} now
+{0} は {1} に移りました
+
+{0} is on, version {1}
+{0} はオン（{1}）
+
+{0} is ready
+{0} の準備ができました
+
+{0} is taken
+{0} は使われています
+
+{0} is there already
+{0} はすでにあります
+
+{0} is there already.
+{0} はすでにあります。
+
+{0} is turned off
+{0} はオフです
+
+{0} is under Continue
+{0} は「続きを見る」にあります
+
+{0} is under Planned
+{0} は「予定」にあります
+
+{0} is working hard in the background
+{0} が裏で激しく動いています
+
+{0} It has {1}, which is fine.
+{0} 今は {1} で問題ありません。
 
 {0} keys do more than one thing
 {0} 個のキーが複数の働きをします
@@ -6981,6 +9561,21 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} left to do in your notes
 メモの残り：{0}
 
+{0} left to download, already started
+残り {0}、ダウンロード開始済み
+
+{0} less than in {1}
+{1} より {0} 少ない
+
+{0} matched, {n1} failed
+{0} を一致、{n1} 件失敗
+
+{0} may add it a little later.
+{0} には少し遅れて入るかもしれません。
+
+{0} memory, {n1}% CPU
+メモリ {0}、CPU {n1}%
+
 {0} mods are not known to the sites
 サイトにない Mod が {0} 個あります
 
@@ -6990,11 +9585,53 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} mods look abandoned
 更新が止まった Mod が {0} 個あります
 
+{0} more than in {1}
+{1} より {0} 多い
+
+{0} moved
+{0} を移動しました
+
 {0} needs something that is not on this PC: {1}.
 {0} に必要なものがこの PC にありません：{1}。
 
+{0} needs {1}
+{0} には {1} が必要です
+
+{0} no longer installed
+{0} はもう入っていません
+
 {0} no longer lists it on this PC.
 {0} の一覧にもうありません。
+
+{0} no longer lists this item.
+{0} にはもう載っていません。
+
+{0} of 1 mod are the same
+1 個中 {0} 個の Mod が同じ
+
+{0} of {1} achievements
+実績 {0} / {1}
+
+{0} of {1}, {2} left
+{0} / {1}、残り {2}
+
+{0} of {n1}
+{0} / {n1}
+
+{0} of {n1} mods are ready for {2}
+{n1} 個中 {0} 個の Mod が {2} に対応
+
+{0} of {n1} mods are the same
+{n1} 個中 {0} 個の Mod が同じ
+
+{0} of {n1} watched
+{0} / {n1} 視聴済み
+
+{0} opens on the show.
+{0} がその作品で開きます。
+
+{0} opens there from now on.
+今後 {0} はそこで開きます。
 
 {0} played
 プレイ {0}
@@ -7005,8 +9642,29 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} played, so you may be through
 {0} プレイ、もうクリア済みかもしれません
 
+{0} processes
+{0} プロセス
+
+{0} read, {1} written
+読み取り {0}、書き込み {1}
+
+{0} reads and writes the most, {1}.
+読み書きが最も多いのは {0}（{1}）。
+
+{0} refused the request.
+{0} に拒否されました。
+
+{0} removed
+{0} を削除しました
+
+{0} removed from your list
+{0} をリストから外しました
+
 {0} save folders
 セーブフォルダー {0} 個
+
+{0} sent an unexpected reply.
+{0} から予期しない応答がありました。
 
 {0} things
 {0} 件
@@ -7023,8 +9681,41 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} ticked, {1}. Uninstall them one by one, so each launcher can ask you.
 {0} を選択、{1}。各ランチャーが確認できるよう 1 本ずつアンインストールしてください。
 
+{0} took too long to answer.
+{0} の応答に時間がかかりすぎました。
+
+{0} updated, {n1} failed
+{0} を更新、{n1} 件失敗
+
+{0} uses one of the standard skins.
+{0} は標準スキンを使っています。
+
+{0} usually runs well with {1}.
+{0} はふつう {1} で快適に動きます。
+
+{0} was not added
+{0} を追加できませんでした
+
+{0} was not changed
+{0} は変更されていません
+
+{0} was not downloaded
+{0} をダウンロードできませんでした
+
+{0} was not installed
+{0} をインストールできませんでした
+
+{0} was not moved
+{0} を移動できませんでした
+
 {0} was not opened
 {0} を開けませんでした
+
+{0} was not removed
+{0} を削除できませんでした
+
+{0} was started meanwhile.
+その間に {0} が起動されました。
 
 {0} with {1} you would get back
 {0}、{1} 空けられます
@@ -7032,20 +9723,236 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} {1} free
 {0} 空き {1}
 
+{0} {1} is out. You have {2}.
+{0} {1} が出ました。今は {2} です。
+
+{0}% of players have it
+プレイヤーの {0}% が獲得
+
+{0}% off on Steam.
+Steam で {0}% オフ。
+
+{0}% on AniList
+AniList で {0}%
+
+{0}, episode {n1}
+{0}、第 {n1} 話
+
+{0}, from {1}
+{0}、{1} より
+
+{0}, server
+{0}、サーバー
+
+{0}, the game you are playing,
+プレイ中の {0}
+
+{0}, the last 30 days
+{0}、この 30 日
+
+{0}, {1} and {n2} more modpacks have it
+{0}、{1} ほか {n2} 個のパックに入っています
+
+{0}, {1} threads
+{0}、{1} スレッド
+
 {0}. Copy it to the new PC, install SleekHub there and open this page.
 {0}。新しい PC にコピーし、SleekHub を入れてこのページを開いてください。
+
+{0}. Keep one and turn the others off.
+{0}。1 つ残してほかはオフにしてください。
+
+{0}. Noticed at {1}
+{0}。{1} に確認
+
+{0}. Showing the {n} largest
+{0}。大きいもの {n} 件を表示
+
+{0}. Tools, Why did it crash? has more.
+{0}。詳しくはツールの「クラッシュの原因」へ。
+
+{0}: episode {1}
+{0}：第 {1} 話
+
+{0}: episode {1} is airing
+{0}：第 {1} 話が放送中
+
+{0}: that was your time for this week
+{0}：今週の時間はここまでです
 
 {0}: your friend changed the mods
 {0}：友だちが Mod を変えました
 
+{0}: {1} is out
+{0}：{1} が出ました
+
+{d} (from {0})
+{d}（{0} より）
+
 {d} free
 空き {d}
+
+{d} free of {d1}
+空き {d} / {d1}
+
+{d} free, not enough
+空き {d}、足りません
+
+{d} free, where it is now
+空き {d}、今ここにあります
+
+{d} from 1 game
+1 本のゲームで {d}
+
+{d} from {n} games
+{n} 本のゲームで {d}
+
+{d} in 1 game
+1 本のゲームで {d}
+
+{d} in 1 game, {n} finished.
+1 本で {d}、{n} 本クリア。
+
+{d} in 1 game.
+1 本のゲームで {d}。
+
+{d} in 1 item
+1 件で {d}
 
 {d} in all
 合計 {d}
 
+{d} in {n1} games, {n} finished.
+{n1} 本で {d}、{n} 本クリア。
+
+{d} in {n} files
+{n} ファイルで {d}
+
+{d} in {n} games
+{n} 本のゲームで {d}
+
+{d} in {n} games.
+{n} 本のゲームで {d}。
+
+{d} in {n} items
+{n} 件で {d}
+
+{d} last week
+先週 {d}
+
+{d} left
+残り {d}
+
+{d} left out
+{d} を除外
+
+{d} left to download
+残り {d} ダウンロード
+
+{d} less
+{d} 少ない
+
+{d} more
+{d} 多い
+
+{d} of {d1}
+{d} / {d1}
+
+{d} of {d1} used
+{d} / {d1} 使用
+
+{d} played
+プレイ {d}
+
+{d} since the last look
+前回から {d}
+
+{d} this week
+今週 {d}
+
+{d} to {d1}
+{d} ～ {d1}
+
+{d} to {d1} of {d2}
+{d} ～ {d1} / {d2}
+
+{d} up
+上り {d}
+
+{d} updated
+{d} を更新
+
+{d} used
+{d} 使用
+
+{d} video memory
+ビデオメモリ {d}
+
+{d} watched
+視聴 {d}
+
+{d}, 1 update ready
+{d}、更新 1 件
+
+{d}, {n} failed
+{d}、{n} 件失敗
+
+{d}, {n} turned off
+{d}、{n} 件オフ
+
+{d}, {n} turned off, 1 update ready
+{d}、{n} 件オフ、更新 1 件
+
+{d}, {n} turned off, {n1} updates ready
+{d}、{n} 件オフ、更新 {n1} 件
+
+{d}, {n} updates ready
+{d}、更新 {n} 件
+
+{d}, {n}% off
+{d}、{n}% オフ
+
+{n} actions
+{n} 件の操作
+
+{n} added
+{n} 件追加
+
+{n} added, {n1} no longer installed
+{n} 件追加、{n1} 件はもうなし
+
+{n} apps
+{n} 個のアプリ
+
 {n} apps start with Windows
 {n} 個のアプリが Windows と一緒に起動
+
+{n} apps using {1} of memory together.
+{n} 個のアプリが合計 {1} のメモリを使用中。
+
+{n} are for players only and stay out.
+{n} 個はプレイヤー専用なので入れません。
+
+{n} are for players only and stays out.
+{n} 個はプレイヤー専用なので入れません。
+
+{n} areas
+{n} 個の領域
+
+{n} blocks
+{n} ブロック
+
+{n} changes
+{n} 件の変更
+
+{n} changes undone
+{n} 件の変更を元に戻しました
+
+{n} clicks
+{n} クリック
+
+{n} copies of {1}
+{1} のコピー {n} 個
 
 {n} days
 {n} 日
@@ -7053,17 +9960,122 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {n} days ago
 {n} 日前
 
+{n} entries
+{n} 件
+
+{n} entries, {n1} can be undone
+{n} 件、うち {n1} 件は元に戻せます
+
+{n} Epic manifests
+Epic マニフェスト {n} 件
+
+{n} Epic manifests could not be read.
+Epic マニフェスト {n} 件を読めませんでした。
+
+{n} episodes
+{n} 話
+
+{n} episodes watched
+{n} 話を視聴
+
+{n} error lines
+エラー {n} 行
+
+{n} error lines, 1 warning
+エラー {n} 行、警告 1 件
+
+{n} error lines, {n1} warnings
+エラー {n} 行、警告 {n1} 件
+
+{n} experience points
+経験値 {n}
+
+{n} failed
+{n} 件失敗
+
 {n} files
 {n} ファイル
+
+{n} files looked at
+{n} ファイルを確認
+
+{n} files moved to the Recycle Bin
+{n} ファイルをごみ箱に移動しました
+
+{n} files not recognised
+{n} ファイルを判別できず
+
+{n} files, {1}
+{n} ファイル、{1}
+
+{n} finished
+{n} 本クリア
+
+{n} full chests or shulker boxes
+チェストやシュルカーボックス {n} 個分
 
 {n} games
 ゲーム {n} 本
 
+{n} games added
+{n} 本のゲームを追加
+
+{n} games are free to keep
+{n} 本が無料で手に入ります
+
+{n} games back in the library
+{n} 本をライブラリに戻しました
+
+{n} games could not be asked. {1}
+{n} 本は問い合わせできませんでした。{1}
+
+{n} games, list from {1}
+{n} 本、一覧は {1} 時点
+
+{n} games, {1} in all.
+{n} 本、合計 {1}。
+
+{n} games, {1} to download
+{n} 本、ダウンロード {1}
+
+{n} has no date yet
+{n} 件は日付未定
+
+{n} hours
+{n} 時間
+
 {n} hours ago
 {n} 時間前
 
+{n} in 1 file
+1 ファイルに {n}
+
+{n} in {n1} files
+{n1} ファイルに {n}
+
+{n} installations
+{n} 個のインストール
+
+{n} is for players only and stay out.
+{n} 個はプレイヤー専用なので入れません。
+
+{n} is for players only and stays out.
+{n} 個はプレイヤー専用なので入れません。
+
+{n} it does not have
+相手にないもの {n} 件
+
 {n} items
 {n} 項目
+
+{n} items finished.
+{n} 件完了。
+
+{n} layers
+{n} 層
+
+{n} min ago
+{n} 分前
 
 {n} minutes ago
 {n} 分前
@@ -7071,8 +10083,122 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {n} mods
 Mod {n} 個
 
+{n} mods added
+{n} 個の Mod を追加
+
+{n} mods matched
+{n} 個の Mod を一致
+
+{n} mods on
+{n} 個の Mod がオン
+
+{n} mods updated
+{n} 個の Mod を更新
+
+{n} mods will be copied.
+{n} 個の Mod をコピーします。
+
+{n} no longer installed
+{n} 件はもうなし
+
+{n} of 1 game
+{n} / 1 本
+
+{n} of {n1}
+{n} / {n1}
+
+{n} of {n1} games
+{n} / {n1} 本
+
+{n} of {n1} playing  ·  {2} ms
+{n} / {n1} 人がプレイ中  ·  {2} ms
+
+{n} of {n1} watched
+{n} / {n1} 視聴済み
+
+{n} older versions
+古いバージョン {n} 件
+
+{n} on TVmaze
+TVmaze で {n}
+
+{n} pictures
+{n} 枚の画像
+
+{n} pins
+ピン {n} 件
+
+{n} play sessions
+プレイ {n} 回
+
+{n} played
+{n} 本プレイ
+
+{n} players
+{n} 人
+
+{n} protected folders
+保護されたフォルダー {n} 個
+
+{n} ready
+{n} 件準備完了
+
+{n} s ago
+{n} 秒前
+
+{n} seasons
+{n} シーズン
+
 {n} selected
 {n} 件選択
+
+{n} selected, up to {0} to free
+{n} 件選択、最大 {0} 空きます
+
+{n} series have a new episode
+{n} 作品に新しい話があります
+
+{n} sessions
+{n} 回
+
+{n} shared keys
+重複キー {n} 個
+
+{n} shared keys that are fine
+問題のない重複キー {n} 個
+
+{n} shared keys that is fine
+問題のない重複キー {n} 個
+
+{n} shows have a new episode
+{n} 作品に新しい話があります
+
+{n} stacks
+{n} スタック
+
+{n} stayed.
+{n} 件はそのままです。
+
+{n} Steam games
+Steam ゲーム {n} 本
+
+{n} suggestions
+提案 {n} 件
+
+{n} things
+{0} 件
+
+{n} things worth a look.
+見ておきたい点が {n} 件あります。
+
+{n} tries
+{n} 回
+
+{n} turned off
+{n} 件オフ
+
+{n} undone, {n1} not
+{n} 件を元に戻し、{n1} 件は未完了
 
 {n} unknown
 不明 {n} 個
@@ -7080,8 +10206,50 @@ Mod {n} 個
 {n} updates
 更新 {n} 件
 
+{n} updates for Minecraft {1}.
+Minecraft {1} 用の更新が {n} 件。
+
+{n} updates in 1 installation.
+1 個のインストールに更新が {n} 件。
+
+{n} updates in {n1} installations.
+{n1} 個のインストールに更新が {n} 件。
+
+{n} videos
+動画 {n} 本
+
+{n} videos in the Recycle Bin
+ごみ箱に動画 {n} 本
+
+{n} videos selected, {1}
+動画 {n} 本を選択、{1}
+
+{n} videos, {1} in {2}
+{2} に動画 {n} 本、{1}
+
+{n} warnings
+警告 {n} 件
+
+{n} weeks
+{n} 週間
+
+{n}% in use right now.
+現在 {n}% 使用中。
+
 {n}% of the processor and {d} of memory right now.
 現在、プロセッサの {n}% と {d} のメモリを使用。
+
+{n}% of the processor right now.
+現在 CPU の {n}%。
+
+{n}% off the middle. That is normal.
+中心から {n}% ずれています。正常です。
+
+{n}:{n1} long
+長さ {n}:{n1}
+
+“{0}” is missing
+「{0}」がありません
 
 •  An invite holds your internet address, as every direct connection must. Send it only to people you trust. It stays valid until you choose New invite.
 •  招待には自分のインターネットアドレスが入ります（直接接続には必要です）。信頼できる人にだけ送ってください。New invite を選ぶまで有効です。

@@ -468,8 +468,14 @@ Sedikit kabar tentang bulan lalu saat bulan baru dimulai.
 A world copied while it is being saved can come out broken.
 Dunia yang disalin saat sedang disimpan bisa rusak.
 
+A world was not backed up
+Satu dunia tidak dicadangkan
+
 About
 Tentang
+
+About as much as in {0}
+Kira-kira sama dengan {0}
 
 About SleekHub
 Tentang SleekHub
@@ -482,6 +488,9 @@ Tentang paket
 
 About the same
 Kurang lebih sama
+
+About {0}
+Tentang {0}
 
 About {0} left
 Sisa sekitar {0}
@@ -597,8 +606,17 @@ Tambah ke favorit
 Add what is missing
 Tambahkan yang kurang
 
+Add {0} {1}
+Tambah {0} {1}
+
+Add {0}, which one of these needs
+Tambah {0}, dibutuhkan salah satunya
+
 Added
 Ditambahkan
+
+Added by you
+Ditambahkan olehmu
 
 Added by you or your PC's maker.
 Ditambahkan olehmu atau pembuat PC.
@@ -609,8 +627,14 @@ Ditambahkan ke Prism
 Added to Prism Launcher next to what is there.
 Ditambahkan ke Prism Launcher di samping yang sudah ada.
 
+Added {0}
+{0} ditambahkan
+
 Added, but turned off
 Ditambahkan, tapi dimatikan
+
+Added, version {0}
+Ditambahkan, versi {0}
 
 Adding modpacks…
 Menambahkan modpack…
@@ -621,8 +645,23 @@ Alamat
 Address copied
 Alamat disalin
 
+Address not found
+Alamat tidak ditemukan
+
 Adds sleekhub_practice.cfg, so one short command is enough
 Menambah sleekhub_practice.cfg, jadi cukup satu perintah pendek
+
+Advancements
+Kemajuan
+
+Adventure
+Petualangan
+
+Adventure and RPG
+Petualangan dan RPG
+
+Advertising ID
+ID iklan
 
 Adverts and suggestions, nothing removed
 Iklan dan saran, tidak ada yang dihapus
@@ -635,6 +674,9 @@ Setelah game ditutup, tampilkan lama bermain.
 
 After a time
 Setelah beberapa waktu
+
+After playing
+Setelah bermain
 
 After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
 Setelah game ditutup, SleekHub mencari folder tempat save berubah dan menyimpan salinannya. Bisa saja keliru, jadi tab Save menunjukkan temuannya. Pilihanmu sendiri tetap dipakai.
@@ -681,8 +723,26 @@ Semua topik
 All the money, buy anywhere
 Semua uang, beli di mana saja
 
+All users
+Semua pengguna
+
+All {0}
+Semua {0}
+
+All {0} mods are ready for {1}
+Semua {0} mod siap untuk {1}
+
 Also show games that are no longer installed
 Tampilkan juga game yang sudah dihapus
+
+Also used by
+Juga dipakai oleh
+
+Also worked:
+Juga berhasil:
+
+Also worked: {t}
+Juga berhasil: {t}
 
 Always this loud
 Selalu sekeras ini
@@ -702,8 +762,17 @@ Bagian lama DirectX tidak ada
 An older Visual C++ is missing
 Visual C++ lama tidak ada
 
+and {n} more
+dan {n} lagi
+
+AniList sent an unexpected reply.
+AniList mengirim jawaban tak terduga.
+
 Anime page
 Halaman anime
+
+Another game is in the same folder.
+Ada game lain di folder yang sama.
 
 Another installation of yours
 Instalasimu yang lain
@@ -750,14 +819,23 @@ Berlaku saat kamu sendiri membuka SleekHub.
 Apply
 Terapkan
 
+Apply these {n} changes?
+Terapkan {n} perubahan ini?
+
 Apply this change?
 Terapkan perubahan ini?
+
+Apply {n} changes
+Terapkan {n} perubahan
 
 Applying changes…
 Menerapkan perubahan…
 
 Apps
 Aplikasi
+
+Armor, Tools, and Weapons
+Zirah, alat, dan senjata
 
 As long as this file is here, SleekHub keeps its data in the folder beside it.
 Selama file ini ada di sini, SleekHub menyimpan datanya di folder sebelahnya.
@@ -768,11 +846,17 @@ Minta punya teman-temanmu.
 Asked to close…
 Diminta menutup…
 
+Asking about {0}…
+Menanyakan {0}…
+
 Asking GitHub…
 Bertanya ke GitHub…
 
 Asking Modrinth and CurseForge about each mod…
 Menanyakan tiap mod ke Modrinth dan CurseForge…
+
+Asking Mojang about this version
+Menanyakan versi ini ke Mojang
 
 Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
 Bertanya ke GitHub saat dibuka dan sekali sehari. Tidak ada yang diunduh sampai kamu menekan Perbarui.
@@ -780,8 +864,17 @@ Bertanya ke GitHub saat dibuka dan sekali sehari. Tidak ada yang diunduh sampai 
 Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
 Bertanya ke Steam, Epic, GOG, dan situs yang disematkan. Jika mati, hanya gambar di PC ini yang dipakai.
 
+Attack or destroy
+Serang atau hancurkan
+
+Automatic
+Otomatis
+
 Average on days played
 Rata-rata pada hari bermain
+
+Average {0}, highest {1}
+Rata-rata {0}, tertinggi {1}
 
 Back
 Kembali
@@ -798,11 +891,17 @@ Cadangkan sekarang
 Back up the saves of every game
 Cadangkan save semua game
 
+Back up what matters on that drive
+Cadangkan yang penting di drive itu
+
 Back up worlds after playing
 Cadangkan dunia setelah bermain
 
 Background
 Latar belakang
+
+Background activity
+Aktivitas latar belakang
 
 Background apps
 Aplikasi latar belakang
@@ -813,8 +912,14 @@ Warna latar
 Background picture
 Gambar latar
 
+Background recording
+Perekaman latar belakang
+
 Backing up
 Mencadangkan
+
+Backing up, {0}%
+Mencadangkan, {0}%
 
 Backing up…
 Mencadangkan…
@@ -837,6 +942,12 @@ Cadangan disimpan
 Backups
 Cadangan
 
+Backups of {0}
+Cadangan {0}
+
+Balanced
+Seimbang
+
 Before
 Sebelum
 
@@ -845,6 +956,12 @@ Sebelum dan sesudah
 
 Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
 Sebelum perubahan yang butuh izin administrator. Windows mengizinkan satu tiap 24 jam dan hanya jika Perlindungan Sistem aktif.
+
+Before {0} starts
+Sebelum {0} mulai
+
+Belongs to an installed app
+Milik aplikasi terpasang
 
 Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
 Selain lima terbaru, satu otomatis per hari selama seminggu dan satu per minggu selama dua bulan. Perlu lebih banyak ruang.
@@ -867,6 +984,21 @@ Game besar yang berbulan-bulan tidak kamu sentuh.
 Biggest
 Terbesar
 
+Bing Search
+Pencarian Bing
+
+Biomes
+Bioma
+
+Blaze rod
+Tongkat blaze
+
+Block of coal
+Balok batu bara
+
+Blocks
+Balok
+
 Blossom
 Mekar
 
@@ -879,11 +1011,17 @@ Blur
 Both
 Keduanya
 
+Both say {0}, but the files differ
+Keduanya {0}, tapi filenya berbeda
+
 Bots that fight back
 Bot yang melawan
 
 Bots that stand still
 Bot yang diam
+
+Brave cache
+Cache Brave
 
 Break reminder
 Pengingat istirahat
@@ -930,6 +1068,9 @@ Tombol, sakelar, dan grafik.
 By cable
 Lewat kabel
 
+By cable, varies by {n1} ms
+Lewat kabel, berubah {n1} ms
+
 By time of day
 Menurut waktu
 
@@ -939,11 +1080,20 @@ Oleh {0}
 Can be undone
 Bisa diurungkan
 
+Can be undone in the Restore Center
+Bisa dibatalkan di Pusat pemulihan
+
 Cancel
 Batal
 
 Cancelled
 Dibatalkan
+
+Cancelled.
+Dibatalkan.
+
+Candy Crush and other King games
+Candy Crush dan game King lain
 
 Cannot be undone from SleekHub
 Tidak bisa diurungkan dari SleekHub
@@ -954,6 +1104,15 @@ Tidak bisa dipastikan
 Captures
 Rekaman
 
+Card games with adverts.
+Game kartu beriklan.
+
+Cartoon
+Kartun
+
+Catalog
+Katalog
+
 Categories
 Kategori
 
@@ -963,8 +1122,14 @@ Kategori, dipisah koma
 Category
 Kategori
 
+Challenging
+Menantang
+
 Change
 Ubah
+
+Change camera view
+Ganti tampilan kamera
 
 Change it
 Ubah
@@ -984,11 +1149,32 @@ Ubah sesi
 Change your pack, and friends are asked if they want the same.
 Ubah paketmu, dan teman ditanya apakah mau yang sama.
 
+Change {0}
+Ubah {0}
+
+Change {0} from {1} to {2}
+Ubah {0} dari {1} ke {2}
+
+Change {0}?
+Ubah {0}?
+
+Changed
+Diubah
+
+Changed from version {0} to {1}
+Berubah dari versi {0} ke {1}
+
+Changed, now version {0}
+Berubah, sekarang versi {0}
+
 changelog mods updates release notes
 perubahan mod pembaruan catatan rilis
 
 changes timeline installed updated driver new
 perubahan riwayat dipasang diperbarui driver baru
+
+Chat and meetings.
+Obrolan dan rapat.
 
 Check again
 Cek lagi
@@ -1014,6 +1200,9 @@ Cek sekarang
 Check prices
 Cek harga
 
+Check the API key in Settings.
+Periksa kunci API di Pengaturan.
+
 Check the files in Steam
 Periksa file di Steam
 
@@ -1035,8 +1224,14 @@ Memeriksa promosi dan saran…
 Checking the power plan…
 Memeriksa paket daya…
 
+Checking what {0} needs…
+Memeriksa kebutuhan {0}…
+
 Checking your PC…
 Memeriksa PC-mu…
+
+Checking {0} of {n1}…
+Memeriksa {0} dari {n1}…
 
 Checking…
 Memeriksa…
@@ -1131,11 +1326,17 @@ Pilih gamenya. SleekHub mencari penyebab umum dan tidak mengubah apa pun sendiri
 Choose the other installation first.
 Pilih instalasi yang lain dulu.
 
+Choose the save folder first.
+Pilih folder save dulu.
+
 Choose where to keep the list
 Pilih tempat daftar
 
 Choose your USB stick or a folder
 Pilih flashdisk atau folder
+
+Cinematic camera
+Kamera sinematik
 
 Clean
 Bersih
@@ -1143,11 +1344,20 @@ Bersih
 Clean up
 Bersihkan
 
+Clean {0}
+Bersihkan {0}
+
+Cleaning {0}…
+Membersihkan {0}…
+
 Cleanup
 Pembersihan
 
 Cleanup Center
 Pusat pembersihan
+
+cleanup space disk
+bersihkan ruang disk
 
 Clear
 Bersihkan
@@ -1160,6 +1370,9 @@ Klik gambar untuk membukanya. Klik kanan untuk menyalin, mencari, atau menghapus
 
 Click a sound, or give it keys that work during a game. Playing it again stops it.
 Klik suara, atau beri tombol yang berfungsi saat bermain. Memutarnya lagi menghentikannya.
+
+Click here and press a key
+Klik di sini lalu tekan tombol
 
 Click here and press the keys
 Klik di sini lalu tekan tombolnya
@@ -1194,6 +1407,9 @@ Tutup Counter-Strike dulu
 Close it afterwards
 Tutup setelahnya
 
+Close other programs before playing
+Tutup program lain sebelum bermain
+
 Close Prism Launcher first
 Tutup Prism Launcher dulu
 
@@ -1209,11 +1425,26 @@ Tutup untuk satu percobaan: {0}.
 Close your game first
 Tutup gamemu dulu
 
+Close {0} first
+Tutup {0} dulu
+
+Closed the connection
+Koneksi ditutup
+
+Closed {0}
+{0} ditutup
+
+Closes a known security weakness.
+Menutup celah keamanan yang dikenal.
+
 Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
 Menutup jendela menyembunyikan SleekHub, bukan keluar, jadi waktu main tetap dihitung.
 
 Co-op, Story, Finished
 Co-op, Cerita, Tamat
+
+Coal or charcoal
+Batu bara atau arang
 
 Code copied
 Kode disalin
@@ -1242,6 +1473,9 @@ Warna dan latar
 Colours of the game I played last
 Warna game yang terakhir dimainkan
 
+Combat
+Pertarungan
+
 Coming next
 Segera hadir
 
@@ -1269,6 +1503,9 @@ Bandingkan bulanmu dengan teman lewat file kecil.
 Compare your pack with a friend's and get what is missing.
 Bandingkan paketmu dengan milik teman dan ambil yang kurang.
 
+Compared with {0}, {1} {2}.
+Dibanding {0}: {1} {2}.
+
 Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
 Membandingkan isi, bukan nama, untuk file di atas 1 MB. Windows, aplikasi, datanya, dan game dilewati karena sengaja menyimpan salinan.
 
@@ -1280,6 +1517,9 @@ Membandingkan jalur ke router dan jalur ke internet, supaya tahu mana yang berma
 
 Comparing again…
 Membandingkan lagi…
+
+Comparing, {0}%
+Membandingkan, {0}%
 
 Comparing…
 Membandingkan…
@@ -1296,6 +1536,9 @@ Konsol
 Continue
 Lanjutkan
 
+Continue episode {0}
+Lanjutkan episode {0}
+
 Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
 Lanjutkan membuka episode yang tepat di Crunchyroll jika tautannya diketahui. Netflix tidak punya tautan publik ke episode, jadi membuka serialnya.
 
@@ -1305,14 +1548,26 @@ Lanjutkan membuka serial di layanan pilihanmu. SleekHub tidak tahu apakah termas
 Continue playing
 Lanjut bermain
 
+Continue {1}
+Lanjutkan {1}
+
 Controller
 Kontroler
+
+controller gamepad big picture tv couch
+controller gamepad big picture tv sofa
+
+Controller ready
+Controller siap
 
 Coordinates, codes or anything you want to find again.
 Koordinat, kode, atau apa pun yang ingin kamu temukan lagi.
 
 Copied
 Disalin
+
+Copied {n} to {1}.
+{n} disalin ke {1}.
 
 Copy
 Salin
@@ -1328,6 +1583,9 @@ Salin kode
 
 Copy for Discord
 Salin untuk Discord
+
+Copy from {0}
+Salin dari {0}
 
 Copy it here first, for example with a USB drive. Then go through it from top to bottom.
 Salin dulu ke sini, misalnya dengan flashdisk. Lalu ikuti dari atas ke bawah.
@@ -1362,11 +1620,20 @@ Salin yang tampil
 Copying and comparing. Big games take a while.
 Menyalin dan membandingkan. Game besar butuh waktu.
 
+Copying mods and settings
+Menyalin mod dan pengaturan
+
+Copying the modpack, {0}%
+Menyalin modpack, {0}%
+
 Copying the modpack…
 Menyalin modpack…
 
 Copying…
 Menyalin…
+
+Cosmetic
+Kosmetik
 
 Could not be undone
 Tidak bisa diurungkan
@@ -1374,14 +1641,29 @@ Tidak bisa diurungkan
 Could not check everything
 Tidak semua bisa diperiksa
 
+Could not reserve enough space
+Tidak bisa memesan cukup ruang
+
+Could not save:
+Tidak bisa menyimpan:
+
+Could not save: {t}
+Tidak bisa menyimpan: {t}
+
 Counted by SleekHub while it was running.
 Dihitung SleekHub selama berjalan.
 
 Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
 Counter-Strike 2 tidak ditemukan di PC ini. Crosshair, perintah latihan, dan opsi peluncuran tetap berfungsi. Pengaturan dan demo muncul setelah dipasang lewat Steam.
 
+covers playtime
+sampul waktu main
+
 CPU temperature
 Suhu prosesor
+
+Crash dumps and error reports
+Dump crash dan laporan error
 
 Crashes
 Crash
@@ -1391,6 +1673,9 @@ Buat
 
 Create a restore point first
 Buat titik pemulihan dulu
+
+Creative
+Kreatif
 
 Crosshair code
 Kode crosshair
@@ -1422,6 +1707,9 @@ CurseForge memberi kunci gratis kepada orang, bukan aplikasi. Masuk ke konsolnya
 CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
 CurseForge hanya menjawab aplikasi yang punya kunci. Punyamu gratis dan cuma semenit. Modrinth berfungsi tanpa kunci.
 
+CurseForge sent an unexpected reply.
+CurseForge mengirim jawaban tak terduga.
+
 Cut or shrink
 Potong atau kecilkan
 
@@ -1443,6 +1731,9 @@ Gelap mulai
 Dashboard and monitoring
 Beranda dan pemantauan
 
+Data
+Data
+
 Day by day
 Hari demi hari
 
@@ -1458,8 +1749,20 @@ Hari bermain
 Debloater
 Debloater
 
+Debug key
+Tombol debug
+
+Debug screen
+Layar debug
+
 Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
 Tentukan berapa lama kamu mau main seminggu. SleekHub memberi tahu sekali dan tidak pernah menutup game.
+
+Decoration
+Dekorasi
+
+Default
+Bawaan
 
 Delete
 Hapus
@@ -1494,8 +1797,29 @@ Hapus server ini
 Delete {0}?
 Hapus {0}?
 
+Delete {n}
+Hapus {n}
+
+Delete {n} files in {1}
+Hapus {n} file di {1}
+
+Description
+Deskripsi
+
+Desktop
+Desktop
+
+Desktop automation tool.
+Alat otomatisasi desktop.
+
 Details
 Detail
+
+Details are in the log.
+Detailnya ada di log.
+
+Did not answer like a Minecraft server
+Tidak menjawab seperti server Minecraft
 
 Different games
 Game berbeda
@@ -1508,6 +1832,15 @@ Kesulitan
 
 Dimension
 Dimensi
+
+Discontinued developer dashboard.
+Dasbor pengembang yang dihentikan.
+
+Discontinued maps app.
+Aplikasi peta yang dihentikan.
+
+Discord cache
+Cache Discord
 
 Discord with Nitro
 Discord dengan Nitro
@@ -1530,11 +1863,26 @@ disk ssd smart keausan ruang perkiraan
 Dismiss
 Tutup
 
+Display refresh rate
+Refresh rate layar
+
 Display settings
 Pengaturan layar
 
+Distance
+Jarak
+
+Do not let {0} run in the background.
+Jangan biarkan {0} berjalan di latar belakang.
+
 Do not turn off
 Jangan matikan
+
+Do not turn off the PC
+Jangan matikan PC
+
+Documents
+Dokumen
 
 Done
 Selesai
@@ -1557,17 +1905,38 @@ Unduh sampul dan ikon situs
 Download it from its page
 Unduh dari halamannya
 
+Downloaded Maps Manager
+Pengelola Peta Unduhan
+
+Downloading the server from
+Mengunduh server dari
+
+Downloading {0}…
+Mengunduh {0}…
+
+Downloading, {n}%
+Mengunduh, {n}%
+
 Downloads
 Unduhan
 
 Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
 Mengunduh file server dari Mojang dan situs mod loader. Butuh satu sampai beberapa menit.
 
+Drag the ends to choose what to keep
+Geser ujungnya untuk memilih yang disimpan
+
 Drag to move the map, scroll to zoom.
 Seret untuk menggeser peta, gulir untuk zoom.
 
 Draw fast circles for the report rate, turn the wheel both ways, and press every button.
 Buat lingkaran cepat untuk laju laporan, putar roda ke dua arah, dan tekan semua tombol.
+
+Dried kelp block
+Balok kelp kering
+
+Drive
+Drive
 
 Drive health
 Kesehatan drive
@@ -1578,8 +1947,17 @@ Drive atau folder
 Driver
 Driver
 
+Driver file
+File driver
+
 Drives
 Drive
+
+Drop item
+Jatuhkan item
+
+Duplicate, {0}, {1}
+Duplikat, {0}, {1}
 
 Duplicates
 Duplikat
@@ -1605,6 +1983,15 @@ Mudah
 Edit details
 Ubah detail
 
+Edit {0}
+Edit {0}
+
+Education
+Pendidikan
+
+Elevated worker failed
+Pembantu administrator gagal
+
 Ember
 Bara
 
@@ -1613,6 +2000,9 @@ Keranjang Sampah dikosongkan
 
 Empty
 Kosongkan
+
+Empty message.
+Pesan kosong.
 
 Empty the Recycle Bin?
 Kosongkan Keranjang Sampah?
@@ -1644,8 +2034,20 @@ Akhiri server ini?
 Ended
 Berakhir
 
+Ends in 1 hour
+Berakhir dalam 1 jam
+
+Ends in {n} hours
+Berakhir dalam {n} jam
+
+English
+Inggris
+
 Enlarged
 Diperbesar
+
+Enough time to start something new.
+Cukup waktu untuk mulai yang baru.
 
 Enter
 Masuk
@@ -1653,17 +2055,47 @@ Masuk
 Enter a web address such as netflix.com.
 Ketik alamat web seperti netflix.com.
 
+Entities
+Entitas
+
+Epic Games web cache
+Cache web Epic Games
+
+Epic manifest
+manifes Epic
+
 epic steam giveaway deals
 epic steam game gratis bagi-bagi promo
 
+Episode {0}
+Episode {0}
+
+Episode {0} is not out yet
+Episode {0} belum tayang
+
+Episode {0} watched
+Episode {0} sudah ditonton
+
 Episode {n}
 Episode {n}
+
+Episode {n} airs {1}
+Episode {n} tayang {1}
 
 Episodes
 Episode
 
 Episodes not loaded yet
 Episode belum dimuat
+
+Equipment
+Perlengkapan
+
+Error:
+Error:
+
+Error: {t}
+Error: {t}
 
 Errors
 Error
@@ -1722,6 +2154,9 @@ Semua berubah saat kamu menggesernya. Teks tetap mudah dibaca.
 Everything checked looks fine.
 Semua yang dicek baik-baik saja.
 
+Everything else
+Semua yang lain
+
 Everything here was played in that time, or is a favourite.
 Semua di sini dimainkan dalam waktu itu, atau favorit.
 
@@ -1746,6 +2181,15 @@ Perubahan persisnya
 Experience
 Pengalaman
 
+Extra Large
+Ekstra besar
+
+Fabric sent an unexpected reply.
+Fabric mengirim jawaban tak terduga.
+
+Facebook apps
+Aplikasi Facebook
+
 Fade it into the background
 Leburkan ke latar
 
@@ -1761,6 +2205,9 @@ Gagal.
 Failing
 Mulai rusak
 
+Fantasy
+Fantasi
+
 Favourite
 Favorit
 
@@ -1769,6 +2216,24 @@ Favorit
 
 Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
 Favorit tidak pernah disarankan. SleekHub tidak menghapus apa pun: launcher atau Windows yang mencopotnya.
+
+Feedback Hub
+Hub Umpan Balik
+
+Fewer legacy parts installed.
+Lebih sedikit komponen lama.
+
+Fewer notifications.
+Lebih sedikit notifikasi.
+
+Fewer personalised promotions.
+Lebih sedikit promosi personal.
+
+Fewer promotions on the lock screen.
+Lebih sedikit promosi di layar kunci.
+
+File Explorer
+File Explorer
 
 Files in this folder
 File di folder ini
@@ -1866,6 +2331,9 @@ Selesaikan pencarian dulu
 Finish this one first
 Selesaikan ini dulu
 
+Finish what is open first.
+Selesaikan dulu yang terbuka.
+
 Finished
 Selesai
 
@@ -1874,6 +2342,12 @@ Game yang tamat
 
 Finished, with problems
 Selesai, dengan masalah
+
+Firefox cache
+Cache Firefox
+
+First shown on {0}
+Pertama tayang {0}
 
 Fix the memory
 Perbaiki memori
@@ -1890,6 +2364,15 @@ Ikuti recoil
 Font
 Font
 
+Food
+Makanan
+
+For modded games
+Untuk game dengan mod
+
+For slow PCs
+Untuk PC lambat
+
 For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
 Untuk serial di Lanjutkan, selama SleekHub berjalan. Menanyakan jadwal ke AniList dua kali sehari.
 
@@ -1898,6 +2381,9 @@ Untuk serial di Lanjutkan, selama SleekHub berjalan. Menanyakan tanggal baru ke 
 
 For when the game crashes and nothing says why
 Saat game crash dan tidak ada alasannya
+
+Forge or NeoForge
+Forge atau NeoForge
 
 Forget folder
 Lupakan folder
@@ -1913,6 +2399,9 @@ Ditemukan
 
 Found automatically
 Ditemukan otomatis
+
+Found it: {0}
+Ditemukan: {0}
 
 Found on Steam
 Ditemukan di Steam
@@ -1932,8 +2421,20 @@ Ruang kosong
 Free up space
 Kosongkan ruang
 
+Frees up to {0}.
+Membebaskan sampai {0}.
+
+Frees up to {n}.
+Membebaskan sampai {n}.
+
+Friend
+Teman
+
 Friend challenge
 Tantangan teman
+
+Friend's pack
+Paket teman
 
 Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
 Teman hanya mendengar suaranya di obrolan suara jika kamu punya kabel audio virtual: putar ke sana dan pilih sebagai mikrofon di Discord. SleekHub tidak memasangnya.
@@ -1943,6 +2444,12 @@ Teman melihat nama dan alamatnya
 
 friends together common owned multiplayer
 teman bersama sama-sama punya multiplayer
+
+From "{0}" ({1}) to "{2}" ({3})
+Dari “{0}” ({1}) ke “{2}” ({3})
+
+from 1 game
+dari 1 game
 
 From level
 Dari level
@@ -1959,11 +2466,29 @@ Dari game terpasangmu: yang cocok waktunya, yang sudah dimulai, dan yang ingin k
 from your pins
 dari sematanmu
 
+From {0}
+Dari {0}
+
+from {n} games
+dari {n} game
+
 Full beacon
 Beacon penuh
 
+Full in about 1 week
+Penuh dalam sekitar 1 minggu
+
+Full in about {n} weeks
+Penuh dalam sekitar {n} minggu
+
+Full processor speed when needed.
+Kecepatan prosesor penuh saat perlu.
+
 Full screen
 Layar penuh
+
+Full screen (F)
+Layar penuh (F)
 
 Game
 Game
@@ -1974,11 +2499,20 @@ Peluncur game
 Game Library
 Perpustakaan game
 
+Game mechanics
+Mekanika game
+
+Game Mode
+Mode Game
+
 Game news
 Berita game
 
 Game night
 Malam game
+
+Game recording
+Perekaman game
 
 Game sessions
 Sesi game
@@ -1997,6 +2531,9 @@ Game yang dibagikan Epic dan Steam. Ambil selama masih berlaku, dan jadi milikmu
 
 Games marked Finished or Stopped are left out, and so is what you turned down.
 Game bertanda Selesai atau Berhenti tidak ditampilkan, begitu juga yang kamu tolak.
+
+Games of {0}
+Game milik {0}
 
 Games you mark as Want to play or Playing show up here.
 Game yang kamu tandai Ingin dimainkan atau Sedang dimainkan muncul di sini.
@@ -2031,6 +2568,9 @@ Ambil
 Get a key
 Dapatkan kunci
 
+Get Help
+Dapatkan Bantuan
+
 Get it
 Ambil
 
@@ -2055,6 +2595,9 @@ Dapatkan launcher
 Get their skin
 Ambil skinnya
 
+Get {0}?
+Dapatkan {0}?
+
 Getting ready
 Menyiapkan
 
@@ -2070,6 +2613,9 @@ Beri nama gamenya.
 Give the modpack a name.
 Beri nama modpacknya.
 
+Give {0} {1}?
+Beri {0} {1}?
+
 Gives every game its own folder in Videos
 Memberi setiap game folder sendiri di Video
 
@@ -2084,6 +2630,9 @@ Kembali ke tampilan polos?
 
 Go back to the previous versions?
 Kembali ke versi sebelumnya?
+
+Go back to the saves from {0}?
+Kembali ke save dari {0}?
 
 Go back to this
 Kembali ke ini
@@ -2109,6 +2658,9 @@ Emas
 Good to know
 Perlu diketahui
 
+Google Chrome cache
+Cache Google Chrome
+
 Got it
 Mengerti
 
@@ -2123,6 +2675,12 @@ kartu grafis
 
 Graphics driver
 Driver grafis
+
+graphics driver
+driver grafis
+
+Graphics settings
+Pengaturan grafis
 
 Graphite
 Grafit
@@ -2148,6 +2706,18 @@ Tambahan berguna untuk game, Minecraft, dan PC ini.
 Hard
 Sulit
 
+Hard disk
+Hard disk
+
+Hardware monitor
+Pemantau perangkat keras
+
+has it
+punya
+
+have it
+punya
+
 Have this show as files? SleekHub plays them, remembers where you stopped and marks them as seen. It cannot show subtitles or switch the sound language, so use your own player for files that need that.
 Punya serial ini berupa file? SleekHub memutarnya, mengingat posisi terakhir, dan menandainya sudah ditonton. Tidak bisa subtitle atau ganti bahasa suara; pakai pemutarmu sendiri untuk itu.
 
@@ -2160,14 +2730,23 @@ Sehat
 Heat warning
 Peringatan panas
 
+Heavy on the PC
+Berat untuk PC
+
 Held right now
 Sedang ditekan
+
+Hide the interface
+Sembunyikan antarmuka
 
 Hide the numbers
 Sembunyikan angka
 
 Hide them
 Sembunyikan
+
+High performance
+Performa tinggi
 
 Higher risk
 Risiko lebih tinggi
@@ -2178,6 +2757,9 @@ Tertinggi
 Highest at this size
 Tertinggi di ukuran ini
 
+Highlight players (spectator)
+Sorot pemain (penonton)
+
 Home
 Beranda
 
@@ -2186,6 +2768,33 @@ server multiplayer minecraft hosting
 
 Host your world for friends without port forwarding.
 Buka duniamu untuk teman tanpa port forwarding.
+
+Hotbar slot 1
+Slot hotbar 1
+
+Hotbar slot 2
+Slot hotbar 2
+
+Hotbar slot 3
+Slot hotbar 3
+
+Hotbar slot 4
+Slot hotbar 4
+
+Hotbar slot 5
+Slot hotbar 5
+
+Hotbar slot 6
+Slot hotbar 6
+
+Hotbar slot 7
+Slot hotbar 7
+
+Hotbar slot 8
+Slot hotbar 8
+
+Hotbar slot 9
+Slot hotbar 9
 
 hours
 jam
@@ -2268,6 +2877,12 @@ Impor file modpack
 Import a modpack or instance
 Impor modpack atau instance
 
+in 1 day {n1} h
+dalam 1 hari {n1} j
+
+in all
+total
+
 In place
 Sudah ada
 
@@ -2280,17 +2895,44 @@ Di cadangan game
 In use
 Sedang dipakai
 
+in use
+dipakai
+
 In your library
 Di perpustakaanmu
+
+In {0}: {1} in 1 game
+Pada {0}: {1} di 1 game
+
+In {0}: {1} in {n2} games
+Pada {0}: {1} di {n2} game
+
+in {n} days {n1} h
+dalam {n} hari {n1} j
+
+in {n} h {n1} min
+dalam {n} j {n1} mnt
+
+in {n} min
+dalam {n} mnt
 
 Include
 Sertakan
 
+Incompatible mods found
+Ditemukan mod yang tidak cocok
+
 Install
 Pasang
 
+Install "{0}" from Get mods.
+Pasang “{0}” dari Dapatkan mod.
+
 Install a game in any launcher and it appears here by itself. You can also add one by hand.
 Pasang game di launcher mana pun dan akan muncul di sini. Bisa juga ditambahkan manual.
+
+Install into {0}?
+Pasang ke {0}?
 
 Install it
 Pasang
@@ -2301,11 +2943,17 @@ Pasang dan buka sekali. Setelah itu modpack punya tempat.
 Install this one yourself
 Pasang yang ini sendiri
 
+Install {n} files
+Pasang {n} file
+
 Installation
 Instalasi
 
 Installed
 Terpasang
+
+Installed and turned on
+Terpasang dan aktif
 
 Installed by Windows Update
 Dipasang Windows Update
@@ -2316,8 +2964,26 @@ Terpasang di sini
 Installed or last updated on this day
 Dipasang atau diperbarui hari ini
 
+Installed, version {0}
+Terpasang, versi {0}
+
+Instances
+Instans
+
+Instances in {0}
+Instans di {0}
+
 Internet
 Internet
+
+Introductory tips for Windows.
+Tips pengantar Windows.
+
+Invalid backup location.
+Lokasi cadangan tidak valid.
+
+Invalid power plan.
+Paket daya tidak valid.
 
 Invite from a friend
 Undangan dari teman
@@ -2337,6 +3003,9 @@ Gamenya crash
 It crashed {0}
 Crash {0}
 
+It crashed {0}: {1}
+Crash {0}: {1}
+
 It did not open
 Tidak terbuka
 
@@ -2345,6 +3014,9 @@ Tidak berfungsi
 
 It does work
 Berfungsi
+
+It froze and was closed
+Macet lalu ditutup
 
 It goes back to what it was, unless you changed it yourself in between.
 Kembali seperti semula, kecuali kamu mengubahnya sendiri di tengah jalan.
@@ -2367,6 +3039,12 @@ Memorinya terlalu sedikit
 It is a draw so far
 Sejauh ini seri
 
+It is in {0}.
+Ada di {0}.
+
+It is one of your favourites.
+Ini salah satu favoritmu.
+
 It is still open in the background
 Masih terbuka di latar belakang
 
@@ -2378,6 +3056,9 @@ Butuh waktu paling sedikit dari semua game yang belum tamat.
 
 It noted: {0} This mostly means that an older Visual C++ is missing.
 Tercatat: {0} Biasanya berarti Visual C++ lama tidak ada.
+
+It only serves advertising.
+Hanya untuk iklan.
 
 It opened and crashed
 Terbuka lalu crash
@@ -2394,8 +3075,20 @@ Berjalan dengan pembaruannya
 It took away or blocked {0}. Look in its history before you allow anything: only allow it when you are sure where the game came from.
 {0} dihapus atau diblokir. Lihat riwayatnya sebelum mengizinkan, dan hanya jika kamu yakin asal game-nya.
 
+It uses Prism's default, normally
+Memakai bawaan Prism, biasanya
+
+It uses {0} now.
+Sekarang memakai {0}.
+
+it was changed since the scan
+berubah sejak pemindaian
+
 It works
 Berhasil
+
+It would land outside the installation.
+Akan jatuh di luar instalasi.
 
 It would write its own copy of this setting back.
 Ia akan menulis balik salinan pengaturannya sendiri.
@@ -2424,11 +3117,17 @@ Ukurannya tidak terbaca.
 Its volume
 Volumenya
 
+Java did not start.
+Java tidak mulai.
+
 Join
 Gabung
 
 Join with this invite
 Gabung dengan undangan ini
+
+Jump
+Lompat
 
 just now
 baru saja
@@ -2451,6 +3150,9 @@ Simpan juga cadangan dunia yang lama
 Keep one
 Simpan satu
 
+Keep one and turn the others off.
+Simpan satu dan matikan yang lain.
+
 Keep running in the notification area
 Tetap berjalan di area notifikasi
 
@@ -2472,11 +3174,17 @@ Konflik tombol
 Key removed from this PC.
 Kunci dihapus dari PC ini.
 
+Key {0}
+Tombol {0}
+
 keybinds controls minecraft keys clash
 tombol kontrol minecraft bentrok
 
 Keyboard
 Keyboard
+
+Keyboard test
+Tes keyboard
 
 Keys
 Tombol
@@ -2492,6 +3200,9 @@ Tombol untuk menghentikan semua suara
 
 Keys, mouse, sound, crosshair and video, as Counter-Strike keeps them on this PC. Handy before you try someone else's, or for more than one way to play.
 Tombol, mouse, suara, crosshair, dan video seperti yang disimpan Counter-Strike di PC ini. Berguna sebelum mencoba milik orang lain, atau untuk beberapa gaya main.
+
+Kitchen sink
+Serba ada
 
 lag stutter freeze busy hang
 lag tersendat macet sibuk hang
@@ -2520,14 +3231,26 @@ Last 7 days
 Last changed in {0}
 Terakhir berubah {0}
 
+Last day to get it free
+Hari terakhir untuk gratis
+
 Last played
 Terakhir dimainkan
+
+Last seven days
+Tujuh hari terakhir
 
 Last year
 Tahun lalu
 
 Later
 Nanti
+
+Latest release
+Rilis terbaru
+
+Latest snapshot
+Snapshot terbaru
 
 Launch options
 Opsi peluncuran
@@ -2544,6 +3267,9 @@ Opsi peluncuran tidak membuat game lebih cepat. Banyak daftar menjanjikan FPS, t
 Launchers on this PC
 Launcher di PC ini
 
+Lava bucket
+Ember lava
+
 Leave
 Keluar
 
@@ -2556,14 +3282,29 @@ Biarkan semuanya apa adanya, agar hasilnya tentang saat ini.
 Leave full screen
 Keluar dari layar penuh
 
+Leave full screen (Esc)
+Keluar dari layar penuh (Esc)
+
 Leave it without a key
 Biarkan tanpa tombol
 
 Leave my modpack as it is
 Biarkan modpackku apa adanya
 
+Leave out controller support
+Tanpa dukungan controller
+
 Left
 Kiri
+
+Left Ctrl
+Ctrl kiri
+
+Left mouse
+Mouse kiri
+
+Left out: {0}
+Tidak disertakan: {0}
 
 Left stick
 Stik kiri
@@ -2574,8 +3315,14 @@ Belum didapat
 Left trigger
 Trigger kiri
 
+Left Windows
+Windows kiri
+
 Left:
 Kiri:
+
+Left: {t}
+Kiri: {t}
 
 Length
 Panjang
@@ -2586,11 +3333,23 @@ Durasi tidak diketahui
 Less time
 Kurangi waktu
 
+Less time for {0}
+Kurangi waktu untuk {0}
+
 Less while minimised or hidden.
 Lebih sedikit saat dikecilkan atau tersembunyi.
 
+Level
+Level
+
+Libraries
+Pustaka
+
 Library
 Perpustakaan
+
+library find
+perpustakaan cari
 
 LibreHardwareMonitor port
 Port LibreHardwareMonitor
@@ -2603,6 +3362,12 @@ Terang
 
 Light from
 Terang mulai
+
+Light on the PC
+Ringan untuk PC
+
+Lightweight
+Ringan
 
 Lime
 Limau
@@ -2631,6 +3396,9 @@ Daftar sebagai gambar
 List heavy background apps first
 Tampilkan aplikasi latar yang berat dulu
 
+List players
+Daftar pemain
+
 List saved
 Daftar disimpan
 
@@ -2643,11 +3411,17 @@ Sedikit yang perlu dibersihkan
 Load again
 Muat lagi
 
+Load hotbar
+Muat hotbar
+
 Load more
 Muat lagi
 
 Loading…
 Memuat…
+
+Local disk
+Disk lokal
 
 Location
 Lokasi
@@ -2688,6 +3462,9 @@ Cari di web
 Look now
 Lihat sekarang
 
+Looking at 1 mod…
+Memeriksa 1 mod…
+
 Looking at apps, features and settings…
 Memeriksa aplikasi, fitur, dan setelan…
 
@@ -2699,6 +3476,9 @@ Melihat apa yang bisa dibawa…
 
 Looking at your installations…
 Memeriksa instalasimu…
+
+Looking at {n} mods…
+Memeriksa {n} mod…
 
 Looking for games on this PC…
 Mencari game di PC ini…
@@ -2721,6 +3501,12 @@ Mencari versi…
 Looking up your mods…
 Mencari info modmu…
 
+Looking up {0} of {n1}…
+Mencari {0} dari {n1}…
+
+Looking up {0}…
+Mencari {0}…
+
 Lost on the way
 Hilang di jalan
 
@@ -2729,6 +3515,12 @@ Ruang disk sedikit
 
 Low risk
 Risiko rendah
+
+Lower the graphics settings
+Turunkan pengaturan grafis
+
+Lower the texture quality in the game
+Turunkan kualitas tekstur di game
 
 Made a nice one?
 Punya buatan yang bagus?
@@ -2739,14 +3531,23 @@ Dibuat otomatis
 Made by you
 Dibuat olehmu
 
+Made by you, or before a restore
+Dibuat olehmu atau sebelum pemulihan
+
 Made for players only
 Dibuat hanya untuk pemutar
 
 Made from
 Dibuat dari
 
+Made from {0} {1}
+Dibuat dari {0} {1}
+
 Made on {0}, with {1}, {2} and {3}
 Dibuat {0}, dengan {1}, {2}, dan {3}
+
+Magic
+Sihir
 
 Main screen
 Layar utama
@@ -2756,6 +3557,9 @@ Buat sesi
 
 Make a tournament
 Buat turnamen
+
+Make a {0} copy
+Buat salinan {0}
 
 Make it
 Buat
@@ -2775,11 +3579,17 @@ Buat file
 Make the server
 Buat server
 
+Make {0}?
+Buat {0}?
+
 Makes all of SleekHub smaller or bigger.
 Membuat seluruh SleekHub lebih kecil atau besar.
 
 Makes one small file. Friends get the same mods, versions and loader. Your worlds, account and logs are never included, and mods that are off are left out.
 Membuat satu file kecil. Teman mendapat mod, versi, dan loader yang sama. Dunia, akun, dan log-mu tidak pernah ikut, dan mod yang mati dilewati.
+
+Makes {0} the active power plan.
+Menjadikan {0} paket daya aktif.
 
 Making the instance…
 Membuat instance…
@@ -2823,8 +3633,17 @@ Samakan dengan teman
 Match the ticked mods
 Samakan mod yang dicentang
 
+Match {0} mods
+Samakan mod {0}
+
+Max
+Maks
+
 Maximise
 Maksimalkan
+
+McAfee (promotion)
+McAfee (promosi)
 
 Measure again
 Ukur lagi
@@ -2859,11 +3678,20 @@ Mengukur…
 Memory
 Memori
 
+Memory card
+Kartu memori
+
+Memory Compression
+Kompresi memori
+
 Memory has room
 Memori masih lega
 
 Memory in use
 Memori terpakai
+
+Memory is almost full
+Memori hampir penuh
 
 Memory is nearly full
 Memori hampir penuh
@@ -2871,8 +3699,17 @@ Memori hampir penuh
 Menu
 Menu
 
+Microsoft Edge cache
+Cache Microsoft Edge
+
+Microsoft Teams (personal)
+Microsoft Teams (pribadi)
+
 Microsoft's documentation
 Dokumentasi Microsoft
+
+Middle mouse
+Mouse tengah
 
 Midnight
 Tengah malam
@@ -2880,8 +3717,17 @@ Tengah malam
 Minecraft calculator
 Kalkulator Minecraft
 
+Minecraft cannot use that key
+Minecraft tidak bisa memakai tombol itu
+
+Minecraft for Windows
+Minecraft untuk Windows
+
 Minecraft is starting with the updates
 Minecraft berjalan dengan pembaruannya
+
+Minecraft ran out of memory
+Minecraft kehabisan memori
 
 Minecraft servers on this PC, made from your packs with the official files. They run as long as SleekHub does.
 Server Minecraft di PC ini, dibuat dari paketmu dengan file resmi. Berjalan selama SleekHub berjalan.
@@ -2898,6 +3744,9 @@ Versi Minecraft
 minecraft world overview
 minecraft dunia ringkasan
 
+Minecraft wrote a crash report
+Minecraft menulis laporan crash
+
 Minimise
 Minimalkan
 
@@ -2910,8 +3759,17 @@ Mod yang hilang, konflik, mod lama, dan memori dalam satu cek.
 Missing mods, conflicts, old mods, memory and keys in one look. Nothing changes until you press a button.
 Mod hilang, konflik, mod lama, memori, dan tombol sekaligus. Tidak ada yang berubah sampai kamu menekan tombol.
 
+Missing startup entry name.
+Nama entri startup tidak ada.
+
 Mix fair teams or run a small knockout cup.
 Buat tim yang adil atau adakan piala kecil.
+
+Mixed Reality Portal
+Portal Realitas Campuran
+
+Mobs
+Mob
 
 Mod list copied
 Daftar mod disalin
@@ -2934,8 +3792,20 @@ Pembaruan mod
 Modpack health
 Cek modpack
 
+Modrinth lists it for players only
+Menurut Modrinth hanya untuk pemain
+
+Modrinth sent an unexpected reply.
+Modrinth mengirim jawaban tak terduga.
+
 mods same compare sync friend modpack
 mod sama bandingkan sinkron teman modpack
+
+Mojang does not list Minecraft {0}.
+Mojang tidak mencantumkan Minecraft {0}.
+
+Mojang sent an unexpected reply.
+Mojang mengirim jawaban tak terduga.
 
 Monitor
 Monitor
@@ -2949,11 +3819,17 @@ Bulan
 Month by month
 Bulan demi bulan
 
+More than one copy of {0}
+Lebih dari satu salinan {0}
+
 More themes
 Tema lain
 
 More time
 Tambah waktu
+
+More time for {0}
+Tambah waktu untuk {0}
 
 Most at once
 Terbanyak sekaligus
@@ -2982,8 +3858,17 @@ DPI mouse
 Mouse sensitivity
 Sensitivitas mouse
 
+Mouse test
+Tes mouse
+
 Move
 Pindahkan
+
+Move 1 file to the Recycle Bin ({1})
+Pindahkan 1 file ke Keranjang Sampah ({1})
+
+Move 1 video to the Recycle Bin?
+Pindahkan 1 video ke Keranjang Sampah?
 
 Move it
 Pindahkan
@@ -3012,17 +3897,50 @@ Pindahkan ke Keranjang Sampah
 Move to the Recycle Bin
 Pindahkan ke Keranjang Sampah
 
+Move {0}
+Pindahkan {0}
+
+Move {0} into folders by game?
+Pindahkan {0} ke folder per game?
+
+Move {0} to the Recycle Bin?
+Pindahkan {0} ke Keranjang Sampah?
+
+Move {0} to {1}
+Pindahkan {0} ke {1}
+
+Move {n} files to the Recycle Bin ({1})
+Pindahkan {n} file ke Keranjang Sampah ({1})
+
+Move {n} videos to the Recycle Bin?
+Pindahkan {n} video ke Keranjang Sampah?
+
+Moved {0} to the Recycle Bin
+{0} dipindah ke Keranjang Sampah
+
 Moves on to the next episode
 Lanjut ke episode berikutnya
 
+Movies & TV
+Film & TV
+
 Moving…
 Memindahkan…
+
+Multiplayer
+Multipemain
+
+Mute
+Bisukan
 
 Muted
 Bisu
 
 Muted in Windows
 Dibisukan di Windows
+
+My crosshair
+Crosshair-ku
 
 My crosshairs
 Crosshair saya
@@ -3038,6 +3956,12 @@ Gambarku sendiri
 
 My server
 Serverku
+
+My settings
+Pengaturanku
+
+My {0} in games
+{0}-ku dalam game
 
 Name
 Nama
@@ -3069,11 +3993,29 @@ Nama mod, game, dan halaman web tetap seperti ditulis pembuatnya.
 Names the program that holds your PC up.
 Menyebut program yang memperlambat PC-mu.
 
+NBT data has too many entries.
+Data NBT punya terlalu banyak entri.
+
+NBT data is truncated.
+Data NBT terpotong.
+
+NBT nesting is too deep.
+NBT bersarang terlalu dalam.
+
+NBT root is not a compound.
+Akar NBT salah jenis.
+
 Needed by a mod you have
 Dibutuhkan mod yang kamu punya
 
 Needed by the mod you chose
 Dibutuhkan mod pilihanmu
+
+Needed by {0}.
+Dibutuhkan {0}.
+
+netflix add
+netflix tambah
 
 netflix tv shows movies watch list series disney prime
 netflix serial film tonton daftar disney prime
@@ -3089,6 +4031,9 @@ Netral
 
 Never
 Belum pernah
+
+never
+tidak pernah
 
 Never played, added {0}
 Belum pernah dimainkan, ditambahkan {0}
@@ -3110,6 +4055,9 @@ Game baru
 
 New key
 Tombol baru
+
+New key for {0}
+Tombol baru untuk {0}
 
 New modpack
 Modpack baru
@@ -3141,6 +4089,9 @@ Terbaru
 News
 Berita
 
+News feed app.
+Aplikasi berita.
+
 news patch notes updates steam feed
 berita catatan patch pembaruan steam
 
@@ -3155,6 +4106,9 @@ Episode berikutnya
 
 Next picture
 Gambar berikutnya
+
+Next track
+Lagu berikutnya
 
 No active network connection.
 Tidak ada koneksi jaringan aktif.
@@ -3176,6 +4130,9 @@ Tanpa bot
 
 No clear trend
 Tidak ada tren jelas
+
+No connection
+Tidak ada koneksi
 
 No controller found
 Kontroler tidak ditemukan
@@ -3210,6 +4167,9 @@ Tanpa game
 No game has a profile yet.
 Belum ada game yang punya profil.
 
+No game without a limit matches "{0}".
+Tidak ada game tanpa batas yang cocok “{0}”.
+
 No games found
 Tidak ada game ditemukan
 
@@ -3225,14 +4185,32 @@ Tidak ada game yang cocok.
 No installed games with a folder of their own were found.
 Tidak ada game terpasang dengan folder sendiri.
 
+No key
+Tanpa tombol
+
 No large temporary files were found.
 Tidak ada file sementara besar.
 
 No limit
 Tanpa batas
 
+No loader
+Tanpa loader
+
 No logs yet. They appear after the game has run once.
 Belum ada log. Muncul setelah game dijalankan sekali.
+
+No longer installed:
+Tidak lagi terpasang:
+
+No longer installed: {t}
+Tidak lagi terpasang: {t}
+
+no longer lists
+tidak lagi mencantumkan
+
+No longer starts with Windows
+Tidak lagi mulai bersama Windows
 
 No Minecraft installation here has a mod loader with mods in it.
 Tidak ada instalasi Minecraft di sini yang punya mod loader berisi mod.
@@ -3255,6 +4233,9 @@ Tidak ada mod yang kurang, ganda, atau bentrok.
 No mod loader
 Tanpa mod loader
 
+no mod loader
+tanpa mod loader
+
 No mods installed
 Tidak ada mod terpasang
 
@@ -3267,11 +4248,17 @@ Tidak ada game lagi untuk disarankan
 No more reminders about this one
 Jangan ingatkan yang ini lagi
 
+No new promotional apps.
+Tidak ada aplikasi promosi baru.
+
 No notes.
 Tidak ada catatan.
 
 No opponent, goes through
 Tanpa lawan, lolos
+
+no permission
+tanpa izin
 
 No pictures match
 Tidak ada gambar yang cocok
@@ -3288,6 +4275,9 @@ Belum ada harga saat ini
 No Prism Launcher instances were found. The official launcher keeps this setting under Installations › Edit › More options.
 Instans Prism Launcher tidak ditemukan. Di launcher resmi pengaturannya di Installations › Edit › More options.
 
+No reading
+Tidak terbaca
+
 No reading yet
 Belum ada data
 
@@ -3299,6 +4289,9 @@ Rekaman tidak ditemukan
 
 No removed games
 Tidak ada game yang dihapus
+
+No result was returned for this change.
+Tidak ada hasil untuk perubahan ini.
 
 No router found
 Router tidak ditemukan
@@ -3324,8 +4317,14 @@ Tidak ada satu mod pun yang salah sendirian
 No skins yet
 Belum ada skin
 
+no sound
+tanpa suara
+
 No sounds yet
 Belum ada suara
+
+No status
+Tanpa status
 
 No top line (T shape)
 Tanpa garis atas (bentuk T)
@@ -3335,6 +4334,12 @@ Tidak ada dua aksi yang berebut tombol di sini.
 
 No updates found.
 Tidak ada pembaruan.
+
+No Windows restore point:
+Tidak ada titik pemulihan Windows:
+
+No Windows restore point: {t}
+Tidak ada titik pemulihan Windows: {t}
 
 No worlds yet.
 Belum ada dunia.
@@ -3372,6 +4377,15 @@ Normal
 Not a CS2 demo, or damaged
 Bukan demo CS2, atau rusak
 
+Not a CurseForge project.
+Bukan proyek CurseForge.
+
+Not a readable WebP picture.
+Gambar WebP tidak terbaca.
+
+Not a valid package family name.
+Nama keluarga paket tidak valid.
+
 Not added
 Tidak ditambahkan
 
@@ -3386,6 +4400,12 @@ Tidak tersedia
 
 Not checked
 Tidak diperiksa
+
+Not copied:
+Tidak disalin:
+
+Not copied: {t}
+Tidak disalin: {t}
 
 Not done after all
 Ternyata belum selesai
@@ -3428,6 +4448,9 @@ Belum dimainkan
 
 Not reported
 Tidak dilaporkan
+
+Not reversible: files are deleted
+Tidak bisa dibatalkan: file dihapus
 
 Not right now
 Tidak sekarang
@@ -3474,8 +4497,14 @@ Tidak ada lain yang memakai tombol ini.
 Nothing finished yet
 Belum ada yang selesai
 
+Nothing for {0} so far. You have {1}.
+Belum ada untuk {0}. Kamu punya {1}.
+
 Nothing found that fits.
 Tidak ada yang cocok.
+
+Nothing found{0}
+Tidak ada hasil{0}
 
 Nothing has changed.
 Tidak ada yang berubah.
@@ -3485,6 +4514,9 @@ Tidak ada yang perlu diunduh.
 
 Nothing here
 Tidak ada apa-apa di sini
+
+Nothing here fits {0}.
+Tidak ada yang cocok dengan {0}.
 
 Nothing here needs attention. Optional services are on demand already, the power plan is fine and there is little to clean.
 Tidak ada yang perlu diurus. Layanan opsional sudah sesuai kebutuhan, paket daya baik, dan sedikit yang perlu dibersihkan.
@@ -3516,6 +4548,9 @@ Tidak ada yang bersuara sekarang
 Nothing matches.
 Tidak ada yang cocok.
 
+Nothing needs these files any more.
+File ini tidak dibutuhkan lagi.
+
 Nothing new to copy
 Tidak ada yang baru untuk disalin
 
@@ -3537,8 +4572,14 @@ Tidak ada rencana
 Nothing played
 Tidak main
 
+Nothing played in {0} yet.
+Belum ada yang dimainkan pada {0}.
+
 Nothing played this week yet.
 Belum main apa pun minggu ini.
+
+Nothing popular on {0} this season
+Musim ini tidak ada yang populer di {0}
 
 Nothing recorded in this time
 Tidak ada catatan di waktu ini
@@ -3618,6 +4659,27 @@ Jumlah item
 Number of teams
 Jumlah tim
 
+Numpad *
+Numpad *
+
+Numpad +
+Numpad +
+
+Numpad -
+Numpad -
+
+Numpad .
+Numpad .
+
+Numpad Enter
+Numpad Enter
+
+of an unknown version
+dengan versi tak dikenal
+
+of {0}
+dari {0}
+
 Off
 Mati
 
@@ -3627,14 +4689,32 @@ Mati secara bawaan. SleekHub terbuka diam-diam di area notifikasi.
 Off means only full releases, unless a mod has nothing else.
 Mati berarti hanya rilis penuh, kecuali mod tidak punya yang lain.
 
+Off now, with {0}, which needs it.
+Sekarang mati, bersama {0} yang membutuhkannya.
+
 Off, but possible
 Mati, tapi bisa
 
 Offer beta and alpha versions
 Tawarkan versi beta dan alfa
 
+Offline
+Offline
+
+Offset
+Offset
+
 Ok
 Oke
+
+Old 3D printing app.
+Aplikasi cetak 3D lama.
+
+Old contacts app.
+Aplikasi kontak lama.
+
+older version
+versi lama
 
 Olive
 Zaitun
@@ -3648,11 +4728,20 @@ Jeda
 On top of what the game itself uses, if you play on this PC too
 Di luar yang dipakai gamenya, kalau kamu juga main di PC ini
 
+on {0}
+di {0}
+
+On {d}
+Pada {d}
+
 One a day for a week, one a week for two months.
 Satu per hari selama seminggu, satu per minggu selama dua bulan.
 
 One button opens your game, your voice chat and your music, and sets the volume. It goes back when you stop playing.
 Satu tombol membuka game, obrolan suara, dan musik, serta mengatur volume. Kembali semula saat selesai main.
+
+One click
+Satu klik
 
 One copy stays
 Satu salinan tetap ada
@@ -3674,6 +4763,9 @@ Satu hal menghentikannya
 
 One year
 Satu tahun
+
+Only .exe files can be launched.
+Hanya file .exe yang bisa dijalankan.
 
 Only adds what the other one does not have. Nothing there is overwritten.
 Hanya menambah yang belum ada di sana. Tidak ada yang ditimpa.
@@ -3704,6 +4796,9 @@ Hanya pemain yang kuizinkan (whitelist)
 
 Only promotions
 Hanya promosi
+
+Only secure web pages are opened.
+Hanya halaman web aman yang dibuka.
 
 Only send pictures you made yourself or may share.
 Kirim hanya gambar buatanmu atau yang boleh kamu bagikan.
@@ -3753,8 +4848,14 @@ Buka lagi sekarang
 Open both
 Buka keduanya
 
+Open chat
+Buka obrolan
+
 Open Cleanup
 Buka pembersihan
+
+Open command
+Buka perintah
 
 Open folder
 Buka folder
@@ -3813,6 +4914,12 @@ Buka catatan
 Open on
 Buka di
 
+Open on {0}
+Buka di {0}
+
+Open or close inventory
+Buka atau tutup inventaris
+
 Open page
 Buka halaman
 
@@ -3833,6 +4940,9 @@ Buka SleekHub
 
 Open Task Manager
 Buka Pengelola Tugas
+
+Open the console at the start
+Buka konsol saat mulai
 
 Open the file
 Buka file
@@ -3879,11 +4989,23 @@ Buka bulan teman-temanmu
 Open your launchers at a set time so games update.
 Membuka launcher pada waktu tertentu agar game diperbarui.
 
+Open {0}
+Buka {0}
+
+Open {0} in your browser
+Buka {0} di browser
+
 Opening the backup…
 Membuka cadangan…
 
 Opening the new version…
 Membuka versi baru…
+
+Opening {0}
+Membuka {0}
+
+Opening {0} so your games can update.
+Membuka {0} agar game-mu diperbarui.
 
 Opening…
 Membuka…
@@ -3924,6 +5046,9 @@ Halaman opsional
 Optional services
 Layanan opsional
 
+Optional Windows features
+Fitur opsional Windows
+
 or another of yours
 atau milikmu yang lain
 
@@ -3939,26 +5064,53 @@ Oranye
 Other
 Lainnya
 
+Other captures
+Rekaman lain
+
 Other games Windows knows about
 Game lain yang dikenal Windows
+
+Other Steam games
+Game Steam lain
+
+Other videos
+Video lain
 
 Outline
 Garis tepi
 
+Outlook (new)
+Outlook (baru)
+
 Output
 Keluaran
+
+Outside the cleanup folder.
+Di luar folder pembersihan.
 
 Over Wi-Fi
 Lewat Wi-Fi
 
+Over Wi-Fi, varies by {n1} ms
+Lewat Wi-Fi, berubah {n1} ms
+
 Overview
 Ringkasan
+
+Overworld
+Dunia atas
 
 Overworld to Nether
 Dari Overworld ke Nether
 
 Pack memory
 Memori paket
+
+Package
+Paket
+
+Packages
+Paket
 
 Packing your library…
 Mengemas perpustakaan…
@@ -3974,6 +5126,12 @@ Halaman
 
 Paper
 Kertas
+
+Part of a game
+Bagian dari game
+
+Part of Windows
+Bagian dari Windows
 
 Passwords and logins are not in the file. Your CurseForge key is tied to this Windows account, so type it in again on the new PC.
 Kata sandi dan login tidak ada di file. Kunci CurseForge terikat ke akun Windows ini, jadi ketik lagi di PC baru.
@@ -3999,6 +5157,12 @@ Tempel di Steam lewat General › Launch options. SleekHub tidak menulisnya send
 Paste your API key
 Tempel kunci API-mu
 
+Pause
+Jeda
+
+Pause stream
+Jeda siaran
+
 Pause while hidden
 Jeda saat tersembunyi
 
@@ -4008,14 +5172,23 @@ Pengoptimal PC
 Peaceful
 Damai
 
+People
+Orang
+
 Per day
 Per hari
 
 Per game: power plan, and a look at heavy background apps before it starts.
 Per game: paket daya, dan cek aplikasi latar yang berat sebelum mulai.
 
+Performance
+Performa
+
 Performance Monitor
 Pemantau kinerja
+
+Photo Realistic
+Fotorealistis
 
 Pick a day and see the world as it was. Going back adds the old world next to yours.
 Pilih hari dan lihat dunia seperti dulu. Kembali akan menambahkan dunia lama di samping yang sekarang.
@@ -4023,11 +5196,17 @@ Pilih hari dan lihat dunia seperti dulu. Kembali akan menambahkan dunia lama di 
 Pick a game for me
 Pilihkan game untukku
 
+Pick block
+Pilih balok
+
 Pick for me
 Pilihkan untuk saya
 
 Pick for us
 Pilihkan untuk kami
+
+Pick on hotbar (spectator)
+Pilih di hotbar (penonton)
 
 Pick one of your modpacks and SleekHub makes a matching server from it: right version, right loader, and without the mods that only work for players.
 Pilih modpack dan SleekHub membuat server yang cocok: versi dan loader yang tepat, tanpa mod yang hanya untuk pemain.
@@ -4043,6 +5222,9 @@ Gambar
 
 Picture saved
 Gambar disimpan
+
+Picture too large.
+Gambar terlalu besar.
 
 Pictures taken with Steam, the Xbox Game Bar or your graphics card's recorder. Right-click one to copy, find or delete it.
 Gambar dari Steam, Xbox Game Bar, atau perekam kartu grafismu. Klik kanan untuk menyalin, mencari, atau menghapus.
@@ -4080,8 +5262,14 @@ Tempat
 Plain look
 Tampilan polos
 
+Plain Minecraft
+Minecraft biasa
+
 Plain Minecraft, no mods
 Minecraft biasa, tanpa mod
+
+Planks or logs
+Papan atau batang kayu
 
 Planned
 Direncanakan
@@ -4110,6 +5298,12 @@ Putar suara dengan tombol, juga lewat kabel virtual.
 Play together
 Main bersama
 
+Play {0}
+Mainkan {0}
+
+Playable, not perfect
+Bisa dimainkan, tidak sempurna
+
 Played
 Dimainkan
 
@@ -4119,11 +5313,17 @@ Dimainkan minggu ini
 Played {0}
 Dimainkan: {0}
 
+Player
+Pemain
+
 Player's name
 Nama pemain
 
 Players
 Pemain
+
+Playing
+Sedang main
 
 Playing now
 Sedang dimainkan
@@ -4134,6 +5334,9 @@ Bermain dengan teman
 Playing without mods? Sleek Host also works as a window of its own, for joining and for sharing.
 Main tanpa mod? Sleek Host juga bisa sebagai jendela sendiri, untuk bergabung dan berbagi.
 
+Plays video files and purchased films.
+Memutar file video dan film yang dibeli.
+
 Playtime
 Waktu bermain
 
@@ -4143,17 +5346,32 @@ Pencatatan waktu bermain mati
 Plug one in or turn it on, and it appears here by itself. Windows shows Xbox-style controllers this way. A PlayStation or Switch controller usually only appears if a program such as Steam presents it as one.
 Colok atau nyalakan, dan akan muncul sendiri. Windows menampilkan controller gaya Xbox dengan cara ini. Controller PlayStation atau Switch biasanya muncul hanya jika program seperti Steam menyajikannya begitu.
 
+Popular this season, {0}
+Populer musim ini, {0}
+
 Port
 Port
 
 Portal coordinates, stacks, levels, fuel and beacons.
 Koordinat portal, tumpukan, level, bahan bakar, dan beacon.
 
+Position
+Posisi
+
+Power
+Daya
+
 Power plan
 Paket daya
 
 Power plan while playing
 Paket daya saat bermain
+
+Power saver
+Hemat daya
+
+Power saver is active
+Hemat daya aktif
 
 Power saver is on
 Penghemat daya aktif
@@ -4163,6 +5381,21 @@ Latihan
 
 Practice file added
 File latihan ditambahkan
+
+Preinstalled apps
+Aplikasi bawaan
+
+Preinstalled promotional app.
+Aplikasi promosi bawaan.
+
+Preinstalled promotional game.
+Game promosi bawaan.
+
+Prepares models for 3D printing.
+Menyiapkan model untuk cetak 3D.
+
+Press a key
+Tekan sebuah tombol
 
 Press Change drive
 Tekan Ubah drive
@@ -4191,6 +5424,9 @@ Sebelumnya (panah kiri)
 Previous picture
 Gambar sebelumnya
 
+Previous track
+Lagu sebelumnya
+
 Previous versions are back
 Versi sebelumnya kembali
 
@@ -4202,6 +5438,9 @@ harga diskon steam ingin promo
 
 Prices come straight from Steam. No account needed.
 Harga langsung dari Steam. Tidak perlu akun.
+
+prism curseforge key modrinth backup
+prism curseforge kunci modrinth cadangan
 
 Prism Launcher is not here yet
 Prism Launcher belum ada di sini
@@ -4215,6 +5454,9 @@ Prism memperbarui modpack-nya sendiri. Di jendelanya, pilih Edit lalu halaman mo
 Prism's default
 Bawaan Prism
 
+Prism's version list
+Daftar versi Prism
+
 Probably part of it
 Mungkin ikut berperan
 
@@ -4225,6 +5467,9 @@ Processor while idle
 Prosesor saat diam
 
 Profile
+Profil
+
+Profiles
 Profil
 
 Program
@@ -4254,8 +5499,23 @@ Ada program terbuka yang tidak disukai beberapa game
 Progress changed
 Progres berubah
 
+Promotional LinkedIn shortcut.
+Pintasan promosi LinkedIn.
+
 Promotions
 Promosi
+
+Promotions and suggestions
+Promosi dan saran
+
+Properties
+Properti
+
+protected folder
+folder terlindungi
+
+Push to talk
+Tekan untuk bicara
 
 Put back
 Kembalikan
@@ -4290,8 +5550,17 @@ Mengembalikan save…
 Quarter-finals
 Perempat final
 
+Quests
+Quest
+
+Quick actions
+Aksi cepat
+
 Quick Optimize
 Optimasi cepat
+
+Quilt sent an unexpected reply.
+Quilt mengirim jawaban tak terduga.
 
 Quit
 Keluar
@@ -4299,8 +5568,14 @@ Keluar
 ram allocate minecraft prism java
 ram memori alokasi minecraft prism java
 
+random surprise choose
+acak kejutan pilih
+
 Reached
 Didapat
+
+Reached, {0} over
+Tercapai, lebih {0}
 
 Reaction field
 Bidang reaksi
@@ -4350,11 +5625,17 @@ Membaca sensor setengah lebih jarang, mematikan animasi, menyimpan lebih sedikit
 Ready
 Siap
 
+Ready for online games
+Siap untuk game online
+
 Ready to play
 Siap dimainkan
 
 Real size
 Ukuran asli
+
+Realistic
+Realistis
 
 Recent
 Terkini
@@ -4398,6 +5679,9 @@ Refresh rate sekarang
 Refresh rate of your monitor, only if fullscreen picks a lower one. Leave it empty otherwise.
 Refresh rate monitormu, hanya jika layar penuh memilih yang lebih rendah. Jika tidak, kosongkan.
 
+Registry
+Registry
+
 Reinstall
 Pasang ulang
 
@@ -4406,6 +5690,9 @@ Muat ulang
 
 Remind me
 Ingatkan saya
+
+Remote Registry
+Registry jarak jauh
 
 Remove
 Hapus
@@ -4416,17 +5703,38 @@ Hapus dari favorit
 Remove from SleekHub
 Hapus dari SleekHub
 
+Remove from {0}
+Hapus dari {0}
+
 Remove key
 Hapus kunci
 
 Remove or switch off what you do not use. Defender, Firewall, Windows Update, the Store and drivers are never offered.
 Hapus atau matikan yang tidak kamu pakai. Defender, Firewall, Windows Update, Store, dan driver tidak pernah ditawarkan.
 
+Remove Sleek Host from {0}?
+Hapus Sleek Host dari {0}?
+
+Remove the limit for {0}
+Hapus batas untuk {0}
+
 Remove this limit
 Hapus batas ini
 
+Remove {0} from SleekHub?
+Hapus {0} dari SleekHub?
+
+Remove {0}?
+Hapus {0}?
+
+Removed
+Dihapus
+
 Removed games
 Game yang dihapus
+
+Removed, was version {0}
+Dihapus, sebelumnya versi {0}
 
 Removing the copy…
 Menghapus salinan…
@@ -4434,11 +5742,17 @@ Menghapus salinan…
 Rename
 Ganti nama
 
+Rename {0}
+Ganti nama {0}
+
 Replace
 Ganti
 
 Replace what SleekHub knows with this backup?
 Ganti data SleekHub dengan cadangan ini?
+
+Report a problem
+Laporkan masalah
 
 Reports a second
 Laporan per detik
@@ -4473,6 +5787,9 @@ Memulihkan
 Restoring…
 Memulihkan…
 
+Retail Demo Service
+Layanan Demo Ritel
+
 Reversible
 Bisa dibalik
 
@@ -4488,14 +5805,26 @@ rangkuman tahun statistik
 Right
 Kanan
 
+Right Ctrl
+Ctrl kanan
+
+Right mouse
+Mouse kanan
+
 Right stick
 Stik kanan
 
 Right trigger
 Trigger kanan
 
+Right Windows
+Windows kanan
+
 Right:
 Kanan:
+
+Right: {t}
+Kanan: {t}
 
 Room for years
 Cukup untuk bertahun-tahun
@@ -4503,11 +5832,17 @@ Cukup untuk bertahun-tahun
 Rose
 Mawar
 
+Round {n}
+Ronde {n}
+
 Rounds of an hour
 Ronde satu jam
 
 Run
 Jalankan
+
+Run autoexec.cfg at the start
+Jalankan autoexec.cfg saat mulai
 
 Running
 Berjalan
@@ -4515,8 +5850,23 @@ Berjalan
 Running programs
 Program yang berjalan
 
+Running since {0}
+Berjalan sejak {0}
+
+Running, 1 player
+Berjalan, 1 pemain
+
 Running, nobody on it
 Berjalan, tidak ada orang
+
+Running, {n} players
+Berjalan, {n} pemain
+
+Runs as fast as it can at this size
+Secepat mungkin pada ukuran ini
+
+Runs at {0} Hz and could do {1} Hz
+Berjalan {0} Hz, padahal bisa {1} Hz
 
 Safety
 Keamanan
@@ -4548,11 +5898,17 @@ Simpan cadangan SleekHub
 Save as a picture
 Simpan sebagai gambar
 
+Save changes to {0}
+Simpan perubahan ke {0}
+
 Save everything for the new PC
 Simpan semua untuk PC baru
 
 Save folder
 Folder save
+
+Save hotbar
+Simpan hotbar
 
 Save link
 Simpan tautan
@@ -4608,11 +5964,32 @@ Tersimpan
 Saved as you change it. SleekHub never changes the game's own files or settings.
 Tersimpan saat diubah. SleekHub tidak pernah mengubah file atau pengaturan game.
 
+Saved as {0} ({1}).
+Disimpan sebagai {0} ({1}).
+
+Saved by itself
+Tersimpan sendiri
+
+Saved by itself {1}, 1 file
+Tersimpan sendiri {1}, 1 file
+
+Saved by itself {1}, {n2} files
+Tersimpan sendiri {1}, {n2} file
+
+Saved {1}, 1 file
+{1} disimpan, 1 file
+
+Saved {1}, {n2} files
+Disimpan {1}, {n2} file
+
 Saved. It counts from the next start
 Tersimpan. Berlaku mulai pembukaan berikutnya
 
 Saves
 Save game
+
+Saves a few seconds at the start.
+Menghemat beberapa detik saat mulai.
 
 saves and settings
 save dan pengaturan
@@ -4655,6 +6032,9 @@ Memindai dan menjelaskan. Tidak ada yang berubah sebelum kamu setuju.
 
 Screen check
 Cek layar
+
+Screen {n}
+Layar {n}
 
 Screenshot copied
 Tangkapan layar disalin
@@ -4706,6 +6086,12 @@ Musim
 
 Season seen
 Musim sudah ditonton
+
+Season {0}
+Musim {0}
+
+season {0}, episode {1}
+musim {0}, episode {1}
 
 Security software and drivers are shown but locked. Stopping an app here does not uninstall it.
 Perangkat lunak keamanan dan driver ditampilkan tetapi terkunci. Menghentikan aplikasi di sini tidak mencopotnya.
@@ -4788,6 +6174,9 @@ Pilih yang lebih dari 30 hari
 Semi-finals
 Semifinal
 
+Semi-realistic
+Semirealistis
+
 Send
 Kirim
 
@@ -4803,11 +6192,17 @@ Kirimkan, dan bisa ada di sini untuk semua orang. Setiap tema dilihat orang dulu
 Send the file to your friends. It holds your name, your hours and your five most played games.
 Kirim filenya ke teman. Isinya nama, jam, dan lima game yang paling sering kamu mainkan.
 
+Sends feedback to Microsoft.
+Mengirim umpan balik ke Microsoft.
+
 Sensitivity
 Sensitivitas
 
 Sensors
 Sensor
+
+sensors temperature dashboard
+sensor suhu dasbor
 
 Series
 Serial
@@ -4818,11 +6213,20 @@ Daftar server
 Server maker
 Pembuat server
 
+Server tools
+Alat server
+
+Server Utility
+Utilitas server
+
 Servers
 Server
 
 Services
 Layanan
+
+Services may only be set to Manual.
+Layanan hanya boleh diatur ke Manual.
 
 Session summaries
 Ringkasan sesi
@@ -4835,6 +6239,9 @@ Tetapkan batas
 
 Set a limit for all games
 Atur batas untuk semua game
+
+Set a limit for {0}
+Atur batas untuk {0}
 
 Set in Steam now
 Terpasang di Steam sekarang
@@ -4854,6 +6261,12 @@ Atur volume PC
 Set these in Windows
 Atur ini di Windows
 
+Set to {0}
+Diatur ke {0}
+
+Set to {0}, the same as {1}.
+Diatur ke {0}, sama seperti {1}.
+
 Set up a game
 Atur game
 
@@ -4869,6 +6282,9 @@ Setelan tidak terbuka
 Settings saved
 Setelan disimpan
 
+Settings: {0}
+Pengaturan: {0}
+
 Shaders
 Shader
 
@@ -4883,6 +6299,9 @@ Bagikan modpack ini
 
 Share your game list
 Bagikan daftar gamemu
+
+shared key
+tombol bersama
 
 Shared modpack
 Modpack bersama
@@ -4938,6 +6357,9 @@ Tampilkan yang lain
 Show removed games
 Tampilkan game yang dihapus
 
+Show stream commercials
+Tampilkan iklan siaran
+
 Show the file
 Tampilkan file
 
@@ -4952,6 +6374,15 @@ Tampilkan angka
 
 Show them
 Tampilkan
+
+Showing the {n} largest
+{n} terbesar
+
+Showing what fits {0}
+Menampilkan yang cocok untuk {0}
+
+Shows less than its full {0} × {1}
+Di bawah ukuran penuh {0} × {1}
 
 Shows the flight path and a small picture of where it lands.
 Menampilkan jalur lemparan dan gambar kecil tempat jatuhnya.
@@ -4971,6 +6402,12 @@ Matikan
 Shut down or sleep after a time, a download or your game.
 Matikan atau tidurkan setelah waktu tertentu, unduhan, atau game.
 
+Simple
+Sederhana
+
+since the last look
+sejak terakhir dilihat
+
 Single games
 Game satuan
 
@@ -4986,14 +6423,26 @@ Ukuran
 Skins
 Skin
 
+Skip the intro video
+Lewati video pembuka
+
 Sky
 Langit
 
 Sky background
 Latar langit
 
+Skype has been shut down.
+Skype sudah ditutup.
+
 Slate
 Batu tulis
+
+Sleek Host did not open.
+Sleek Host tidak terbuka.
+
+Sleek Host was added
+Sleek Host ditambahkan
 
 Sleek Host was not added
 Sleek Host tidak ditambahkan
@@ -5007,8 +6456,14 @@ sleek host dunia teman undang multiplayer lan
 SleekHub asks Windows for a restore point first, and saves each original setting.
 SleekHub lebih dulu meminta titik pemulihan ke Windows dan menyimpan setiap pengaturan asli.
 
+SleekHub cannot make {0} servers.
+SleekHub tidak bisa membuat server {0}.
+
 SleekHub cannot tell whether it started
 SleekHub tidak tahu apakah sudah berjalan
+
+SleekHub changes
+Perubahan SleekHub
 
 SleekHub copies the modpack without its worlds, updates the copy and starts it. Your own modpack is only updated once you have seen that it works.
 SleekHub menyalin modpack tanpa dunianya, memperbarui salinannya, lalu menjalankannya. Milikmu baru diperbarui setelah kamu melihatnya berfungsi.
@@ -5022,6 +6477,9 @@ SleekHub tidak terbuka lagi
 SleekHub does not know where this game keeps its saves. Many games leave them on the PC or keep them online, but not all do.
 SleekHub tidak tahu tempat save game ini. Banyak game meninggalkannya di PC atau online, tapi tidak semua.
 
+SleekHub does not open {0}: links.
+SleekHub tidak membuka tautan {0}:.
+
 SleekHub downloads the pack and Prism Launcher installs it as a new instance.
 SleekHub mengunduh paketnya dan Prism Launcher memasangnya sebagai instans baru.
 
@@ -5033,6 +6491,9 @@ SleekHub belum melihatmu bermain belakangan ini, jadi tidak ada tanggal.
 
 SleekHub has to stay open, resting in the notification area is enough. No program is forced to close, so one with unsaved work can keep the PC on. Only Steam says when its downloads are done, and a paused download counts as not done.
 SleekHub harus tetap terbuka, cukup di area notifikasi. Tidak ada program yang dipaksa tutup, jadi pekerjaan yang belum disimpan bisa menahan PC tetap menyala. Hanya Steam yang memberi tahu unduhan selesai, dan yang dijeda dianggap belum selesai.
+
+SleekHub is now version {0}
+SleekHub sekarang versi {0}
 
 SleekHub is on your stick
 SleekHub ada di flashdiskmu
@@ -5064,8 +6525,14 @@ SleekHub membaca file program, drive, dan catatan Windows. Ia tidak bisa melihat
 SleekHub sets a remembered volume once, when the program first makes a sound. If you change it afterwards, yours stays.
 SleekHub menerapkan volume yang diingat sekali, saat program pertama bersuara. Kalau kamu ubah setelahnya, itu yang dipakai.
 
+SleekHub shortcuts
+Pintasan SleekHub
+
 SleekHub updates
 Pembaruan SleekHub
+
+SleekHub video
+Video SleekHub
 
 SleekHub was not copied
 SleekHub tidak disalin
@@ -5082,6 +6549,9 @@ SleekHub bekerja dengan kode dan file-mu sendiri, dan tidak pernah menyentuh gam
 SleekHub writes it again whenever your mods change. Give friends a link to the file.
 SleekHub menulis ulang setiap mod-mu berubah. Beri teman tautan ke file itu.
 
+SleekHub {0} is available
+SleekHub {0} tersedia
+
 SleekHub's own
 Milik SleekHub
 
@@ -5097,6 +6567,9 @@ Situs SleekHub terlalu lama menjawab.
 Sleep
 Tidur
 
+Slow to respond
+Lambat merespons
+
 Slower uses less processor time.
 Lebih lambat memakai lebih sedikit prosesor.
 
@@ -5109,14 +6582,32 @@ Kecil
 SmartScreen can hold it back without a message. If you trust where it came from, tick Unblock under Properties.
 SmartScreen bisa menahannya tanpa pesan. Kalau kamu percaya asalnya, centang Unblock di Properti.
 
+SMB 1.0 file sharing
+Berbagi file SMB 1.0
+
+Sneak
+Menyelinap
+
 So your own grenades do not end the round.
 Agar granatmu sendiri tidak mengakhiri ronde.
+
+Social interactions
+Interaksi sosial
+
+Some checks could not run:
+Beberapa pengecekan gagal:
+
+Some checks could not run: {t}
+Beberapa pengecekan gagal: {t}
 
 Some files could not be put back
 Beberapa file tidak bisa dikembalikan
 
 Some games close without telling Windows anything. Those cannot show up here.
 Beberapa game tertutup tanpa memberi tahu Windows. Itu tidak bisa muncul di sini.
+
+Some of what you send gets lost
+Sebagian kirimanmu hilang
 
 Some trade-offs
 Ada kekurangannya
@@ -5126,6 +6617,12 @@ Windows diatur menjalankan game dengan: {0}. Game baru sering tidak terbuka begi
 
 Something went wrong
 Ada yang salah
+
+Something went wrong with the graphics
+Ada masalah pada grafis
+
+Something went wrong with the sound
+Ada masalah pada suara
 
 Sort by
 Urutkan
@@ -5142,11 +6639,26 @@ Urutkan rekaman per game, potong, dan kecilkan agar muat di Discord.
 Soundboard
 Soundboard
 
+Source code
+Kode sumber
+
 Space
 Ruang
 
 Space in use, day by day
 Ruang terpakai per hari
+
+Spawn
+Titik muncul
+
+Spectator
+Penonton
+
+Spectator effects
+Efek penonton
+
+Sprint
+Lari
 
 Stacks and fuel
 Tumpukan dan bahan bakar
@@ -5172,8 +6684,14 @@ Mulai episode 1
 Start from one of these
 Mulai dari salah satu ini
 
+Start it
+Mulai
+
 Start minimised
 Mulai dalam keadaan kecil
+
+Start or stop stream
+Mulai atau hentikan siaran
 
 Start over
 Mulai lagi
@@ -5196,14 +6714,26 @@ Mulai menonton
 Start with Windows
 Mulai bersama Windows
 
+Start {1}
+Mulai {1}
+
 Starting
 Memulai
 
 Starting the copy…
 Menjalankan salinan…
 
+Starting {0}
+Memulai {0}
+
 Starting…
 Memulai…
+
+Starts automatically
+Mulai otomatis
+
+Starts automatically, running now
+Mulai otomatis, sedang berjalan
 
 Starts with
 Mulai bersama
@@ -5211,11 +6741,23 @@ Mulai bersama
 Starts with Windows
 Mulai bersama Windows
 
+Starts with Windows ({0})
+Mulai bersama Windows ({0})
+
+Starts with Windows now
+Sekarang mulai bersama Windows
+
 Startup
 Saat mulai
 
 Startup apps
 Aplikasi saat mulai
+
+Startup folder
+Folder startup
+
+Startup folder (all users)
+Folder startup (semua pengguna)
 
 Static
 Statis
@@ -5226,14 +6768,29 @@ Kuadran statis
 Static square
 Kotak statis
 
+stats statistics hours history
+statistik jam riwayat
+
 Status
 Status
 
 Steam account
 Akun Steam
 
+Steam account {0}
+Akun Steam {0}
+
 Steam did not open
 Steam tidak terbuka
+
+Steam found nothing for "{0}".
+Steam tidak menemukan “{0}”.
+
+Steam game
+Game Steam
+
+Steam web cache
+Cache web Steam
 
 Stick drift
 Drift stik
@@ -5243,6 +6800,9 @@ Masih berjalan
 
 Still running from before
 Masih berjalan dari sebelumnya
+
+Still working
+Masih bekerja
 
 Stop
 Hentikan
@@ -5265,14 +6825,23 @@ Hentikan server dulu
 Stop the server?
 Hentikan server?
 
+Stop your Minecraft server first.
+Hentikan dulu server Minecraft-mu.
+
 Stopped
 Berhenti
+
+stopped at {d}
+berhenti di {d}
 
 Stopped by an error.
 Dihentikan oleh kesalahan.
 
 Stopped by you
 Kamu hentikan
+
+Stopped by you {0}
+Kamu hentikan {0}
 
 Stopped early
 Berhenti lebih awal
@@ -5286,8 +6855,14 @@ Berhenti. Tidak ada yang tertinggal.
 Stopping
 Menghentikan
 
+Stopping your server
+Menghentikan server
+
 Stops reading sensors when the window is not visible.
 Berhenti membaca sensor saat jendela tidak terlihat.
+
+Stops Windows showing tips and tricks.
+Windows berhenti menampilkan tips.
 
 Storage
 Penyimpanan
@@ -5310,8 +6885,20 @@ Aplikasi Store di latar
 Store apps that may run while closed.
 Aplikasi Store yang boleh berjalan saat tertutup.
 
+Store apps that start with Windows
+Aplikasi Store yang mulai bersama Windows
+
 Store apps, in Windows Settings
 Aplikasi Store, di Setelan Windows
+
+Store pages. Games are not affected.
+Halaman toko. Game tidak terpengaruh.
+
+Strafe left
+Ke kiri
+
+Strafe right
+Ke kanan
 
 Streaming services do not share what you watched with other apps, so press Watched after an episode.
 Layanan streaming tidak membagikan tontonanmu, jadi tekan Sudah ditonton setelah satu episode.
@@ -5322,8 +6909,14 @@ Kekuatan
 Strong
 Kuat
 
+Structures
+Struktur
+
 Style
 Gaya
+
+Style {0}, from the code
+Gaya {0}, dari kode
 
 Subject
 Topik
@@ -5334,11 +6927,23 @@ Misalnya Malam bareng teman
 Surface
 Permukaan
 
+Survival
+Bertahan hidup
+
+Swap item with offhand
+Tukar item dengan tangan kiri
+
 Switch
 Ganti
 
 Switch list
 Ganti daftar
+
+Switch to the Balanced power plan
+Ganti ke paket daya Seimbang
+
+Switch {0} to {1}?
+Ganti {0} ke {1}?
 
 Switched on for
 Aktif untuk
@@ -5346,11 +6951,20 @@ Aktif untuk
 Switches back when the game closes. Balanced suits most PCs, and gains from High performance are usually small.
 Kembali saat game ditutup. Seimbang cocok untuk kebanyakan PC, dan keuntungan Performa tinggi biasanya kecil.
 
+System
+Sistem
+
+System file
+File sistem
+
 System health
 Kondisi sistem
 
 System Restore did not open
 Pemulihan Sistem tidak terbuka
+
+Tailored suggestions
+Saran yang disesuaikan
 
 Take it off the board
 Keluarkan dari papan
@@ -5376,6 +6990,9 @@ Ambil alih perpustakaan dulu.
 Take over the library from your old PC?
 Ambil alih perpustakaan dari PC lama?
 
+Take screenshot
+Ambil tangkapan layar
+
 Take SleekHub along
 Bawa SleekHub
 
@@ -5391,11 +7008,23 @@ Sekitar sepuluh detik. Tutup game dan browser sebelum kedua pengukuran, kalau ti
 Taking over your library…
 Mengambil alih perpustakaan…
 
+Task lists.
+Daftar tugas.
+
 Teal
 Hijau kebiruan
 
+Team {n}
+Tim {n}
+
 Teams and tournaments
 Tim dan turnamen
+
+Tech
+Teknologi
+
+Technology
+Teknologi
 
 Tell me about
 Beri tahu saya tentang
@@ -5408,6 +7037,12 @@ Beri tahu episode baru
 
 Tell me about sales
 Beri tahu saya soal diskon
+
+Tell me at {n} or less
+Beri tahu jika {n} atau kurang
+
+Telnet client
+Klien Telnet
 
 Temperature
 Suhu
@@ -5433,6 +7068,12 @@ Menguji pembaruan pada salinan modpack
 Text
 Teks
 
+TFTP client
+Klien TFTP
+
+That app is part of Windows.
+Aplikasi itu bagian dari Windows.
+
 That did not work
 Itu tidak berhasil
 
@@ -5451,14 +7092,41 @@ File itu terlalu besar untuk satu bulan.
 That file is far too large for one month.
 File itu terlalu besar untuk satu bulan.
 
+That file is gone.
+File itu sudah tidak ada.
+
 That file is not a mod list from SleekHub.
 File itu bukan daftar mod dari SleekHub.
+
+That file is not in a Startup folder.
+File itu tidak ada di folder startup.
+
+That file no longer exists.
+File itu sudah tidak ada.
+
+That folder belongs to Windows.
+Folder itu milik Windows.
 
 That folder cannot be used
 Folder itu tidak bisa dipakai
 
+That folder does not exist.
+Folder itu tidak ada.
+
+That folder is not a complete world.
+Folder itu bukan dunia yang lengkap.
+
+That folder no longer exists.
+Folder itu sudah tidak ada.
+
 That installation could not be read.
 Instalasi itu tidak terbaca.
+
+That is not a folder.
+Itu bukan folder.
+
+That is not a game list from SleekHub.
+Itu bukan daftar game dari SleekHub.
 
 That is not a link SleekHub can use
 Tautan itu tidak bisa dipakai SleekHub
@@ -5469,17 +7137,35 @@ Itu bukan versi Minecraft
 That is not a month from SleekHub.
 Itu bukan bulan dari SleekHub.
 
+That is not a picture.
+Itu bukan gambar.
+
 That is not a price
 Itu bukan harga
 
 That is not a program
 Itu bukan program
 
+That is not a server address.
+Itu bukan alamat server.
+
+That is not a valid server address.
+Itu bukan alamat server yang valid.
+
+That is not a video.
+Itu bukan video.
+
 That is not a web address
 Itu bukan alamat web
 
+That is not a world folder name.
+Itu bukan nama folder dunia.
+
 That is the key it has now.
 Itu memang tombolnya sekarang.
+
+That is the price you were waiting for.
+Itu harga yang kamu tunggu.
 
 That is too short to be a CurseForge key.
 Itu terlalu pendek untuk kunci CurseForge.
@@ -5487,26 +7173,56 @@ Itu terlalu pendek untuk kunci CurseForge.
 That is your own file
 Itu file-mu sendiri
 
+That key cannot be used.
+Tombol itu tidak bisa dipakai.
+
+That list is not an approved setting.
+Daftar itu bukan pengaturan yang diizinkan.
+
 That number of players cannot be used
 Jumlah pemain itu tidak bisa dipakai
 
 That port cannot be used
 Port itu tidak bisa dipakai
 
+That program has already closed.
+Program itu sudah tertutup.
+
+That service is not installed.
+Layanan itu tidak terpasang.
+
+That version cannot be used.
+Versi itu tidak bisa dipakai.
+
 That was a guess
 Itu tebakan
+
+That was your play time for this week
+Waktu mainmu minggu ini habis
 
 The address was not copied
 Alamat tidak disalin
 
+The administrator helper did not start.
+Pembantu administrator tidak mulai.
+
 The anti-cheat is switched off
 Anti-cheat dimatikan
+
+The app is no longer installed.
+Aplikasinya sudah tidak terpasang.
 
 The authors' own notes for every version between yours and the new one.
 Catatan pembuatnya untuk tiap versi antara milikmu dan yang baru.
 
+The backup did not come out complete.
+Cadangannya tidak lengkap.
+
 The backup from {0} goes to the Recycle Bin.
 Cadangan dari {0} masuk ke Keranjang Sampah.
+
+The backup has no level.dat.
+Cadangan tidak punya level.dat.
 
 The backup is added as a new world next to the one you have. Your world now stays as it is.
 Cadangan ditambahkan sebagai dunia baru di samping yang ada. Duniamu sekarang tetap sama.
@@ -5528,6 +7244,15 @@ Saluran di bawah judul adalah tempat pertama tayang. TVmaze tidak tahu layanan m
 
 The check did not finish
 Pengecekan tidak selesai
+
+The check did not finish:
+Pengecekan tidak selesai:
+
+The check did not finish: {t}
+Pengecekan tidak selesai: {t}
+
+The chosen output is not connected
+Output yang dipilih tidak tersambung
 
 The chosen output, not connected now
 Keluaran pilihan, sekarang tidak tersambung
@@ -5568,6 +7293,24 @@ Demo tidak dihapus
 The demo was not renamed
 Demo tidak diganti namanya
 
+The disk is busy
+Disk sedang sibuk
+
+the download failed (error {0})
+unduhan gagal (error {0})
+
+The download failed (error {0}).
+Unduhan gagal (error {0}).
+
+The download took too long. Try again.
+Unduhan terlalu lama. Coba lagi.
+
+the download was interrupted
+unduhan terputus
+
+The drive is full
+Drive penuh
+
 The drive is nearly full
 Drive hampir penuh
 
@@ -5576,6 +7319,9 @@ Drive {0} penuh
 
 The drive {0} is not there
 Drive {0} tidak ada
+
+The End
+The End
 
 The end date is on its page
 Tanggal berakhir ada di halamannya
@@ -5586,11 +7332,26 @@ Episode belum bisa dimuat.
 The file from your old PC
 File dari PC lamamu
 
+The file goes to the Recycle Bin ({0}).
+File masuk ke Keranjang Sampah ({0}).
+
 The file goes to the Recycle Bin.
 File masuk ke Keranjang Sampah.
 
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 File berisi nama game dan nama yang kamu ketik. Tanpa waktu main atau info PC.
+
+The file is larger than it says.
+File lebih besar dari yang tertulis.
+
+the file is outside this installation
+file di luar instalasi ini
+
+The file is outside this installation.
+File berada di luar instalasi ini.
+
+the file is outside this instance
+file di luar instans ini
 
 The file itself is still there.
 Filenya sendiri masih ada.
@@ -5607,6 +7368,12 @@ File tidak dibuka
 The file was not saved
 File tidak disimpan
 
+The file was not saved.
+File tidak disimpan.
+
+The file you have, {0}, works on both.
+File-mu, {0}, cocok untuk keduanya.
+
 The folder did not open
 Folder tidak terbuka
 
@@ -5615,6 +7382,12 @@ game itu
 
 The game and the programs stay as they are. Only this session goes.
 Game dan program tetap ada. Hanya sesi ini yang hilang.
+
+The game closed unexpectedly
+Game tertutup tiba-tiba
+
+The game damaged its own memory
+Game merusak memorinya sendiri
 
 The game I played last
 Game yang terakhir kumainkan
@@ -5631,6 +7404,9 @@ Game ini untuk jenis prosesor lain
 The game is not installed
 Game tidak terpasang
 
+The game is still where it was.
+Game tetap di tempat semula.
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 Game butuh {0} dari paket beberapa tahun lebih lama. Microsoft masih menyediakannya. Ambil yang {1}.
 
@@ -5639,6 +7415,15 @@ Game butuh {0}. Itu bagian dari paket gratis Microsoft. Pasang yang {1}.
 
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 Game butuh {0}. Windows tidak menyertakan file ini. Paket DirectX gratis Microsoft dari Juni 2010 menambahkannya di samping DirectX yang ada.
+
+The game stopped itself
+Game berhenti sendiri
+
+The game's cfg folder was not found.
+Folder cfg game tidak ditemukan.
+
+The game's files could not be read
+File game tidak bisa dibaca
 
 The game's folder is gone
 Folder game hilang
@@ -5649,8 +7434,20 @@ Program game rusak
 The game's program is missing
 Program game hilang
 
+The graphics card is at its limit
+Kartu grafis di batasnya
+
+The graphics card is very hot
+Kartu grafis sangat panas
+
+The graphics card stopped answering
+Kartu grafis berhenti merespons
+
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 Sisi internet bertanya ke dua server publik: 1.1.1.1 milik Cloudflare dan 8.8.8.8 milik Google. Server game bisa lebih jauh, jadi angkanya biasanya lebih tinggi. Ini tidak mengukur kecepatan unduh.
+
+The itch.io library could not be read.
+Pustaka itch.io tidak bisa dibaca.
 
 The key was not changed
 Tombol tidak diubah
@@ -5660,6 +7457,18 @@ Tombol tidak dikembalikan
 
 The land is the same as now
 Daratannya sama seperti sekarang
+
+The last six months of 1 Steam game
+Enam bulan terakhir 1 game Steam
+
+The last six months of {0}.
+Enam bulan terakhir {0}.
+
+The last six months of {n} Steam games
+Enam bulan terakhir {n} game Steam
+
+The launch link is not valid.
+Tautan peluncuran tidak valid.
 
 The launcher did not open
 Launcher tidak terbuka
@@ -5715,17 +7524,29 @@ Minecraft Launcher menyimpan mod semua versi dalam satu folder, jadi SleekHub pe
 The missing mods were not added
 Mod yang kurang tidak ditambahkan
 
+The mod does not support {0}.
+Mod tidak mendukung {0}.
+
+The mod inside SleekHub is damaged.
+Mod di dalam SleekHub rusak.
+
 The mod was not turned off
 Mod tidak dimatikan
 
 The mod was not turned on
 Mod tidak dinyalakan
 
+The modpack
+Modpack
+
 The modpack's page did not open
 Halaman modpack tidak terbuka
 
 The modpacks need {0}.
 Modpack butuh {0}.
+
+The Modrinth library could not be read.
+Pustaka Modrinth tidak bisa dibaca.
 
 The mods were not changed
 Mod tidak diubah
@@ -5736,11 +7557,26 @@ Mod tidak disamakan
 The mods were not put back
 Mod tidak dikembalikan
 
+The new place is inside the old one.
+Tempat baru ada di dalam yang lama.
+
+The newest 40 of {n}.
+40 terbaru dari {n}.
+
 The old world is back
 Dunia lama sudah kembali
 
+The older personal version of Teams.
+Versi pribadi Teams yang lama.
+
+The original value was not saved.
+Nilai aslinya tidak tersimpan.
+
 The page did not open
 Halaman tidak terbuka
+
+The page of {0} did not open
+Halaman {0} tidak terbuka
 
 The picture did not open
 Gambar tidak terbuka
@@ -5760,11 +7596,23 @@ Gambar tidak dipakai
 The practice file was not written
 File latihan tidak ditulis
 
+The previous folder is still at {0}.
+Folder sebelumnya masih di {0}.
+
+The processor is busy
+Prosesor sedang sibuk
+
+The processor is very hot
+Prosesor sangat panas
+
 The Recycle Bin did not open
 Keranjang Sampah tidak terbuka
 
 The Recycle Bin was not emptied
 Keranjang Sampah tidak dikosongkan
+
+The registry key could not be opened.
+Kunci registry tidak bisa dibuka.
 
 The report names no usual cause.
 Laporan tidak menyebut sebab yang umum.
@@ -5772,11 +7620,32 @@ Laporan tidak menyebut sebab yang umum.
 The same
 Sama
 
+The same mod is installed twice
+Mod yang sama terpasang dua kali
+
+the same picture size
+ukuran gambar sama
+
 The same volume as in Windows. Tick a program, and it gets that volume each time it opens.
 Volume yang sama dengan di Windows. Centang program, dan ia mendapat volume itu setiap dibuka.
 
+The save folder is empty.
+Folder save kosong.
+
+The saved list is not valid.
+Daftar tersimpan tidak valid.
+
+The saved original value is damaged.
+Nilai asli yang disimpan rusak.
+
+The saved startup entry is not valid.
+Entri startup tersimpan tidak valid.
+
 The saves belong to games that this SleekHub does not know yet.
 Save itu milik game yang belum dikenal SleekHub ini.
+
+The saves of {0} were not backed up
+Save {0} tidak dicadangkan
 
 The saves were not backed up
 Save tidak dicadangkan
@@ -5808,6 +7677,9 @@ Server tidak dihapus
 The server was not ended
 Server tidak diakhiri
 
+The server was not made.
+Server tidak dibuat.
+
 The session has nothing to open yet.
 Sesi ini belum punya apa pun untuk dibuka.
 
@@ -5826,6 +7698,9 @@ Setelan tidak ada yang berubah
 The settings were not saved
 Setelan tidak disimpan
 
+The shortcut is no longer there.
+Pintasannya sudah tidak ada.
+
 The show did not open
 Serial tidak terbuka
 
@@ -5837,6 +7712,12 @@ Skin tidak dihapus
 
 The skin was not renamed
 Skin tidak diganti namanya
+
+The startup list could not be read:
+Daftar startup tidak bisa dibaca:
+
+The startup list could not be read: {t}
+Daftar startup tidak bisa dibaca: {t}
 
 The Store did not open
 Store tidak terbuka
@@ -5852,6 +7733,9 @@ Tema tidak dibuka
 
 The theme was not saved
 Tema tidak disimpan
+
+The trouble is inside your home
+Masalahnya ada di rumahmu
 
 The two were not compared
 Keduanya tidak dibandingkan
@@ -5877,6 +7761,12 @@ Video tidak disimpan
 The videos are back where they were
 Video kembali ke tempat semula
 
+The Windows desktop
+Desktop Windows
+
+The Windows drive is almost full
+Drive Windows hampir penuh
+
 The world was not backed up
 Dunia tidak dicadangkan
 
@@ -5895,6 +7785,9 @@ Tema diterapkan
 Theme saved
 Tema disimpan
 
+Themed
+Bertema
+
 Themes
 Tema
 
@@ -5907,6 +7800,12 @@ Tidak ada mod untuk ditampilkan
 There are no videos in this folder.
 Tidak ada video di folder ini.
 
+There is already a demo called {n}.
+Sudah ada demo bernama {n}.
+
+There is no file for episode {0}
+Tidak ada file untuk episode {0}
+
 There is no game that all of you own.
 Tidak ada game yang kalian semua punya.
 
@@ -5918,6 +7817,12 @@ Tidak ada instalasi Minecraft lain sebagai tujuan salin. Modpack baru di Peluncu
 
 There is no place to put them yet
 Belum ada tempat untuk menaruhnya
+
+There is no player called {0}.
+Tidak ada pemain bernama {0}.
+
+There is no {0} in the download.
+Tidak ada {0} dalam unduhan.
 
 There is not enough room
 Ruang tidak cukup
@@ -5934,6 +7839,9 @@ Belum ada yang disimpan
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 Ini penyebab yang mungkin, bukan pasti. SleekHub hanya membaca catatan dan tidak mengubah apa pun.
 
+These are promotions.
+Ini promosi.
+
 These background apps are using a lot right now. Close any you do not need. SleekHub leaves the rest alone.
 Aplikasi latar ini sedang memakai banyak. Tutup yang tidak perlu. SleekHub membiarkan sisanya.
 
@@ -5945,6 +7853,9 @@ Hanya berfungsi di pertandingan yang kamu buat. Server Valve dan orang lain meng
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 Ini merapikan startup, penyimpanan, dan saran. PC lambat tidak akan jadi kencang, dan SleekHub tidak menjanjikan FPS lebih.
+
+They are in your library now.
+Sekarang ada di perpustakaanmu.
 
 They cannot be checked for updates. If you do not remember where they came from, be careful with them.
 Pembaruannya tidak bisa dicek. Kalau lupa asalnya, hati-hati.
@@ -5961,8 +7872,17 @@ Mereka mencari pembaruan sendiri.
 Thickness
 Ketebalan
 
+Third-party suggestions in Spotlight
+Saran pihak ketiga di Spotlight
+
 This backup could not be opened. {0}
 Cadangan ini tidak bisa dibuka. {0}
+
+This backup could not be read.
+Cadangan ini tidak bisa dibaca.
+
+This backup is damaged.
+Cadangan ini rusak.
 
 This cannot be installed here
 Ini tidak bisa dipasang di sini
@@ -5970,11 +7890,20 @@ Ini tidak bisa dipasang di sini
 This cannot be undone from SleekHub.
 Ini tidak bisa diurungkan dari SleekHub.
 
+This change cannot be undone.
+Perubahan ini tidak bisa dibatalkan.
+
 This changes the memory setting in Prism's own file for this instance.
 Mengubah pengaturan memori di file milik Prism untuk instans ini.
 
 This changes the memory setting in Prism's own file for this instance. Put back restores the old value as long as SleekHub stays open. You can always change it in Prism under Edit › Settings › Java.
 Mengubah pengaturan memori di file milik Prism untuk instans ini. Kembalikan memulihkan nilai lama selama SleekHub terbuka. Selalu bisa diubah di Prism lewat Edit › Settings › Java.
+
+This copy is empty or gone.
+Salinan ini kosong atau hilang.
+
+This copy is gone.
+Salinan ini sudah tidak ada.
 
 This copy runs from a stick. Its data is in the folder beside it.
 Salinan ini berjalan dari flashdisk. Datanya di folder sebelahnya.
@@ -5984,6 +7913,12 @@ Drive ini tidak melaporkannya.
 
 This file contains something that points outside its folder.
 File ini memuat sesuatu yang mengarah ke luar foldernya.
+
+This file could not be read:
+File ini tidak bisa dibaca:
+
+This file could not be read: {t}
+File ini tidak bisa dibaca: {t}
 
 This file is damaged.
 File ini rusak.
@@ -5997,6 +7932,9 @@ File ini dibuat SleekHub yang lebih baru. Perbarui yang ini dulu.
 This file was not made by SleekHub for moving to a new PC.
 File ini bukan buatan SleekHub untuk pindah PC.
 
+This game
+Game ini
+
 This game starts through {0}. Install it, or open it once if you just did.
 Game ini dijalankan lewat {0}. Pasang, atau buka sekali jika baru dipasang.
 
@@ -6009,6 +7947,18 @@ Instance ini tidak punya
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 Ini untuk melihat sekitar tanpa scope. Scope biasanya punya pengaturan sendiri, dan akselerasi mouse sebaiknya mati. Beberapa game membulatkan angka, jadi berputarlah sekali di tiap game dan bandingkan.
 
+This is not a mod list from SleekHub.
+Ini bukan daftar mod dari SleekHub.
+
+This is not a SleekHub backup.
+Ini bukan cadangan SleekHub.
+
+This is not a SleekHub theme.
+Ini bukan tema SleekHub.
+
+This is not a test copy.
+Ini bukan salinan uji coba.
+
 This is the new PC
 Ini PC baru
 
@@ -6018,23 +7968,50 @@ Ini PC lama
 This language is not complete yet. What is missing shows in English.
 Bahasa ini belum lengkap. Yang kurang tampil dalam bahasa Inggris.
 
+This list names more than {n} mods.
+Daftar ini memuat lebih dari {n} mod.
+
 This modpack is no longer on this PC.
 Modpack ini sudah tidak ada di PC ini.
+
+This needs Java {0} or newer
+Butuh Java {0} atau lebih baru
+
+This package is part of Windows.
+Paket ini bagian dari Windows.
 
 This PC
 PC ini
 
+This picture could not be opened.
+Gambar ini tidak bisa dibuka.
+
 This picture has no strong colour
 Gambar ini tidak punya warna kuat
+
+This puts back the files replaced {0}.
+Mengembalikan file yang diganti {0}.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 Server ini masih berjalan dari sebelumnya. SleekHub tertutup tanpa menghentikannya dan tidak bisa lagi berbicara dengannya. Pemain tetap bisa memakainya, atau akhiri di sini.
 
+This version is no longer offered.
+Versi ini tidak lagi ditawarkan.
+
 This week
 Minggu ini
 
+This world could not be opened.
+Dunia ini tidak bisa dibuka.
+
 Three months
 Tiga bulan
+
+Through {d}
+Sampai {d}
+
+Thumbnail
+Gambar mini
 
 Tick all but the oldest
 Centang semua kecuali yang terlama
@@ -6045,8 +8022,14 @@ Centang sesuatu untuk disalin.
 Time
 Waktu
 
+Time for a short break?
+Waktunya istirahat sebentar?
+
 Time played
 Waktu main
+
+Tips
+Tips
 
 Title of the note
 Judul catatan
@@ -6075,6 +8058,9 @@ Hari ini
 Tomorrow
 Besok
 
+Tonight: {0}
+Malam ini: {0}
+
 Too early
 Terlalu cepat
 
@@ -6101,6 +8087,12 @@ Total
 
 Track playtime
 Catat waktu bermain
+
+Traditional
+Tradisional
+
+Transport
+Transportasi
 
 Try again
 Coba lagi
@@ -6132,8 +8124,23 @@ Matikan
 Turn off later
 Matikan nanti
 
+Turn off mods and overlays for one try
+Matikan mod dan overlay untuk satu percobaan
+
+Turn off mods for one try
+Matikan mod untuk satu percobaan
+
+Turn off:
+Matikan:
+
+Turn off: {t}
+Matikan: {t}
+
 Turn on
 Nyalakan
+
+Turn on {0}
+Nyalakan {0}
 
 Turn this mod on or off
 Nyalakan atau matikan mod ini
@@ -6141,11 +8148,17 @@ Nyalakan atau matikan mod ini
 Turned off
 Dimatikan
 
+Turned off here with {0}, they have {1}
+Di sini mati dengan {0}, di sana {1}
+
 Turned off in Task Manager
 Dimatikan di Pengelola Tugas
 
 Turned on
 Dinyalakan
+
+Turned on: starts with Windows again
+Dinyalakan: mulai lagi bersama Windows
 
 Turning one off takes its games out of the library. Turn it back on and they return with their playtime.
 Mematikannya mengeluarkan game-nya dari perpustakaan. Nyalakan lagi dan semuanya kembali beserta waktu mainnya.
@@ -6153,17 +8166,41 @@ Mematikannya mengeluarkan game-nya dari perpustakaan. Nyalakan lagi dan semuanya
 Turns off page and hover animations.
 Mematikan animasi halaman dan saat penunjuk lewat.
 
+turns {n} off
+mematikan {n}
+
+turns {n} on
+menyalakan {n}
+
+turns {n} on, turns {n1} off
+menyalakan {n}, mematikan {n1}
+
+TVmaze found nothing for "{0}"
+TVmaze tidak menemukan “{0}”
+
+TVmaze sent an unexpected reply.
+TVmaze mengirim jawaban tak terduga.
+
 Twice a second
 Dua kali per detik
 
 Two hours
 Dua jam
 
+Two mods do not work together
+Dua mod tidak cocok bersama
+
+Type
+Jenis
+
 Type a command, such as op Steve
 Ketik perintah, misalnya op Steve
 
 Type a game's name and press Enter to play it
 Ketik nama game lalu tekan Enter untuk bermain
+
+Type a name with letters or numbers.
+Ketik nama dengan huruf atau angka.
 
 Type a number, such as 14.99, or leave it empty to hear about any sale.
 Ketik angka, misalnya 14.99, atau kosongkan untuk tahu setiap diskon.
@@ -6198,17 +8235,41 @@ Kurang dari satu menit
 Undo
 Urungkan
 
+Undo any overclock
+Batalkan overclock
+
+Undo any overclock of the graphics card
+Batalkan overclock kartu grafis
+
 Undo earlier changes in the Restore Center
 Urungkan perubahan lama di Pusat Pemulihan
 
 Undo everything
 Urungkan semua
 
+Undo the update from {0}
+Batalkan pembaruan dari {0}
+
+Undo {n} changes?
+Batalkan {n} perubahan?
+
+Undo “{0}”?
+Batalkan “{0}”?
+
+Undo: {0} back to {1}
+Batalkan: {0} kembali ke {1}
+
 Undone
 Diurungkan
 
 Undone, restart Windows to finish
 Diurungkan, mulai ulang Windows
+
+Unexpected message size.
+Ukuran pesan tak terduga.
+
+Unexpected policy value.
+Nilai kebijakan tak terduga.
 
 Ungrouped
 Tanpa grup
@@ -6228,6 +8289,9 @@ Hapus di Steam
 Uninstall in Windows
 Hapus di Windows
 
+Uninstall {0} for the current user
+Copot {0} untuk pengguna saat ini
+
 Uninstall {0}?
 Copot {0}?
 
@@ -6237,17 +8301,35 @@ Sudah dihapus
 Unknown
 Tidak diketahui
 
+Unknown change type.
+Jenis perubahan tidak dikenal.
+
 Unknown map
 Map tidak dikenal
+
+Unknown NBT tag {0}.
+Tag NBT tidak dikenal {0}.
+
+Unknown service {0}
+Layanan tak dikenal {0}
 
 unknown version
 versi tidak dikenal
 
+Unnamed drive
+Drive tanpa nama
+
 Unpin
 Lepas sematan
 
+Unplug USB headsets for one try
+Cabut headset USB untuk satu percobaan
+
 Untick all
 Hapus semua centang
+
+Until {d}
+Sampai {d}
 
 Unused apps and promotions with little downside
 Aplikasi dan promosi yang tak terpakai, hampir tanpa kerugian
@@ -6294,11 +8376,38 @@ Malam pembaruan
 Update speed
 Kecepatan pembaruan
 
+Update the game and Windows
+Perbarui game dan Windows
+
+Update the program it belongs to
+Perbarui program pemiliknya
+
+Update to version {0}?
+Perbarui ke versi {0}?
+
+Update to {0}
+Perbarui ke {0}
+
 Update waiting
 Pembaruan menunggu
 
+Update {0}
+Perbarui {0}
+
+Update {0} safely
+Perbarui {0} dengan aman
+
+Update {0}?
+Perbarui {0}?
+
+Update {n}
+Perbarui {n}
+
 Update {n} mods?
 Perbarui {n} mod?
+
+updated {0}
+diperbarui {0}
 
 Updates
 Pembaruan
@@ -6327,6 +8436,12 @@ Memperbarui modpackmu…
 Updating…
 Memperbarui…
 
+USB drive
+Drive USB
+
+USB hard disk
+Hard disk USB
+
 Use
 Gunakan
 
@@ -6339,11 +8454,23 @@ Gunakan lebih sedikit sumber daya
 Use it
 Pakai
 
+Use item or place block
+Pakai item atau pasang balok
+
 Use the form 1.21.1.
 Pakai bentuk 1.21.1.
 
+Use the {0} power plan
+Pakai paket daya {0}
+
 Use this
 Gunakan ini
+
+Use two of Ctrl, Alt, Shift
+Pakai dua dari Ctrl, Alt, Shift
+
+Use {0}?
+Pakai {0}?
 
 Used
 Terpakai
@@ -6354,13 +8481,40 @@ Memakai warna terkuat gambar untuk tombol dan latar
 Using a lot right now
 Sedang banyak memakai
 
+Using {0}
+Memakai {0}
+
 Usually needed to join their world.
 Biasanya dibutuhkan untuk masuk ke dunia mereka.
+
+Utility
+Utilitas
+
+Utility & QoL
+Utilitas & kenyamanan
 
 Value
 Nilai
 
+Vanilla-like
+Mirip aslinya
+
+Varies by {n} ms, worst {n1} ms
+Berubah {n} ms, terburuk {n1} ms
+
 Version
+Versi
+
+version update log data backup restore
+versi pembaruan log data cadangan pulihkan
+
+Version {0} is available.
+Versi {0} tersedia.
+
+Version {0} is the newest.
+Versi {0} yang terbaru.
+
+Versions
 Versi
 
 Versions that fit
@@ -6375,14 +8529,29 @@ Sangat mungkin
 Vibration
 Getaran
 
+Video
+Video
+
+Video editor.
+Editor video.
+
 video trim shrink discord recording record
 video potong kecilkan discord rekaman
+
+Videos
+Video
 
 View
 Lihat
 
+Views 3D model files.
+Menampilkan file model 3D.
+
 Violet
 Ungu
+
+Virtual drive
+Drive virtual
 
 Visible
 Terlihat
@@ -6393,8 +8562,14 @@ Visual C++ tidak ada
 Volume
 Volume
 
+Volume down
+Kecilkan volume
+
 Volume of the PC
 Volume PC
+
+Volume up
+Besarkan volume
 
 Volume {0}%
 Volume {0}%
@@ -6414,6 +8589,15 @@ Menunggu di Steam
 Waiting…
 Menunggu…
 
+Walk backwards
+Jalan mundur
+
+Walk forwards
+Jalan maju
+
+Want to play
+Ingin dimainkan
+
 Warning
 Peringatan
 
@@ -6429,6 +8613,12 @@ Tonton nanti
 Watch prices on Steam and hear about sales.
 Pantau harga di Steam dan dengar soal diskon.
 
+watched
+ditonton
+
+Watched {0}
+Ditonton {0}
+
 Watches everything that runs for six seconds and says what holds your PC up. Nothing is closed or changed.
 Mengamati semua yang berjalan selama enam detik dan memberi tahu apa yang menghambat PC. Tidak ada yang ditutup atau diubah.
 
@@ -6441,8 +8631,20 @@ Mengamati…
 Weak
 Lemah
 
+Wear
+Pakai
+
 Wear it
 Pakai
+
+Wear {0}
+Pakai {0}
+
+Weather
+Cuaca
+
+Weather forecasts.
+Prakiraan cuaca.
 
 Website
 Situs web
@@ -6495,6 +8697,9 @@ Data SleekHub diganti: game, waktu main, tema, sematan, daftar, dan catatan. Fil
 What to do
 Apa yang dilakukan
 
+What to keep
+Apa yang disimpan
+
 What to play tonight
 Main apa malam ini
 
@@ -6509,6 +8714,9 @@ Yang dilaporkan Windows dan drive-mu tentang dirinya. SleekHub hanya membacanya.
 
 What you get
 Yang kamu dapat
+
+What you had before is saved as {0}.
+Yang sebelumnya disimpan sebagai {0}.
 
 What you have now is saved first as before-restore.sleekhub in SleekHub's data folder. Only use backups you made yourself: they decide what the Play buttons start.
 Data sekarang disimpan dulu sebagai before-restore.sleekhub di folder data SleekHub. Pakai hanya cadangan buatanmu: itu menentukan apa yang dijalankan tombol Main.
@@ -6567,6 +8775,9 @@ Saat pengecekan menemukan versi lebih baru.
 When two actions share a key, often only one of them reacts, or both do at once.
 Jika dua aksi memakai satu tombol, sering hanya satu yang bereaksi, atau dua-duanya sekaligus.
 
+When will {0} be full?
+Kapan {0} penuh?
+
 When your PC suddenly runs worse, look at what arrived just before.
 Saat PC tiba-tiba memburuk, lihat apa yang baru masuk sebelumnya.
 
@@ -6581,6 +8792,9 @@ Sampai mana kamu di game ini?
 
 Where do you watch it?
 Di mana kamu menontonnya?
+
+Where does {0} keep its saves?
+Di mana {0} menyimpan save-nya?
 
 Where it is
 Letaknya
@@ -6627,6 +8841,9 @@ Kenapa ada di daftar
 Why won't it start?
 Kenapa tidak mau jalan?
 
+Widgets board
+Papan widget
+
 Will it update?
 Bisa diperbarui?
 
@@ -6636,8 +8853,23 @@ Win + Alt + Print Screen mengambilnya dengan Xbox Game Bar.
 Window and startup
 Jendela dan saat mulai
 
+Windows cannot convert this video.
+Windows tidak bisa mengonversi video ini.
+
+Windows cannot read this video.
+Windows tidak bisa membaca video ini.
+
+Windows could not convert this video.
+Windows gagal mengonversi video ini.
+
 Windows could not put the program together
 Windows tidak bisa menyusun programnya
+
+Windows could not start it:
+Windows tidak bisa memulainya:
+
+Windows could not start it: {t}
+Windows tidak bisa memulainya: {t}
 
 Windows Debloater
 Pembersih Windows
@@ -6648,6 +8880,12 @@ Windows tidak mengizinkannya
 Windows did not end it.
 Windows tidak mengakhirinya.
 
+Windows did not end it:
+Windows tidak mengakhirinya:
+
+Windows did not end it: {t}
+Windows tidak mengakhirinya: {t}
+
 Windows did not hand out this list.
 Windows tidak memberikan daftar ini.
 
@@ -6657,11 +8895,23 @@ Windows tidak mengizinkan SleekHub menulis di foldernya. Pindahkan SleekHub.exe 
 Windows does not share CPU temperature with normal apps. If you run LibreHardwareMonitor with its web server on, SleekHub reads it from there. SleekHub never installs a driver.
 Windows tidak membagikan suhu CPU ke aplikasi biasa. Jika LibreHardwareMonitor berjalan dengan server web aktif, SleekHub membacanya dari sana. SleekHub tidak pernah memasang driver.
 
+Windows Fax and Scan
+Windows Fax and Scan
+
 Windows features
 Fitur Windows
 
 Windows gives apps no documented way to change these, so SleekHub takes you to the right page.
 Windows tidak memberi aplikasi cara resmi untuk mengubah ini, jadi SleekHub membawamu ke halaman yang tepat.
+
+Windows has been running for {n} days
+Windows sudah berjalan {n} hari
+
+Windows is saving power
+Windows sedang menghemat daya
+
+Windows itself
+Windows sendiri
 
 Windows itself, drivers, security software and running games are never listed.
 Windows, driver, perangkat lunak keamanan, dan game yang berjalan tidak pernah dicantumkan.
@@ -6669,11 +8919,35 @@ Windows, driver, perangkat lunak keamanan, dan game yang berjalan tidak pernah d
 Windows lists no drives here.
 Windows tidak menampilkan drive di sini.
 
+Windows Maps
+Peta Windows
+
 Windows marks the program as downloaded
 Windows menandai program sebagai hasil unduhan
 
+Windows Media Player Network Sharing
+Berbagi Jaringan Windows Media Player
+
+Windows ran out of memory
+Windows kehabisan memori
+
+Windows restore point created.
+Titik pemulihan Windows dibuat.
+
+Windows Search
+Pencarian Windows
+
 Windows Security stopped a file of this game
 Keamanan Windows menghentikan sebuah file game ini
+
+Windows Security's virus scan
+Pemindaian virus Keamanan Windows
+
+Windows services
+Layanan Windows
+
+Windows settings
+Pengaturan Windows
 
 Windows Settings did not open
 Setelan Windows tidak terbuka
@@ -6684,6 +8958,9 @@ Setelan Windows yang penting untuk game
 Windows System Restore
 Pemulihan Sistem Windows
 
+Windows tips
+Tips Windows
+
 Windows updates
 Pembaruan Windows
 
@@ -6692,6 +8969,15 @@ Windows disuruh membuka {0}, bukan game-nya. Alat tuning melakukan itu. Matikan 
 
 Windows will ask for administrator permission once, for these items only.
 Windows akan meminta izin administrator sekali, hanya untuk item ini.
+
+Windows will ask for permission.
+Windows akan meminta izin.
+
+Windows' compatibility check
+Pemeriksaan kompatibilitas Windows
+
+Windows' memory compression
+Kompresi memori Windows
 
 Windows' volume mixer did not open
 Mixer volume Windows tidak terbuka
@@ -6714,8 +9000,14 @@ Dengan refresh rate dinamis, Windows memperlambat layar saat tidak ada gerakan, 
 With their settings
 Dengan setelan mereka
 
+With {n} more it needs.
+Dengan {n} lagi yang dibutuhkan.
+
 Without it SleekHub does not know how long you played, so no limit can be reached.
 Tanpa itu SleekHub tidak tahu lama bermainmu, jadi batas tidak bisa tercapai.
+
+Work Folders client
+Klien Folder Kerja
 
 Working…
 Bekerja…
@@ -6725,6 +9017,12 @@ Dunia
 
 World backed up
 Dunia dicadangkan
+
+World Gen
+Pembuatan dunia
+
+World generation
+Pembuatan dunia
 
 World map
 Peta dunia
@@ -6741,6 +9039,9 @@ Dunia
 Worlds and servers
 Dunia dan server
 
+Writing the pack…
+Menulis paket…
+
 Year
 Tahun
 
@@ -6756,6 +9057,9 @@ kemarin
 You
 Kamu
 
+You are in the middle of it.
+Kamu sedang di tengah-tengahnya.
+
 You are up to date
 Sudah versi terbaru
 
@@ -6768,14 +9072,32 @@ Kamu yang memilih apa yang ditutup. Tidak ada yang ditutup sendiri.
 You chose it.
 Pilihanmu.
 
+You closed {0}, which was using {1}.
+Kamu menutup {0} yang memakai {1}.
+
+You decide in Windows Settings
+Kamu tentukan di Pengaturan Windows
+
 You do not have it
 Kamu tidak punya
+
+You finished {0}
+Kamu menamatkan {0}
+
+You finished {0}.
+Kamu menamatkan {0}.
 
 You get a message two minutes before.
 Kamu diberi pesan dua menit sebelumnya.
 
+You have been playing {0} for {1}.
+Kamu sudah main {0} selama {1}.
+
 You have it, but it is turned off
 Kamu punya, tapi dimatikan
+
+You have not played it much yet.
+Kamu belum banyak memainkannya.
 
 You have the same mods
 Mod kalian sama
@@ -6783,20 +9105,56 @@ Mod kalian sama
 You have them all.
 Kamu punya semuanya.
 
+You have version {0}.
+Kamu punya versi {0}.
+
+You have {0}, they have {1}
+Kamu {0}, mereka {1}
+
+You last played it {0}.
+Terakhir dimainkan {0}.
+
+You need to agree to the EULA
+Kamu perlu menyetujui EULA
+
 You own it, not installed
 Kamu punya, belum dipasang
 
 You play about {0} hours a week lately.
 Belakangan ini kamu main sekitar {0} jam seminggu.
 
+You played for {0}.
+Kamu bermain selama {0}.
+
+You played it this week.
+Kamu memainkannya minggu ini.
+
 You played the most
 Kamu paling banyak main
+
+You played {n} this week.
+Minggu ini kamu bermain {n}.
 
 You type the hours yourself, since no website lets other programs read theirs. Steam and SleekHub know how long you have played.
 Jamnya kamu ketik sendiri, karena tidak ada situs yang mengizinkan program lain membacanya. Steam dan SleekHub tahu berapa lama kamu sudah main.
 
+You usually play it for {0}.
+Biasanya kamu memainkannya {0}.
+
+You wanted to play this.
+Kamu ingin memainkan ini.
+
+Your account
+Akunmu
+
+Your best is {n} ms
+Terbaikmu {n} ms
+
 Your collection, on this PC. SleekHub never asks for your Minecraft account.
 Koleksimu, di PC ini. SleekHub tidak pernah meminta akun Minecraft-mu.
+
+Your country can get it a little later.
+Di negaramu mungkin sedikit lebih lambat.
 
 Your Crunchyroll and Netflix shows in one list. Episodes play on the service itself, in your own browser.
 Serial Crunchyroll dan Netflix-mu dalam satu daftar. Episode diputar di layanannya, di browsermu.
@@ -6818,6 +9176,9 @@ Temanmu melihatnya di samping angkamu.
 
 Your game
 Gamemu
+
+Your graphics card is at {n1}°
+Kartu grafismu {n1}°
 
 Your installation
 Instalasimu
@@ -6843,6 +9204,9 @@ Perpustakaan, tema, save, dan modpack dalam satu file. Game berupa daftar dan di
 Your list is saved
 Daftarmu tersimpan
 
+Your modpack was not changed.
+Modpack-mu tidak berubah.
+
 Your mods are back as they were
 Modmu kembali seperti semula
 
@@ -6858,6 +9222,12 @@ Namamu
 Your own link
 Tautanmu sendiri
 
+Your own link is used for {0}.
+Tautanmu sendiri dipakai untuk {0}.
+
+Your own modpack was not changed.
+Modpack-mu sendiri tidak berubah.
+
 Your own picture, colours, font and size.
 Gambar, warna, font, dan ukuranmu sendiri.
 
@@ -6870,8 +9240,17 @@ Duniamu tetap apa adanya. Server mendapat salinannya.
 Your PC
 PC-mu
 
+Your PC could not be turned off
+PC-mu tidak bisa dimatikan
+
 Your PC goes to sleep after your game
 PC-mu tidur setelah game
+
+Your PC goes to sleep in {d}
+PC-mu tidur dalam {d}
+
+Your PC goes to sleep soon
+PC-mu akan tidur
 
 Your PC turns off after the downloads
 PC-mu mati setelah unduhan
@@ -6879,8 +9258,17 @@ PC-mu mati setelah unduhan
 Your PC turns off after your game
 PC-mu mati setelah game
 
+Your PC turns off in {d}
+PC-mu mati dalam {d}
+
+Your PC turns off soon
+PC-mu akan mati
+
 Your price
 Hargamu
+
+Your processor is at {n1}°
+Prosesormu {n1}°
 
 Your router
 Routermu
@@ -6894,17 +9282,50 @@ Serial dari semua layanan dalam satu daftar. Episode diputar di layanannya, di b
 Your shows on Netflix and other services in one list.
 Serialmu di Netflix dan layanan lain dalam satu daftar.
 
+your version
+versimu
+
+Your video files of {0}
+File videomu untuk {0}
+
 Your world as it is
 Duniamu saat ini
 
 Your year
 Tahunmu
 
+Your {0} in games
+{0}-mu dalam game
+
+{0}  ·  {1} × {2}  ·  {3}  ·  no sound
+{0}  ·  {1} × {2}  ·  {3}  ·  tanpa suara
+
+{0} (in use)
+{0} (dipakai)
+
+{0} (no permission)
+{0} (tanpa izin)
+
 {0} / {1} in the Nether
 {0} / {1} di Nether
 
+{0} added
+{0} ditambahkan
+
+{0} added since, left alone
+{0} ditambahkan setelahnya, dibiarkan
+
+{0} and {n1} more
+{0} dan {n1} lagi
+
 {0} are left. Worlds, shaders and backups need room.
 Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
+
+{0} at the quality it was recorded in
+{0} dengan kualitas asli
+
+{0} backed up
+{0} dicadangkan
 
 {0} can be cleaned
 {0} bisa dibersihkan
@@ -6915,6 +9336,9 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} cannot start because the service is disabled in Windows. The game does not open without it. Its launcher sets it right when it checks the game's files.
 {0} tidak bisa mulai karena layanannya dinonaktifkan di Windows. Tanpa itu game tidak terbuka. Launcher memperbaikinya saat memeriksa file game.
 
+{0} changed
+{0} berubah
+
 {0} checked.
 {0} dicek.
 
@@ -6924,26 +9348,143 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} chunks changed since
 {0} chunk berubah sejak itu
 
+{0} copied
+{0} disalin
+
+{0} could not be checked: {1}
+{0} tidak bisa dicek: {1}
+
+{0} could not be checked: {t}
+{0} tidak bisa dicek: {t}
+
+{0} could not be moved back
+{0} tidak bisa dipindah kembali
+
+{0} could not be scanned.
+{0} tidak bisa dipindai.
+
+{0} crashed
+{0} crash
+
+{0} Details are in the log.
+{0} Detailnya ada di log.
+
+{0} did not arrive the way it was.
+{0} tidak sampai dengan utuh.
+
 {0} did not come from a launcher that SleekHub can open.
 {0} tidak berasal dari launcher yang bisa dibuka SleekHub.
+
+{0} did not open
+{0} tidak terbuka
+
+{0} did not play
+{0} tidak diputar
+
+{0} did not start
+{0} tidak mulai
 
 {0} does not exist any more. The game was moved or removed.
 {0} sudah tidak ada. Game dipindah atau dihapus.
 
+{0} does not have it
+{0} tidak memilikinya
+
+{0} does not work with {1}
+{0} tidak cocok dengan {1}
+
+{0} downloads
+{0} unduhan
+
+{0} finished, {n1} did not.
+{0} selesai, {n1} tidak.
+
+{0} free, goes into {1}
+{0} kosong, masuk ke {1}
+
+{0} freed from 1 file.
+{0} dibebaskan dari 1 file.
+
+{0} freed from {n1} files.
+{0} dibebaskan dari {n1} file.
+
+{0} freed.
+{0} dibebaskan.
+
 {0} from the game's folder is running. If you see no window, end it in Task Manager and try again.
 {0} dari folder game sedang berjalan. Jika tidak ada jendela, akhiri di Pengelola Tugas dan coba lagi.
+
+{0} goes to the Recycle Bin.
+{0} masuk ke Keranjang Sampah.
+
+{0} has been running for {1}
+{0} sudah berjalan {1}
+
+{0} has no mods that are turned on.
+{0} tidak punya mod yang aktif.
+
+{0} has no version for {1} {2}.
+{0} tidak punya versi untuk {1} {2}.
+
+{0} has Sleek Host
+{0} punya Sleek Host
 
 {0} has {1} now
 {0} sekarang punya {1}
 
+{0} holds more than this game.
+{0} berisi lebih dari game ini.
+
 {0} hours
 {0} jam
+
+{0} in a row at best
+Paling banyak {0} beruntun
 
 {0} in {1}. Press See what is different to compare.
 {0} di {1}. Tekan Lihat perbedaannya untuk membandingkan.
 
+{0} installed
+{0} terpasang
+
+{0} is almost full
+{0} hampir penuh
+
+{0} is back
+{0} sudah kembali
+
+{0} is back where it was
+{0} kembali ke tempatnya
+
 {0} is finished
 {0} tamat
+
+{0} is for a different loader
+{0} untuk loader lain
+
+{0} is free to keep
+{0} gratis untuk dimiliki
+
+{0} is gone
+{0} sudah tidak ada
+
+{0} is in use
+{0} sedang dipakai
+
+{0} is keeping the disk busy
+{0} membuat disk sibuk
+
+{0} is keeping the graphics card busy
+{0} membuat kartu grafis sibuk
+
+{0} is keeping the processor busy
+{0} membuat prosesor sibuk
+
+{0} is left out
+{0} tidak disertakan
+
+{0} is moved
+{0} sudah dipindah
 
 {0} is not a complete Windows program. A download that broke off leaves files like this.
 {0} bukan program Windows yang utuh. Unduhan terputus meninggalkan file seperti ini.
@@ -6951,17 +9492,56 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} is not complete in this file.
 {0} tidak lengkap di file ini.
 
+{0} is not installed
+{0} tidak terpasang
+
 {0} is not on this PC
 {0} tidak ada di PC ini
 
 {0} is not there. A cancelled update, a clean-up or a security program can cause that.
 {0} tidak ada. Bisa karena pembaruan dibatalkan, pembersihan, atau program keamanan.
 
+{0} is now {1}
+{0} sekarang {1}
+
 {0} is off the list
 {0} keluar dari daftar
 
 {0} is on
 {0} aktif
+
+{0} is on {1} now
+{0} sekarang di {1}
+
+{0} is on, version {1}
+{0} aktif, versi {1}
+
+{0} is ready
+{0} siap
+
+{0} is taken
+{0} sudah dipakai
+
+{0} is there already
+{0} sudah ada
+
+{0} is there already.
+{0} sudah ada.
+
+{0} is turned off
+{0} dimatikan
+
+{0} is under Continue
+{0} ada di Lanjutkan
+
+{0} is under Planned
+{0} ada di Direncanakan
+
+{0} is working hard in the background
+{0} bekerja keras di latar belakang
+
+{0} It has {1}, which is fine.
+{0} Punya {1}, itu cukup.
 
 {0} keys do more than one thing
 {0} tombol melakukan lebih dari satu hal
@@ -6981,6 +9561,21 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} left to do in your notes
 {0} tersisa di catatanmu
 
+{0} left to download, already started
+{0} lagi diunduh, sudah dimulai
+
+{0} less than in {1}
+{0} lebih sedikit dari {1}
+
+{0} matched, {n1} failed
+{0} disamakan, {n1} gagal
+
+{0} may add it a little later.
+{0} mungkin menambahkannya nanti.
+
+{0} memory, {n1}% CPU
+memori {0}, CPU {n1}%
+
 {0} mods are not known to the sites
 {0} mod tidak dikenal situs
 
@@ -6990,11 +9585,53 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} mods look abandoned
 {0} mod tampak terbengkalai
 
+{0} more than in {1}
+{0} lebih banyak dari {1}
+
+{0} moved
+{0} sudah dipindah
+
 {0} needs something that is not on this PC: {1}.
 {0} butuh sesuatu yang tidak ada di PC ini: {1}.
 
+{0} needs {1}
+{0} butuh {1}
+
+{0} no longer installed
+{0} tidak lagi terpasang
+
 {0} no longer lists it on this PC.
 {0} tidak lagi mencantumkannya di PC ini.
+
+{0} no longer lists this item.
+{0} tidak lagi mencantumkan item ini.
+
+{0} of 1 mod are the same
+{0} dari 1 mod sama
+
+{0} of {1} achievements
+{0} dari {1} pencapaian
+
+{0} of {1}, {2} left
+{0} dari {1}, sisa {2}
+
+{0} of {n1}
+{0} dari {n1}
+
+{0} of {n1} mods are ready for {2}
+{0} dari {n1} mod siap untuk {2}
+
+{0} of {n1} mods are the same
+{0} dari {n1} mod sama
+
+{0} of {n1} watched
+{0} dari {n1} ditonton
+
+{0} opens on the show.
+{0} terbuka di tayangan itu.
+
+{0} opens there from now on.
+Mulai sekarang {0} terbuka di sana.
 
 {0} played
 {0} dimainkan
@@ -7005,8 +9642,29 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} played, so you may be through
 {0} dimainkan, mungkin sudah tamat
 
+{0} processes
+{0} proses
+
+{0} read, {1} written
+baca {0}, tulis {1}
+
+{0} reads and writes the most, {1}.
+{0} paling banyak baca tulis, {1}.
+
+{0} refused the request.
+{0} menolak permintaan.
+
+{0} removed
+{0} dihapus
+
+{0} removed from your list
+{0} dihapus dari daftarmu
+
 {0} save folders
 {0} folder save
+
+{0} sent an unexpected reply.
+{0} mengirim jawaban tak terduga.
 
 {0} things
 {0} hal
@@ -7023,8 +9681,41 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} ticked, {1}. Uninstall them one by one, so each launcher can ask you.
 {0} dicentang, {1}. Copot satu per satu agar tiap launcher bisa bertanya.
 
+{0} took too long to answer.
+{0} terlalu lama menjawab.
+
+{0} updated, {n1} failed
+{0} diperbarui, {n1} gagal
+
+{0} uses one of the standard skins.
+{0} memakai salah satu skin standar.
+
+{0} usually runs well with {1}.
+{0} biasanya lancar dengan {1}.
+
+{0} was not added
+{0} tidak ditambahkan
+
+{0} was not changed
+{0} tidak diubah
+
+{0} was not downloaded
+{0} tidak terunduh
+
+{0} was not installed
+{0} gagal dipasang
+
+{0} was not moved
+{0} tidak dipindah
+
 {0} was not opened
 {0} tidak dibuka
+
+{0} was not removed
+{0} tidak dihapus
+
+{0} was started meanwhile.
+{0} sementara itu dijalankan.
 
 {0} with {1} you would get back
 {0} dengan {1} yang bisa kembali
@@ -7032,20 +9723,236 @@ Tersisa {0}. Dunia, shader, dan cadangan butuh ruang.
 {0} {1} free
 {0} {1} kosong
 
+{0} {1} is out. You have {2}.
+{0} {1} sudah rilis. Kamu punya {2}.
+
+{0}% of players have it
+{0}% pemain memilikinya
+
+{0}% off on Steam.
+Diskon {0}% di Steam.
+
+{0}% on AniList
+{0}% di AniList
+
+{0}, episode {n1}
+{0}, episode {n1}
+
+{0}, from {1}
+{0}, dari {1}
+
+{0}, server
+{0}, server
+
+{0}, the game you are playing,
+{0}, game yang sedang kamu mainkan,
+
+{0}, the last 30 days
+{0}, 30 hari terakhir
+
+{0}, {1} and {n2} more modpacks have it
+Ada di {0}, {1}, dan {n2} modpack lain
+
+{0}, {1} threads
+{0}, {1} thread
+
 {0}. Copy it to the new PC, install SleekHub there and open this page.
 {0}. Salin ke PC baru, pasang SleekHub di sana, lalu buka halaman ini.
+
+{0}. Keep one and turn the others off.
+{0}. Simpan satu dan matikan yang lain.
+
+{0}. Noticed at {1}
+{0}. Terlihat pukul {1}
+
+{0}. Showing the {n} largest
+{0}. {n} terbesar
+
+{0}. Tools, Why did it crash? has more.
+{0}. Selengkapnya di Alat, Kenapa crash?
+
+{0}: episode {1}
+{0}: episode {1}
+
+{0}: episode {1} is airing
+{0}: episode {1} sedang tayang
+
+{0}: that was your time for this week
+{0}: waktumu minggu ini habis
 
 {0}: your friend changed the mods
 {0}: temanmu mengubah mod
 
+{0}: {1} is out
+{0}: {1} sudah rilis
+
+{d} (from {0})
+{d} (dari {0})
+
 {d} free
 {d} kosong
+
+{d} free of {d1}
+{d} kosong dari {d1}
+
+{d} free, not enough
+{d} kosong, tidak cukup
+
+{d} free, where it is now
+{d} kosong, sekarang di sini
+
+{d} from 1 game
+{d} dari 1 game
+
+{d} from {n} games
+{d} dari {n} game
+
+{d} in 1 game
+{d} di 1 game
+
+{d} in 1 game, {n} finished.
+{d} di 1 game, {n} tamat.
+
+{d} in 1 game.
+{d} di 1 game.
+
+{d} in 1 item
+{d} di 1 item
 
 {d} in all
 Total {d}
 
+{d} in {n1} games, {n} finished.
+{d} di {n1} game, {n} tamat.
+
+{d} in {n} files
+{d} di {n} file
+
+{d} in {n} games
+{d} di {n} game
+
+{d} in {n} games.
+{d} di {n} game.
+
+{d} in {n} items
+{d} di {n} item
+
+{d} last week
+{d} minggu lalu
+
+{d} left
+sisa {d}
+
+{d} left out
+{d} tidak disertakan
+
+{d} left to download
+{d} lagi diunduh
+
+{d} less
+{d} lebih sedikit
+
+{d} more
+{d} lebih banyak
+
+{d} of {d1}
+{d} dari {d1}
+
+{d} of {d1} used
+{d} dari {d1} terpakai
+
+{d} played
+{d} dimainkan
+
+{d} since the last look
+{d} sejak terakhir dilihat
+
+{d} this week
+{d} minggu ini
+
+{d} to {d1}
+{d} sampai {d1}
+
+{d} to {d1} of {d2}
+{d} sampai {d1} dari {d2}
+
+{d} up
+{d} naik
+
+{d} updated
+{d} diperbarui
+
+{d} used
+{d} terpakai
+
+{d} video memory
+memori video {d}
+
+{d} watched
+{d} ditonton
+
+{d}, 1 update ready
+{d}, 1 pembaruan siap
+
+{d}, {n} failed
+{d}, {n} gagal
+
+{d}, {n} turned off
+{d}, {n} dimatikan
+
+{d}, {n} turned off, 1 update ready
+{d}, {n} dimatikan, 1 pembaruan siap
+
+{d}, {n} turned off, {n1} updates ready
+{d}, {n} dimatikan, {n1} pembaruan siap
+
+{d}, {n} updates ready
+{d}, {n} pembaruan siap
+
+{d}, {n}% off
+{d}, diskon {n}%
+
+{n} actions
+{n} aksi
+
+{n} added
+{n} ditambahkan
+
+{n} added, {n1} no longer installed
+{n} ditambahkan, {n1} tidak lagi terpasang
+
+{n} apps
+{n} aplikasi
+
 {n} apps start with Windows
 {n} aplikasi mulai bersama Windows
+
+{n} apps using {1} of memory together.
+{n} aplikasi memakai total {1} memori.
+
+{n} are for players only and stay out.
+{n} hanya untuk pemain dan tidak disertakan.
+
+{n} are for players only and stays out.
+{n} hanya untuk pemain dan tidak disertakan.
+
+{n} areas
+{n} area
+
+{n} blocks
+{n} balok
+
+{n} changes
+{n} perubahan
+
+{n} changes undone
+{n} perubahan dibatalkan
+
+{n} clicks
+{n} klik
+
+{n} copies of {1}
+{n} salinan {1}
 
 {n} days
 {n} hari
@@ -7053,17 +9960,122 @@ Total {d}
 {n} days ago
 {n} hari lalu
 
+{n} entries
+{n} entri
+
+{n} entries, {n1} can be undone
+{n} entri, {n1} bisa dibatalkan
+
+{n} Epic manifests
+{n} manifes Epic
+
+{n} Epic manifests could not be read.
+{n} manifes Epic tidak bisa dibaca.
+
+{n} episodes
+{n} episode
+
+{n} episodes watched
+{n} episode ditonton
+
+{n} error lines
+{n} baris error
+
+{n} error lines, 1 warning
+{n} baris error, 1 peringatan
+
+{n} error lines, {n1} warnings
+{n} baris error, {n1} peringatan
+
+{n} experience points
+{n} poin pengalaman
+
+{n} failed
+{n} gagal
+
 {n} files
 {n} file
+
+{n} files looked at
+{n} file diperiksa
+
+{n} files moved to the Recycle Bin
+{n} file dipindah ke Keranjang Sampah
+
+{n} files not recognised
+{n} file tidak dikenali
+
+{n} files, {1}
+{n} file, {1}
+
+{n} finished
+{n} tamat
+
+{n} full chests or shulker boxes
+{n} peti atau kotak shulker penuh
 
 {n} games
 {n} game
 
+{n} games added
+{n} game ditambahkan
+
+{n} games are free to keep
+{n} game gratis untuk dimiliki
+
+{n} games back in the library
+{n} game kembali di perpustakaan
+
+{n} games could not be asked. {1}
+{n} game tidak bisa ditanyakan. {1}
+
+{n} games, list from {1}
+{n} game, daftar dari {1}
+
+{n} games, {1} in all.
+{n} game, total {1}.
+
+{n} games, {1} to download
+{n} game, {1} untuk diunduh
+
+{n} has no date yet
+{n} belum ada tanggal
+
+{n} hours
+{n} jam
+
 {n} hours ago
 {n} jam lalu
 
+{n} in 1 file
+{n} di 1 file
+
+{n} in {n1} files
+{n} di {n1} file
+
+{n} installations
+{n} instalasi
+
+{n} is for players only and stay out.
+{n} hanya untuk pemain dan tidak disertakan.
+
+{n} is for players only and stays out.
+{n} hanya untuk pemain dan tidak disertakan.
+
+{n} it does not have
+{n} yang tidak dimilikinya
+
 {n} items
 {n} item
+
+{n} items finished.
+{n} item selesai.
+
+{n} layers
+{n} lapisan
+
+{n} min ago
+{n} mnt lalu
 
 {n} minutes ago
 {n} menit lalu
@@ -7071,8 +10083,122 @@ Total {d}
 {n} mods
 {n} mod
 
+{n} mods added
+{n} mod ditambahkan
+
+{n} mods matched
+{n} mod disamakan
+
+{n} mods on
+{n} mod aktif
+
+{n} mods updated
+{n} mod diperbarui
+
+{n} mods will be copied.
+{n} mod akan disalin.
+
+{n} no longer installed
+{n} tidak lagi terpasang
+
+{n} of 1 game
+{n} dari 1 game
+
+{n} of {n1}
+{n} dari {n1}
+
+{n} of {n1} games
+{n} dari {n1} game
+
+{n} of {n1} playing  ·  {2} ms
+{n} dari {n1} bermain  ·  {2} ms
+
+{n} of {n1} watched
+{n} dari {n1} ditonton
+
+{n} older versions
+{n} versi lama
+
+{n} on TVmaze
+{n} di TVmaze
+
+{n} pictures
+{n} gambar
+
+{n} pins
+{n} sematan
+
+{n} play sessions
+{n} sesi main
+
+{n} played
+{n} dimainkan
+
+{n} players
+{n} pemain
+
+{n} protected folders
+{n} folder terlindungi
+
+{n} ready
+{n} siap
+
+{n} s ago
+{n} dtk lalu
+
+{n} seasons
+{n} musim
+
 {n} selected
 {n} dipilih
+
+{n} selected, up to {0} to free
+{n} dipilih, sampai {0} bisa dibebaskan
+
+{n} series have a new episode
+{n} serial punya episode baru
+
+{n} sessions
+{n} sesi
+
+{n} shared keys
+{n} tombol bersama
+
+{n} shared keys that are fine
+{n} tombol bersama yang aman
+
+{n} shared keys that is fine
+{n} tombol bersama yang aman
+
+{n} shows have a new episode
+{n} serial punya episode baru
+
+{n} stacks
+{n} tumpuk
+
+{n} stayed.
+{n} tetap ada.
+
+{n} Steam games
+{n} game Steam
+
+{n} suggestions
+{n} saran
+
+{n} things
+{0} hal
+
+{n} things worth a look.
+{n} hal layak dilihat.
+
+{n} tries
+{n} percobaan
+
+{n} turned off
+{n} dimatikan
+
+{n} undone, {n1} not
+{n} dibatalkan, {n1} tidak
 
 {n} unknown
 {n} tidak dikenal
@@ -7080,8 +10206,50 @@ Total {d}
 {n} updates
 {n} pembaruan
 
+{n} updates for Minecraft {1}.
+{n} pembaruan untuk Minecraft {1}.
+
+{n} updates in 1 installation.
+{n} pembaruan di 1 instalasi.
+
+{n} updates in {n1} installations.
+{n} pembaruan di {n1} instalasi.
+
+{n} videos
+{n} video
+
+{n} videos in the Recycle Bin
+{n} video di Keranjang Sampah
+
+{n} videos selected, {1}
+{n} video dipilih, {1}
+
+{n} videos, {1} in {2}
+{n} video, {1} di {2}
+
+{n} warnings
+{n} peringatan
+
+{n} weeks
+{n} minggu
+
+{n}% in use right now.
+{n}% sedang dipakai.
+
 {n}% of the processor and {d} of memory right now.
 {n}% prosesor dan {d} memori saat ini.
+
+{n}% of the processor right now.
+{n}% prosesor saat ini.
+
+{n}% off the middle. That is normal.
+{n}% dari tengah. Itu normal.
+
+{n}:{n1} long
+Durasi {n}:{n1}
+
+“{0}” is missing
+“{0}” tidak ada
 
 •  An invite holds your internet address, as every direct connection must. Send it only to people you trust. It stays valid until you choose New invite.
 •  Undangan memuat alamat internetmu, seperti setiap koneksi langsung. Kirim hanya ke orang yang kamu percaya. Berlaku sampai kamu memilih New invite.

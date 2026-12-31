@@ -468,8 +468,14 @@ A word about last month when a new one begins.
 A world copied while it is being saved can come out broken.
 저장 중에 복사한 월드는 깨질 수 있습니다.
 
+A world was not backed up
+월드 하나를 백업하지 못함
+
 About
 정보
+
+About as much as in {0}
+{0}와(과) 거의 같음
 
 About SleekHub
 SleekHub 정보
@@ -482,6 +488,9 @@ About the pack
 
 About the same
 거의 같음
+
+About {0}
+{0} 정보
 
 About {0} left
 약 {0} 남음
@@ -597,8 +606,17 @@ Add to favourites
 Add what is missing
 빠진 것 추가
 
+Add {0} {1}
+{0} {1} 추가
+
+Add {0}, which one of these needs
+{0} 추가, 이 중 하나에 필요함
+
 Added
 추가됨
+
+Added by you
+직접 추가함
 
 Added by you or your PC's maker.
 나 또는 PC 제조사가 추가함.
@@ -609,8 +627,14 @@ Prism에 추가됨
 Added to Prism Launcher next to what is there.
 Prism Launcher의 기존 항목 옆에 추가됩니다.
 
+Added {0}
+{0} 추가됨
+
 Added, but turned off
 추가됨, 꺼져 있음
+
+Added, version {0}
+추가됨, 버전 {0}
 
 Adding modpacks…
 모드팩 추가 중…
@@ -621,8 +645,23 @@ Address
 Address copied
 주소를 복사했습니다
 
+Address not found
+주소를 찾을 수 없음
+
 Adds sleekhub_practice.cfg, so one short command is enough
 sleekhub_practice.cfg를 추가해 짧은 명령 하나면 됩니다
+
+Advancements
+발전 과제
+
+Adventure
+모험
+
+Adventure and RPG
+모험과 RPG
+
+Advertising ID
+광고 ID
 
 Adverts and suggestions, nothing removed
 광고와 추천, 제거되는 것은 없습니다
@@ -635,6 +674,9 @@ After a game closes, show how long you played.
 
 After a time
 일정 시간 후
+
+After playing
+게임한 뒤
 
 After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
 게임을 닫으면 세이브가 바뀐 폴더를 찾아 사본을 보관합니다. 틀릴 수 있으니 게임의 세이브 탭에서 확인하세요. 직접 정한 설정은 유지됩니다.
@@ -681,8 +723,26 @@ All subjects
 All the money, buy anywhere
 돈 최대, 어디서나 구매
 
+All users
+모든 사용자
+
+All {0}
+모든 {0}
+
+All {0} mods are ready for {1}
+모드 {0}개 모두 {1} 준비됨
+
 Also show games that are no longer installed
 제거한 게임도 표시
+
+Also used by
+함께 쓰는 것
+
+Also worked:
+이것도 됨:
+
+Also worked: {t}
+이것도 됨: {t}
 
 Always this loud
 항상 이 크기로
@@ -702,8 +762,17 @@ An older part of DirectX is missing
 An older Visual C++ is missing
 예전 Visual C++가 없음
 
+and {n} more
+외 {n}개
+
+AniList sent an unexpected reply.
+AniList가 예상 밖의 응답을 보냈습니다.
+
 Anime page
 애니 페이지
+
+Another game is in the same folder.
+같은 폴더에 다른 게임이 있습니다.
 
 Another installation of yours
 내 다른 설치
@@ -750,14 +819,23 @@ SleekHub을 직접 열 때 적용됩니다.
 Apply
 적용
 
+Apply these {n} changes?
+이 변경 {n}개를 적용할까요?
+
 Apply this change?
 이 변경을 적용할까요?
+
+Apply {n} changes
+변경 {n}개 적용
 
 Applying changes…
 변경 적용 중…
 
 Apps
 앱
+
+Armor, Tools, and Weapons
+갑옷, 도구, 무기
 
 As long as this file is here, SleekHub keeps its data in the folder beside it.
 이 파일이 여기 있는 동안 SleekHub는 데이터를 옆 폴더에 둡니다.
@@ -768,11 +846,17 @@ Ask your friends for theirs.
 Asked to close…
 종료 요청함…
 
+Asking about {0}…
+{0} 물어보는 중…
+
 Asking GitHub…
 GitHub에 묻는 중…
 
 Asking Modrinth and CurseForge about each mod…
 Modrinth와 CurseForge에 모드마다 확인 중…
+
+Asking Mojang about this version
+Mojang에 이 버전 확인 중
 
 Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.
 열 때와 하루 한 번 GitHub에 확인합니다. 업데이트를 누르기 전에는 아무것도 내려받지 않습니다.
@@ -780,8 +864,17 @@ Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you 
 Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.
 Steam, Epic, GOG와 고정한 사이트에 물어봅니다. 끄면 이 PC에 있는 그림만 씁니다.
 
+Attack or destroy
+공격/파괴
+
+Automatic
+자동
+
 Average on days played
 플레이한 날 평균
+
+Average {0}, highest {1}
+평균 {0}, 최고 {1}
 
 Back
 뒤로
@@ -798,11 +891,17 @@ Back up now
 Back up the saves of every game
 모든 게임의 세이브 백업
 
+Back up what matters on that drive
+그 드라이브의 중요한 것을 백업하세요
+
 Back up worlds after playing
 플레이 후 월드 백업
 
 Background
 백그라운드
+
+Background activity
+백그라운드 활동
 
 Background apps
 백그라운드 앱
@@ -813,8 +912,14 @@ Background colour
 Background picture
 배경 그림
 
+Background recording
+백그라운드 녹화
+
 Backing up
 백업 중
+
+Backing up, {0}%
+백업 중, {0}%
 
 Backing up…
 백업 중…
@@ -837,6 +942,12 @@ Backup saved
 Backups
 백업
 
+Backups of {0}
+{0} 백업
+
+Balanced
+균형
+
 Before
 이전
 
@@ -845,6 +956,12 @@ Before and after
 
 Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.
 관리자 권한이 필요한 변경 전에 만듭니다. Windows는 24시간에 하나만, 시스템 보호가 켜져 있을 때만 허용합니다.
+
+Before {0} starts
+{0} 시작 전
+
+Belongs to an installed app
+설치된 앱의 것
 
 Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.
 최신 5개 외에 자동 백업을 일주일은 하루 1개, 두 달은 매주 1개 남깁니다. 공간이 더 필요합니다.
@@ -867,6 +984,21 @@ Big games you have not touched for months.
 Biggest
 큰 순
 
+Bing Search
+Bing 검색
+
+Biomes
+생물 군계
+
+Blaze rod
+블레이즈 막대기
+
+Block of coal
+석탄 블록
+
+Blocks
+블록
+
 Blossom
 꽃
 
@@ -879,11 +1011,17 @@ Blur
 Both
 둘 다
 
+Both say {0}, but the files differ
+둘 다 {0}이지만 파일이 다름
+
 Bots that fight back
 반격하는 봇
 
 Bots that stand still
 가만히 있는 봇
+
+Brave cache
+Brave 캐시
 
 Break reminder
 휴식 알림
@@ -930,6 +1068,9 @@ Buttons, switches and charts.
 By cable
 유선 연결
 
+By cable, varies by {n1} ms
+유선, {n1} ms 변동
+
 By time of day
 시간에 따라
 
@@ -939,11 +1080,20 @@ By {0}
 Can be undone
 되돌릴 수 있음
 
+Can be undone in the Restore Center
+복원 센터에서 되돌릴 수 있음
+
 Cancel
 취소
 
 Cancelled
 취소됨
+
+Cancelled.
+취소됨.
+
+Candy Crush and other King games
+Candy Crush와 다른 King 게임
 
 Cannot be undone from SleekHub
 SleekHub에서 되돌릴 수 없음
@@ -954,6 +1104,15 @@ Cannot tell
 Captures
 녹화
 
+Card games with adverts.
+광고가 있는 카드 게임.
+
+Cartoon
+만화풍
+
+Catalog
+카탈로그
+
 Categories
 분류
 
@@ -963,8 +1122,14 @@ Categories, separated by commas
 Category
 분류
 
+Challenging
+어려움
+
 Change
 변경
+
+Change camera view
+시점 바꾸기
 
 Change it
 변경
@@ -984,11 +1149,32 @@ Change the session
 Change your pack, and friends are asked if they want the same.
 팩을 바꾸면 친구들에게 똑같이 할지 묻습니다.
 
+Change {0}
+{0} 바꾸기
+
+Change {0} from {1} to {2}
+{0}: {1}에서 {2}(으)로 변경
+
+Change {0}?
+{0}을(를) 바꿀까요?
+
+Changed
+변경됨
+
+Changed from version {0} to {1}
+버전 {0}에서 {1}(으)로 바뀜
+
+Changed, now version {0}
+바뀜, 이제 버전 {0}
+
 changelog mods updates release notes
 변경 사항 모드 업데이트 릴리스 노트
 
 changes timeline installed updated driver new
 변경 기록 설치 업데이트 드라이버 새로운
+
+Chat and meetings.
+채팅과 회의.
 
 Check again
 다시 확인
@@ -1014,6 +1200,9 @@ Check now
 Check prices
 가격 확인
 
+Check the API key in Settings.
+설정에서 API 키를 확인하세요.
+
 Check the files in Steam
 Steam에서 파일 검사
 
@@ -1035,8 +1224,14 @@ Checking promotions and suggestions…
 Checking the power plan…
 전원 계획 확인 중…
 
+Checking what {0} needs…
+{0}에 필요한 것 확인 중…
+
 Checking your PC…
 PC 확인 중…
+
+Checking {0} of {n1}…
+{0} / {n1} 확인 중…
 
 Checking…
 확인 중…
@@ -1131,11 +1326,17 @@ Choose the game. SleekHub looks for the usual reasons and changes nothing by its
 Choose the other installation first.
 먼저 다른 설치를 고르세요.
 
+Choose the save folder first.
+먼저 세이브 폴더를 고르세요.
+
 Choose where to keep the list
 목록 저장 위치 선택
 
 Choose your USB stick or a folder
 USB 또는 폴더 선택
+
+Cinematic camera
+시네마틱 카메라
 
 Clean
 깨끗함
@@ -1143,11 +1344,20 @@ Clean
 Clean up
 정리
 
+Clean {0}
+{0} 정리
+
+Cleaning {0}…
+{0} 정리 중…
+
 Cleanup
 정리
 
 Cleanup Center
 정리 센터
+
+cleanup space disk
+정리 공간 디스크
 
 Clear
 지우기
@@ -1160,6 +1370,9 @@ Click a picture to open it. Right-click to copy, find or delete it.
 
 Click a sound, or give it keys that work during a game. Playing it again stops it.
 소리를 클릭하거나 게임 중에도 되는 키를 지정하세요. 다시 재생하면 멈춥니다.
+
+Click here and press a key
+여기를 누르고 키를 누르세요
 
 Click here and press the keys
 여기를 클릭하고 키를 누르세요
@@ -1194,6 +1407,9 @@ Close Counter-Strike first
 Close it afterwards
 끝나면 닫기
 
+Close other programs before playing
+게임 전에 다른 프로그램을 닫으세요
+
 Close Prism Launcher first
 먼저 Prism Launcher를 닫으세요
 
@@ -1209,11 +1425,26 @@ Close them for one try: {0}.
 Close your game first
 먼저 게임을 닫으세요
 
+Close {0} first
+먼저 {0}을(를) 닫으세요
+
+Closed the connection
+연결을 닫음
+
+Closed {0}
+{0} 닫음
+
+Closes a known security weakness.
+알려진 보안 약점을 막습니다.
+
 Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.
 창을 닫아도 종료되지 않고 숨어서 플레이 시간을 계속 기록합니다.
 
 Co-op, Story, Finished
 협동, 스토리, 클리어
+
+Coal or charcoal
+석탄 또는 숯
 
 Code copied
 코드를 복사했습니다
@@ -1242,6 +1473,9 @@ Colours and background
 Colours of the game I played last
 마지막으로 한 게임의 색
 
+Combat
+전투
+
 Coming next
 다음 무료
 
@@ -1269,6 +1503,9 @@ Compare your month with friends by swapping a small file.
 Compare your pack with a friend's and get what is missing.
 친구의 팩과 비교하고 빠진 것을 받으세요.
 
+Compared with {0}, {1} {2}.
+{0}와(과) 비교: {1} {2}.
+
 Compares contents, not names, for files over 1 MB. Windows, installed apps, app data and games are left out because they keep copies on purpose.
 1 MB가 넘는 파일을 이름이 아닌 내용으로 비교합니다. Windows, 앱, 앱 데이터, 게임은 일부러 사본을 두므로 제외합니다.
 
@@ -1280,6 +1517,9 @@ Compares the way to your router with the way to the internet, so you know which 
 
 Comparing again…
 다시 비교 중…
+
+Comparing, {0}%
+비교 중, {0}%
 
 Comparing…
 비교 중…
@@ -1296,6 +1536,9 @@ Console
 Continue
 계속
 
+Continue episode {0}
+{0}화 이어 보기
+
 Continue opens the exact episode on Crunchyroll when its link is known. Netflix has no public links to episodes, so it opens on the show.
 링크를 알면 계속하기가 Crunchyroll의 해당 화를 엽니다. Netflix는 화별 공개 링크가 없어 작품 페이지를 엽니다.
 
@@ -1305,14 +1548,26 @@ Continue opens the show on the service you choose. SleekHub cannot tell whether 
 Continue playing
 이어서 플레이
 
+Continue {1}
+{1} 이어 하기
+
 Controller
 컨트롤러
+
+controller gamepad big picture tv couch
+컨트롤러 게임패드 큰 화면 TV 소파
+
+Controller ready
+컨트롤러 준비됨
 
 Coordinates, codes or anything you want to find again.
 좌표, 코드 등 다시 찾고 싶은 것.
 
 Copied
 복사됨
+
+Copied {n} to {1}.
+{n}개를 {1}에 복사함.
 
 Copy
 복사
@@ -1328,6 +1583,9 @@ Copy code
 
 Copy for Discord
 Discord용으로 복사
+
+Copy from {0}
+{0}에서 복사
 
 Copy it here first, for example with a USB drive. Then go through it from top to bottom.
 먼저 USB 등으로 여기에 복사하세요. 그런 다음 위에서 아래로 진행합니다.
@@ -1362,11 +1620,20 @@ Copy what is shown
 Copying and comparing. Big games take a while.
 복사하고 비교합니다. 큰 게임은 시간이 걸립니다.
 
+Copying mods and settings
+모드와 설정 복사 중
+
+Copying the modpack, {0}%
+모드팩 복사 중, {0}%
+
 Copying the modpack…
 모드팩 복사 중…
 
 Copying…
 복사 중…
+
+Cosmetic
+치장
 
 Could not be undone
 되돌리지 못했습니다
@@ -1374,14 +1641,29 @@ Could not be undone
 Could not check everything
 모두 확인하지는 못했습니다
 
+Could not reserve enough space
+공간을 충분히 확보하지 못함
+
+Could not save:
+저장하지 못함:
+
+Could not save: {t}
+저장하지 못함: {t}
+
 Counted by SleekHub while it was running.
 SleekHub가 켜져 있는 동안 센 것입니다.
 
 Counter-Strike 2 was not found on this PC. Crosshairs, practice commands and launch options work without it. Settings and demos appear once it is installed through Steam.
 이 PC에서 Counter-Strike 2를 찾지 못했습니다. 조준선, 연습 명령, 실행 옵션은 그래도 됩니다. 설정과 데모는 Steam으로 설치하면 나타납니다.
 
+covers playtime
+표지 플레이 시간
+
 CPU temperature
 프로세서 온도
+
+Crash dumps and error reports
+충돌 덤프와 오류 보고서
 
 Crashes
 충돌
@@ -1391,6 +1673,9 @@ Create
 
 Create a restore point first
 먼저 복원 지점 만들기
+
+Creative
+크리에이티브
 
 Crosshair code
 조준점 코드
@@ -1422,6 +1707,9 @@ CurseForge는 무료 키를 앱이 아닌 사람에게 줍니다. 콘솔에 로�
 CurseForge only answers apps that have a key. Yours is free and takes a minute to get. Modrinth works without one.
 CurseForge는 키가 있는 앱에만 답합니다. 키는 무료이고 1분이면 받습니다. Modrinth는 키 없이 됩니다.
 
+CurseForge sent an unexpected reply.
+CurseForge가 예상 밖의 응답을 보냈습니다.
+
 Cut or shrink
 자르기 또는 줄이기
 
@@ -1443,6 +1731,9 @@ Dark from
 Dashboard and monitoring
 홈과 모니터링
 
+Data
+데이터
+
 Day by day
 날짜별
 
@@ -1458,8 +1749,20 @@ Days with a game
 Debloater
 Debloater
 
+Debug key
+디버그 키
+
+Debug screen
+디버그 화면
+
 Decide how long you want to play in a week. SleekHub tells you once when you get there and never closes a game.
 한 주에 얼마나 할지 정하세요. 다 되면 한 번 알려 줄 뿐, 게임을 닫지 않습니다.
+
+Decoration
+장식
+
+Default
+기본값
 
 Delete
 삭제
@@ -1494,8 +1797,29 @@ Delete this server
 Delete {0}?
 {0}을(를) 삭제할까요?
 
+Delete {n}
+{n}개 삭제
+
+Delete {n} files in {1}
+{1}의 파일 {n}개 삭제
+
+Description
+설명
+
+Desktop
+바탕 화면
+
+Desktop automation tool.
+데스크톱 자동화 도구.
+
 Details
 자세히
+
+Details are in the log.
+자세한 내용은 로그에 있습니다.
+
+Did not answer like a Minecraft server
+Minecraft 서버처럼 응답하지 않음
 
 Different games
 서로 다른 게임
@@ -1508,6 +1832,15 @@ Difficulty
 
 Dimension
 차원
+
+Discontinued developer dashboard.
+중단된 개발자 대시보드.
+
+Discontinued maps app.
+중단된 지도 앱.
+
+Discord cache
+Discord 캐시
 
 Discord with Nitro
 Nitro가 있는 Discord
@@ -1530,11 +1863,26 @@ disk ssd smart wear space forecast
 Dismiss
 닫기
 
+Display refresh rate
+화면 주사율
+
 Display settings
 디스플레이 설정
 
+Distance
+거리
+
+Do not let {0} run in the background.
+{0}이(가) 백그라운드에서 돌지 않게 합니다.
+
 Do not turn off
 끄지 않기
+
+Do not turn off the PC
+PC를 끄지 마세요
+
+Documents
+문서
 
 Done
 완료
@@ -1557,17 +1905,38 @@ Download covers and website icons
 Download it from its page
 자체 페이지에서 다운로드
 
+Downloaded Maps Manager
+다운로드한 지도 관리자
+
+Downloading the server from
+서버 다운로드 위치
+
+Downloading {0}…
+{0} 다운로드 중…
+
+Downloading, {n}%
+다운로드 중, {n}%
+
 Downloads
 다운로드
 
 Downloads the server files from Mojang and the mod loader's own site. That takes a minute or a few.
 Mojang과 모드 로더 사이트에서 서버 파일을 내려받습니다. 1분에서 몇 분 걸립니다.
 
+Drag the ends to choose what to keep
+양 끝을 끌어 남길 부분을 고르세요
+
 Drag to move the map, scroll to zoom.
 끌어서 지도를 옮기고, 스크롤로 확대합니다.
 
 Draw fast circles for the report rate, turn the wheel both ways, and press every button.
 빠르게 원을 그려 폴링 레이트를 재고, 휠을 양쪽으로 돌리고, 모든 버튼을 누르세요.
+
+Dried kelp block
+말린 켈프 블록
+
+Drive
+드라이브
 
 Drive health
 드라이브 상태
@@ -1578,8 +1947,17 @@ Drive or folder
 Driver
 드라이버
 
+Driver file
+드라이버 파일
+
 Drives
 드라이브
+
+Drop item
+아이템 버리기
+
+Duplicate, {0}, {1}
+중복, {0}, {1}
 
 Duplicates
 중복
@@ -1605,6 +1983,15 @@ Easy
 Edit details
 정보 편집
 
+Edit {0}
+{0} 편집
+
+Education
+교육
+
+Elevated worker failed
+관리자 도우미 실패
+
 Ember
 잉걸불
 
@@ -1613,6 +2000,9 @@ Emptied the Recycle Bin
 
 Empty
 비우기
+
+Empty message.
+빈 메시지.
 
 Empty the Recycle Bin?
 휴지통을 비울까요?
@@ -1644,8 +2034,20 @@ End this server?
 Ended
 종영
 
+Ends in 1 hour
+1시간 뒤 끝남
+
+Ends in {n} hours
+{n}시간 뒤 끝남
+
+English
+영어
+
 Enlarged
 확대됨
+
+Enough time to start something new.
+새로 시작하기에 넉넉한 시간입니다.
 
 Enter
 들어가기
@@ -1653,17 +2055,47 @@ Enter
 Enter a web address such as netflix.com.
 netflix.com 같은 웹 주소를 입력하세요.
 
+Entities
+엔티티
+
+Epic Games web cache
+Epic Games 웹 캐시
+
+Epic manifest
+Epic 매니페스트
+
 epic steam giveaway deals
 epic steam 무료 게임 나눔 할인
 
+Episode {0}
+{0}화
+
+Episode {0} is not out yet
+{0}화는 아직 안 나옴
+
+Episode {0} watched
+{0}화 봄
+
 Episode {n}
 {n}화
+
+Episode {n} airs {1}
+{n}화 {1} 방영
 
 Episodes
 에피소드
 
 Episodes not loaded yet
 아직 회차를 불러오지 않음
+
+Equipment
+장비
+
+Error:
+오류:
+
+Error: {t}
+오류: {t}
 
 Errors
 오류
@@ -1722,6 +2154,9 @@ Everything changes as you move it. Nothing here makes text hard to read.
 Everything checked looks fine.
 확인한 항목은 모두 정상입니다.
 
+Everything else
+나머지 모두
+
 Everything here was played in that time, or is a favourite.
 모두 그 기간에 했거나 즐겨찾기입니다.
 
@@ -1746,6 +2181,15 @@ Exact changes
 Experience
 경험치
 
+Extra Large
+아주 큼
+
+Fabric sent an unexpected reply.
+Fabric이 예상 밖의 응답을 보냈습니다.
+
+Facebook apps
+Facebook 앱
+
 Fade it into the background
 배경에 녹이기
 
@@ -1761,6 +2205,9 @@ Failed.
 Failing
 고장 나는 중
 
+Fantasy
+판타지
+
 Favourite
 즐겨찾기
 
@@ -1769,6 +2216,24 @@ Favourites
 
 Favourites are never suggested. SleekHub deletes nothing itself: the launcher or Windows uninstalls the game.
 즐겨찾기는 권하지 않습니다. SleekHub는 직접 지우지 않으며, 런처나 Windows가 제거합니다.
+
+Feedback Hub
+피드백 허브
+
+Fewer legacy parts installed.
+오래된 구성 요소가 줄어듭니다.
+
+Fewer notifications.
+알림이 줄어듭니다.
+
+Fewer personalised promotions.
+맞춤 홍보가 줄어듭니다.
+
+Fewer promotions on the lock screen.
+잠금 화면 홍보가 줄어듭니다.
+
+File Explorer
+파일 탐색기
 
 Files in this folder
 이 폴더의 파일
@@ -1866,6 +2331,9 @@ Finish the search first
 Finish this one first
 이것부터 끝내기
 
+Finish what is open first.
+먼저 열려 있는 것을 끝내세요.
+
 Finished
 완료
 
@@ -1874,6 +2342,12 @@ Finished games
 
 Finished, with problems
 완료, 문제 있음
+
+Firefox cache
+Firefox 캐시
+
+First shown on {0}
+첫 방영 {0}
 
 Fix the memory
 메모리 맞추기
@@ -1890,6 +2364,15 @@ Follow recoil
 Font
 글꼴
 
+Food
+음식
+
+For modded games
+모드 넣은 게임용
+
+For slow PCs
+느린 PC용
+
 For the shows under Continue, while SleekHub runs. It asks AniList for air times twice a day.
 계속하기에 있는 작품용입니다. SleekHub가 켜져 있는 동안 AniList에 하루 두 번 방영 시간을 확인합니다.
 
@@ -1898,6 +2381,9 @@ For the shows under Continue, while SleekHub runs. It asks TVmaze for new dates 
 
 For when the game crashes and nothing says why
 게임이 튕기는데 이유를 모를 때
+
+Forge or NeoForge
+Forge 또는 NeoForge
 
 Forget folder
 폴더 잊기
@@ -1913,6 +2399,9 @@ Found
 
 Found automatically
 자동으로 찾음
+
+Found it: {0}
+찾음: {0}
 
 Found on Steam
 Steam에서 찾음
@@ -1932,8 +2421,20 @@ Free space
 Free up space
 공간 확보
 
+Frees up to {0}.
+최대 {0} 확보.
+
+Frees up to {n}.
+최대 {n} 확보.
+
+Friend
+친구
+
 Friend challenge
 친구 대결
+
+Friend's pack
+친구의 팩
 
 Friends hear the sounds in voice chat only if you have a virtual audio cable: play into it here and pick it as the microphone in Discord. SleekHub installs none.
 친구가 음성 채팅에서 들으려면 가상 오디오 케이블이 필요합니다. 그쪽으로 재생하고 Discord에서 마이크로 고르세요. SleekHub는 설치하지 않습니다.
@@ -1943,6 +2444,12 @@ Friends see the names and addresses
 
 friends together common owned multiplayer
 친구 함께 공통 멀티플레이
+
+From "{0}" ({1}) to "{2}" ({3})
+“{0}”({1})에서 “{2}”({3})(으)로
+
+from 1 game
+게임 1개에서
 
 From level
 시작 레벨
@@ -1959,11 +2466,29 @@ From your installed games: what fits the time, what you started and what you wan
 from your pins
 고정한 항목에서
 
+From {0}
+{0}에서
+
+from {n} games
+게임 {n}개에서
+
 Full beacon
 완전한 신호기
 
+Full in about 1 week
+약 1주 뒤 가득 참
+
+Full in about {n} weeks
+약 {n}주 뒤 가득 참
+
+Full processor speed when needed.
+필요할 때 프로세서가 최고 속도로 동작합니다.
+
 Full screen
 전체 화면
+
+Full screen (F)
+전체 화면 (F)
 
 Game
 게임
@@ -1974,11 +2499,20 @@ Game Launcher
 Game Library
 게임 라이브러리
 
+Game mechanics
+게임 시스템
+
+Game Mode
+게임 모드
+
 Game news
 게임 소식
 
 Game night
 게임의 밤
+
+Game recording
+게임 녹화
 
 Game sessions
 게임 세션
@@ -1997,6 +2531,9 @@ Epic과 Steam이 나눠 주는 게임. 기간 안에 받으면 계속 내 것입
 
 Games marked Finished or Stopped are left out, and so is what you turned down.
 끝냈거나 그만둔 게임과 거절한 것은 빠집니다.
+
+Games of {0}
+{0}의 게임
 
 Games you mark as Want to play or Playing show up here.
 하고 싶음이나 하는 중으로 표시한 게임이 여기 나옵니다.
@@ -2031,6 +2568,9 @@ Get
 Get a key
 키 받기
 
+Get Help
+도움말 보기
+
 Get it
 받기
 
@@ -2055,6 +2595,9 @@ Get the launcher
 Get their skin
 이 사람의 스킨 받기
 
+Get {0}?
+{0}을(를) 받을까요?
+
 Getting ready
 준비 중
 
@@ -2070,6 +2613,9 @@ Give the game a name.
 Give the modpack a name.
 모드팩 이름을 지어 주세요.
 
+Give {0} {1}?
+{0}에 {1}을(를) 줄까요?
+
 Gives every game its own folder in Videos
 비디오 안에 게임마다 폴더를 만듭니다
 
@@ -2084,6 +2630,9 @@ Go back to the plain look?
 
 Go back to the previous versions?
 이전 버전으로 돌아갈까요?
+
+Go back to the saves from {0}?
+{0} 세이브로 돌아갈까요?
 
 Go back to this
 이것으로 돌아가기
@@ -2109,6 +2658,9 @@ Gold
 Good to know
 알아 두세요
 
+Google Chrome cache
+Google Chrome 캐시
+
 Got it
 알겠어요
 
@@ -2123,6 +2675,12 @@ graphics card
 
 Graphics driver
 그래픽 드라이버
+
+graphics driver
+그래픽 드라이버
+
+Graphics settings
+그래픽 설정
 
 Graphite
 흑연
@@ -2148,6 +2706,18 @@ Handy extras for your games, Minecraft and this PC.
 Hard
 어려움
 
+Hard disk
+하드 디스크
+
+Hardware monitor
+하드웨어 모니터
+
+has it
+있음
+
+have it
+있음
+
 Have this show as files? SleekHub plays them, remembers where you stopped and marks them as seen. It cannot show subtitles or switch the sound language, so use your own player for files that need that.
 이 작품이 파일로 있나요? SleekHub가 재생하고 멈춘 곳을 기억하며 본 것으로 표시합니다. 자막과 음성 언어 전환은 안 되니 필요하면 쓰던 플레이어를 쓰세요.
 
@@ -2160,14 +2730,23 @@ Healthy
 Heat warning
 발열 경고
 
+Heavy on the PC
+PC에 무거움
+
 Held right now
 지금 누른 키
+
+Hide the interface
+인터페이스 숨기기
 
 Hide the numbers
 숫자 숨기기
 
 Hide them
 숨기기
+
+High performance
+고성능
 
 Higher risk
 위험 높음
@@ -2178,6 +2757,9 @@ Highest
 Highest at this size
 이 크기에서 최고
 
+Highlight players (spectator)
+플레이어 강조(관전)
+
 Home
 홈
 
@@ -2186,6 +2768,33 @@ host multiplayer minecraft hosting
 
 Host your world for friends without port forwarding.
 포트 포워딩 없이 친구에게 월드를 여세요.
+
+Hotbar slot 1
+단축 칸 1
+
+Hotbar slot 2
+단축 칸 2
+
+Hotbar slot 3
+단축 칸 3
+
+Hotbar slot 4
+단축 칸 4
+
+Hotbar slot 5
+단축 칸 5
+
+Hotbar slot 6
+단축 칸 6
+
+Hotbar slot 7
+단축 칸 7
+
+Hotbar slot 8
+단축 칸 8
+
+Hotbar slot 9
+단축 칸 9
 
 hours
 시간
@@ -2268,6 +2877,12 @@ Import a modpack file
 Import a modpack or instance
 모드팩 또는 인스턴스 가져오기
 
+in 1 day {n1} h
+1일 {n1}시간 뒤
+
+in all
+모두
+
 In place
 제자리에 있음
 
@@ -2280,17 +2895,44 @@ In the game's backups
 In use
 사용 중
 
+in use
+사용 중
+
 In your library
 라이브러리에 있음
+
+In {0}: {1} in 1 game
+{0}: 게임 1개, {1}
+
+In {0}: {1} in {n2} games
+{0}: 게임 {n2}개, {1}
+
+in {n} days {n1} h
+{n}일 {n1}시간 뒤
+
+in {n} h {n1} min
+{n}시간 {n1}분 뒤
+
+in {n} min
+{n}분 뒤
 
 Include
 포함
 
+Incompatible mods found
+안 맞는 모드를 찾음
+
 Install
 설치
 
+Install "{0}" from Get mods.
+모드 받기에서 “{0}”을(를) 설치하세요.
+
 Install a game in any launcher and it appears here by itself. You can also add one by hand.
 어느 런처에서든 게임을 설치하면 여기에 저절로 나옵니다. 직접 추가할 수도 있습니다.
+
+Install into {0}?
+{0}에 설치할까요?
 
 Install it
 설치
@@ -2301,11 +2943,17 @@ Install it and open it once. Then the modpacks have a place to go.
 Install this one yourself
 이것은 직접 설치하세요
 
+Install {n} files
+파일 {n}개 설치
+
 Installation
 설치
 
 Installed
 설치됨
+
+Installed and turned on
+설치하고 켬
 
 Installed by Windows Update
 Windows Update가 설치함
@@ -2316,8 +2964,26 @@ Installed here
 Installed or last updated on this day
 이날 설치 또는 업데이트됨
 
+Installed, version {0}
+설치됨, 버전 {0}
+
+Instances
+인스턴스
+
+Instances in {0}
+{0}의 인스턴스
+
 Internet
 인터넷
+
+Introductory tips for Windows.
+Windows 시작 팁.
+
+Invalid backup location.
+잘못된 백업 위치입니다.
+
+Invalid power plan.
+잘못된 전원 계획입니다.
 
 Invite from a friend
 친구의 초대
@@ -2337,6 +3003,9 @@ It crashed
 It crashed {0}
 충돌: {0}
 
+It crashed {0}: {1}
+충돌 {0}: {1}
+
 It did not open
 열리지 않았습니다
 
@@ -2345,6 +3014,9 @@ It does not work
 
 It does work
 작동함
+
+It froze and was closed
+멈춰서 닫힘
 
 It goes back to what it was, unless you changed it yourself in between.
 중간에 직접 바꾸지 않았다면 원래대로 돌아갑니다.
@@ -2367,6 +3039,12 @@ It has too little memory
 It is a draw so far
 아직은 무승부
 
+It is in {0}.
+{0}에 있습니다.
+
+It is one of your favourites.
+즐겨찾기에 있는 게임입니다.
+
 It is still open in the background
 아직 백그라운드에 열려 있음
 
@@ -2378,6 +3056,9 @@ It needs the least time of all your unfinished games.
 
 It noted: {0} This mostly means that an older Visual C++ is missing.
 기록: {0} 대개 예전 Visual C++가 없다는 뜻입니다.
+
+It only serves advertising.
+광고용일 뿐입니다.
 
 It opened and crashed
 열렸다가 꺼짐
@@ -2394,8 +3075,20 @@ It starts with the updates
 It took away or blocked {0}. Look in its history before you allow anything: only allow it when you are sure where the game came from.
 {0}을(를) 없애거나 막았습니다. 허용하기 전에 기록을 보고, 게임 출처가 확실할 때만 허용하세요.
 
+It uses Prism's default, normally
+Prism 기본값 사용, 보통
+
+It uses {0} now.
+이제 {0}을(를) 씁니다.
+
+it was changed since the scan
+검사 뒤에 바뀜
+
 It works
 잘 돼요
+
+It would land outside the installation.
+설치 폴더 밖에 놓이게 됩니다.
 
 It would write its own copy of this setting back.
 자기가 가진 이 설정의 사본을 다시 써 버립니다.
@@ -2424,11 +3117,17 @@ Its size could not be read.
 Its volume
 이 프로그램의 볼륨
 
+Java did not start.
+Java가 시작되지 않았습니다.
+
 Join
 참가
 
 Join with this invite
 이 초대로 참가
+
+Jump
+점프
 
 just now
 방금
@@ -2451,6 +3150,9 @@ Keep older world backups too
 Keep one
 하나 남기기
 
+Keep one and turn the others off.
+하나만 두고 나머지는 끄세요.
+
 Keep running in the notification area
 알림 영역에서 계속 실행
 
@@ -2472,11 +3174,17 @@ Key conflicts
 Key removed from this PC.
 키를 이 PC에서 지웠습니다.
 
+Key {0}
+{0} 키
+
 keybinds controls minecraft keys clash
 키 조작 마인크래프트 충돌
 
 Keyboard
 키보드
+
+Keyboard test
+키보드 테스트
 
 Keys
 키
@@ -2492,6 +3200,9 @@ Keys to stop all sounds
 
 Keys, mouse, sound, crosshair and video, as Counter-Strike keeps them on this PC. Handy before you try someone else's, or for more than one way to play.
 Counter-Strike가 이 PC에 저장한 키, 마우스, 소리, 조준선, 영상 설정입니다. 남의 설정을 써 보기 전이나 여러 방식으로 할 때 편합니다.
+
+Kitchen sink
+종합판
 
 lag stutter freeze busy hang
 렉 버벅임 멈춤 바쁨
@@ -2520,14 +3231,26 @@ Last 7 days
 Last changed in {0}
 마지막 변경 {0}
 
+Last day to get it free
+무료로 받는 마지막 날
+
 Last played
 마지막 플레이
+
+Last seven days
+지난 7일
 
 Last year
 작년
 
 Later
 나중에
+
+Latest release
+최신 정식판
+
+Latest snapshot
+최신 스냅샷
 
 Launch options
 실행 옵션
@@ -2544,6 +3267,9 @@ Launch options do not make the game faster. Many lists online promise frames, bu
 Launchers on this PC
 이 PC의 런처
 
+Lava bucket
+용암 양동이
+
 Leave
 나가기
 
@@ -2556,14 +3282,29 @@ Leave everything as it is, so the result is about now.
 Leave full screen
 전체 화면 나가기
 
+Leave full screen (Esc)
+전체 화면 나가기 (Esc)
+
 Leave it without a key
 키 없이 두기
 
 Leave my modpack as it is
 내 모드팩은 그대로 두기
 
+Leave out controller support
+컨트롤러 지원 빼기
+
 Left
 왼쪽
+
+Left Ctrl
+왼쪽 Ctrl
+
+Left mouse
+마우스 왼쪽
+
+Left out: {0}
+제외됨: {0}
 
 Left stick
 왼쪽 스틱
@@ -2574,8 +3315,14 @@ Left to get
 Left trigger
 왼쪽 트리거
 
+Left Windows
+왼쪽 Windows
+
 Left:
 왼쪽:
+
+Left: {t}
+왼쪽: {t}
 
 Length
 길이
@@ -2586,11 +3333,23 @@ Length unknown
 Less time
 시간 줄이기
 
+Less time for {0}
+{0} 시간 줄이기
+
 Less while minimised or hidden.
 최소화하거나 숨기면 줄어듭니다.
 
+Level
+레벨
+
+Libraries
+라이브러리
+
 Library
 라이브러리
+
+library find
+라이브러리 찾기
 
 LibreHardwareMonitor port
 LibreHardwareMonitor 포트
@@ -2603,6 +3362,12 @@ Light
 
 Light from
 밝게 시작
+
+Light on the PC
+PC에 가벼움
+
+Lightweight
+가벼움
 
 Lime
 라임
@@ -2631,6 +3396,9 @@ List as a picture
 List heavy background apps first
 무거운 백그라운드 앱 먼저 표시
 
+List players
+플레이어 목록
+
 List saved
 목록을 저장했습니다
 
@@ -2643,11 +3411,17 @@ Little to clean up
 Load again
 다시 불러오기
 
+Load hotbar
+단축 바 불러오기
+
 Load more
 더 불러오기
 
 Loading…
 불러오는 중…
+
+Local disk
+로컬 디스크
 
 Location
 위치
@@ -2688,6 +3462,9 @@ Look it up
 Look now
 지금 보기
 
+Looking at 1 mod…
+모드 1개 보는 중…
+
 Looking at apps, features and settings…
 앱, 기능, 설정을 살펴보는 중…
 
@@ -2699,6 +3476,9 @@ Looking at what can go along…
 
 Looking at your installations…
 설치 살펴보는 중…
+
+Looking at {n} mods…
+모드 {n}개 보는 중…
 
 Looking for games on this PC…
 이 PC에서 게임 찾는 중…
@@ -2721,6 +3501,12 @@ Looking up the versions…
 Looking up your mods…
 내 모드 알아보는 중…
 
+Looking up {0} of {n1}…
+{0} / {n1} 찾는 중…
+
+Looking up {0}…
+{0} 찾는 중…
+
 Lost on the way
 도중에 잃음
 
@@ -2729,6 +3515,12 @@ Low disk space
 
 Low risk
 낮은 위험
+
+Lower the graphics settings
+그래픽 설정 낮추기
+
+Lower the texture quality in the game
+게임에서 텍스처 품질 낮추기
 
 Made a nice one?
 멋진 걸 만들었나요?
@@ -2739,14 +3531,23 @@ Made by itself
 Made by you
 직접 만듦
 
+Made by you, or before a restore
+직접 만들었거나 복원 전에 만듦
+
 Made for players only
 플레이어 전용
 
 Made from
 원본
 
+Made from {0} {1}
+{0} {1}(으)로 만듦
+
 Made on {0}, with {1}, {2} and {3}
 {0}에 만듦: {1}, {2}, {3}
+
+Magic
+마법
 
 Main screen
 주 화면
@@ -2756,6 +3557,9 @@ Make a session
 
 Make a tournament
 토너먼트 만들기
+
+Make a {0} copy
+{0} 사본 만들기
 
 Make it
 만들기
@@ -2775,11 +3579,17 @@ Make the file
 Make the server
 서버 만들기
 
+Make {0}?
+{0}을(를) 만들까요?
+
 Makes all of SleekHub smaller or bigger.
 SleekHub 전체를 작게 또는 크게 합니다.
 
 Makes one small file. Friends get the same mods, versions and loader. Your worlds, account and logs are never included, and mods that are off are left out.
 작은 파일 하나를 만듭니다. 친구는 같은 모드, 버전, 로더를 갖게 됩니다. 월드, 계정, 로그는 절대 넣지 않고 꺼진 모드도 뺍니다.
+
+Makes {0} the active power plan.
+{0}을(를) 쓰는 전원 계획으로 정합니다.
 
 Making the instance…
 인스턴스 만드는 중…
@@ -2823,8 +3633,17 @@ Match a friend
 Match the ticked mods
 체크한 모드 맞추기
 
+Match {0} mods
+{0} 모드 맞추기
+
+Max
+최대
+
 Maximise
 최대화
+
+McAfee (promotion)
+McAfee(홍보)
 
 Measure again
 다시 측정
@@ -2859,11 +3678,20 @@ Measuring…
 Memory
 메모리
 
+Memory card
+메모리 카드
+
+Memory Compression
+메모리 압축
+
 Memory has room
 메모리에 여유가 있습니다
 
 Memory in use
 사용 중인 메모리
+
+Memory is almost full
+메모리가 거의 참
 
 Memory is nearly full
 메모리가 거의 가득 찼습니다
@@ -2871,8 +3699,17 @@ Memory is nearly full
 Menu
 메뉴
 
+Microsoft Edge cache
+Microsoft Edge 캐시
+
+Microsoft Teams (personal)
+Microsoft Teams(개인)
+
 Microsoft's documentation
 Microsoft 문서
+
+Middle mouse
+마우스 가운데
 
 Midnight
 자정
@@ -2880,8 +3717,17 @@ Midnight
 Minecraft calculator
 Minecraft 계산기
 
+Minecraft cannot use that key
+Minecraft에서 쓸 수 없는 키임
+
+Minecraft for Windows
+Windows용 Minecraft
+
 Minecraft is starting with the updates
 업데이트한 Minecraft가 실행됩니다
+
+Minecraft ran out of memory
+Minecraft 메모리가 모자람
 
 Minecraft servers on this PC, made from your packs with the official files. They run as long as SleekHub does.
 내 팩과 공식 파일로 이 PC에 만든 Minecraft 서버입니다. SleekHub가 켜져 있는 동안 돌아갑니다.
@@ -2898,6 +3744,9 @@ Minecraft 버전
 minecraft world overview
 마인크래프트 월드 개요
 
+Minecraft wrote a crash report
+Minecraft가 충돌 보고서를 남김
+
 Minimise
 최소화
 
@@ -2910,8 +3759,17 @@ Missing mods, conflicts, old mods and memory in one check.
 Missing mods, conflicts, old mods, memory and keys in one look. Nothing changes until you press a button.
 빠진 모드, 충돌, 오래된 모드, 메모리, 키를 한눈에. 버튼을 누르기 전에는 아무것도 바뀌지 않습니다.
 
+Missing startup entry name.
+시작 항목 이름이 없습니다.
+
 Mix fair teams or run a small knockout cup.
 공평하게 팀을 나누거나 작은 컵 대회를 여세요.
+
+Mixed Reality Portal
+혼합 현실 포털
+
+Mobs
+몹
 
 Mod list copied
 모드 목록을 복사했습니다
@@ -2934,8 +3792,20 @@ Mod updates
 Modpack health
 모드팩 점검
 
+Modrinth lists it for players only
+Modrinth에 플레이어 전용으로 되어 있음
+
+Modrinth sent an unexpected reply.
+Modrinth가 예상 밖의 응답을 보냈습니다.
+
 mods same compare sync friend modpack
 모드 같은 비교 동기화 친구 모드팩
+
+Mojang does not list Minecraft {0}.
+Mojang 목록에 Minecraft {0}이(가) 없습니다.
+
+Mojang sent an unexpected reply.
+Mojang이 예상 밖의 응답을 보냈습니다.
 
 Monitor
 모니터
@@ -2949,11 +3819,17 @@ Month
 Month by month
 월별
 
+More than one copy of {0}
+{0} 사본이 여러 개
+
 More themes
 테마 더 보기
 
 More time
 시간 늘리기
+
+More time for {0}
+{0} 시간 늘리기
 
 Most at once
 최대 동시 입력
@@ -2982,8 +3858,17 @@ Mouse DPI
 Mouse sensitivity
 마우스 감도
 
+Mouse test
+마우스 테스트
+
 Move
 이동
+
+Move 1 file to the Recycle Bin ({1})
+파일 1개를 휴지통으로({1})
+
+Move 1 video to the Recycle Bin?
+동영상 1개를 휴지통으로 보낼까요?
 
 Move it
 이동
@@ -3012,17 +3897,50 @@ Move to Recycle Bin
 Move to the Recycle Bin
 휴지통으로 이동
 
+Move {0}
+{0} 옮기기
+
+Move {0} into folders by game?
+{0}을(를) 게임별 폴더로 옮길까요?
+
+Move {0} to the Recycle Bin?
+{0}을(를) 휴지통으로 보낼까요?
+
+Move {0} to {1}
+{0}을(를) {1}(으)로 옮기기
+
+Move {n} files to the Recycle Bin ({1})
+파일 {n}개를 휴지통으로({1})
+
+Move {n} videos to the Recycle Bin?
+동영상 {n}개를 휴지통으로 보낼까요?
+
+Moved {0} to the Recycle Bin
+{0} 휴지통으로 옮김
+
 Moves on to the next episode
 다음 화로 넘어감
 
+Movies & TV
+영화 및 TV
+
 Moving…
 옮기는 중…
+
+Multiplayer
+멀티플레이
+
+Mute
+음소거
 
 Muted
 음소거
 
 Muted in Windows
 Windows에서 음소거됨
+
+My crosshair
+내 조준선
 
 My crosshairs
 내 조준선
@@ -3038,6 +3956,12 @@ My own picture
 
 My server
 내 서버
+
+My settings
+내 설정
+
+My {0} in games
+나의 {0} 게임 결산
 
 Name
 이름
@@ -3069,11 +3993,29 @@ Names of mods, games and web pages stay as their authors wrote them.
 Names the program that holds your PC up.
 PC를 느리게 하는 프로그램을 알려 줍니다.
 
+NBT data has too many entries.
+NBT 데이터 항목이 너무 많습니다.
+
+NBT data is truncated.
+NBT 데이터가 잘렸습니다.
+
+NBT nesting is too deep.
+NBT가 너무 깊게 겹쳐 있습니다.
+
+NBT root is not a compound.
+NBT 최상위 형식이 잘못되었습니다.
+
 Needed by a mod you have
 가진 모드에 필요함
 
 Needed by the mod you chose
 고른 모드에 필요함
+
+Needed by {0}.
+{0}에 필요합니다.
+
+netflix add
+netflix 추가
 
 netflix tv shows movies watch list series disney prime
 netflix 드라마 영화 시청 목록 disney prime
@@ -3089,6 +4031,9 @@ Neutral
 
 Never
 없음
+
+never
+안 함
 
 Never played, added {0}
 한 번도 안 함, {0} 추가
@@ -3110,6 +4055,9 @@ New games
 
 New key
 새 키
+
+New key for {0}
+{0}의 새 키
 
 New modpack
 새 모드팩
@@ -3141,6 +4089,9 @@ Newest
 News
 소식
 
+News feed app.
+뉴스 앱.
+
 news patch notes updates steam feed
 소식 패치 노트 업데이트 steam
 
@@ -3155,6 +4106,9 @@ Next episode
 
 Next picture
 다음 그림
+
+Next track
+다음 곡
 
 No active network connection.
 활성 네트워크 연결이 없습니다.
@@ -3176,6 +4130,9 @@ No bots
 
 No clear trend
 뚜렷한 추세 없음
+
+No connection
+연결 없음
 
 No controller found
 컨트롤러를 찾지 못했습니다
@@ -3210,6 +4167,9 @@ No game
 No game has a profile yet.
 아직 프로필이 있는 게임이 없습니다.
 
+No game without a limit matches "{0}".
+“{0}”에 맞는 한도 없는 게임이 없습니다.
+
 No games found
 게임을 찾지 못했습니다
 
@@ -3225,14 +4185,32 @@ No games match.
 No installed games with a folder of their own were found.
 자기 폴더가 있는 설치된 게임을 찾지 못했습니다.
 
+No key
+키 없음
+
 No large temporary files were found.
 큰 임시 파일이 없습니다.
 
 No limit
 제한 없음
 
+No loader
+로더 없음
+
 No logs yet. They appear after the game has run once.
 아직 로그가 없습니다. 게임을 한 번 실행하면 나타납니다.
+
+No longer installed:
+이제 설치 안 됨:
+
+No longer installed: {t}
+이제 설치 안 됨: {t}
+
+no longer lists
+더는 목록에 없음
+
+No longer starts with Windows
+더는 Windows와 함께 시작하지 않음
 
 No Minecraft installation here has a mod loader with mods in it.
 모드 로더와 모드가 있는 Minecraft 설치가 없습니다.
@@ -3255,6 +4233,9 @@ No missing, duplicate or conflicting mods found.
 No mod loader
 모드 로더 없음
 
+no mod loader
+모드 로더 없음
+
 No mods installed
 설치된 모드 없음
 
@@ -3267,11 +4248,17 @@ No more games to suggest
 No more reminders about this one
 이 항목은 그만 알림
 
+No new promotional apps.
+새 홍보 앱이 안 생깁니다.
+
 No notes.
 설명이 없습니다.
 
 No opponent, goes through
 상대 없음, 다음으로
+
+no permission
+권한 없음
 
 No pictures match
 일치하는 그림이 없습니다
@@ -3288,6 +4275,9 @@ No price right now
 No Prism Launcher instances were found. The official launcher keeps this setting under Installations › Edit › More options.
 Prism Launcher 인스턴스를 찾지 못했습니다. 공식 런처에서는 Installations › Edit › More options에 있습니다.
 
+No reading
+측정값 없음
+
 No reading yet
 아직 측정값 없음
 
@@ -3299,6 +4289,9 @@ No recordings found
 
 No removed games
 뺀 게임 없음
+
+No result was returned for this change.
+이 변경의 결과가 돌아오지 않았습니다.
 
 No router found
 공유기를 찾지 못했습니다
@@ -3324,8 +4317,14 @@ No single mod is to blame
 No skins yet
 아직 스킨이 없습니다
 
+no sound
+소리 없음
+
 No sounds yet
 아직 소리 없음
+
+No status
+상태 없음
 
 No top line (T shape)
 윗선 없음 (T자형)
@@ -3335,6 +4334,12 @@ No two actions fight over a key here.
 
 No updates found.
 업데이트가 없습니다.
+
+No Windows restore point:
+Windows 복원 지점 없음:
+
+No Windows restore point: {t}
+Windows 복원 지점 없음: {t}
 
 No worlds yet.
 아직 월드가 없습니다.
@@ -3372,6 +4377,15 @@ Normal
 Not a CS2 demo, or damaged
 CS2 데모가 아니거나 손상됨
 
+Not a CurseForge project.
+CurseForge 프로젝트가 아닙니다.
+
+Not a readable WebP picture.
+읽을 수 없는 WebP 그림입니다.
+
+Not a valid package family name.
+올바른 패키지 패밀리 이름이 아닙니다.
+
 Not added
 추가되지 않음
 
@@ -3386,6 +4400,12 @@ Not available
 
 Not checked
 확인 안 함
+
+Not copied:
+복사 안 됨:
+
+Not copied: {t}
+복사 안 됨: {t}
 
 Not done after all
 사실 끝나지 않았습니다
@@ -3428,6 +4448,9 @@ Not played yet
 
 Not reported
 보고되지 않음
+
+Not reversible: files are deleted
+되돌릴 수 없음: 파일이 삭제됨
 
 Not right now
 지금은 안 됨
@@ -3474,8 +4497,14 @@ Nothing else uses this key.
 Nothing finished yet
 아직 클리어한 것 없음
 
+Nothing for {0} so far. You have {1}.
+{0}용은 아직 없음. 지금은 {1}.
+
 Nothing found that fits.
 맞는 것을 찾지 못했습니다.
+
+Nothing found{0}
+찾은 것 없음{0}
 
 Nothing has changed.
 바뀐 것이 없습니다.
@@ -3485,6 +4514,9 @@ Nothing has to be downloaded.
 
 Nothing here
 아무것도 없습니다
+
+Nothing here fits {0}.
+{0}에 맞는 것이 없습니다.
 
 Nothing here needs attention. Optional services are on demand already, the power plan is fine and there is little to clean.
 손볼 것이 없습니다. 선택 서비스는 이미 필요할 때만 켜지고, 전원 계획도 괜찮고, 정리할 것도 거의 없습니다.
@@ -3516,6 +4548,9 @@ Nothing makes a sound now
 Nothing matches.
 일치하는 항목이 없습니다.
 
+Nothing needs these files any more.
+이제 필요한 곳이 없는 파일입니다.
+
 Nothing new to copy
 새로 복사할 것 없음
 
@@ -3537,8 +4572,14 @@ Nothing planned
 Nothing played
 플레이 안 함
 
+Nothing played in {0} yet.
+{0}에는 아직 한 게임이 없습니다.
+
 Nothing played this week yet.
 이번 주에 아직 플레이하지 않았습니다.
+
+Nothing popular on {0} this season
+이번 시즌 {0} 인기작 없음
 
 Nothing recorded in this time
 이 기간의 기록이 없습니다
@@ -3618,6 +4659,27 @@ Number of items
 Number of teams
 팀 수
 
+Numpad *
+숫자패드 *
+
+Numpad +
+숫자패드 +
+
+Numpad -
+숫자패드 -
+
+Numpad .
+숫자패드 .
+
+Numpad Enter
+숫자패드 Enter
+
+of an unknown version
+버전 모름
+
+of {0}
+/ {0}
+
 Off
 끔
 
@@ -3627,14 +4689,32 @@ Off by default. SleekHub opens quietly in the notification area.
 Off means only full releases, unless a mod has nothing else.
 끄면 정식 버전만 씁니다. 다른 것이 없는 모드는 예외입니다.
 
+Off now, with {0}, which needs it.
+이것이 필요한 {0}와(과) 함께 껐습니다.
+
 Off, but possible
 꺼짐, 켤 수 있음
 
 Offer beta and alpha versions
 베타와 알파 버전도 제안
 
+Offline
+오프라인
+
+Offset
+오프셋
+
 Ok
 확인
+
+Old 3D printing app.
+예전 3D 인쇄 앱.
+
+Old contacts app.
+예전 연락처 앱.
+
+older version
+이전 버전
 
 Olive
 올리브
@@ -3648,11 +4728,20 @@ On a break
 On top of what the game itself uses, if you play on this PC too
 이 PC에서 게임도 한다면 게임이 쓰는 것에 더해집니다
 
+on {0}
+{0}에서
+
+On {d}
+{d}
+
 One a day for a week, one a week for two months.
 일주일은 하루 1개, 두 달은 매주 1개.
 
 One button opens your game, your voice chat and your music, and sets the volume. It goes back when you stop playing.
 버튼 하나로 게임, 음성 채팅, 음악을 열고 볼륨을 맞춥니다. 끝나면 되돌립니다.
+
+One click
+클릭 한 번
 
 One copy stays
 하나는 남습니다
@@ -3674,6 +4763,9 @@ One thing stops it
 
 One year
 1년
+
+Only .exe files can be launched.
+.exe 파일만 실행할 수 있습니다.
 
 Only adds what the other one does not have. Nothing there is overwritten.
 상대에 없는 것만 더합니다. 덮어쓰지 않습니다.
@@ -3704,6 +4796,9 @@ Only players I allow can join (whitelist)
 
 Only promotions
 광고만
+
+Only secure web pages are opened.
+안전한 웹 페이지만 엽니다.
 
 Only send pictures you made yourself or may share.
 직접 만들었거나 나눠도 되는 그림만 보내세요.
@@ -3753,8 +4848,14 @@ Open again now
 Open both
 둘 다 열기
 
+Open chat
+채팅 열기
+
 Open Cleanup
 정리 열기
+
+Open command
+명령어 열기
 
 Open folder
 폴더 열기
@@ -3813,6 +4914,12 @@ Open notes
 Open on
 처음 열 페이지
 
+Open on {0}
+{0}에서 열기
+
+Open or close inventory
+보관함 열기/닫기
+
 Open page
 페이지 열기
 
@@ -3833,6 +4940,9 @@ SleekHub 열기
 
 Open Task Manager
 작업 관리자 열기
+
+Open the console at the start
+시작할 때 콘솔 열기
 
 Open the file
 파일 열기
@@ -3879,11 +4989,23 @@ Open your friends' months
 Open your launchers at a set time so games update.
 정한 시간에 런처를 열어 게임을 업데이트합니다.
 
+Open {0}
+{0} 열기
+
+Open {0} in your browser
+브라우저에서 {0} 열기
+
 Opening the backup…
 백업 여는 중…
 
 Opening the new version…
 새 버전 여는 중…
+
+Opening {0}
+{0} 여는 중
+
+Opening {0} so your games can update.
+게임 업데이트를 위해 {0}을(를) 여는 중.
 
 Opening…
 여는 중…
@@ -3924,6 +5046,9 @@ Optional pages
 Optional services
 선택 서비스
 
+Optional Windows features
+선택적 Windows 기능
+
 or another of yours
 또는 내 다른 이름
 
@@ -3939,26 +5064,53 @@ Orange
 Other
 기타
 
+Other captures
+다른 캡처
+
 Other games Windows knows about
 Windows가 아는 다른 게임
+
+Other Steam games
+다른 Steam 게임
+
+Other videos
+다른 동영상
 
 Outline
 외곽선
 
+Outlook (new)
+Outlook(신규)
+
 Output
 출력
+
+Outside the cleanup folder.
+정리 폴더 밖입니다.
 
 Over Wi-Fi
 Wi-Fi 연결
 
+Over Wi-Fi, varies by {n1} ms
+Wi-Fi, {n1} ms 변동
+
 Overview
 개요
+
+Overworld
+오버월드
 
 Overworld to Nether
 오버월드에서 네더로
 
 Pack memory
 팩 메모리
+
+Package
+패키지
+
+Packages
+패키지
 
 Packing your library…
 라이브러리 묶는 중…
@@ -3974,6 +5126,12 @@ Page
 
 Paper
 종이
+
+Part of a game
+게임의 일부
+
+Part of Windows
+Windows의 일부
 
 Passwords and logins are not in the file. Your CurseForge key is tied to this Windows account, so type it in again on the new PC.
 비밀번호와 로그인은 파일에 없습니다. CurseForge 키는 이 Windows 계정에 묶여 있으니 새 PC에서 다시 입력하세요.
@@ -3999,6 +5157,12 @@ Steam의 General › Launch options에 붙여 넣으세요. Steam이 메모리�
 Paste your API key
 API 키를 붙여넣으세요
 
+Pause
+일시 정지
+
+Pause stream
+방송 일시 정지
+
 Pause while hidden
 숨겨지면 일시 중지
 
@@ -4008,14 +5172,23 @@ PC 최적화
 Peaceful
 평화로움
 
+People
+피플
+
 Per day
 하루당
 
 Per game: power plan, and a look at heavy background apps before it starts.
 게임마다 전원 계획, 그리고 시작 전 무거운 백그라운드 앱 확인.
 
+Performance
+성능
+
 Performance Monitor
 성능 모니터
+
+Photo Realistic
+실사풍
 
 Pick a day and see the world as it was. Going back adds the old world next to yours.
 날짜를 골라 그때의 월드를 보세요. 되돌리면 옛 월드가 지금 월드 옆에 추가됩니다.
@@ -4023,11 +5196,17 @@ Pick a day and see the world as it was. Going back adds the old world next to yo
 Pick a game for me
 게임 골라 주기
 
+Pick block
+블록 선택
+
 Pick for me
 골라 주기
 
 Pick for us
 골라 주기
+
+Pick on hotbar (spectator)
+단축 바에서 고르기(관전)
 
 Pick one of your modpacks and SleekHub makes a matching server from it: right version, right loader, and without the mods that only work for players.
 모드팩을 고르면 맞는 버전과 로더로 서버를 만들고, 플레이어 전용 모드는 뺍니다.
@@ -4043,6 +5222,9 @@ Picture
 
 Picture saved
 그림을 저장했습니다
+
+Picture too large.
+그림이 너무 큽니다.
 
 Pictures taken with Steam, the Xbox Game Bar or your graphics card's recorder. Right-click one to copy, find or delete it.
 Steam, Xbox Game Bar, 그래픽 카드 녹화 도구로 찍은 그림입니다. 오른쪽 클릭으로 복사, 찾기, 삭제.
@@ -4080,8 +5262,14 @@ Places
 Plain look
 기본 모습
 
+Plain Minecraft
+기본 Minecraft
+
 Plain Minecraft, no mods
 기본 Minecraft, 모드 없음
+
+Planks or logs
+판자 또는 원목
 
 Planned
 예정
@@ -4110,6 +5298,12 @@ Play sounds with a key, also through a virtual cable.
 Play together
 함께 플레이
 
+Play {0}
+{0} 하기
+
+Playable, not perfect
+할 만하지만 완벽하진 않음
+
 Played
 플레이함
 
@@ -4119,11 +5313,17 @@ Played this week
 Played {0}
 플레이 시간 {0}
 
+Player
+플레이어
+
 Player's name
 플레이어 이름
 
 Players
 플레이어
+
+Playing
+하는 중
 
 Playing now
 플레이 중
@@ -4134,6 +5334,9 @@ Playing with friends
 Playing without mods? Sleek Host also works as a window of its own, for joining and for sharing.
 모드 없이 하나요? Sleek Host는 별도 창으로도 되며, 참가와 공유 모두 가능합니다.
 
+Plays video files and purchased films.
+동영상 파일과 구입한 영화를 재생합니다.
+
 Playtime
 플레이 시간
 
@@ -4143,17 +5346,32 @@ Playtime tracking is off
 Plug one in or turn it on, and it appears here by itself. Windows shows Xbox-style controllers this way. A PlayStation or Switch controller usually only appears if a program such as Steam presents it as one.
 연결하거나 켜면 저절로 나옵니다. Windows는 Xbox 방식 컨트롤러를 이렇게 보여 줍니다. PlayStation이나 Switch 컨트롤러는 보통 Steam 같은 프로그램이 그렇게 내보낼 때만 보입니다.
 
+Popular this season, {0}
+이번 시즌 인기, {0}
+
 Port
 포트
 
 Portal coordinates, stacks, levels, fuel and beacons.
 차원문 좌표, 묶음, 레벨, 연료, 신호기.
 
+Position
+위치
+
+Power
+전원
+
 Power plan
 전원 계획
 
 Power plan while playing
 플레이 중 전원 계획
+
+Power saver
+절전
+
+Power saver is active
+절전 모드가 켜져 있음
 
 Power saver is on
 절전 모드가 켜져 있음
@@ -4163,6 +5381,21 @@ Practice
 
 Practice file added
 연습 파일을 추가했습니다
+
+Preinstalled apps
+기본 설치 앱
+
+Preinstalled promotional app.
+미리 깔린 홍보 앱.
+
+Preinstalled promotional game.
+미리 깔린 홍보 게임.
+
+Prepares models for 3D printing.
+3D 인쇄용 모델을 준비합니다.
+
+Press a key
+키를 누르세요
 
 Press Change drive
 드라이브 변경을 누르세요
@@ -4191,6 +5424,9 @@ Previous (left arrow)
 Previous picture
 이전 그림
 
+Previous track
+이전 곡
+
 Previous versions are back
 이전 버전으로 돌아왔습니다
 
@@ -4202,6 +5438,9 @@ price sale steam want discount
 
 Prices come straight from Steam. No account needed.
 가격은 Steam에서 바로 가져옵니다. 계정이 필요 없습니다.
+
+prism curseforge key modrinth backup
+prism curseforge 키 modrinth 백업
 
 Prism Launcher is not here yet
 아직 Prism Launcher가 없음
@@ -4215,6 +5454,9 @@ Prism의 모드팩은 Prism이 업데이트합니다. 그 창에서 Edit를 누�
 Prism's default
 Prism 기본값
 
+Prism's version list
+Prism 버전 목록
+
 Probably part of it
 원인 중 하나일 수 있음
 
@@ -4225,6 +5467,9 @@ Processor while idle
 쉬는 상태의 프로세서
 
 Profile
+프로필
+
+Profiles
 프로필
 
 Program
@@ -4254,8 +5499,23 @@ Programs that some games do not like are open
 Progress changed
 진행 상태를 바꿨습니다
 
+Promotional LinkedIn shortcut.
+LinkedIn 홍보 바로 가기.
+
 Promotions
 광고
+
+Promotions and suggestions
+홍보와 제안
+
+Properties
+속성
+
+protected folder
+보호된 폴더
+
+Push to talk
+눌러서 말하기
 
 Put back
 되돌리기
@@ -4290,8 +5550,17 @@ Putting back saves…
 Quarter-finals
 8강
 
+Quests
+퀘스트
+
+Quick actions
+빠른 동작
+
 Quick Optimize
 빠른 최적화
+
+Quilt sent an unexpected reply.
+Quilt가 예상 밖의 응답을 보냈습니다.
 
 Quit
 종료
@@ -4299,8 +5568,14 @@ Quit
 ram allocate minecraft prism java
 메모리 할당 마인크래프트 prism java
 
+random surprise choose
+무작위 깜짝 고르기
+
 Reached
 획득함
+
+Reached, {0} over
+다 씀, {0} 넘음
 
 Reaction field
 반응 구역
@@ -4350,11 +5625,17 @@ Reads sensors half as often, turns off animation, keeps fewer pictures in memory
 Ready
 준비됨
 
+Ready for online games
+온라인 게임 준비됨
+
 Ready to play
 플레이 준비 완료
 
 Real size
 실제 크기
+
+Realistic
+사실적
 
 Recent
 최근
@@ -4398,6 +5679,9 @@ Refresh rate now
 Refresh rate of your monitor, only if fullscreen picks a lower one. Leave it empty otherwise.
 모니터 주사율. 전체 화면에서 더 낮게 잡힐 때만 쓰고, 아니면 비워 두세요.
 
+Registry
+레지스트리
+
 Reinstall
 다시 설치
 
@@ -4406,6 +5690,9 @@ Reload
 
 Remind me
 알림 받기
+
+Remote Registry
+원격 레지스트리
 
 Remove
 제거
@@ -4416,17 +5703,38 @@ Remove from favourites
 Remove from SleekHub
 SleekHub에서 제거
 
+Remove from {0}
+{0}에서 빼기
+
 Remove key
 키 제거
 
 Remove or switch off what you do not use. Defender, Firewall, Windows Update, the Store and drivers are never offered.
 쓰지 않는 것을 지우거나 끄세요. Defender, 방화벽, Windows 업데이트, 스토어, 드라이버는 절대 나오지 않습니다.
 
+Remove Sleek Host from {0}?
+{0}에서 Sleek Host를 뺄까요?
+
+Remove the limit for {0}
+{0} 한도 없애기
+
 Remove this limit
 이 제한 제거
 
+Remove {0} from SleekHub?
+SleekHub에서 {0}을(를) 뺄까요?
+
+Remove {0}?
+{0}을(를) 뺄까요?
+
+Removed
+제거됨
+
 Removed games
 제거한 게임
+
+Removed, was version {0}
+제거됨, 버전 {0}이었음
 
 Removing the copy…
 복사본 지우는 중…
@@ -4434,11 +5742,17 @@ Removing the copy…
 Rename
 이름 바꾸기
 
+Rename {0}
+{0} 이름 바꾸기
+
 Replace
 바꾸기
 
 Replace what SleekHub knows with this backup?
 SleekHub의 데이터를 이 백업으로 바꿀까요?
+
+Report a problem
+문제 신고
 
 Reports a second
 초당 보고 수
@@ -4473,6 +5787,9 @@ Restoring
 Restoring…
 복원 중…
 
+Retail Demo Service
+매장 데모 서비스
+
 Reversible
 되돌릴 수 있음
 
@@ -4488,14 +5805,26 @@ review recap wrapped stats
 Right
 오른쪽
 
+Right Ctrl
+오른쪽 Ctrl
+
+Right mouse
+마우스 오른쪽
+
 Right stick
 오른쪽 스틱
 
 Right trigger
 오른쪽 트리거
 
+Right Windows
+오른쪽 Windows
+
 Right:
 오른쪽:
+
+Right: {t}
+오른쪽: {t}
 
 Room for years
 몇 년은 넉넉함
@@ -4503,11 +5832,17 @@ Room for years
 Rose
 장미
 
+Round {n}
+{n}라운드
+
 Rounds of an hour
 한 시간짜리 라운드
 
 Run
 실행
+
+Run autoexec.cfg at the start
+시작할 때 autoexec.cfg 실행
 
 Running
 실행 중
@@ -4515,8 +5850,23 @@ Running
 Running programs
 실행 중인 프로그램
 
+Running since {0}
+{0}부터 실행 중
+
+Running, 1 player
+실행 중, 1명
+
 Running, nobody on it
 실행 중, 아무도 없음
+
+Running, {n} players
+실행 중, {n}명
+
+Runs as fast as it can at this size
+이 크기에서 가장 빠른 속도임
+
+Runs at {0} Hz and could do {1} Hz
+{0} Hz로 동작 중, {1} Hz 가능
 
 Safety
 안전
@@ -4548,11 +5898,17 @@ SleekHub 백업 저장
 Save as a picture
 그림으로 저장
 
+Save changes to {0}
+{0}에 변경 저장
+
 Save everything for the new PC
 새 PC용으로 모두 저장
 
 Save folder
 세이브 폴더
+
+Save hotbar
+단축 바 저장
 
 Save link
 링크 저장
@@ -4608,11 +5964,32 @@ Saved
 Saved as you change it. SleekHub never changes the game's own files or settings.
 바꾸면 바로 저장됩니다. 게임의 파일이나 설정은 건드리지 않습니다.
 
+Saved as {0} ({1}).
+{0}(으)로 저장함({1}).
+
+Saved by itself
+자동 저장됨
+
+Saved by itself {1}, 1 file
+자동 저장 {1}, 파일 1개
+
+Saved by itself {1}, {n2} files
+자동 저장 {1}, 파일 {n2}개
+
+Saved {1}, 1 file
+{1} 저장, 파일 1개
+
+Saved {1}, {n2} files
+저장 {1}, 파일 {n2}개
+
 Saved. It counts from the next start
 저장됨. 다음 실행부터 적용
 
 Saves
 세이브
+
+Saves a few seconds at the start.
+시작할 때 몇 초 아낍니다.
 
 saves and settings
 세이브와 설정
@@ -4655,6 +6032,9 @@ Scans and explains. Nothing changes until you confirm.
 
 Screen check
 화면 확인
+
+Screen {n}
+화면 {n}
 
 Screenshot copied
 스크린샷을 복사했습니다
@@ -4706,6 +6086,12 @@ Season
 
 Season seen
 시즌 시청함
+
+Season {0}
+시즌 {0}
+
+season {0}, episode {1}
+시즌 {0}, {1}화
 
 Security software and drivers are shown but locked. Stopping an app here does not uninstall it.
 보안 프로그램과 드라이버는 보이지만 잠겨 있습니다. 여기서 멈춰도 제거되지는 않습니다.
@@ -4788,6 +6174,9 @@ Select older than 30 days
 Semi-finals
 4강
 
+Semi-realistic
+반실사
+
 Send
 보내기
 
@@ -4803,11 +6192,17 @@ Send it in, and it can be here for everybody. A person looks at each one first.
 Send the file to your friends. It holds your name, your hours and your five most played games.
 파일을 친구에게 보내세요. 이름, 시간, 가장 많이 한 게임 5개가 들어 있습니다.
 
+Sends feedback to Microsoft.
+Microsoft에 피드백을 보냅니다.
+
 Sensitivity
 감도
 
 Sensors
 센서
+
+sensors temperature dashboard
+센서 온도 대시보드
 
 Series
 시리즈
@@ -4818,11 +6213,20 @@ Server list
 Server maker
 서버 만들기
 
+Server tools
+서버 도구
+
+Server Utility
+서버 유틸리티
+
 Servers
 서버
 
 Services
 서비스
+
+Services may only be set to Manual.
+서비스는 수동으로만 바꿀 수 있습니다.
 
 Session summaries
 세션 요약
@@ -4835,6 +6239,9 @@ Set a limit
 
 Set a limit for all games
 모든 게임에 제한 설정
+
+Set a limit for {0}
+{0} 한도 정하기
 
 Set in Steam now
 지금 Steam에 설정됨
@@ -4854,6 +6261,12 @@ PC 볼륨 정하기
 Set these in Windows
 Windows에서 설정할 항목
 
+Set to {0}
+{0}(으)로 설정함
+
+Set to {0}, the same as {1}.
+{1}와(과) 같은 {0}(으)로 설정함.
+
 Set up a game
 게임 설정
 
@@ -4869,6 +6282,9 @@ Settings did not open
 Settings saved
 설정을 저장했습니다
 
+Settings: {0}
+설정: {0}
+
 Shaders
 셰이더
 
@@ -4883,6 +6299,9 @@ Share this modpack
 
 Share your game list
 내 게임 목록 공유
+
+shared key
+겹치는 키
 
 Shared modpack
 공유 모드팩
@@ -4938,6 +6357,9 @@ Show others
 Show removed games
 제거한 게임 표시
 
+Show stream commercials
+방송 광고 보기
+
 Show the file
 파일 표시
 
@@ -4952,6 +6374,15 @@ Show the numbers
 
 Show them
 보기
+
+Showing the {n} largest
+큰 것 {n}개 보는 중
+
+Showing what fits {0}
+{0}에 맞는 것 보는 중
+
+Shows less than its full {0} × {1}
+원래 {0} × {1}보다 작게 보임
 
 Shows the flight path and a small picture of where it lands.
 날아가는 길과 떨어지는 곳의 작은 그림을 보여 줍니다.
@@ -4971,6 +6402,12 @@ Shut down
 Shut down or sleep after a time, a download or your game.
 일정 시간, 다운로드, 게임이 끝나면 끄거나 절전합니다.
 
+Simple
+간단
+
+since the last look
+지난번 이후
+
 Single games
 게임별
 
@@ -4986,14 +6423,26 @@ Size
 Skins
 스킨
 
+Skip the intro video
+인트로 영상 건너뛰기
+
 Sky
 하늘
 
 Sky background
 하늘 배경
 
+Skype has been shut down.
+Skype는 종료되었습니다.
+
 Slate
 석판
+
+Sleek Host did not open.
+Sleek Host가 열리지 않았습니다.
+
+Sleek Host was added
+Sleek Host 추가됨
 
 Sleek Host was not added
 Sleek Host를 추가하지 못했습니다
@@ -5007,8 +6456,14 @@ sleek host 월드 친구 초대 멀티플레이 lan
 SleekHub asks Windows for a restore point first, and saves each original setting.
 SleekHub는 먼저 Windows에 복원 지점을 요청하고 원래 설정을 모두 저장합니다.
 
+SleekHub cannot make {0} servers.
+SleekHub는 {0} 서버를 만들 수 없습니다.
+
 SleekHub cannot tell whether it started
 시작됐는지 SleekHub이 알 수 없습니다
+
+SleekHub changes
+SleekHub 변경
 
 SleekHub copies the modpack without its worlds, updates the copy and starts it. Your own modpack is only updated once you have seen that it works.
 월드를 뺀 모드팩 사본을 만들어 업데이트하고 실행합니다. 잘 되는 것을 확인한 뒤에야 내 모드팩을 업데이트합니다.
@@ -5022,6 +6477,9 @@ SleekHub가 다시 열리지 않음
 SleekHub does not know where this game keeps its saves. Many games leave them on the PC or keep them online, but not all do.
 이 게임이 세이브를 어디 두는지 모릅니다. PC나 온라인에 남기는 게임이 많지만 다 그렇지는 않습니다.
 
+SleekHub does not open {0}: links.
+SleekHub는 {0}: 링크를 열지 않습니다.
+
 SleekHub downloads the pack and Prism Launcher installs it as a new instance.
 SleekHub가 팩을 내려받고 Prism Launcher가 새 인스턴스로 설치합니다.
 
@@ -5033,6 +6491,9 @@ SleekHub has not seen you play lately, so it gives no dates.
 
 SleekHub has to stay open, resting in the notification area is enough. No program is forced to close, so one with unsaved work can keep the PC on. Only Steam says when its downloads are done, and a paused download counts as not done.
 SleekHub는 열려 있어야 하며 알림 영역이면 충분합니다. 프로그램을 강제로 닫지 않아 저장 안 한 작업이 있으면 PC가 안 꺼질 수 있습니다. 다운로드 완료는 Steam만 알려 주고, 일시 중지는 끝나지 않은 것으로 봅니다.
+
+SleekHub is now version {0}
+SleekHub가 버전 {0}이(가) 됨
 
 SleekHub is on your stick
 SleekHub이 USB에 있습니다
@@ -5064,8 +6525,14 @@ SleekHub reads the program file, the drive and what Windows noted. It cannot see
 SleekHub sets a remembered volume once, when the program first makes a sound. If you change it afterwards, yours stays.
 기억한 볼륨은 프로그램이 처음 소리를 낼 때 한 번만 맞춥니다. 그 뒤 직접 바꾸면 그대로 둡니다.
 
+SleekHub shortcuts
+SleekHub 단축키
+
 SleekHub updates
 SleekHub 업데이트
+
+SleekHub video
+SleekHub 동영상
 
 SleekHub was not copied
 SleekHub을 복사하지 못했습니다
@@ -5082,6 +6549,9 @@ SleekHub works with codes and your own files, and never touches the running game
 SleekHub writes it again whenever your mods change. Give friends a link to the file.
 모드가 바뀔 때마다 다시 씁니다. 친구에게 파일 링크를 주세요.
 
+SleekHub {0} is available
+SleekHub {0} 나옴
+
 SleekHub's own
 SleekHub 색
 
@@ -5097,6 +6567,9 @@ SleekHub 웹사이트의 응답이 너무 늦습니다.
 Sleep
 절전
 
+Slow to respond
+응답이 느림
+
 Slower uses less processor time.
 느릴수록 프로세서를 덜 씁니다.
 
@@ -5109,14 +6582,32 @@ Small
 SmartScreen can hold it back without a message. If you trust where it came from, tick Unblock under Properties.
 SmartScreen이 메시지 없이 막을 수 있습니다. 출처를 믿는다면 속성에서 차단 해제를 체크하세요.
 
+SMB 1.0 file sharing
+SMB 1.0 파일 공유
+
+Sneak
+웅크리기
+
 So your own grenades do not end the round.
 내 수류탄으로 라운드가 끝나지 않도록.
+
+Social interactions
+사회적 상호 작용
+
+Some checks could not run:
+하지 못한 검사:
+
+Some checks could not run: {t}
+하지 못한 검사: {t}
 
 Some files could not be put back
 일부 파일을 되돌리지 못했습니다
 
 Some games close without telling Windows anything. Those cannot show up here.
 Windows에 알리지 않고 꺼지는 게임도 있습니다. 그런 것은 여기 나올 수 없습니다.
+
+Some of what you send gets lost
+보낸 것 일부가 사라짐
 
 Some trade-offs
 단점이 있음
@@ -5126,6 +6617,12 @@ Windows가 게임을 이렇게 실행하도록 되어 있습니다: {0}. 요즘 
 
 Something went wrong
 문제가 발생했습니다
+
+Something went wrong with the graphics
+그래픽에 문제가 생김
+
+Something went wrong with the sound
+소리에 문제가 생김
 
 Sort by
 정렬
@@ -5142,11 +6639,26 @@ Sort recordings by game, cut them and shrink them to fit Discord.
 Soundboard
 사운드보드
 
+Source code
+소스 코드
+
 Space
 공간
 
 Space in use, day by day
 날짜별 사용 공간
+
+Spawn
+스폰
+
+Spectator
+관전자
+
+Spectator effects
+관전자 효과
+
+Sprint
+달리기
 
 Stacks and fuel
 묶음과 연료
@@ -5172,8 +6684,14 @@ Start episode 1
 Start from one of these
 이 중 하나로 시작하세요
 
+Start it
+시작하기
+
 Start minimised
 최소화로 시작
+
+Start or stop stream
+방송 시작/중지
 
 Start over
 처음부터
@@ -5196,14 +6714,26 @@ Start watching
 Start with Windows
 Windows와 함께 시작
 
+Start {1}
+{1} 시작
+
 Starting
 시작 중
 
 Starting the copy…
 복사본 시작 중…
 
+Starting {0}
+{0} 시작 중
+
 Starting…
 시작 중…
+
+Starts automatically
+자동 시작
+
+Starts automatically, running now
+자동 시작, 지금 실행 중
 
 Starts with
 함께 시작
@@ -5211,11 +6741,23 @@ Starts with
 Starts with Windows
 Windows와 함께 시작
 
+Starts with Windows ({0})
+Windows와 함께 시작({0})
+
+Starts with Windows now
+이제 Windows와 함께 시작함
+
 Startup
 시작
 
 Startup apps
 시작 앱
+
+Startup folder
+시작프로그램 폴더
+
+Startup folder (all users)
+시작프로그램 폴더(모든 사용자)
 
 Static
 고정
@@ -5226,14 +6768,29 @@ Static quadrant
 Static square
 고정 사각형
 
+stats statistics hours history
+통계 시간 기록
+
 Status
 상태
 
 Steam account
 Steam 계정
 
+Steam account {0}
+Steam 계정 {0}
+
 Steam did not open
 Steam이 열리지 않았습니다
+
+Steam found nothing for "{0}".
+Steam에서 “{0}”을(를) 찾지 못했습니다.
+
+Steam game
+Steam 게임
+
+Steam web cache
+Steam 웹 캐시
 
 Stick drift
 스틱 쏠림
@@ -5243,6 +6800,9 @@ Still running
 
 Still running from before
 이전부터 실행 중
+
+Still working
+아직 작업 중
 
 Stop
 중지
@@ -5265,14 +6825,23 @@ Stop the server first
 Stop the server?
 서버를 멈출까요?
 
+Stop your Minecraft server first.
+먼저 Minecraft 서버를 멈추세요.
+
 Stopped
 멈춤
+
+stopped at {d}
+{d}에서 멈춤
 
 Stopped by an error.
 오류로 멈췄습니다.
 
 Stopped by you
 내가 멈춤
+
+Stopped by you {0}
+직접 멈춤 {0}
 
 Stopped early
 일찍 멈춤
@@ -5286,8 +6855,14 @@ Stopped. Nothing was left behind.
 Stopping
 멈추는 중
 
+Stopping your server
+서버 멈추는 중
+
 Stops reading sensors when the window is not visible.
 창이 보이지 않으면 센서를 읽지 않습니다.
+
+Stops Windows showing tips and tricks.
+Windows가 팁을 보여 주지 않습니다.
 
 Storage
 저장소
@@ -5310,8 +6885,20 @@ Store apps in the background
 Store apps that may run while closed.
 닫혀 있어도 실행될 수 있는 스토어 앱.
 
+Store apps that start with Windows
+Windows와 함께 시작하는 Store 앱
+
 Store apps, in Windows Settings
 스토어 앱, Windows 설정에서
+
+Store pages. Games are not affected.
+상점 페이지입니다. 게임은 그대로입니다.
+
+Strafe left
+왼쪽으로
+
+Strafe right
+오른쪽으로
 
 Streaming services do not share what you watched with other apps, so press Watched after an episode.
 스트리밍 서비스는 시청 기록을 다른 앱에 주지 않으니 한 화를 보면 시청함을 누르세요.
@@ -5322,8 +6909,14 @@ Strength
 Strong
 강하게
 
+Structures
+구조물
+
 Style
 스타일
+
+Style {0}, from the code
+스타일 {0}, 코드에서
 
 Subject
 주제
@@ -5334,11 +6927,23 @@ Such as Evening with friends
 Surface
 표면
 
+Survival
+서바이벌
+
+Swap item with offhand
+다른 손과 바꾸기
+
 Switch
 바꾸기
 
 Switch list
 목록 바꾸기
+
+Switch to the Balanced power plan
+균형 조정 전원 계획으로 바꾸기
+
+Switch {0} to {1}?
+{0}을(를) {1}(으)로 바꿀까요?
 
 Switched on for
 켜진 대상
@@ -5346,11 +6951,20 @@ Switched on for
 Switches back when the game closes. Balanced suits most PCs, and gains from High performance are usually small.
 게임을 닫으면 되돌립니다. 대부분의 PC는 균형 조정이 맞고, 고성능의 이득은 보통 작습니다.
 
+System
+시스템
+
+System file
+시스템 파일
+
 System health
 시스템 상태
 
 System Restore did not open
 시스템 복원이 열리지 않았습니다
+
+Tailored suggestions
+맞춤 제안
 
 Take it off the board
 보드에서 빼기
@@ -5376,6 +6990,9 @@ Take over the library first.
 Take over the library from your old PC?
 이전 PC의 라이브러리를 가져올까요?
 
+Take screenshot
+스크린샷 찍기
+
 Take SleekHub along
 SleekHub 가지고 다니기
 
@@ -5391,11 +7008,23 @@ Takes about ten seconds. Close games and browsers first, both times, or you comp
 Taking over your library…
 라이브러리 가져오는 중…
 
+Task lists.
+할 일 목록.
+
 Teal
 틸
 
+Team {n}
+{n}팀
+
 Teams and tournaments
 팀과 토너먼트
+
+Tech
+기술
+
+Technology
+기술
 
 Tell me about
 알림 받을 항목
@@ -5408,6 +7037,12 @@ Tell me about new episodes
 
 Tell me about sales
 할인 알림
+
+Tell me at {n} or less
+{n} 이하면 알려 주기
+
+Telnet client
+Telnet 클라이언트
 
 Temperature
 온도
@@ -5433,6 +7068,12 @@ Tests the updates on a copy of the modpack
 Text
 글자
 
+TFTP client
+TFTP 클라이언트
+
+That app is part of Windows.
+Windows에 속한 앱입니다.
+
 That did not work
 잘 되지 않았습니다
 
@@ -5451,14 +7092,41 @@ That file is far too big for one month.
 That file is far too large for one month.
 한 달치라기에는 파일이 너무 큽니다.
 
+That file is gone.
+그 파일은 이제 없습니다.
+
 That file is not a mod list from SleekHub.
 SleekHub의 모드 목록 파일이 아닙니다.
+
+That file is not in a Startup folder.
+시작프로그램 폴더에 있는 파일이 아닙니다.
+
+That file no longer exists.
+그 파일은 이제 없습니다.
+
+That folder belongs to Windows.
+Windows 폴더입니다.
 
 That folder cannot be used
 그 폴더는 쓸 수 없습니다
 
+That folder does not exist.
+그런 폴더가 없습니다.
+
+That folder is not a complete world.
+온전한 월드 폴더가 아닙니다.
+
+That folder no longer exists.
+그 폴더는 이제 없습니다.
+
 That installation could not be read.
 그 설치를 읽지 못했습니다.
+
+That is not a folder.
+폴더가 아닙니다.
+
+That is not a game list from SleekHub.
+SleekHub의 게임 목록이 아닙니다.
 
 That is not a link SleekHub can use
 SleekHub가 쓸 수 없는 링크입니다
@@ -5469,17 +7137,35 @@ Minecraft 버전이 아닙니다
 That is not a month from SleekHub.
 SleekHub의 달 파일이 아닙니다.
 
+That is not a picture.
+그림이 아닙니다.
+
 That is not a price
 가격이 아닙니다
 
 That is not a program
 프로그램이 아닙니다
 
+That is not a server address.
+서버 주소가 아닙니다.
+
+That is not a valid server address.
+올바른 서버 주소가 아닙니다.
+
+That is not a video.
+동영상이 아닙니다.
+
 That is not a web address
 웹 주소가 아닙니다
 
+That is not a world folder name.
+월드 폴더 이름이 아닙니다.
+
 That is the key it has now.
 이미 그 키입니다.
+
+That is the price you were waiting for.
+기다리던 가격입니다.
 
 That is too short to be a CurseForge key.
 CurseForge 키라기에는 너무 짧습니다.
@@ -5487,26 +7173,56 @@ CurseForge 키라기에는 너무 짧습니다.
 That is your own file
 내가 만든 파일입니다
 
+That key cannot be used.
+쓸 수 없는 키입니다.
+
+That list is not an approved setting.
+허용된 설정이 아닙니다.
+
 That number of players cannot be used
 그 인원은 쓸 수 없습니다
 
 That port cannot be used
 그 포트는 쓸 수 없습니다
 
+That program has already closed.
+그 프로그램은 이미 닫혔습니다.
+
+That service is not installed.
+설치되지 않은 서비스입니다.
+
+That version cannot be used.
+쓸 수 없는 버전입니다.
+
 That was a guess
 추측이었습니다
+
+That was your play time for this week
+이번 주 게임 시간을 다 썼음
 
 The address was not copied
 주소를 복사하지 못했습니다
 
+The administrator helper did not start.
+관리자 도우미가 시작되지 않았습니다.
+
 The anti-cheat is switched off
 안티치트가 꺼져 있음
+
+The app is no longer installed.
+앱이 이제 설치되어 있지 않습니다.
 
 The authors' own notes for every version between yours and the new one.
 내 버전과 새 버전 사이 모든 버전의 제작자 설명입니다.
 
+The backup did not come out complete.
+백업이 온전하지 않습니다.
+
 The backup from {0} goes to the Recycle Bin.
 {0} 백업을 휴지통으로 보냅니다.
+
+The backup has no level.dat.
+백업에 level.dat가 없습니다.
 
 The backup is added as a new world next to the one you have. Your world now stays as it is.
 백업이 지금 월드 옆에 새 월드로 추가됩니다. 지금 월드는 그대로입니다.
@@ -5528,6 +7244,15 @@ The channel under a title is where it was first shown. TVmaze does not know whic
 
 The check did not finish
 검사가 끝나지 않음
+
+The check did not finish:
+검사가 끝나지 않음:
+
+The check did not finish: {t}
+검사가 끝나지 않음: {t}
+
+The chosen output is not connected
+고른 출력 장치가 연결되어 있지 않음
 
 The chosen output, not connected now
 고른 출력, 지금은 연결 안 됨
@@ -5568,6 +7293,24 @@ The demo was not deleted
 The demo was not renamed
 데모 이름을 바꾸지 못했습니다
 
+The disk is busy
+디스크가 바쁨
+
+the download failed (error {0})
+다운로드 실패(오류 {0})
+
+The download failed (error {0}).
+다운로드하지 못했습니다(오류 {0}).
+
+The download took too long. Try again.
+다운로드가 너무 오래 걸렸습니다. 다시 해 보세요.
+
+the download was interrupted
+다운로드가 끊김
+
+The drive is full
+드라이브가 가득 참
+
 The drive is nearly full
 드라이브가 거의 참
 
@@ -5576,6 +7319,9 @@ The drive {0} is full
 
 The drive {0} is not there
 {0} 드라이브가 없음
+
+The End
+디 엔드
 
 The end date is on its page
 끝나는 날짜는 페이지에 있습니다
@@ -5586,11 +7332,26 @@ The episodes could not be loaded yet.
 The file from your old PC
 이전 PC에서 온 파일
 
+The file goes to the Recycle Bin ({0}).
+파일을 휴지통으로 보냅니다({0}).
+
 The file goes to the Recycle Bin.
 파일은 휴지통으로 갑니다.
 
 The file holds the names of your games and the name you type. No playtime, nothing about your PC.
 파일에는 게임 이름과 입력한 이름만 들어갑니다. 플레이 시간이나 PC 정보는 없습니다.
+
+The file is larger than it says.
+파일이 적힌 것보다 큽니다.
+
+the file is outside this installation
+이 설치 밖의 파일임
+
+The file is outside this installation.
+이 설치 밖의 파일입니다.
+
+the file is outside this instance
+이 인스턴스 밖의 파일임
 
 The file itself is still there.
 파일 자체는 그대로 있습니다.
@@ -5607,6 +7368,12 @@ The file was not opened
 The file was not saved
 파일을 저장하지 못함
 
+The file was not saved.
+파일을 저장하지 못했습니다.
+
+The file you have, {0}, works on both.
+가진 파일 {0}은(는) 둘 다에서 됩니다.
+
 The folder did not open
 폴더가 열리지 않았습니다
 
@@ -5615,6 +7382,12 @@ the game
 
 The game and the programs stay as they are. Only this session goes.
 게임과 프로그램은 그대로 두고 이 세션만 없앱니다.
+
+The game closed unexpectedly
+게임이 갑자기 닫힘
+
+The game damaged its own memory
+게임이 자기 메모리를 망가뜨림
 
 The game I played last
 마지막으로 한 게임
@@ -5631,6 +7404,9 @@ The game is made for another kind of processor
 The game is not installed
 게임이 설치되어 있지 않음
 
+The game is still where it was.
+게임은 원래 자리에 있습니다.
+
 The game needs {0}, from a package a few years older than today's. Microsoft still offers it. Take the {1} one.
 게임에 {0}이(가) 필요합니다. 몇 년 전 패키지에 들어 있으며 Microsoft가 아직 제공합니다. {1}용을 받으세요.
 
@@ -5639,6 +7415,15 @@ The game needs {0}. That is part of a free package from Microsoft. Install the {
 
 The game needs {0}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.
 게임에 {0}이(가) 필요합니다. Windows에는 없는 파일입니다. Microsoft의 2010년 6월 무료 DirectX 패키지가 지금 DirectX 옆에 추가해 줍니다.
+
+The game stopped itself
+게임이 스스로 멈춤
+
+The game's cfg folder was not found.
+게임의 cfg 폴더를 찾지 못했습니다.
+
+The game's files could not be read
+게임 파일을 읽지 못함
 
 The game's folder is gone
 게임 폴더가 없어짐
@@ -5649,8 +7434,20 @@ The game's program is damaged
 The game's program is missing
 게임 프로그램이 없음
 
+The graphics card is at its limit
+그래픽 카드가 한계임
+
+The graphics card is very hot
+그래픽 카드가 매우 뜨거움
+
+The graphics card stopped answering
+그래픽 카드가 응답을 멈춤
+
 The internet side asks two public servers, Cloudflare's 1.1.1.1 and Google's 8.8.8.8. A game's own server can be further away, so its number is usually higher. This does not measure download speed.
 인터넷 쪽은 Cloudflare의 1.1.1.1과 Google의 8.8.8.8에 물어봅니다. 게임 서버는 더 멀 수 있어 보통 더 높게 나옵니다. 다운로드 속도는 재지 않습니다.
+
+The itch.io library could not be read.
+itch.io 라이브러리를 읽지 못했습니다.
 
 The key was not changed
 키를 바꾸지 못했습니다
@@ -5660,6 +7457,18 @@ The key was not put back
 
 The land is the same as now
 땅이 지금과 같음
+
+The last six months of 1 Steam game
+Steam 게임 1개의 지난 6개월
+
+The last six months of {0}.
+{0}의 지난 6개월.
+
+The last six months of {n} Steam games
+Steam 게임 {n}개의 지난 6개월
+
+The launch link is not valid.
+실행 링크가 올바르지 않습니다.
 
 The launcher did not open
 런처가 열리지 않음
@@ -5715,17 +7524,29 @@ Minecraft Launcher는 모든 버전의 모드를 한 폴더에 두므로 어느 
 The missing mods were not added
 빠진 모드를 추가하지 못했습니다
 
+The mod does not support {0}.
+모드가 {0}을(를) 지원하지 않습니다.
+
+The mod inside SleekHub is damaged.
+SleekHub 안의 모드가 손상되었습니다.
+
 The mod was not turned off
 모드를 끄지 못함
 
 The mod was not turned on
 모드를 켜지 못함
 
+The modpack
+모드팩
+
 The modpack's page did not open
 모드팩 페이지가 열리지 않았습니다
 
 The modpacks need {0}.
 모드팩에 {0}이(가) 필요합니다.
+
+The Modrinth library could not be read.
+Modrinth 라이브러리를 읽지 못했습니다.
 
 The mods were not changed
 모드를 바꾸지 못했습니다
@@ -5736,11 +7557,26 @@ The mods were not matched
 The mods were not put back
 모드를 되돌리지 못했습니다
 
+The new place is inside the old one.
+새 위치가 옛 위치 안에 있습니다.
+
+The newest 40 of {n}.
+{n}개 중 최신 40개.
+
 The old world is back
 옛 월드가 돌아옴
 
+The older personal version of Teams.
+예전 개인용 Teams.
+
+The original value was not saved.
+원래 값이 저장되지 않았습니다.
+
 The page did not open
 페이지가 열리지 않았습니다
+
+The page of {0} did not open
+{0} 페이지가 열리지 않음
 
 The picture did not open
 그림이 열리지 않았습니다
@@ -5760,11 +7596,23 @@ The picture was not used
 The practice file was not written
 연습 파일을 쓰지 못했습니다
 
+The previous folder is still at {0}.
+이전 폴더는 아직 {0}에 있습니다.
+
+The processor is busy
+프로세서가 바쁨
+
+The processor is very hot
+프로세서가 매우 뜨거움
+
 The Recycle Bin did not open
 휴지통이 열리지 않았습니다
 
 The Recycle Bin was not emptied
 휴지통을 비우지 못했습니다
+
+The registry key could not be opened.
+레지스트리 키를 열지 못했습니다.
 
 The report names no usual cause.
 보고서에 흔한 원인이 없습니다.
@@ -5772,11 +7620,32 @@ The report names no usual cause.
 The same
 같음
 
+The same mod is installed twice
+같은 모드가 두 번 설치됨
+
+the same picture size
+같은 화면 크기
+
 The same volume as in Windows. Tick a program, and it gets that volume each time it opens.
 Windows와 같은 볼륨입니다. 프로그램을 체크하면 열 때마다 그 크기로 맞춥니다.
 
+The save folder is empty.
+세이브 폴더가 비어 있습니다.
+
+The saved list is not valid.
+저장된 목록이 올바르지 않습니다.
+
+The saved original value is damaged.
+저장된 원래 값이 손상되었습니다.
+
+The saved startup entry is not valid.
+저장된 시작 항목이 올바르지 않습니다.
+
 The saves belong to games that this SleekHub does not know yet.
 이 SleekHub가 아직 모르는 게임의 세이브입니다.
+
+The saves of {0} were not backed up
+{0} 세이브를 백업하지 못함
 
 The saves were not backed up
 세이브를 백업하지 못했습니다
@@ -5808,6 +7677,9 @@ The server was not deleted
 The server was not ended
 서버를 끝내지 못했습니다
 
+The server was not made.
+서버를 만들지 못했습니다.
+
 The session has nothing to open yet.
 이 세션에는 아직 열 것이 없습니다.
 
@@ -5826,6 +7698,9 @@ The settings were not changed
 The settings were not saved
 설정들을 저장하지 못했습니다
 
+The shortcut is no longer there.
+바로 가기가 이제 없습니다.
+
 The show did not open
 작품이 열리지 않았습니다
 
@@ -5837,6 +7712,12 @@ The skin was not deleted
 
 The skin was not renamed
 스킨 이름을 바꾸지 못했습니다
+
+The startup list could not be read:
+시작 목록을 읽지 못함:
+
+The startup list could not be read: {t}
+시작 목록을 읽지 못함: {t}
 
 The Store did not open
 스토어가 열리지 않았습니다
@@ -5852,6 +7733,9 @@ The theme was not opened
 
 The theme was not saved
 테마를 저장하지 못했습니다
+
+The trouble is inside your home
+문제는 집 안 네트워크에 있음
 
 The two were not compared
 둘을 비교하지 못했습니다
@@ -5877,6 +7761,12 @@ The video was not saved
 The videos are back where they were
 영상이 원래 자리로 돌아왔습니다
 
+The Windows desktop
+Windows 바탕 화면
+
+The Windows drive is almost full
+Windows 드라이브가 거의 참
+
 The world was not backed up
 월드를 백업하지 못했습니다
 
@@ -5895,6 +7785,9 @@ Theme applied
 Theme saved
 테마를 저장했습니다
 
+Themed
+테마풍
+
 Themes
 테마
 
@@ -5907,6 +7800,12 @@ There are no mods to show
 There are no videos in this folder.
 이 폴더에는 영상이 없습니다.
 
+There is already a demo called {n}.
+{n} 이름의 데모가 이미 있습니다.
+
+There is no file for episode {0}
+{0}화 파일이 없음
+
 There is no game that all of you own.
 모두가 가진 게임이 없습니다.
 
@@ -5918,6 +7817,12 @@ There is no other Minecraft installation to copy to. New modpack, in the Game La
 
 There is no place to put them yet
 아직 넣을 곳이 없습니다
+
+There is no player called {0}.
+{0}이라는 플레이어가 없습니다.
+
+There is no {0} in the download.
+다운로드에 {0}이(가) 없습니다.
 
 There is not enough room
 공간이 부족함
@@ -5934,6 +7839,9 @@ There is nothing to save yet
 These are likely causes, not certain ones. SleekHub only reads what was written down and changes nothing.
 확실한 것이 아니라 가능성 있는 원인입니다. 기록만 읽고 아무것도 바꾸지 않습니다.
 
+These are promotions.
+홍보입니다.
+
 These background apps are using a lot right now. Close any you do not need. SleekHub leaves the rest alone.
 이 백그라운드 앱들이 지금 많이 쓰고 있습니다. 필요 없는 것을 닫으세요. 나머지는 그대로 둡니다.
 
@@ -5945,6 +7853,9 @@ These only work in a match you host. Valve's servers and other people's ignore t
 
 These tidy up startup, storage and prompts. They will not turn a slow PC into a fast one, and SleekHub does not promise more frames per second.
 시작 프로그램, 저장 공간, 알림을 정돈합니다. 느린 PC가 빨라지지는 않으며 프레임이 늘어난다고 약속하지 않습니다.
+
+They are in your library now.
+이제 라이브러리에 있습니다.
 
 They cannot be checked for updates. If you do not remember where they came from, be careful with them.
 업데이트를 확인할 수 없습니다. 어디서 받았는지 기억나지 않으면 조심하세요.
@@ -5961,8 +7872,17 @@ They look for updates by themselves.
 Thickness
 두께
 
+Third-party suggestions in Spotlight
+추천의 타사 제안
+
 This backup could not be opened. {0}
 이 백업을 열지 못했습니다. {0}
+
+This backup could not be read.
+이 백업을 읽지 못했습니다.
+
+This backup is damaged.
+이 백업은 손상되었습니다.
 
 This cannot be installed here
 여기에는 설치할 수 없습니다
@@ -5970,11 +7890,20 @@ This cannot be installed here
 This cannot be undone from SleekHub.
 SleekHub에서 되돌릴 수 없습니다.
 
+This change cannot be undone.
+이 변경은 되돌릴 수 없습니다.
+
 This changes the memory setting in Prism's own file for this instance.
 이 인스턴스의 메모리 설정을 Prism 파일에서 바꿉니다.
 
 This changes the memory setting in Prism's own file for this instance. Put back restores the old value as long as SleekHub stays open. You can always change it in Prism under Edit › Settings › Java.
 이 인스턴스의 메모리 설정을 Prism 파일에서 바꿉니다. SleekHub가 열려 있는 동안은 되돌릴 수 있습니다. Prism의 Edit › Settings › Java에서 언제든 바꿀 수 있습니다.
+
+This copy is empty or gone.
+이 사본은 비었거나 없습니다.
+
+This copy is gone.
+이 사본은 이제 없습니다.
 
 This copy runs from a stick. Its data is in the folder beside it.
 이 사본은 USB에서 실행 중입니다. 데이터는 옆 폴더에 있습니다.
@@ -5984,6 +7913,12 @@ This drive does not report it.
 
 This file contains something that points outside its folder.
 폴더 밖을 가리키는 내용이 들어 있습니다.
+
+This file could not be read:
+이 파일을 읽지 못함:
+
+This file could not be read: {t}
+이 파일을 읽지 못함: {t}
 
 This file is damaged.
 이 파일은 손상되었습니다.
@@ -5997,6 +7932,9 @@ This file was made by a newer SleekHub. Update this one first.
 This file was not made by SleekHub for moving to a new PC.
 SleekHub가 새 PC로 옮기려고 만든 파일이 아닙니다.
 
+This game
+이 게임
+
 This game starts through {0}. Install it, or open it once if you just did.
 이 게임은 {0}(으)로 시작합니다. 설치하거나, 방금 설치했다면 한 번 여세요.
 
@@ -6009,6 +7947,18 @@ This instance has none
 This is for looking around without a scope. Scopes have their own setting in most games, and mouse acceleration should be off. Some games round the number, so turn around once in each and compare.
 조준경 없이 둘러볼 때의 값입니다. 조준경은 대부분 따로 설정이 있고, 마우스 가속은 꺼야 합니다. 반올림하는 게임도 있으니 각각 한 바퀴 돌아 비교하세요.
 
+This is not a mod list from SleekHub.
+SleekHub의 모드 목록이 아닙니다.
+
+This is not a SleekHub backup.
+SleekHub 백업이 아닙니다.
+
+This is not a SleekHub theme.
+SleekHub 테마가 아닙니다.
+
+This is not a test copy.
+시험용 사본이 아닙니다.
+
 This is the new PC
 이것이 새 PC
 
@@ -6018,23 +7968,50 @@ This is the old PC
 This language is not complete yet. What is missing shows in English.
 이 언어는 아직 완성되지 않았습니다. 빠진 부분은 영어로 표시됩니다.
 
+This list names more than {n} mods.
+목록에 모드가 {n}개 넘게 있습니다.
+
 This modpack is no longer on this PC.
 이 모드팩은 이제 이 PC에 없습니다.
+
+This needs Java {0} or newer
+Java {0} 이상 필요
+
+This package is part of Windows.
+Windows에 속한 패키지입니다.
 
 This PC
 이 PC
 
+This picture could not be opened.
+이 그림을 열지 못했습니다.
+
 This picture has no strong colour
 이 그림에는 강한 색이 없습니다
+
+This puts back the files replaced {0}.
+{0}에 바뀐 파일을 되돌립니다.
 
 This server is still running from an earlier time. SleekHub closed without stopping it and cannot talk to it any more. Players can use it, or you can end it here.
 이 서버는 이전부터 돌고 있습니다. SleekHub가 멈추지 않고 닫혀 더는 연결할 수 없습니다. 그대로 놀아도 되고 여기서 끝낼 수도 있습니다.
 
+This version is no longer offered.
+이 버전은 이제 제공되지 않습니다.
+
 This week
 이번 주
 
+This world could not be opened.
+이 월드를 열지 못했습니다.
+
 Three months
 3개월
+
+Through {d}
+{d}까지
+
+Thumbnail
+섬네일
 
 Tick all but the oldest
 가장 오래된 것만 빼고 모두 선택
@@ -6045,8 +8022,14 @@ Tick something to copy.
 Time
 시간
 
+Time for a short break?
+잠깐 쉴까요?
+
 Time played
 플레이 시간
+
+Tips
+팁
 
 Title of the note
 메모 제목
@@ -6075,6 +8058,9 @@ Today
 Tomorrow
 내일
 
+Tonight: {0}
+오늘 밤: {0}
+
 Too early
 너무 이릅니다
 
@@ -6101,6 +8087,12 @@ Total
 
 Track playtime
 플레이 시간 기록
+
+Traditional
+전통적
+
+Transport
+수송
 
 Try again
 다시 시도
@@ -6132,8 +8124,23 @@ Turn off
 Turn off later
 나중에 끄기
 
+Turn off mods and overlays for one try
+모드와 오버레이를 끄고 한 번 해 보기
+
+Turn off mods for one try
+모드를 끄고 한 번 해 보기
+
+Turn off:
+끄기:
+
+Turn off: {t}
+끄기: {t}
+
 Turn on
 켜기
+
+Turn on {0}
+{0} 켜기
 
 Turn this mod on or off
 이 모드 켜기 또는 끄기
@@ -6141,11 +8148,17 @@ Turn this mod on or off
 Turned off
 꺼짐
 
+Turned off here with {0}, they have {1}
+여기는 꺼짐({0}), 상대는 {1}
+
 Turned off in Task Manager
 작업 관리자에서 꺼짐
 
 Turned on
 켜짐
+
+Turned on: starts with Windows again
+켬: 다시 Windows와 함께 시작함
 
 Turning one off takes its games out of the library. Turn it back on and they return with their playtime.
 끄면 그 런처의 게임이 라이브러리에서 빠집니다. 다시 켜면 플레이 시간과 함께 돌아옵니다.
@@ -6153,17 +8166,41 @@ Turning one off takes its games out of the library. Turn it back on and they ret
 Turns off page and hover animations.
 페이지와 마우스를 올릴 때의 움직임을 끕니다.
 
+turns {n} off
+{n}개 끔
+
+turns {n} on
+{n}개 켬
+
+turns {n} on, turns {n1} off
+{n}개 켬, {n1}개 끔
+
+TVmaze found nothing for "{0}"
+TVmaze에서 “{0}”을(를) 찾지 못함
+
+TVmaze sent an unexpected reply.
+TVmaze가 예상 밖의 응답을 보냈습니다.
+
 Twice a second
 1초에 두 번
 
 Two hours
 두 시간
 
+Two mods do not work together
+모드 두 개가 함께 안 됨
+
+Type
+종류
+
 Type a command, such as op Steve
 명령 입력, 예: op Steve
 
 Type a game's name and press Enter to play it
 게임 이름을 입력하고 Enter를 눌러 플레이
+
+Type a name with letters or numbers.
+글자나 숫자로 이름을 적으세요.
 
 Type a number, such as 14.99, or leave it empty to hear about any sale.
 14.99처럼 숫자를 넣거나, 비워 두면 모든 할인을 알려 줍니다.
@@ -6198,17 +8235,41 @@ Under a minute left
 Undo
 실행 취소
 
+Undo any overclock
+오버클럭 되돌리기
+
+Undo any overclock of the graphics card
+그래픽 카드 오버클럭 되돌리기
+
 Undo earlier changes in the Restore Center
 이전 변경은 복원 센터에서 되돌리기
 
 Undo everything
 모두 되돌리기
 
+Undo the update from {0}
+{0} 업데이트 되돌리기
+
+Undo {n} changes?
+변경 {n}개를 되돌릴까요?
+
+Undo “{0}”?
+“{0}”을(를) 되돌릴까요?
+
+Undo: {0} back to {1}
+되돌리기: {0} 다시 {1}
+
 Undone
 되돌림
 
 Undone, restart Windows to finish
 되돌림, Windows를 다시 시작하세요
+
+Unexpected message size.
+메시지 크기가 예상과 다릅니다.
+
+Unexpected policy value.
+정책 값이 예상과 다릅니다.
 
 Ungrouped
 그룹 없음
@@ -6228,6 +8289,9 @@ Steam에서 제거
 Uninstall in Windows
 Windows에서 제거
 
+Uninstall {0} for the current user
+현재 사용자에서 {0} 제거
+
 Uninstall {0}?
 {0}을(를) 제거할까요?
 
@@ -6237,17 +8301,35 @@ Uninstalled
 Unknown
 알 수 없음
 
+Unknown change type.
+알 수 없는 변경 종류입니다.
+
 Unknown map
 알 수 없는 맵
+
+Unknown NBT tag {0}.
+알 수 없는 NBT 태그 {0}입니다.
+
+Unknown service {0}
+알 수 없는 서비스 {0}
 
 unknown version
 알 수 없는 버전
 
+Unnamed drive
+이름 없는 드라이브
+
 Unpin
 고정 해제
 
+Unplug USB headsets for one try
+USB 헤드셋을 빼고 한 번 해 보기
+
 Untick all
 모두 해제
+
+Until {d}
+{d}까지
 
 Unused apps and promotions with little downside
 안 쓰는 앱과 홍보, 단점이 거의 없음
@@ -6294,11 +8376,38 @@ Update night
 Update speed
 갱신 속도
 
+Update the game and Windows
+게임과 Windows 업데이트하기
+
+Update the program it belongs to
+그것이 속한 프로그램 업데이트하기
+
+Update to version {0}?
+버전 {0}(으)로 업데이트할까요?
+
+Update to {0}
+{0}(으)로 업데이트
+
 Update waiting
 업데이트 있음
 
+Update {0}
+{0} 업데이트
+
+Update {0} safely
+{0} 안전하게 업데이트
+
+Update {0}?
+{0}을(를) 업데이트할까요?
+
+Update {n}
+{n}개 업데이트
+
 Update {n} mods?
 모드 {n}개를 업데이트할까요?
+
+updated {0}
+{0} 업데이트됨
 
 Updates
 업데이트
@@ -6327,6 +8436,12 @@ Updating your modpack…
 Updating…
 업데이트 중…
 
+USB drive
+USB 드라이브
+
+USB hard disk
+USB 하드 디스크
+
 Use
 사용
 
@@ -6339,11 +8454,23 @@ Use fewer resources
 Use it
 사용
 
+Use item or place block
+아이템 사용/블록 놓기
+
 Use the form 1.21.1.
 1.21.1 형식으로 쓰세요.
 
+Use the {0} power plan
+{0} 전원 계획 쓰기
+
 Use this
 이것 사용
+
+Use two of Ctrl, Alt, Shift
+Ctrl, Alt, Shift 중 두 개를 쓰세요
+
+Use {0}?
+{0}을(를) 쓸까요?
 
 Used
 사용됨
@@ -6354,13 +8481,40 @@ Uses the strongest colour of the picture for buttons and backgrounds
 Using a lot right now
 지금 많이 사용 중
 
+Using {0}
+{0} 사용 중
+
 Usually needed to join their world.
 보통 상대의 월드에 들어가려면 필요합니다.
+
+Utility
+유틸리티
+
+Utility & QoL
+유틸리티와 편의
 
 Value
 값
 
+Vanilla-like
+바닐라풍
+
+Varies by {n} ms, worst {n1} ms
+{n} ms 변동, 최악 {n1} ms
+
 Version
+버전
+
+version update log data backup restore
+버전 업데이트 로그 데이터 백업 복원
+
+Version {0} is available.
+버전 {0}이(가) 나왔습니다.
+
+Version {0} is the newest.
+버전 {0}이(가) 최신입니다.
+
+Versions
 버전
 
 Versions that fit
@@ -6375,14 +8529,29 @@ Very likely
 Vibration
 진동
 
+Video
+동영상
+
+Video editor.
+동영상 편집기.
+
 video trim shrink discord recording record
 동영상 자르기 줄이기 discord 녹화
+
+Videos
+동영상
 
 View
 보기
 
+Views 3D model files.
+3D 모델 파일을 봅니다.
+
 Violet
 보라
+
+Virtual drive
+가상 드라이브
 
 Visible
 표시
@@ -6393,8 +8562,14 @@ Visual C++가 없음
 Volume
 음량
 
+Volume down
+볼륨 낮추기
+
 Volume of the PC
 PC 볼륨
+
+Volume up
+볼륨 높이기
 
 Volume {0}%
 볼륨 {0}%
@@ -6414,6 +8589,15 @@ Steam에서 대기 중
 Waiting…
 기다리는 중…
 
+Walk backwards
+뒤로 걷기
+
+Walk forwards
+앞으로 걷기
+
+Want to play
+하고 싶음
+
 Warning
 경고
 
@@ -6429,6 +8613,12 @@ Watch later
 Watch prices on Steam and hear about sales.
 Steam 가격을 지켜보고 할인 소식을 받으세요.
 
+watched
+봄
+
+Watched {0}
+{0} 봄
+
 Watches everything that runs for six seconds and says what holds your PC up. Nothing is closed or changed.
 6초 동안 실행 중인 모든 것을 보고 무엇이 PC를 붙잡는지 알려 줍니다. 닫거나 바꾸지 않습니다.
 
@@ -6441,8 +8631,20 @@ Watching…
 Weak
 약하게
 
+Wear
+입기
+
 Wear it
 입기
+
+Wear {0}
+{0} 입기
+
+Weather
+날씨
+
+Weather forecasts.
+일기 예보.
 
 Website
 웹사이트
@@ -6495,6 +8697,9 @@ What this SleekHub knows is replaced: games, playtime, themes, pins, lists and n
 What to do
 할 일
 
+What to keep
+남길 것
+
 What to play tonight
 오늘 밤 뭐 하지
 
@@ -6509,6 +8714,9 @@ Windows와 드라이브가 스스로 알리는 정보입니다. 읽기만 하고
 
 What you get
 얻는 것
+
+What you had before is saved as {0}.
+전에 있던 것은 {0}(으)로 저장했습니다.
 
 What you have now is saved first as before-restore.sleekhub in SleekHub's data folder. Only use backups you made yourself: they decide what the Play buttons start.
 지금 데이터는 먼저 SleekHub 데이터 폴더에 before-restore.sleekhub로 저장합니다. 플레이 버튼이 무엇을 실행할지 정하므로 직접 만든 백업만 쓰세요.
@@ -6567,6 +8775,9 @@ When the update check finds a newer version.
 When two actions share a key, often only one of them reacts, or both do at once.
 두 동작이 한 키를 쓰면 하나만 되거나 둘이 동시에 되는 일이 많습니다.
 
+When will {0} be full?
+{0}은(는) 언제 가득 찰까요?
+
 When your PC suddenly runs worse, look at what arrived just before.
 PC가 갑자기 나빠지면 바로 전에 들어온 것을 보세요.
 
@@ -6581,6 +8792,9 @@ Where are you with this game?
 
 Where do you watch it?
 어디서 보나요?
+
+Where does {0} keep its saves?
+{0}은(는) 세이브를 어디에 두나요?
 
 Where it is
 어디에 있는지
@@ -6627,6 +8841,9 @@ Why it is listed
 Why won't it start?
 왜 실행이 안 되나요?
 
+Widgets board
+위젯 보드
+
 Will it update?
 업데이트될까?
 
@@ -6636,8 +8853,23 @@ Win + Alt + Print Screen으로 Xbox Game Bar가 찍습니다.
 Window and startup
 창과 시작
 
+Windows cannot convert this video.
+Windows에서 이 동영상을 변환할 수 없습니다.
+
+Windows cannot read this video.
+Windows에서 이 동영상을 읽을 수 없습니다.
+
+Windows could not convert this video.
+Windows가 이 동영상을 변환하지 못했습니다.
+
 Windows could not put the program together
 Windows가 프로그램을 구성하지 못함
+
+Windows could not start it:
+Windows가 시작하지 못함:
+
+Windows could not start it: {t}
+Windows가 시작하지 못함: {t}
 
 Windows Debloater
 Windows 정리
@@ -6648,6 +8880,12 @@ Windows가 허용하지 않았습니다
 Windows did not end it.
 Windows가 끝내지 못했습니다.
 
+Windows did not end it:
+Windows가 끝내지 못함:
+
+Windows did not end it: {t}
+Windows가 끝내지 못함: {t}
+
 Windows did not hand out this list.
 Windows가 이 목록을 주지 않았습니다.
 
@@ -6657,11 +8895,23 @@ Windows가 SleekHub가 있는 폴더에 쓰지 못하게 합니다. SleekHub.exe
 Windows does not share CPU temperature with normal apps. If you run LibreHardwareMonitor with its web server on, SleekHub reads it from there. SleekHub never installs a driver.
 Windows는 일반 앱에 CPU 온도를 알려 주지 않습니다. LibreHardwareMonitor를 웹 서버를 켠 채 실행하면 거기서 읽습니다. SleekHub는 드라이버를 설치하지 않습니다.
 
+Windows Fax and Scan
+Windows 팩스 및 스캔
+
 Windows features
 Windows 기능
 
 Windows gives apps no documented way to change these, so SleekHub takes you to the right page.
 앱이 이것을 바꿀 공식 방법이 없어 SleekHub가 맞는 페이지로 데려갑니다.
+
+Windows has been running for {n} days
+Windows가 {n}일째 켜져 있음
+
+Windows is saving power
+Windows가 절전 중임
+
+Windows itself
+Windows 자체
 
 Windows itself, drivers, security software and running games are never listed.
 Windows 자체, 드라이버, 보안 프로그램, 실행 중인 게임은 나오지 않습니다.
@@ -6669,11 +8919,35 @@ Windows 자체, 드라이버, 보안 프로그램, 실행 중인 게임은 나�
 Windows lists no drives here.
 Windows가 여기에 드라이브를 보여 주지 않습니다.
 
+Windows Maps
+Windows 지도
+
 Windows marks the program as downloaded
 Windows가 내려받은 프로그램으로 표시함
 
+Windows Media Player Network Sharing
+Windows Media Player 네트워크 공유
+
+Windows ran out of memory
+Windows 메모리가 모자람
+
+Windows restore point created.
+Windows 복원 지점을 만들었습니다.
+
+Windows Search
+Windows 검색
+
 Windows Security stopped a file of this game
 Windows 보안이 이 게임의 파일을 막음
+
+Windows Security's virus scan
+Windows 보안 바이러스 검사
+
+Windows services
+Windows 서비스
+
+Windows settings
+Windows 설정
 
 Windows Settings did not open
 Windows 설정이 열리지 않았습니다
@@ -6684,6 +8958,9 @@ Windows settings that matter for games
 Windows System Restore
 Windows 시스템 복원
 
+Windows tips
+Windows 팁
+
 Windows updates
 Windows 업데이트
 
@@ -6692,6 +8969,15 @@ Windows가 게임 대신 {0}을(를) 열게 되어 있습니다. 튜닝 도구�
 
 Windows will ask for administrator permission once, for these items only.
 이 항목들에 대해서만 관리자 권한을 한 번 묻습니다.
+
+Windows will ask for permission.
+Windows가 허락을 물을 것입니다.
+
+Windows' compatibility check
+Windows 호환성 검사
+
+Windows' memory compression
+Windows 메모리 압축
 
 Windows' volume mixer did not open
 Windows 볼륨 믹서가 열리지 않음
@@ -6714,8 +9000,14 @@ With a dynamic refresh rate, Windows slows the screen down by itself while nothi
 With their settings
 상대의 설정으로
 
+With {n} more it needs.
+필요한 {n}개도 함께.
+
 Without it SleekHub does not know how long you played, so no limit can be reached.
 이것이 없으면 얼마나 했는지 몰라 한도가 작동하지 않습니다.
+
+Work Folders client
+클라우드 폴더 클라이언트
 
 Working…
 작업 중…
@@ -6725,6 +9017,12 @@ World
 
 World backed up
 월드를 백업했습니다
+
+World Gen
+월드 생성
+
+World generation
+월드 생성
 
 World map
 월드 지도
@@ -6741,6 +9039,9 @@ Worlds
 Worlds and servers
 월드와 서버
 
+Writing the pack…
+팩 쓰는 중…
+
 Year
 연도
 
@@ -6756,6 +9057,9 @@ yesterday
 You
 나
 
+You are in the middle of it.
+한창 하는 중입니다.
+
 You are up to date
 최신 버전입니다
 
@@ -6768,14 +9072,32 @@ You choose what to close. Nothing is closed for you.
 You chose it.
 내가 고름.
 
+You closed {0}, which was using {1}.
+{1} 쓰던 {0}을(를) 닫았습니다.
+
+You decide in Windows Settings
+Windows 설정에서 직접 정합니다
+
 You do not have it
 없습니다
+
+You finished {0}
+{0}을(를) 끝냈습니다
+
+You finished {0}.
+{0}을(를) 끝냈습니다.
 
 You get a message two minutes before.
 2분 전에 알려 드립니다.
 
+You have been playing {0} for {1}.
+{0}을(를) {1}째 하고 있습니다.
+
 You have it, but it is turned off
 있지만 꺼져 있습니다
+
+You have not played it much yet.
+아직 많이 안 했습니다.
 
 You have the same mods
 같은 모드를 쓰고 있습니다
@@ -6783,20 +9105,56 @@ You have the same mods
 You have them all.
 모두 가지고 있습니다.
 
+You have version {0}.
+지금 버전은 {0}입니다.
+
+You have {0}, they have {1}
+나는 {0}, 상대는 {1}
+
+You last played it {0}.
+마지막 플레이: {0}.
+
+You need to agree to the EULA
+EULA에 동의해야 함
+
 You own it, not installed
 보유, 설치 안 됨
 
 You play about {0} hours a week lately.
 요즘 일주일에 {0}시간쯤 합니다.
 
+You played for {0}.
+{0} 했습니다.
+
+You played it this week.
+이번 주에 했습니다.
+
 You played the most
 내가 가장 많이 했음
+
+You played {n} this week.
+이번 주에 {n} 했습니다.
 
 You type the hours yourself, since no website lets other programs read theirs. Steam and SleekHub know how long you have played.
 다른 프로그램이 읽게 해 주는 사이트가 없어 시간은 직접 적습니다. 얼마나 했는지는 Steam과 SleekHub가 압니다.
 
+You usually play it for {0}.
+보통 {0} 합니다.
+
+You wanted to play this.
+하고 싶다고 한 게임입니다.
+
+Your account
+내 계정
+
+Your best is {n} ms
+최고 기록 {n} ms
+
 Your collection, on this PC. SleekHub never asks for your Minecraft account.
 이 PC에 있는 내 모음입니다. Minecraft 계정을 묻지 않습니다.
+
+Your country can get it a little later.
+나라에 따라 조금 늦게 나올 수 있습니다.
 
 Your Crunchyroll and Netflix shows in one list. Episodes play on the service itself, in your own browser.
 Crunchyroll과 Netflix 작품을 한 목록에. 재생은 서비스에서, 내 브라우저로 합니다.
@@ -6818,6 +9176,9 @@ Your friends see it next to your numbers.
 
 Your game
 내 게임
+
+Your graphics card is at {n1}°
+그래픽 카드 온도 {n1}°
 
 Your installation
 내 설치
@@ -6843,6 +9204,9 @@ Your library, themes, saves and modpacks in one file. Games are listed, and inst
 Your list is saved
 목록이 저장되었습니다
 
+Your modpack was not changed.
+내 모드팩은 바뀌지 않았습니다.
+
 Your mods are back as they were
 모드가 원래대로 돌아왔습니다
 
@@ -6858,6 +9222,12 @@ Your name
 Your own link
 내 링크
 
+Your own link is used for {0}.
+{0}에는 내 링크를 씁니다.
+
+Your own modpack was not changed.
+원래 모드팩은 바뀌지 않았습니다.
+
 Your own picture, colours, font and size.
 내 그림, 색, 글꼴, 크기.
 
@@ -6870,8 +9240,17 @@ Your own world stays as it is. The server gets a copy.
 Your PC
 내 PC
 
+Your PC could not be turned off
+PC를 끄지 못함
+
 Your PC goes to sleep after your game
 게임 후 PC가 절전 모드로 들어갑니다
+
+Your PC goes to sleep in {d}
+{d} 뒤 PC가 절전됨
+
+Your PC goes to sleep soon
+곧 PC가 절전됨
 
 Your PC turns off after the downloads
 다운로드 후 PC가 꺼집니다
@@ -6879,8 +9258,17 @@ Your PC turns off after the downloads
 Your PC turns off after your game
 게임 후 PC가 꺼집니다
 
+Your PC turns off in {d}
+{d} 뒤 PC가 꺼짐
+
+Your PC turns off soon
+곧 PC가 꺼짐
+
 Your price
 원하는 가격
+
+Your processor is at {n1}°
+프로세서 온도 {n1}°
 
 Your router
 내 공유기
@@ -6894,17 +9282,50 @@ Your shows from every service in one list. Episodes play on the service itself, 
 Your shows on Netflix and other services in one list.
 Netflix 등 여러 서비스의 시리즈를 한 목록에.
 
+your version
+내 버전
+
+Your video files of {0}
+내 {0} 동영상 파일
+
 Your world as it is
 지금 내 월드
 
 Your year
 나의 한 해
 
+Your {0} in games
+{0} 게임 결산
+
+{0}  ·  {1} × {2}  ·  {3}  ·  no sound
+{0}  ·  {1} × {2}  ·  {3}  ·  소리 없음
+
+{0} (in use)
+{0}(사용 중)
+
+{0} (no permission)
+{0}(권한 없음)
+
 {0} / {1} in the Nether
 네더에서 {0} / {1}
 
+{0} added
+{0} 추가됨
+
+{0} added since, left alone
+그 뒤 추가된 {0}, 그대로 둠
+
+{0} and {n1} more
+{0} 외 {n1}개
+
 {0} are left. Worlds, shaders and backups need room.
 {0} 남음. 월드, 셰이더, 백업에는 공간이 필요합니다.
+
+{0} at the quality it was recorded in
+{0}, 녹화한 화질 그대로
+
+{0} backed up
+{0} 백업됨
 
 {0} can be cleaned
 {0} 정리 가능
@@ -6915,6 +9336,9 @@ Your year
 {0} cannot start because the service is disabled in Windows. The game does not open without it. Its launcher sets it right when it checks the game's files.
 Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임도 열리지 않습니다. 런처가 게임 파일을 검사할 때 고칩니다.
 
+{0} changed
+{0} 바뀜
+
 {0} checked.
 {0} 확인함.
 
@@ -6924,26 +9348,143 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} chunks changed since
 그 뒤로 청크 {0}개 바뀜
 
+{0} copied
+{0} 복사됨
+
+{0} could not be checked: {1}
+{0} 확인 못 함: {1}
+
+{0} could not be checked: {t}
+{0} 확인 못 함: {t}
+
+{0} could not be moved back
+{0} 되돌려 놓지 못함
+
+{0} could not be scanned.
+{0}을(를) 검사하지 못했습니다.
+
+{0} crashed
+{0} 충돌함
+
+{0} Details are in the log.
+{0} 자세한 내용은 로그에 있습니다.
+
+{0} did not arrive the way it was.
+{0}이(가) 원래대로 도착하지 않았습니다.
+
 {0} did not come from a launcher that SleekHub can open.
 {0}은(는) SleekHub가 열 수 있는 런처에서 온 것이 아닙니다.
+
+{0} did not open
+{0} 열리지 않음
+
+{0} did not play
+{0} 재생되지 않음
+
+{0} did not start
+{0} 시작되지 않음
 
 {0} does not exist any more. The game was moved or removed.
 {0}은(는) 이제 없습니다. 게임을 옮겼거나 지웠습니다.
 
+{0} does not have it
+{0}에는 없음
+
+{0} does not work with {1}
+{0}은(는) {1}와(과) 안 맞음
+
+{0} downloads
+다운로드 {0}
+
+{0} finished, {n1} did not.
+{0} 끝남, {n1}개는 못 함.
+
+{0} free, goes into {1}
+{0} 남음, {1}(으)로 감
+
+{0} freed from 1 file.
+파일 1개에서 {0} 확보함.
+
+{0} freed from {n1} files.
+파일 {n1}개에서 {0} 확보함.
+
+{0} freed.
+{0} 확보함.
+
 {0} from the game's folder is running. If you see no window, end it in Task Manager and try again.
 게임 폴더의 {0}이(가) 실행 중입니다. 창이 안 보이면 작업 관리자에서 끝내고 다시 해 보세요.
+
+{0} goes to the Recycle Bin.
+{0}을(를) 휴지통으로 보냅니다.
+
+{0} has been running for {1}
+{0} {1}째 실행 중
+
+{0} has no mods that are turned on.
+{0}에 켜진 모드가 없습니다.
+
+{0} has no version for {1} {2}.
+{0}에 {1} {2}용 버전이 없습니다.
+
+{0} has Sleek Host
+{0}에 Sleek Host가 있음
 
 {0} has {1} now
 {0}: 이제 {1}
 
+{0} holds more than this game.
+{0}에 이 게임 말고도 있습니다.
+
 {0} hours
 {0}시간
+
+{0} in a row at best
+최고 {0} 연속
 
 {0} in {1}. Press See what is different to compare.
 {1}: {0}. 차이 보기를 눌러 비교하세요.
 
+{0} installed
+{0} 설치됨
+
+{0} is almost full
+{0} 거의 참
+
+{0} is back
+{0} 돌아옴
+
+{0} is back where it was
+{0} 원래 자리로 돌아옴
+
 {0} is finished
 {0} 끝냄
+
+{0} is for a different loader
+{0}은(는) 다른 로더용임
+
+{0} is free to keep
+{0} 무료로 소장 가능
+
+{0} is gone
+{0} 이제 없음
+
+{0} is in use
+{0} 사용 중
+
+{0} is keeping the disk busy
+{0}이(가) 디스크를 바쁘게 함
+
+{0} is keeping the graphics card busy
+{0}이(가) 그래픽 카드를 바쁘게 함
+
+{0} is keeping the processor busy
+{0}이(가) 프로세서를 바쁘게 함
+
+{0} is left out
+{0} 제외됨
+
+{0} is moved
+{0} 옮김
 
 {0} is not a complete Windows program. A download that broke off leaves files like this.
 {0}은(는) 온전한 Windows 프로그램이 아닙니다. 끊긴 다운로드가 이런 파일을 남깁니다.
@@ -6951,17 +9492,56 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} is not complete in this file.
 이 파일의 {0}은(는) 온전하지 않습니다.
 
+{0} is not installed
+{0} 설치 안 됨
+
 {0} is not on this PC
 이 PC에 {0}이(가) 없음
 
 {0} is not there. A cancelled update, a clean-up or a security program can cause that.
 {0}이(가) 없습니다. 취소된 업데이트, 정리, 보안 프로그램 때문일 수 있습니다.
 
+{0} is now {1}
+{0}: 이제 {1}
+
 {0} is off the list
 {0} 목록에서 뺌
 
 {0} is on
 {0} 켜짐
+
+{0} is on {1} now
+{0}: 이제 {1}에 있음
+
+{0} is on, version {1}
+{0} 켜짐, 버전 {1}
+
+{0} is ready
+{0} 준비됨
+
+{0} is taken
+{0} 이미 쓰는 중
+
+{0} is there already
+{0} 이미 있음
+
+{0} is there already.
+{0} 이미 있습니다.
+
+{0} is turned off
+{0} 꺼짐
+
+{0} is under Continue
+{0}은(는) 이어 보기에 있음
+
+{0} is under Planned
+{0}은(는) 예정에 있음
+
+{0} is working hard in the background
+{0}이(가) 백그라운드에서 많이 일함
+
+{0} It has {1}, which is fine.
+{0} 지금 {1}, 괜찮습니다.
 
 {0} keys do more than one thing
 키 {0}개가 여러 일을 함
@@ -6981,6 +9561,21 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} left to do in your notes
 메모에 남은 할 일: {0}
 
+{0} left to download, already started
+{0} 더 받아야 함, 시작됨
+
+{0} less than in {1}
+{1}보다 {0} 적음
+
+{0} matched, {n1} failed
+{0} 맞춤, {n1}개 실패
+
+{0} may add it a little later.
+{0}에는 조금 늦게 올라올 수 있습니다.
+
+{0} memory, {n1}% CPU
+메모리 {0}, CPU {n1}%
+
 {0} mods are not known to the sites
 사이트에 없는 모드 {0}개
 
@@ -6990,11 +9585,53 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} mods look abandoned
 방치된 듯한 모드 {0}개
 
+{0} more than in {1}
+{1}보다 {0} 많음
+
+{0} moved
+{0} 옮김
+
 {0} needs something that is not on this PC: {1}.
 {0}에 필요한 것이 이 PC에 없습니다: {1}.
 
+{0} needs {1}
+{0}에 {1} 필요
+
+{0} no longer installed
+{0} 이제 설치 안 됨
+
 {0} no longer lists it on this PC.
 {0} 목록에 더는 없습니다.
+
+{0} no longer lists this item.
+{0}에 이 항목이 이제 없습니다.
+
+{0} of 1 mod are the same
+모드 1개 중 {0} 같음
+
+{0} of {1} achievements
+도전 과제 {0} / {1}
+
+{0} of {1}, {2} left
+{0} / {1}, {2} 남음
+
+{0} of {n1}
+{0} / {n1}
+
+{0} of {n1} mods are ready for {2}
+모드 {n1}개 중 {0} {2} 준비됨
+
+{0} of {n1} mods are the same
+모드 {n1}개 중 {0} 같음
+
+{0} of {n1} watched
+{0} / {n1} 봄
+
+{0} opens on the show.
+{0}이(가) 그 작품에서 열립니다.
+
+{0} opens there from now on.
+이제부터 {0}은(는) 거기서 열립니다.
 
 {0} played
 {0} 플레이
@@ -7005,8 +9642,29 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} played, so you may be through
 {0} 했으니 이미 끝냈을지도 모릅니다
 
+{0} processes
+프로세스 {0}개
+
+{0} read, {1} written
+읽기 {0}, 쓰기 {1}
+
+{0} reads and writes the most, {1}.
+가장 많이 읽고 쓰는 것은 {0}, {1}.
+
+{0} refused the request.
+{0}이(가) 요청을 거절했습니다.
+
+{0} removed
+{0} 제거됨
+
+{0} removed from your list
+{0} 목록에서 뺌
+
 {0} save folders
 세이브 폴더 {0}개
+
+{0} sent an unexpected reply.
+{0}이(가) 예상 밖의 응답을 보냈습니다.
 
 {0} things
 {0}가지
@@ -7023,8 +9681,41 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} ticked, {1}. Uninstall them one by one, so each launcher can ask you.
 {0} 선택, {1}. 런처마다 물어볼 수 있게 하나씩 제거하세요.
 
+{0} took too long to answer.
+{0}의 응답이 너무 늦습니다.
+
+{0} updated, {n1} failed
+{0} 업데이트, {n1}개 실패
+
+{0} uses one of the standard skins.
+{0}은(는) 기본 스킨을 씁니다.
+
+{0} usually runs well with {1}.
+{0}은(는) 보통 {1}(으)로 잘 됩니다.
+
+{0} was not added
+{0} 추가되지 않음
+
+{0} was not changed
+{0} 바뀌지 않음
+
+{0} was not downloaded
+{0} 다운로드되지 않음
+
+{0} was not installed
+{0} 설치되지 않음
+
+{0} was not moved
+{0} 옮겨지지 않음
+
 {0} was not opened
 {0} 열리지 않음
+
+{0} was not removed
+{0} 제거되지 않음
+
+{0} was started meanwhile.
+그사이 {0}이(가) 시작되었습니다.
 
 {0} with {1} you would get back
 {0}, {1} 되찾을 수 있음
@@ -7032,20 +9723,236 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {0} {1} free
 {0} {1} 남음
 
+{0} {1} is out. You have {2}.
+{0} {1}이(가) 나왔습니다. 지금은 {2}.
+
+{0}% of players have it
+플레이어 {0}%가 달성
+
+{0}% off on Steam.
+Steam에서 {0}% 할인.
+
+{0}% on AniList
+AniList {0}%
+
+{0}, episode {n1}
+{0}, {n1}화
+
+{0}, from {1}
+{0}, {1}에서
+
+{0}, server
+{0}, 서버
+
+{0}, the game you are playing,
+지금 하는 {0}
+
+{0}, the last 30 days
+{0}, 지난 30일
+
+{0}, {1} and {n2} more modpacks have it
+{0}, {1} 외 모드팩 {n2}개에 있음
+
+{0}, {1} threads
+{0}, 스레드 {1}개
+
 {0}. Copy it to the new PC, install SleekHub there and open this page.
 {0}. 새 PC로 복사하고 거기에 SleekHub를 설치한 뒤 이 페이지를 여세요.
+
+{0}. Keep one and turn the others off.
+{0}. 하나만 두고 나머지는 끄세요.
+
+{0}. Noticed at {1}
+{0}. {1}에 알게 됨
+
+{0}. Showing the {n} largest
+{0}. 큰 것 {n}개 보는 중
+
+{0}. Tools, Why did it crash? has more.
+{0}. 자세한 것은 도구, 왜 충돌했나요?에 있습니다.
+
+{0}: episode {1}
+{0}: {1}화
+
+{0}: episode {1} is airing
+{0}: {1}화 방영 중
+
+{0}: that was your time for this week
+{0}: 이번 주 시간을 다 씀
 
 {0}: your friend changed the mods
 {0}: 친구가 모드를 바꿈
 
+{0}: {1} is out
+{0}: {1} 나옴
+
+{d} (from {0})
+{d}({0}에서)
+
 {d} free
 {d} 남음
+
+{d} free of {d1}
+{d1} 중 {d} 남음
+
+{d} free, not enough
+{d} 남음, 부족함
+
+{d} free, where it is now
+{d} 남음, 지금 여기 있음
+
+{d} from 1 game
+게임 1개에서 {d}
+
+{d} from {n} games
+게임 {n}개에서 {d}
+
+{d} in 1 game
+게임 1개, {d}
+
+{d} in 1 game, {n} finished.
+게임 1개, {d}, {n}개 끝냄.
+
+{d} in 1 game.
+게임 1개, {d}.
+
+{d} in 1 item
+항목 1개, {d}
 
 {d} in all
 총 {d}
 
+{d} in {n1} games, {n} finished.
+게임 {n1}개, {d}, {n}개 끝냄.
+
+{d} in {n} files
+파일 {n}개, {d}
+
+{d} in {n} games
+게임 {n}개, {d}
+
+{d} in {n} games.
+게임 {n}개, {d}.
+
+{d} in {n} items
+항목 {n}개, {d}
+
+{d} last week
+지난주 {d}
+
+{d} left
+{d} 남음
+
+{d} left out
+{d} 제외
+
+{d} left to download
+{d} 더 받아야 함
+
+{d} less
+{d} 적음
+
+{d} more
+{d} 많음
+
+{d} of {d1}
+{d} / {d1}
+
+{d} of {d1} used
+{d1} 중 {d} 사용
+
+{d} played
+{d} 플레이
+
+{d} since the last look
+지난번 이후 {d}
+
+{d} this week
+이번 주 {d}
+
+{d} to {d1}
+{d} ~ {d1}
+
+{d} to {d1} of {d2}
+{d} ~ {d1} / {d2}
+
+{d} up
+올림 {d}
+
+{d} updated
+{d} 업데이트됨
+
+{d} used
+{d} 사용
+
+{d} video memory
+비디오 메모리 {d}
+
+{d} watched
+{d} 봄
+
+{d}, 1 update ready
+{d}, 업데이트 1개 있음
+
+{d}, {n} failed
+{d}, {n}개 실패
+
+{d}, {n} turned off
+{d}, {n}개 꺼짐
+
+{d}, {n} turned off, 1 update ready
+{d}, {n}개 꺼짐, 업데이트 1개
+
+{d}, {n} turned off, {n1} updates ready
+{d}, {n}개 꺼짐, 업데이트 {n1}개
+
+{d}, {n} updates ready
+{d}, 업데이트 {n}개 있음
+
+{d}, {n}% off
+{d}, {n}% 할인
+
+{n} actions
+동작 {n}개
+
+{n} added
+{n}개 추가됨
+
+{n} added, {n1} no longer installed
+{n}개 추가, {n1}개 이제 없음
+
+{n} apps
+앱 {n}개
+
 {n} apps start with Windows
 앱 {n}개가 Windows와 함께 시작
+
+{n} apps using {1} of memory together.
+앱 {n}개가 메모리 {1}을(를) 함께 쓰는 중.
+
+{n} are for players only and stay out.
+{n}개는 플레이어 전용이라 뺍니다.
+
+{n} are for players only and stays out.
+{n}개는 플레이어 전용이라 뺍니다.
+
+{n} areas
+영역 {n}개
+
+{n} blocks
+블록 {n}개
+
+{n} changes
+변경 {n}개
+
+{n} changes undone
+변경 {n}개 되돌림
+
+{n} clicks
+클릭 {n}번
+
+{n} copies of {1}
+{1} 사본 {n}개
 
 {n} days
 {n}일
@@ -7053,17 +9960,122 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {n} days ago
 {n}일 전
 
+{n} entries
+항목 {n}개
+
+{n} entries, {n1} can be undone
+항목 {n}개, {n1}개 되돌릴 수 있음
+
+{n} Epic manifests
+Epic 매니페스트 {n}개
+
+{n} Epic manifests could not be read.
+Epic 매니페스트 {n}개를 읽지 못했습니다.
+
+{n} episodes
+{n}화
+
+{n} episodes watched
+{n}화 봄
+
+{n} error lines
+오류 {n}줄
+
+{n} error lines, 1 warning
+오류 {n}줄, 경고 1개
+
+{n} error lines, {n1} warnings
+오류 {n}줄, 경고 {n1}개
+
+{n} experience points
+경험치 {n}
+
+{n} failed
+{n}개 실패
+
 {n} files
 파일 {n}개
+
+{n} files looked at
+파일 {n}개 살펴봄
+
+{n} files moved to the Recycle Bin
+파일 {n}개를 휴지통으로 옮김
+
+{n} files not recognised
+알아보지 못한 파일 {n}개
+
+{n} files, {1}
+파일 {n}개, {1}
+
+{n} finished
+{n}개 끝냄
+
+{n} full chests or shulker boxes
+가득 찬 상자나 셜커 상자 {n}개
 
 {n} games
 게임 {n}개
 
+{n} games added
+게임 {n}개 추가됨
+
+{n} games are free to keep
+무료로 소장할 게임 {n}개
+
+{n} games back in the library
+게임 {n}개 라이브러리로 돌아옴
+
+{n} games could not be asked. {1}
+게임 {n}개는 물어보지 못했습니다. {1}
+
+{n} games, list from {1}
+게임 {n}개, 목록 {1}
+
+{n} games, {1} in all.
+게임 {n}개, 모두 {1}.
+
+{n} games, {1} to download
+게임 {n}개, {1} 받아야 함
+
+{n} has no date yet
+{n}개 날짜 미정
+
+{n} hours
+{n}시간
+
 {n} hours ago
 {n}시간 전
 
+{n} in 1 file
+파일 1개에 {n}
+
+{n} in {n1} files
+파일 {n1}개에 {n}
+
+{n} installations
+설치 {n}개
+
+{n} is for players only and stay out.
+{n}개는 플레이어 전용이라 뺍니다.
+
+{n} is for players only and stays out.
+{n}개는 플레이어 전용이라 뺍니다.
+
+{n} it does not have
+상대에게 없는 것 {n}개
+
 {n} items
 항목 {n}개
+
+{n} items finished.
+{n}개 완료.
+
+{n} layers
+{n}층
+
+{n} min ago
+{n}분 전
 
 {n} minutes ago
 {n}분 전
@@ -7071,8 +10083,122 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {n} mods
 모드 {n}개
 
+{n} mods added
+모드 {n}개 추가됨
+
+{n} mods matched
+모드 {n}개 맞춤
+
+{n} mods on
+모드 {n}개 켜짐
+
+{n} mods updated
+모드 {n}개 업데이트됨
+
+{n} mods will be copied.
+모드 {n}개를 복사합니다.
+
+{n} no longer installed
+{n}개 이제 없음
+
+{n} of 1 game
+{n} / 게임 1개
+
+{n} of {n1}
+{n} / {n1}
+
+{n} of {n1} games
+{n} / 게임 {n1}개
+
+{n} of {n1} playing  ·  {2} ms
+{n} / {n1}명 플레이 중  ·  {2} ms
+
+{n} of {n1} watched
+{n} / {n1} 봄
+
+{n} older versions
+이전 버전 {n}개
+
+{n} on TVmaze
+TVmaze {n}
+
+{n} pictures
+그림 {n}개
+
+{n} pins
+고정 {n}개
+
+{n} play sessions
+플레이 {n}회
+
+{n} played
+{n}개 해 봄
+
+{n} players
+{n}명
+
+{n} protected folders
+보호된 폴더 {n}개
+
+{n} ready
+{n}개 준비됨
+
+{n} s ago
+{n}초 전
+
+{n} seasons
+시즌 {n}개
+
 {n} selected
 {n}개 선택됨
+
+{n} selected, up to {0} to free
+{n}개 선택, 최대 {0} 확보
+
+{n} series have a new episode
+새 회차가 있는 시리즈 {n}개
+
+{n} sessions
+{n}회
+
+{n} shared keys
+겹치는 키 {n}개
+
+{n} shared keys that are fine
+겹쳐도 괜찮은 키 {n}개
+
+{n} shared keys that is fine
+겹쳐도 괜찮은 키 {n}개
+
+{n} shows have a new episode
+새 회차가 있는 시리즈 {n}개
+
+{n} stacks
+{n}묶음
+
+{n} stayed.
+{n}개는 그대로임.
+
+{n} Steam games
+Steam 게임 {n}개
+
+{n} suggestions
+제안 {n}개
+
+{n} things
+{0}가지
+
+{n} things worth a look.
+볼 만한 것 {n}가지.
+
+{n} tries
+{n}번
+
+{n} turned off
+{n}개 꺼짐
+
+{n} undone, {n1} not
+{n}개 되돌림, {n1}개 못 함
 
 {n} unknown
 알 수 없음 {n}개
@@ -7080,8 +10206,50 @@ Windows에서 서비스가 꺼져 있어 {0}을(를) 시작할 수 없고 게임
 {n} updates
 업데이트 {n}개
 
+{n} updates for Minecraft {1}.
+Minecraft {1}용 업데이트 {n}개.
+
+{n} updates in 1 installation.
+설치 1개에 업데이트 {n}개.
+
+{n} updates in {n1} installations.
+설치 {n1}개에 업데이트 {n}개.
+
+{n} videos
+동영상 {n}개
+
+{n} videos in the Recycle Bin
+휴지통에 동영상 {n}개
+
+{n} videos selected, {1}
+동영상 {n}개 선택, {1}
+
+{n} videos, {1} in {2}
+{2}에 동영상 {n}개, {1}
+
+{n} warnings
+경고 {n}개
+
+{n} weeks
+{n}주
+
+{n}% in use right now.
+지금 {n}% 사용 중.
+
 {n}% of the processor and {d} of memory right now.
 지금 프로세서 {n}%와 메모리 {d} 사용 중.
+
+{n}% of the processor right now.
+지금 프로세서 {n}%.
+
+{n}% off the middle. That is normal.
+가운데서 {n}% 벗어남. 정상입니다.
+
+{n}:{n1} long
+길이 {n}:{n1}
+
+“{0}” is missing
+“{0}”이(가) 없음
 
 •  An invite holds your internet address, as every direct connection must. Send it only to people you trust. It stays valid until you choose New invite.
 •  초대에는 내 인터넷 주소가 들어 있습니다. 직접 연결에는 꼭 필요합니다. 믿는 사람에게만 보내세요. New invite를 누를 때까지 유효합니다.
