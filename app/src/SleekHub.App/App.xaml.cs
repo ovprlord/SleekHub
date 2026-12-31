@@ -25,7 +25,7 @@ public partial class App : Application
     private TrayIcon? _tray;
     private Hotkeys? _keys;
     private ControllerInput? _pad;
-    private Mutex? _single;
+    private Mutex? _single, _alsoPortable;
     private readonly CancellationTokenSource _stop = new();
     private static string InstanceName => "SleekHub-" + (WindowsIdentity.GetCurrent().User?.Value ?? "user");
 
@@ -49,9 +49,23 @@ public partial class App : Application
         if (after >= 0 && after + 1 < e.Args.Length && int.TryParse(e.Args[after + 1], out var pid))
             try { using var p = System.Diagnostics.Process.GetProcessById(pid); p.WaitForExit(60_000); }
             catch (Exception ex) when (ex is ArgumentException or InvalidOperationException or System.ComponentModel.Win32Exception) { } // it is gone already
+        AppServices.PortableData = data is null ? Portable.DataFor(Environment.ProcessPath) : null;
         if (data is null)
         {
-            _single = new Mutex(true, InstanceName, out var first);
+            var name = InstanceName;
+            if (AppServices.PortableData is not null)
+            {
+                Words.Use("");
+                _alsoPortable = new Mutex(true, name + "-portable", out var firstHere);
+                if (!firstHere) { SignalFirst(PlayArg(e.Args)); Shutdown(0); return; }
+            }
+            _single = new Mutex(true, name, out var first);
+            if (!first && AppServices.PortableData is not null)
+            {
+                MessageBox.Show(Words.Say("Another SleekHub is open on this PC.\n\nRight-click its icon next to the clock, choose Quit, and start this one again."), "SleekHub", MessageBoxButton.OK, MessageBoxImage.Information);
+                Shutdown(0);
+                return;
+            }
             if (!first) { SignalFirst(PlayArg(e.Args)); Shutdown(0); return; }
             // The same program under its old name would write to the same data.
             if (Mutex.TryOpenExisting(OwnFolder.Before + InstanceName[OwnFolder.Name.Length..], out var old))
@@ -63,7 +77,11 @@ public partial class App : Application
             }
         }
         Words.Use(""); // until the settings are read
-        try { _s = new AppServices(data); }
+        try
+        {
+            if (AppServices.PortableData is { } p) Portable.Arrive(p, AppServices.ThisPc);
+            _s = new AppServices(data ?? AppServices.PortableData);
+        }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or Microsoft.Data.Sqlite.SqliteException)
         {
             MessageBox.Show(Words.Say($"SleekHub could not open its data folder, so it cannot start.\n\n{ex.Message}"), "SleekHub", MessageBoxButton.OK, MessageBoxImage.Error);
@@ -71,7 +89,7 @@ public partial class App : Application
             return;
         }
         HookErrors();
-        if (data is null) try { AppServices.MoveStartEntry(); } catch (Exception ex) when (SafeIo.IsExpected(ex)) { _s.Log.Error("Start with Windows", ex); }
+        if (data is null && AppServices.PortableData is null) try { AppServices.MoveStartEntry(); } catch (Exception ex) when (SafeIo.IsExpected(ex)) { _s.Log.Error("Start with Windows", ex); }
         _s.Log.Info($"SleekHub {AppServices.Version} starting");
         ImageLoader.Http = _s.Http;
         ImageLoader.KeepFolder = Path.Combine(_s.DataDir, "pictures");

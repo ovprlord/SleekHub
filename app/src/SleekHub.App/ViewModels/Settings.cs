@@ -2,6 +2,7 @@ using System.IO;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using Microsoft.Win32;
+using SleekHub.App.Controls;
 using SleekHub.App.Services;
 using SleekHub.Core;
 using SleekHub.Core.Data;
@@ -253,6 +254,24 @@ public sealed partial class SettingsViewModel : PageViewModel
         var n = S.Games.RestoreHidden();
         S.Library.Reload();
         S.Toasts.Show(n == 0 ? "No removed games" : $"{Format.Count(n, "game")} back in the library", null, ToastKind.Success);
+    }
+    public bool IsPortable => AppServices.PortableData is not null;
+    /// <summary>A copy built from source is many files, so it cannot be taken along as one.</summary>
+    public bool CanTake => Environment.ProcessPath is { } exe && !File.Exists(Path.ChangeExtension(exe, ".dll"));
+    [RelayCommand]
+    private async Task TakeAlong()
+    {
+        var d = new OpenFolderDialog { Title = Words.Say("Choose your USB stick or a folder") };
+        if (d.ShowDialog() != true) return;
+        Moving = true;
+        try
+        {
+            var note = Words.Say("As long as this file is here, SleekHub keeps its data in the folder beside it.");
+            var to = await Task.Run(() => Portable.Make(Environment.ProcessPath!, d.FolderName, S.Database, S.DataDir, note));
+            S.Toasts.Show("SleekHub is on your stick", to, ToastKind.Success);
+        }
+        catch (Exception e) when (SafeIo.IsExpected(e) || e is Microsoft.Data.Sqlite.SqliteException) { S.Toasts.Error("SleekHub was not copied", e); }
+        finally { Moving = false; }
     }
     [RelayCommand] private void OpenData() => Shell.Actions.Try(() => Platform.Shell.OpenFolder(S.DataDir), "The folder did not open");
     [RelayCommand] private void OpenLog() => Shell.Actions.Try(() => Platform.Shell.ShowInExplorer(S.Log.FilePath), "The log did not open");

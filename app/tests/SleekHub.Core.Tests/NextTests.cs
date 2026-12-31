@@ -228,3 +228,68 @@ public sealed class NextTests : IDisposable
         Assert.Empty(p.Read(S(0x2000), 6000));
     }
 }
+
+public class PortableTests
+{
+    [Fact]
+    public void A_stick_keeps_what_belongs_to_each_pc_apart()
+    {
+        using var s = new Sandbox();
+        var home = Path.Combine(s.Root, "home");
+        var db = new Database(Path.Combine(home, "sleekhub.db"));
+        var games = new GameStore(db);
+        var cover = Path.Combine(home, "covers", "custom-1.png");
+        Directory.CreateDirectory(Path.GetDirectoryName(cover)!);
+        File.WriteAllText(cover, "picture");
+        var id = games.AddManual("Mine", new LaunchSpec(LaunchKind.Executable, "/a.exe"), null, []);
+        games.SetCover(id, cover);
+        void Change(Database d, string t) { using var c = d.Open(); Database.Exec(c, "INSERT INTO changes(created_utc,title,description,category,risk,status,updated_utc) VALUES('x',$t,'','','','','x')", null, ("$t", t)); }
+        string Changes(Database d) { using var c = d.Open(); return Database.Scalar(c, "SELECT group_concat(title) FROM changes") as string ?? ""; }
+        Change(db, "home pc");
+        new SettingsStore(db).Update(x => { x.StartPage = "Library"; x.PrismPath = "/home/prism"; });
+
+        var exe = Path.Combine(s.Root, "SleekHub.exe");
+        File.WriteAllText(exe, "program");
+        Assert.Null(Portable.DataFor(exe));
+        var e = Directory.CreateDirectory(Path.Combine(s.Root, "E")).FullName;
+        var to = Portable.Make(exe, e, db, home, "note");
+        Assert.Throws<IOException>(() => Portable.Make(exe, e, db, home, "note"));
+        Assert.Equal("home pc", Changes(db));
+        var data = Portable.DataFor(Path.Combine(to, "SleekHub.exe"))!;
+        Assert.Equal(Path.Combine(to, "SleekHub data"), data);
+
+        Database Plug(string pc) { Portable.Arrive(data, pc); return new Database(Path.Combine(data, "sleekhub.db")); }
+        var a = Plug("A");
+        Assert.Equal("", Changes(a));
+        Assert.Equal("picture", File.ReadAllText(new GameStore(a).All().Single().CoverPath!));
+        Assert.StartsWith(data, new GameStore(a).All().Single().CoverPath);
+        Assert.Equal("Library", new SettingsStore(a).Current.StartPage);
+        Change(a, "on A");
+        new SettingsStore(a).Update(x => { x.CurseForgeKeyProtected = "key of A"; x.PrismPath = "/a/prism"; });
+
+        var b = Plug("B");
+        Assert.Equal("", Changes(b));
+        Assert.Null(new SettingsStore(b).Current.CurseForgeKeyProtected);
+        Assert.Null(new SettingsStore(b).Current.PrismPath);
+        Change(b, "on B");
+        new SettingsStore(b).Update(x => x.StartPage = "Home");
+        new GameStore(b).AddManual("Added on B", new LaunchSpec(LaunchKind.Executable, "/b.exe"), null, []);
+        Assert.Equal("on B", Changes(Plug("B")));
+
+        // Back at A, and the stick has another letter now.
+        Microsoft.Data.Sqlite.SqliteConnection.ClearAllPools();
+        Directory.Move(e, Path.Combine(s.Root, "F"));
+        data = Path.Combine(s.Root, "F", "SleekHub", "SleekHub data");
+        a = Plug("A");
+        Assert.Equal("on A", Changes(a));
+        Assert.Equal(("Home", "key of A", "/a/prism"), (new SettingsStore(a).Current.StartPage, new SettingsStore(a).Current.CurseForgeKeyProtected, new SettingsStore(a).Current.PrismPath));
+        Assert.Equal(["Added on B", "Mine"], new GameStore(a).All().Select(g => g.Title).Order());
+        Assert.Equal("picture", File.ReadAllText(new GameStore(a).All().Single(g => g.Title == "Mine").CoverPath!));
+        Assert.Equal("on B", Changes(Plug("B")));
+
+        // A backup made on the stick says nothing about the PCs it was in.
+        var file = Path.Combine(s.Root, "b.sleekhub");
+        new DataBackup(new Database(Path.Combine(data, "sleekhub.db"))).Save(file);
+        Assert.DoesNotContain("portable-pc", System.Text.Encoding.UTF8.GetString(File.ReadAllBytes(file)));
+    }
+}

@@ -744,6 +744,9 @@ Outro programa pode ter mudado o atalho salvo, então ele não foi devolvido. El
 Another program or server already uses this port. Stop it, or pick another port.
 Outro programa ou servidor já usa esta porta. Pare-o ou escolha outra porta.
 
+Another SleekHub is open on this PC.\n\nRight-click its icon next to the clock, choose Quit, and start this one again.
+Outro SleekHub está aberto neste PC.\n\nClique com o botão direito no ícone dele ao lado do relógio, escolha Sair e abra este de novo.
+
 Any sale
 Qualquer promoção
 
@@ -797,6 +800,9 @@ Aplicativos que vieram com o Windows. A Store, o Defender, drivers e componentes
 
 Armor, Tools, and Weapons
 Armaduras, ferramentas e armas
+
+As long as this file is here, SleekHub keeps its data in the folder beside it.
+Enquanto este arquivo estiver aqui, o SleekHub guarda os dados na pasta ao lado.
 
 Asked to close…
 Pedido para fechar enviado…
@@ -1251,6 +1257,9 @@ Escolha o serviço na página da série. O SleekHub lembra dele.
 Choose which GPU each game uses and turn on optimisations for windowed games.
 Escolha qual GPU cada jogo usa e ligue as otimizações para jogos em janela.
 
+Choose your USB stick or a folder
+Escolha seu pen drive ou uma pasta
+
 Cinematic camera
 Câmera cinematográfica
 
@@ -1496,6 +1505,9 @@ Copiar os comandos
 
 Copy to
 Copiar para
+
+Copy to a stick
+Copiar para pen drive
 
 Copy to another instance
 Copiar para outra instância
@@ -5292,6 +5304,9 @@ Colocar o Sleek Host em todos os modpacks
 Put the controller down so nothing touches the sticks, then start the check. The dashed ring is what most games ignore.
 Largue o controle para que nada toque os analógicos e inicie a verificação. O anel tracejado é o que a maioria dos jogos ignora.
 
+Puts SleekHub with your library and settings on a USB stick, to use on any PC with Windows 11. What it changes on a PC can only be undone on that PC, so each one has its own history.
+Coloca o SleekHub com sua biblioteca e configurações em um pen drive, para usar em qualquer PC com Windows 11. O que ele muda em um PC só pode ser desfeito naquele PC, então cada um tem seu próprio histórico.
+
 Quarter-finals
 Quartas de final
 
@@ -6243,6 +6258,9 @@ O SleekHub está procurando o mod com defeito e precisa que os mods fiquem como 
 SleekHub is now version {0}
 O SleekHub agora está na versão {0}
 
+SleekHub is on your stick
+O SleekHub está no seu pen drive
+
 SleekHub is still counting its playtime.
 O SleekHub ainda está contando o tempo de jogo.
 
@@ -6297,6 +6315,9 @@ Vídeo do SleekHub
 SleekHub was interrupted before this finished.
 O SleekHub foi interrompido antes de isto terminar.
 
+SleekHub was not copied
+O SleekHub não foi copiado
+
 SleekHub was not updated
 O SleekHub não foi atualizado
 
@@ -6311,6 +6332,9 @@ O SleekHub grava {0} na pasta cfg do jogo, o lugar que a Valve fez para os arqui
 
 SleekHub {0} is available
 O SleekHub {0} está disponível
+
+SleekHub's data on this stick is damaged.
+Os dados do SleekHub neste pen drive estão danificados.
 
 Sleep
 Suspender
@@ -6719,6 +6743,9 @@ Faça uma com F12 em jogos da Steam, F2 no Minecraft ou Win + Alt + Print Screen
 
 Take screenshot
 Fazer captura de tela
+
+Take SleekHub along
+Levar o SleekHub com você
 
 Takes about ten seconds. Close games and browsers first, both times, or you compare those instead. A few minutes after a restart is the fairest moment.
 Leva uns dez segundos. Feche jogos e navegadores antes, nas duas vezes, senão são eles que você compara. Alguns minutos depois de reiniciar é o momento mais justo.
@@ -7497,6 +7524,9 @@ Tema
 Themed
 Temático
 
+There already is something called SleekHub in {0}. Choose another folder.
+Já existe algo chamado SleekHub em {0}. Escolha outra pasta.
+
 There are no mods to check
 Não há mods para verificar
 
@@ -7613,6 +7643,9 @@ Esta cópia está vazia ou sumiu.
 
 This copy is gone.
 Esta cópia sumiu.
+
+This copy runs from a stick. Its data is in the folder beside it.
+Esta cópia roda de um pen drive. Os dados estão na pasta ao lado.
 
 This copy was built from source, so it cannot update itself.
 Esta cópia foi compilada do código, então não pode se atualizar.
@@ -9171,6 +9204,9 @@ Backup de {0} feito
 {0} is keeping the processor busy
 {0} está ocupando o processador
 
+{0} is left from an earlier try. Remove it first.
+{0} sobrou de uma tentativa anterior. Remova primeiro.
+
 {0} is left out
 {0} fica de fora
 
@@ -10013,4 +10049,7 @@ Falta “{0}”
 
 •  Phone hotspots and some providers block direct connections. Sleek Host warns you then, and there is no way around it without a server.
 •  Internet de celular e alguns provedores bloqueiam conexões diretas. O Sleek Host avisa, e não há como contornar sem um servidor.
+
+•  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer.
+•  Mods de chat de voz, como o Simple Voice Chat, também funcionam. Para amigos que entram com convite, os dois precisam do Sleek Host 1.1 ou mais novo.
 

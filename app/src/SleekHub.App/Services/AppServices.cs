@@ -79,6 +79,19 @@ public sealed class AppServices : IAsyncDisposable
 
     public static string Version { get; } = (Assembly.GetExecutingAssembly().GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion ?? "0").Split('+')[0];
 
+    /// <summary>The data folder beside the program when it runs from a USB stick, otherwise null.</summary>
+    public static string? PortableData { get; set; }
+    /// <summary>Tells this PC and Windows account apart from others, without saying which it is.</summary>
+    public static string ThisPc
+    {
+        get
+        {
+            using var k = Registry.LocalMachine.OpenSubKey(@"SOFTWARE\Microsoft\Cryptography");
+            var s = $"{k?.GetValue("MachineGuid") as string ?? Environment.MachineName}|{System.Security.Principal.WindowsIdentity.GetCurrent().User?.Value}|SleekHub";
+            return Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(s)))[..32];
+        }
+    }
+
     public AppServices(string? dataDir = null, KnownPaths? paths = null)
     {
         Paths = paths ?? KnownPaths.FromSystem();

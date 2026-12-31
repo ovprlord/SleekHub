@@ -31,6 +31,7 @@
           <c:Words Style="{StaticResource T.Body}" Text="•  Everybody needs the same Minecraft version and usually the same mods. Match a friend, under Tools, compares them for you."/>
           <c:Words Style="{StaticResource T.Body}" Margin="0,6,0,0" Text="•  Friends can play as long as your world is open. For a world that is always there, use the Server maker."/>
           <c:Words Style="{StaticResource T.Body}" Margin="0,6,0,0" Text="•  An invite holds your internet address, as every direct connection must. Send it only to people you trust. Each invite is new."/>
-          <c:Words Style="{StaticResource T.Body}" Margin="0,6,0,0" Text="•  Phone hotspots and some providers block direct connections. Sleek Host warns you then, and there is no way around it without a server."/></StackPanel></Border>
+          <c:Words Style="{StaticResource T.Body}" Margin="0,6,0,0" Text="•  Phone hotspots and some providers block direct connections. Sleek Host warns you then, and there is no way around it without a server."/>
+          <c:Words Style="{StaticResource T.Body}" Margin="0,6,0,0" Text="•  Voice chat mods such as Simple Voice Chat work too. For friends who join with an invite, both of you need Sleek Host 1.1 or newer."/></StackPanel></Border>
       </StackPanel></c:PageFrame></DataTemplate>
 </ResourceDictionary>

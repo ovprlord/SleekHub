@@ -41,7 +41,8 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Cleanup Center | Temporary files, Recycle Bin, a map of your drive, large files, duplicate files, installed games by size |
 | Restore Center | Everything SleekHub changed, with undo |
 | Everywhere | Ctrl+K finds any game, pin, page or action. A shortcut of your choice can open the same search from any app. Right-click the taskbar icon for recent games. Optional reminders for breaks, heat and low disk space. Backup of SleekHub's own data to one file |
-| More tools | Turn the PC off later, carry mouse sensitivity to another game, a reaction test, a Minecraft calculator, and fair teams with a tournament bracket |
+| More tools | Turn the PC off later, carry mouse sensitivity to another game, a reaction test, a Minecraft calculator, and random teams with a tournament bracket |
+| Take it along | Settings, Updates and data, Copy to a stick puts SleekHub with your library and settings on a USB stick. With a `portable.txt` beside the program, its data stays in the folder beside it. Changes to Windows are remembered for each PC apart, so nothing from one PC is ever undone on another |
 | Languages | English, Portuguese (Brazil) and Spanish in full. Partly in Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean |
 
 ## Every kind of change it can make to Windows

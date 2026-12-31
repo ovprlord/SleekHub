@@ -13,7 +13,7 @@ public sealed class DataBackup(Database db)
     private static readonly string[] Tables = ["games", "sessions", "game_categories", "profiles", "pins", "mod_sets", "game_saves", "play_limits", "pictures_liked",
         "wishlist", "game_status", "crosshairs", "anime", "anime_spots", "series"]; // parents before children
     /// <summary>Describes this one PC, so it is neither written to the file nor replaced by one.</summary>
-    private static readonly string[] OfThisPc = ["changes", "measurements", "pc_state", "pc_log", "drive_log"];
+    internal static readonly string[] OfThisPc = ["changes", "measurements", "pc_state", "pc_log", "drive_log"];
     /// <summary>Every table must be in one of the two lists; a test holds new ones to it.</summary>
     public static IEnumerable<string> Known => [.. Tables, .. OfThisPc, "settings"];
     private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore)];
@@ -28,6 +28,7 @@ public sealed class DataBackup(Database db)
             using (var c = OpenPlain(tmp))
             {
                 foreach (var t in OfThisPc) Database.Exec(c, $"DELETE FROM {t}");
+                Database.Exec(c, "DELETE FROM settings WHERE key LIKE 'portable-%'");
                 if (Database.Scalar(c, "SELECT value FROM settings WHERE key='app'") is string s) Database.Exec(c, "UPDATE settings SET value=$v WHERE key='app'", null, ("$v", Merge(s, null)));
                 Database.Exec(c, "VACUUM;"); // so what was removed is not left behind in unused pages
             }
@@ -67,13 +68,13 @@ public sealed class DataBackup(Database db)
     });
 
     /// <summary>The first settings, with what belongs to this PC taken from the second or left out.</summary>
-    private static string Merge(string settings, string? here)
+    internal static string Merge(string settings, string? here, string[]? keep = null)
     {
         try
         {
             if (JsonNode.Parse(settings) is not JsonObject o) return "{}";
             var h = here is null ? null : JsonNode.Parse(here) as JsonObject;
-            foreach (var k in StaysHere) { o.Remove(k); if (h?[k] is { } v) o[k] = v.DeepClone(); }
+            foreach (var k in keep ?? StaysHere) { o.Remove(k); if (h?[k] is { } v) o[k] = v.DeepClone(); }
             return o.ToJsonString();
         }
         catch (JsonException) { return here ?? "{}"; }

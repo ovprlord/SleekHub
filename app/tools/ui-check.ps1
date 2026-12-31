@@ -246,6 +246,15 @@ if ($env:CI) {
     Start-Sleep 2; Stop-Process -Id $one.Id
     $appLog = Get-Content "$env:LOCALAPPDATA\SleekHub\logs\sleekhub.log"
     if (-not ($appLog -match 'Asked to play game 999999')) { $failed += 'play request did not arrive' } else { 'HAND-OVER ok' }
+    # From a USB stick: the data stays beside the program, and it does not open next to another SleekHub.
+    $stick = New-Item -ItemType Directory -Force "$env:TEMP\stick"; $before = (Get-ChildItem "$env:LOCALAPPDATA\SleekHub" -Recurse -File | Measure-Object LastWriteTimeUtc -Maximum).Maximum
+    Copy-Item (Resolve-Path $Exe) "$stick\SleekHub.exe"; 'x' | Set-Content "$stick\portable.txt"
+    $p1 = Start-Process "$stick\SleekHub.exe" -PassThru; Start-Sleep 12
+    $p2 = Start-Process "$stick\SleekHub.exe" -PassThru
+    if (-not $p2.WaitForExit(10000)) { $failed += 'second copy on the stick'; Stop-Process -Id $p2.Id }
+    if ($p1.HasExited) { $failed += 'stick closed' } else { Stop-Process -Id $p1.Id; $p1.WaitForExit() }
+    if (-not (Test-Path "$stick\SleekHub data\sleekhub.db")) { $failed += 'data on the stick' }
+    elseif ((Get-ChildItem "$env:LOCALAPPDATA\SleekHub" -Recurse -File | Measure-Object LastWriteTimeUtc -Maximum).Maximum -ne $before) { $failed += 'the stick wrote to this PC' } else { "STICK ok $((Get-ChildItem "$stick\SleekHub data" -Name) -join ' ')" }
     $appLog | Select-String 'Taskbar list' | ForEach-Object { $failed += 'taskbar list'; "$_" }
 }
 if ($failed) { throw "Failed: $($failed -join ', ')" }
