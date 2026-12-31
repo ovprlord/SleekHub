@@ -39,6 +39,9 @@ A friend invited you
 A key is saved
 已保存密钥
 
+A reasonable number.
+数量合理。
+
 About
 关于
 
@@ -90,6 +93,9 @@ Add key
 Add what is missing
 添加缺少的内容
 
+Added
+已添加
+
 Address
 地址
 
@@ -102,6 +108,9 @@ Airing
 All
 全部
 
+All categories
+所有分类
+
 All games together
 所有游戏合计
 
@@ -110,6 +119,9 @@ All measurements
 
 All pictures
 所有图片
+
+All platforms
+所有平台
 
 Anime page
 动漫页面
@@ -167,6 +179,9 @@ Both
 
 Break reminder
 休息提醒
+
+Brings SleekHub forward, ready to type a game.
+把 SleekHub 移到最前,可直接输入游戏。
 
 Browse
 浏览
@@ -248,6 +263,9 @@ Clear
 
 Clear filters
 清除筛选
+
+Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
+点击方框并按下按键。Backspace 可关闭。在 SleekHub 中,Ctrl+K 始终用于搜索。
 
 Clicks
 点击
@@ -381,6 +399,9 @@ Drive health
 Duplicates
 重复文件
 
+Each one uses memory from the moment you sign in.
+每个应用从你登录起就占用内存。
+
 Earlier
 更早
 
@@ -426,6 +447,9 @@ Every second
 Everything
 全部
 
+Everything checked looks fine.
+检查过的一切都正常。
+
 Experience
 经验
 
@@ -437,6 +461,9 @@ Favourite
 
 Favourites
 收藏
+
+Files nothing needs any more.
+不再需要的文件。
 
 Find
 查找
@@ -576,6 +603,9 @@ Graphics
 Graphics driver
 显卡驱动
 
+Handy extras for your games, Minecraft and this PC.
+适合你的游戏、Minecraft 和这台电脑的实用工具。
+
 Heat warning
 过热警告
 
@@ -708,6 +738,9 @@ Length
 Less time
 减少时间
 
+Less while minimised or hidden.
+最小化或隐藏时更少。
+
 Library
 游戏库
 
@@ -719,6 +752,9 @@ Line
 
 Linked portals
 相连的传送门
+
+Little to clean up
+没什么可清理的
 
 Load more
 加载更多
@@ -753,6 +789,9 @@ Look now
 Low disk space
 磁盘空间不足
 
+Low risk
+低风险
+
 Made from
 来源
 
@@ -785,6 +824,9 @@ Measure this moment
 
 Measure your PC, optimize, and see what it really did.
 测量电脑,优化,再看真正的效果。
+
+Measuring…
+正在测量…
 
 Memory
 内存
@@ -869,6 +911,9 @@ Name
 
 Name (optional)
 名称 (可选)
+
+Names of mods, games and web pages stay as their authors wrote them.
+模组、游戏和网页的名称保持作者所写的样子。
 
 Names the program that holds your PC up.
 找出拖慢电脑的程序。
@@ -999,6 +1044,9 @@ Nothing recorded in this time
 Nothing recorded this year yet
 今年还没有记录
 
+Nothing selected
+未选择任何内容
+
 Nothing starts with Windows.
 没有随 Windows 启动的程序。
 
@@ -1040,6 +1088,9 @@ Open
 
 Open a friend's list
 打开朋友的列表
+
+Open Cleanup
+打开清理
 
 Open folder
 打开文件夹
@@ -1112,6 +1163,9 @@ Opens when you sign in
 
 Optional pages
 可选页面
+
+Optional services
+可选服务
 
 Overview
 概览
@@ -1212,6 +1266,9 @@ Practice
 Press F2 in Minecraft to take one.
 在 Minecraft 中按 F2 截图。
 
+Press the keys
+请按下按键
+
 Previous
 上一个
 
@@ -1247,6 +1304,9 @@ Read it
 
 Read what is new before you update.
 更新前先看看有什么新内容。
+
+Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
+读取传感器的次数减半,关闭动画,内存中保留更少图片,隐藏时更早休息。
 
 Ready to play
 可以开始玩
@@ -1319,6 +1379,9 @@ Restore as new world
 
 Restore Center
 还原中心
+
+Review
+查看
 
 Review and apply
 查看并应用
@@ -1476,6 +1539,9 @@ Session summaries
 Set a limit
 设置限制
 
+Set these in Windows
+在 Windows 中设置
+
 Set up a game
 设置游戏
 
@@ -1557,6 +1623,9 @@ SleekHub 更新
 Sleep
 睡眠
 
+Some trade-offs
+有一些缺点
+
 Something went wrong
 出了点问题
 
@@ -1635,6 +1704,12 @@ Tell me about new episodes
 Tell me about sales
 有折扣时通知我
 
+Temporary files
+临时文件
+
+Temporary files and the Recycle Bin.
+临时文件和回收站。
+
 Test again
 再次测试
 
@@ -1691,6 +1766,9 @@ Turn off later
 
 Turn this mod on or off
 打开或关闭此模组
+
+Turns off page and hover animations.
+关闭页面和悬停动画。
 
 Twice a second
 每秒两次
@@ -1911,11 +1989,17 @@ Netflix 等服务上的剧集集中在一个列表里。
 Your year
 你的一年
 
+{0} can be cleaned
+可清理 {0}
+
 {d} free
 剩余 {d}
 
 {d} in all
 共 {d}
+
+{n} apps start with Windows
+{n} 个应用随 Windows 启动
 
 {n} days
 {n} 天
@@ -1946,4 +2030,7 @@ Your year
 
 {n} updates
 {n} 个更新
+
+{n}% of the processor and {d} of memory right now.
+当前占用处理器 {n}%,内存 {d}。
 

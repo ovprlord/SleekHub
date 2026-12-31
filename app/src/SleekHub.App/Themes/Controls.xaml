@@ -142,6 +142,14 @@
         <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsMouseOver" Value="True"/><Condition Property="IsChecked" Value="False"/></MultiTrigger.Conditions><Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource Accent}"/></MultiTrigger>
         <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.4"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
   </Style>
+  <Style TargetType="RadioButton">
+    <Setter Property="FontFamily" Value="{StaticResource Font}"/><Setter Property="FontSize" Value="13.5"/><Setter Property="Foreground" Value="{DynamicResource Text}"/><Setter Property="Cursor" Value="Hand"/><Setter Property="FocusVisualStyle" Value="{StaticResource FocusRing}"/>
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="RadioButton">
+      <DockPanel Background="Transparent"><Border x:Name="Ring" Width="20" Height="20" CornerRadius="10" BorderThickness="1.5" BorderBrush="{DynamicResource BorderStrong}" Background="{DynamicResource Raised}" VerticalAlignment="Center"><Ellipse x:Name="Dot" Width="9" Height="9" Fill="{DynamicResource Accent}" Visibility="Collapsed"/></Border>
+        <ContentPresenter Margin="10,0,0,0" VerticalAlignment="Center"/></DockPanel>
+      <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Ring" Property="BorderBrush" Value="{DynamicResource Accent}"/></Trigger><Trigger Property="IsChecked" Value="True"><Setter TargetName="Ring" Property="BorderBrush" Value="{DynamicResource Accent}"/><Setter TargetName="Dot" Property="Visibility" Value="Visible"/></Trigger>
+        <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.4"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
   <Style TargetType="CheckBox" x:Key="Switch" BasedOn="{StaticResource {x:Type CheckBox}}">
     <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="CheckBox">
       <DockPanel Background="Transparent"><Border x:Name="Track" Width="40" Height="22" CornerRadius="11" Background="{DynamicResource BorderStrong}" DockPanel.Dock="Right" VerticalAlignment="Center"><Ellipse x:Name="Knob" Width="16" Height="16" Fill="{DynamicResource Text}" HorizontalAlignment="Left" Margin="3,0"/></Border>

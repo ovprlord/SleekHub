@@ -39,6 +39,9 @@ Ti ha invitato un amico
 A key is saved
 Una chiave è salvata
 
+A reasonable number.
+Un numero ragionevole.
+
 About
 Informazioni
 
@@ -90,6 +93,9 @@ Aggiungi chiave
 Add what is missing
 Aggiungi ciò che manca
 
+Added
+Aggiunto
+
 Address
 Indirizzo
 
@@ -102,6 +108,9 @@ In onda
 All
 Tutti
 
+All categories
+Tutte le categorie
+
 All games together
 Tutti i giochi insieme
 
@@ -110,6 +119,9 @@ Tutte le misure
 
 All pictures
 Tutte le immagini
+
+All platforms
+Tutte le piattaforme
 
 Anime page
 Pagina Anime
@@ -167,6 +179,9 @@ Entrambi
 
 Break reminder
 Promemoria pausa
+
+Brings SleekHub forward, ready to type a game.
+Porta SleekHub in primo piano, pronto per scrivere un gioco.
 
 Browse
 Sfoglia
@@ -248,6 +263,9 @@ Cancella
 
 Clear filters
 Cancella filtri
+
+Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
+Fai clic nel campo e premi i tasti. Backspace la disattiva. In SleekHub, Ctrl+K cerca sempre.
 
 Clicks
 Clic
@@ -381,6 +399,9 @@ Stato dei dischi
 Duplicates
 Duplicati
 
+Each one uses memory from the moment you sign in.
+Ognuna usa memoria da quando accedi.
+
 Earlier
 Prima
 
@@ -426,6 +447,9 @@ Ogni secondo
 Everything
 Tutto
 
+Everything checked looks fine.
+Tutto ciò che è stato controllato va bene.
+
 Experience
 Esperienza
 
@@ -437,6 +461,9 @@ Preferito
 
 Favourites
 Preferiti
+
+Files nothing needs any more.
+File che non servono più a niente.
 
 Find
 Trova
@@ -576,6 +603,9 @@ Grafica
 Graphics driver
 Driver grafico
 
+Handy extras for your games, Minecraft and this PC.
+Cose utili per i tuoi giochi, Minecraft e questo PC.
+
 Heat warning
 Avviso di calore
 
@@ -708,6 +738,9 @@ Lunghezza
 Less time
 Meno tempo
 
+Less while minimised or hidden.
+Meno quando è ridotto a icona o nascosto.
+
 Library
 Libreria
 
@@ -719,6 +752,9 @@ Riga
 
 Linked portals
 Portali collegati
+
+Little to clean up
+Poco da pulire
 
 Load more
 Carica altro
@@ -753,6 +789,9 @@ Guarda ora
 Low disk space
 Poco spazio su disco
 
+Low risk
+Rischio basso
+
 Made from
 Basato su
 
@@ -785,6 +824,9 @@ Misura questo momento
 
 Measure your PC, optimize, and see what it really did.
 Misura il PC, ottimizza e guarda il risultato vero.
+
+Measuring…
+Misurazione…
 
 Memory
 Memoria
@@ -869,6 +911,9 @@ Nome
 
 Name (optional)
 Nome (facoltativo)
+
+Names of mods, games and web pages stay as their authors wrote them.
+I nomi di mod, giochi e pagine web restano come li hanno scritti gli autori.
 
 Names the program that holds your PC up.
 Dice quale programma rallenta il PC.
@@ -999,6 +1044,9 @@ Niente registrato in questo periodo
 Nothing recorded this year yet
 Quest'anno ancora niente registrato
 
+Nothing selected
+Niente selezionato
+
 Nothing starts with Windows.
 Niente si avvia con Windows.
 
@@ -1040,6 +1088,9 @@ Apri
 
 Open a friend's list
 Apri l'elenco di un amico
+
+Open Cleanup
+Apri pulizia
 
 Open folder
 Apri cartella
@@ -1112,6 +1163,9 @@ Si apre all'accesso
 
 Optional pages
 Pagine facoltative
+
+Optional services
+Servizi facoltativi
 
 Overview
 Panoramica
@@ -1212,6 +1266,9 @@ Allenamento
 Press F2 in Minecraft to take one.
 Premi F2 in Minecraft per farne uno.
 
+Press the keys
+Premi i tasti
+
 Previous
 Precedente
 
@@ -1247,6 +1304,9 @@ Leggila
 
 Read what is new before you update.
 Leggi le novità prima di aggiornare.
+
+Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
+Legge i sensori la metà delle volte, disattiva le animazioni, tiene meno immagini in memoria e riposa prima quando è nascosto.
 
 Ready to play
 Pronto per giocare
@@ -1319,6 +1379,9 @@ Ripristina come nuovo mondo
 
 Restore Center
 Centro ripristino
+
+Review
+Rivedi
 
 Review and apply
 Rivedi e applica
@@ -1476,6 +1539,9 @@ Riepilogo delle sessioni
 Set a limit
 Imposta un limite
 
+Set these in Windows
+Da impostare in Windows
+
 Set up a game
 Configura un gioco
 
@@ -1557,6 +1623,9 @@ Aggiornamenti di SleekHub
 Sleep
 Sospendi
 
+Some trade-offs
+Qualche svantaggio
+
 Something went wrong
 Qualcosa è andato storto
 
@@ -1635,6 +1704,12 @@ Avvisami dei nuovi episodi
 Tell me about sales
 Avvisami delle offerte
 
+Temporary files
+File temporanei
+
+Temporary files and the Recycle Bin.
+File temporanei e Cestino.
+
 Test again
 Prova di nuovo
 
@@ -1691,6 +1766,9 @@ Spegni più tardi
 
 Turn this mod on or off
 Attiva o disattiva questa mod
+
+Turns off page and hover animations.
+Disattiva le animazioni delle pagine e al passaggio del mouse.
 
 Twice a second
 Due volte al secondo
@@ -1911,11 +1989,17 @@ Le tue serie su Netflix e altri servizi in un solo elenco.
 Your year
 Il tuo anno
 
+{0} can be cleaned
+Si possono pulire {0}
+
 {d} free
 {d} liberi
 
 {d} in all
 {d} in tutto
+
+{n} apps start with Windows
+{n} app si avviano con Windows
 
 {n} days
 {n} giorni
@@ -1946,4 +2030,7 @@ Il tuo anno
 
 {n} updates
 {n} aggiornamenti
+
+{n}% of the processor and {d} of memory right now.
+{n}% del processore e {d} di memoria in questo momento.
 

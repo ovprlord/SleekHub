@@ -9,13 +9,13 @@
           <c:Icon Kind="power" Width="22" Height="22" Foreground="{DynamicResource Accent}" Margin="0,0,16,0"/><StackPanel VerticalAlignment="Center"><c:Words Text="{Binding Status}" Style="{StaticResource T.Section}"/><c:Words Text="You get a message two minutes before." Style="{StaticResource T.Body}" Margin="0,2,0,0"/></StackPanel></DockPanel></Border>
         <Border Style="{StaticResource Card}" Visibility="{Binding On, Converter={StaticResource Hide}}"><StackPanel>
           <c:Words Text="When" Style="{StaticResource T.Section}" Margin="0,0,0,8"/>
-          <RadioButton Content="After a time" IsChecked="{Binding When, Converter={StaticResource Eq}, ConverterParameter=Time}" Margin="0,5"/>
-          <RadioButton Content="When Steam has finished downloading" IsChecked="{Binding When, Converter={StaticResource Eq}, ConverterParameter=Downloads}" Margin="0,5"/>
-          <RadioButton Content="When I close my game" IsChecked="{Binding When, Converter={StaticResource Eq}, ConverterParameter=Game}" Margin="0,5"/>
+          <RadioButton GroupName="when" Content="After a time" IsChecked="{Binding When, Converter={StaticResource Eq}, ConverterParameter=Time}" Margin="0,5"/>
+          <RadioButton GroupName="when" Content="When Steam has finished downloading" IsChecked="{Binding When, Converter={StaticResource Eq}, ConverterParameter=Downloads}" Margin="0,5"/>
+          <RadioButton GroupName="when" Content="When I close my game" IsChecked="{Binding When, Converter={StaticResource Eq}, ConverterParameter=Game}" Margin="0,5"/>
           <ComboBox ItemsSource="{Binding Times}" SelectedValue="{Binding Minutes}" SelectedValuePath="Value" ItemTemplate="{StaticResource ByKey}" TextSearch.TextPath="Key" Width="180" HorizontalAlignment="Left" Margin="0,10,0,0" AutomationProperties.Name="Time" Visibility="{Binding ByTime, Converter={StaticResource Show}}"/>
           <c:Words Text="What to do" Style="{StaticResource T.Section}" Margin="0,20,0,8"/>
-          <RadioButton Content="Shut down" IsChecked="{Binding How, Converter={StaticResource Eq}, ConverterParameter=ShutDown}" Margin="0,5"/>
-          <RadioButton Content="Sleep" IsChecked="{Binding How, Converter={StaticResource Eq}, ConverterParameter=Sleep}" Margin="0,5"/>
+          <RadioButton GroupName="how" Content="Shut down" IsChecked="{Binding How, Converter={StaticResource Eq}, ConverterParameter=ShutDown}" Margin="0,5"/>
+          <RadioButton GroupName="how" Content="Sleep" IsChecked="{Binding How, Converter={StaticResource Eq}, ConverterParameter=Sleep}" Margin="0,5"/>
           <Button Style="{StaticResource B.Primary}" c:Ui.Icon="power" Content="Start" Command="{Binding StartCommand}" IsEnabled="{Binding Can, Mode=OneWay}" HorizontalAlignment="Left" Margin="0,18,0,0"/>
           <c:Words Text="{Binding Problem}" Style="{StaticResource T.Body}" Margin="0,10,0,0" Visibility="{Binding Problem, Converter={StaticResource Show}}"/></StackPanel></Border>
         <c:Words Text="SleekHub has to stay open, resting in the notification area is enough. No program is forced to close, so one with unsaved work can keep the PC on. Only Steam says when its downloads are done, and a paused download counts as not done." Style="{StaticResource T.Small}" TextWrapping="Wrap" Margin="4,14,0,0"/></StackPanel></c:PageFrame></DataTemplate>

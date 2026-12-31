@@ -54,7 +54,8 @@ public sealed class Words : TextBlock
     public static void Refresh(DependencyObject o)
     {
         if (o is Words w) w.CoerceValue(TextProperty);
-        else if (o is TextBlock t) foreach (var p in t.Inlines.OfType<Part>()) p.CoerceValue(Run.TextProperty);
+        else if (o is TextBlock t) foreach (var p in t.Inlines.OfType<Part>().ToList()) p.CoerceValue(Run.TextProperty);
+        else if (o is HotkeyBox h) h.ShowKeys();
         else if (o is UIElement e and FrameworkElement { DataContext: not null } and (LineChart or MapView or KeyboardView)) e.InvalidateVisual();
         for (var i = 0; i < VisualTreeHelper.GetChildrenCount(o); i++) Refresh(VisualTreeHelper.GetChild(o, i));
     }

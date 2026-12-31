@@ -102,6 +102,9 @@ Uma chave da CurseForge nas Configurações pode reconhecer mais
 1 file with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
 1 arquivo com cópias extras, {1} no total{2}. Cópias com o mesmo conteúdo, seja qual for o nome.
 
+1 file with extra copies, {d} in all.
+1 arquivo com cópias extras, {d} no total.
+
 1 full chest or shulker box
 1 baú ou caixa de shulker cheio
 
@@ -1457,6 +1460,9 @@ Copied {n} to {1}.
 
 Copies of web pages. Passwords, history and logins are kept.
 Cópias de páginas da web. Senhas, histórico e logins são mantidos.
+
+Copies with the same contents, whatever their names.
+Cópias com o mesmo conteúdo, qualquer que seja o nome.
 
 Copy
 Copiar
@@ -3152,6 +3158,9 @@ Menos tempo
 
 Less time for {0}
 Menos tempo para {0}
+
+Less while minimised or hidden.
+Menos quando minimizado ou escondido.
 
 Lets other computers on the network edit this PC's registry. Home PCs do not need it.
 Deixa outros computadores da rede editarem o registro deste PC. PCs de casa não precisam disso.
@@ -7206,6 +7215,9 @@ O site do carregador demorou demais para responder. Tente de novo.
 The log did not open
 O log não abriu
 
+The menu button opens the full-screen view; F11 does too.
+O botão de menu abre a tela cheia; F11 também.
+
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 O Minecraft Launcher guarda os mods de todas as versões em uma só pasta, então o SleekHub precisa saber qual combinar.
 
@@ -8127,6 +8139,9 @@ Atualizar {n}
 Update {n} mods?
 Atualizar {n} mods?
 
+updated {0}
+atualizado {0}
+
 Updates
 Atualizações
 
@@ -8750,6 +8765,9 @@ Mundos podem perder blocos e itens de mods que estão desligados. Use um novo mu
 
 Writing the pack…
 Gravando o modpack…
+
+Xbox-style controllers, while SleekHub is in front.
+Controles no estilo Xbox, enquanto o SleekHub está na frente.
 
 Year
 Ano
@@ -9678,6 +9696,9 @@ há {n} dias
 {n} files with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
 {n} arquivos com cópias extras, {1} no total{2}. Cópias com o mesmo conteúdo, seja qual for o nome.
 
+{n} files with extra copies, {d} in all.
+{n} arquivos com cópias extras, {d} no total.
+
 {n} files, {1}
 {n} arquivos, {1}
 
@@ -9959,6 +9980,12 @@ há {n} s
 
 {n}% never arrived, which feels like rubber-banding and freezes. Your home network is fine, so this is your provider or the route beyond. Try again later, and ask your provider if it stays.
 {n}% nunca chegou, o que dá aquela sensação de elástico e travadas. Sua rede de casa está bem, então é seu provedor ou o caminho depois dele. Tente mais tarde, e fale com seu provedor se continuar.
+
+{n}% of the processor and {d} of memory right now.
+{n}% do processador e {d} de memória agora.
+
+{n}% of the processor right now.
+{n}% do processador agora.
 
 {n}% of the processor{1} right now. Less while minimised or hidden.
 {n}% do processador{1} agora. Menos quando minimizado ou escondido.

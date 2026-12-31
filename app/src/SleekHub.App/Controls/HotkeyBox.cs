@@ -19,7 +19,7 @@ public sealed class HotkeyBox : TextBox
         ShowKeys();
     }
 
-    private void ShowKeys() => Text = IsKeyboardFocused ? "Press the keys" : string.IsNullOrEmpty(Keys) ? "Off" : Keys;
+    internal void ShowKeys() => Text = IsKeyboardFocused ? Words.Say("Press the keys") : string.IsNullOrEmpty(Keys) ? Words.Say("Off") : Keys;
     protected override void OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e) { base.OnGotKeyboardFocus(e); ShowKeys(); }
     protected override void OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e) { base.OnLostKeyboardFocus(e); ShowKeys(); }
 

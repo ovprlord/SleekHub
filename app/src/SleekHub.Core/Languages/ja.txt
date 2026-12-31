@@ -39,6 +39,9 @@ A friend invited you
 A key is saved
 キーは保存済みです
 
+A reasonable number.
+適切な数です。
+
 About
 概要
 
@@ -90,6 +93,9 @@ Add key
 Add what is missing
 足りないものを追加
 
+Added
+追加済み
+
 Address
 アドレス
 
@@ -102,6 +108,9 @@ Airing
 All
 すべて
 
+All categories
+すべてのカテゴリ
+
 All games together
 すべてのゲームの合計
 
@@ -110,6 +119,9 @@ All measurements
 
 All pictures
 すべての画像
+
+All platforms
+すべてのプラットフォーム
 
 Anime page
 アニメのページ
@@ -167,6 +179,9 @@ Both
 
 Break reminder
 休憩のお知らせ
+
+Brings SleekHub forward, ready to type a game.
+SleekHub を前面に出し、すぐゲーム名を入力できます。
 
 Browse
 参照
@@ -248,6 +263,9 @@ Clear
 
 Clear filters
 絞り込みを解除
+
+Click the box and press the keys. Backspace turns it off. Inside SleekHub, Ctrl+K always searches.
+欄をクリックしてキーを押してください。Backspace でオフになります。SleekHub の中では Ctrl+K でいつでも検索できます。
 
 Clicks
 クリック
@@ -381,6 +399,9 @@ Drive health
 Duplicates
 重複
 
+Each one uses memory from the moment you sign in.
+どれもサインインした時からメモリを使います。
+
 Earlier
 前へ
 
@@ -426,6 +447,9 @@ Every second
 Everything
 すべて
 
+Everything checked looks fine.
+確認した項目はすべて問題ありません。
+
 Experience
 経験値
 
@@ -437,6 +461,9 @@ Favourite
 
 Favourites
 お気に入り
+
+Files nothing needs any more.
+もう必要のないファイル。
 
 Find
 探す
@@ -576,6 +603,9 @@ Graphics
 Graphics driver
 グラフィックドライバー
 
+Handy extras for your games, Minecraft and this PC.
+ゲーム、Minecraft、この PC に役立つツール。
+
 Heat warning
 高温の警告
 
@@ -708,6 +738,9 @@ Length
 Less time
 時間を減らす
 
+Less while minimised or hidden.
+最小化中や隠れているときは減ります。
+
 Library
 ライブラリ
 
@@ -719,6 +752,9 @@ Line
 
 Linked portals
 つながるポータル
+
+Little to clean up
+掃除するものはほとんどありません
 
 Load more
 さらに読み込む
@@ -753,6 +789,9 @@ Look now
 Low disk space
 ディスクの空き不足
 
+Low risk
+低リスク
+
 Made from
 作成元
 
@@ -785,6 +824,9 @@ Measure this moment
 
 Measure your PC, optimize, and see what it really did.
 PC を測定、最適化し、本当の効果を確認します。
+
+Measuring…
+測定中…
 
 Memory
 メモリ
@@ -869,6 +911,9 @@ Name
 
 Name (optional)
 名前 (任意)
+
+Names of mods, games and web pages stay as their authors wrote them.
+Mod、ゲーム、ウェブページの名前は作者が書いたまま表示します。
 
 Names the program that holds your PC up.
 PC を遅くしているプログラムを教えます。
@@ -999,6 +1044,9 @@ Nothing recorded in this time
 Nothing recorded this year yet
 今年の記録はまだありません
 
+Nothing selected
+何も選択されていません
+
 Nothing starts with Windows.
 Windows と一緒に起動するものはありません。
 
@@ -1040,6 +1088,9 @@ Open
 
 Open a friend's list
 友達の一覧を開く
+
+Open Cleanup
+クリーンアップを開く
 
 Open folder
 フォルダーを開く
@@ -1112,6 +1163,9 @@ Opens when you sign in
 
 Optional pages
 任意のページ
+
+Optional services
+任意のサービス
 
 Overview
 概要
@@ -1212,6 +1266,9 @@ Practice
 Press F2 in Minecraft to take one.
 Minecraft で F2 を押すと撮れます。
 
+Press the keys
+キーを押してください
+
 Previous
 前へ
 
@@ -1247,6 +1304,9 @@ Read it
 
 Read what is new before you update.
 更新する前に新しい内容を読めます。
+
+Reads sensors half as often, turns off animation, keeps fewer pictures in memory and rests sooner when hidden.
+センサーの読み取りを半分にし、動きをオフにし、メモリに置く画像を減らし、隠れたときは早めに休みます。
 
 Ready to play
 プレイできます
@@ -1319,6 +1379,9 @@ Restore as new world
 
 Restore Center
 復元センター
+
+Review
+確認
 
 Review and apply
 確認して適用
@@ -1476,6 +1539,9 @@ Session summaries
 Set a limit
 制限を設定
 
+Set these in Windows
+Windows で設定するもの
+
 Set up a game
 ゲームを設定
 
@@ -1557,6 +1623,9 @@ SleekHub の更新
 Sleep
 スリープ
 
+Some trade-offs
+欠点もあります
+
 Something went wrong
 問題が発生しました
 
@@ -1635,6 +1704,12 @@ Tell me about new episodes
 Tell me about sales
 セールを知らせる
 
+Temporary files
+一時ファイル
+
+Temporary files and the Recycle Bin.
+一時ファイルとごみ箱。
+
 Test again
 もう一度テスト
 
@@ -1691,6 +1766,9 @@ Turn off later
 
 Turn this mod on or off
 この Mod をオン/オフ
+
+Turns off page and hover animations.
+ページとマウスを重ねたときの動きをオフにします。
 
 Twice a second
 1 秒に 2 回
@@ -1911,11 +1989,17 @@ Netflix などのドラマを一つの一覧に。
 Your year
 今年のまとめ
 
+{0} can be cleaned
+{0} を掃除できます
+
 {d} free
 空き {d}
 
 {d} in all
 合計 {d}
+
+{n} apps start with Windows
+{n} 個のアプリが Windows と一緒に起動
 
 {n} days
 {n} 日
@@ -1946,4 +2030,7 @@ Mod {n} 個
 
 {n} updates
 更新 {n} 件
+
+{n}% of the processor and {d} of memory right now.
+現在、プロセッサの {n}% と {d} のメモリを使用。
 

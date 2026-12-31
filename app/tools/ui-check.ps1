@@ -77,6 +77,8 @@ function Click([string]$name, [int]$wait = 1500, [switch]$Last) {
     [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)); Start-Sleep -Milliseconds 60
     [Mouse]::mouse_event(2, 0, 0, 0, 0); [Mouse]::mouse_event(4, 0, 0, 0, 0); Start-Sleep -Milliseconds $wait
 }
+# Scrolls the page down.
+function Down { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)); 1..3 | ForEach-Object { [Mouse]::mouse_event(0x800, 0, 0, 4294967176, 0); Start-Sleep -Milliseconds 80 }; Start-Sleep -Milliseconds 400 }
 function Shot([string]$name) {
     if ($proc.HasExited) { "CLOSED with code $($proc.ExitCode)"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 40 | Write-Host; throw "SleekHub closed before '$name'" }
     $r = $win.Current.BoundingRectangle; $w = [int]$r.Width; $h = [int]$r.Height
@@ -171,7 +173,7 @@ Tool 'Play together' 2500; Shot 'play-together'; Tool 'Match a friend' 2500; Sho
 Tool 'Counter-Strike' 2500; Shot 'cs'; Click 'Save this crosshair' 1500; Shot 'cs-saved'; Click 'Practice' 1000; Shot 'cs-practice'; Click 'Demos' 1000; Shot 'cs-demos'; Click 'Launch options' 1000; Shot 'cs-launch'
 # The Anime page is only there for someone who wants it.
 if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Anime')))) { $failed += 'Anime shown without being asked for' }
-Click 'Settings' 1500; Click 'General' 800; Click 'Anime page' 1200; Shot 'anime-turned-on'
+Click 'Settings' 1500; Click 'General' 800; Down; Click 'Anime page' 1200; Shot 'anime-turned-on'
 Click 'Anime' 2500; Click 'Discover' 9000; Shot 'anime-discover'; Click 'Netflix' 2500; Shot 'anime-netflix'; Click 'All' 1500
 Click 'Find an anime' 500; [Windows.Forms.SendKeys]::SendWait('frieren{ENTER}'); Start-Sleep 6; Shot 'anime-search'; Click 'Frieren*' 3000; Shot 'anime-show'; Click 'Start watching' 2000; Shot 'anime-started'
 Click 'Anime' 2000; Click 'Continue' 1500; Shot 'anime-continue'; Click 'Airing' 1500; Shot 'anime-airing'
@@ -180,7 +182,7 @@ Tool 'Mouse sensitivity' 1500; Shot 'sensitivity'
 Tool 'Minecraft calculator' 1500; Click 'Nether to Overworld' 500; Click 'X' 300; [Windows.Forms.SendKeys]::SendWait('^a-125'); Start-Sleep 1; Shot 'calculator'
 Tool 'Teams and tournaments' 1500; Click 'Players' 400; [Windows.Forms.SendKeys]::SendWait('Ana{ENTER}Ben{ENTER}Cem{ENTER}Dee{ENTER}Eva'); Start-Sleep 1; Click 'Make teams' 800; Shot 'teams'; Click 'Make a tournament' 800; Shot 'bracket'
 Tool 'Reaction test' 1200; Click 'Reaction field' 300; Shot 'reaction-wait'; Click 'Reaction field' 300; Shot 'reaction-early'
-Click 'Settings' 1500; Click 'Anime page' 1500; Shot 'anime-turned-off'
+Click 'Settings' 1500; Down; Click 'Anime page' 1500; Shot 'anime-turned-off'
 if ($win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Discover')))) { $failed += 'Anime still there' }
 }
 if ($Part -in 'all', 'languages') {

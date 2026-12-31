@@ -102,6 +102,9 @@ No se pudo leer 1 manifiesto de Epic.
 1 file with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
 1 archivo con copias de más, {1} en total{2}. Copias con el mismo contenido, sea cual sea su nombre.
 
+1 file with extra copies, {d} in all.
+1 archivo con copias de más, {d} en total.
+
 1 full chest or shulker box
 1 cofre o caja de shulker lleno
 
@@ -1457,6 +1460,9 @@ Se copiaron {n} a {1}.
 
 Copies of web pages. Passwords, history and logins are kept.
 Copias de páginas web. Las contraseñas, el historial y las sesiones se conservan.
+
+Copies with the same contents, whatever their names.
+Copias con el mismo contenido, sea cual sea su nombre.
 
 Copy
 Copiar
@@ -3152,6 +3158,9 @@ Menos tiempo
 
 Less time for {0}
 Menos tiempo para {0}
+
+Less while minimised or hidden.
+Menos cuando está minimizado u oculto.
 
 Lets other computers on the network edit this PC's registry. Home PCs do not need it.
 Permite que otros equipos de la red editen el registro de este PC. Los PC de casa no lo necesitan.
@@ -7206,6 +7215,9 @@ El sitio del cargador tardó demasiado en responder. Inténtalo de nuevo.
 The log did not open
 No se abrió el registro
 
+The menu button opens the full-screen view; F11 does too.
+El botón de menú abre la vista a pantalla completa; F11 también.
+
 The Minecraft Launcher keeps every version's mods in one folder, so SleekHub needs to know which to match.
 El Minecraft Launcher guarda los mods de todas las versiones en una sola carpeta, así que SleekHub necesita saber cuál igualar.
 
@@ -8127,6 +8139,9 @@ Actualizar {n}
 Update {n} mods?
 ¿Actualizar {n} mods?
 
+updated {0}
+actualizado {0}
+
 Updates
 Actualizaciones
 
@@ -8750,6 +8765,9 @@ Los mundos pueden perder bloques y objetos de los mods desactivados. Usa un mund
 
 Writing the pack…
 Escribiendo el modpack…
+
+Xbox-style controllers, while SleekHub is in front.
+Mandos tipo Xbox, mientras SleekHub está delante.
 
 Year
 Año
@@ -9678,6 +9696,9 @@ No se pudieron leer {n} manifiestos de Epic.
 {n} files with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
 {n} archivos con copias de más, {1} en total{2}. Copias con el mismo contenido, sea cual sea su nombre.
 
+{n} files with extra copies, {d} in all.
+{n} archivos con copias de más, {d} en total.
+
 {n} files, {1}
 {n} archivos, {1}
 
@@ -9959,6 +9980,12 @@ El {n}% no llegó nunca, lo que se nota como saltos y bloqueos. Inténtalo más 
 
 {n}% never arrived, which feels like rubber-banding and freezes. Your home network is fine, so this is your provider or the route beyond. Try again later, and ask your provider if it stays.
 El {n}% no llegó nunca, lo que se nota como saltos y bloqueos. Tu red de casa está bien, así que es tu proveedor o la ruta más allá. Inténtalo más tarde, y pregunta a tu proveedor si sigue.
+
+{n}% of the processor and {d} of memory right now.
+{n}% del procesador y {d} de memoria ahora.
+
+{n}% of the processor right now.
+{n}% del procesador ahora.
 
 {n}% of the processor{1} right now. Less while minimised or hidden.
 {n}% del procesador{1} ahora mismo. Menos al estar minimizado u oculto.

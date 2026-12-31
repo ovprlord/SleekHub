@@ -119,7 +119,7 @@ public sealed partial class SettingsViewModel : PageViewModel
     {
         using var p = System.Diagnostics.Process.GetCurrentProcess();
         var (cpu, at) = (p.TotalProcessorTime, Environment.TickCount64);
-        if (_before.At != 0 && at > _before.At) OwnUse = $"{100 * (cpu - _before.Cpu).TotalMilliseconds / (at - _before.At) / Environment.ProcessorCount:0.0}% of the processor{(p.PrivateMemorySize64 > 0 ? $" and {Format.Bytes(p.PrivateMemorySize64)} of memory" : "")} right now. Less while minimised or hidden.";
+        if (_before.At != 0 && at > _before.At) OwnUse = $"{100 * (cpu - _before.Cpu).TotalMilliseconds / (at - _before.At) / Environment.ProcessorCount:0.0}% of the processor and {Format.Bytes(p.PrivateMemorySize64)} of memory right now. Less while minimised or hidden.";
         _before = (cpu, at);
     }
     public override void Leave() { _own.Stop(); _before = default; }
