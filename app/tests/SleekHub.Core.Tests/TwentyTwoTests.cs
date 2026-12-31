@@ -391,6 +391,68 @@ public sealed class TwentyTwoTests : IDisposable
 
     // ---------- a new PC ----------
 
+    [Theory]
+    [InlineData("1.6.4", false, false)]
+    [InlineData("1.7", false, true)]
+    [InlineData("1.7.10", false, true)]
+    [InlineData("1.12.2", false, true)]
+    [InlineData("1.16.5", false, true)]
+    [InlineData("1.17.1", true, false)]
+    [InlineData("1.18", true, false)]
+    [InlineData("1.18.1", false, false)]
+    [InlineData("1.21.4", false, false)]
+    [InlineData("26.1", false, false)]
+    [InlineData("13w41a", true, true)]
+    [InlineData("21w43a", true, true)]
+    [InlineData("24w10a", false, false)]
+    [InlineData("1.16-pre2", true, true)]
+    [InlineData("something", true, true)]
+    public void Old_servers_get_a_safe_log(string version, bool argument, bool setup)
+    {
+        var d = _box.Dir("server");
+        var a = ServerLog.Protect(d, version);
+        Assert.Equal((argument, setup), (a.Contains("-Dlog4j2.formatMsgNoLookups=true"), a.Contains("-Dlog4j.configurationFile=" + ServerLog.FileName)));
+        Assert.Equal(setup, System.IO.File.Exists(Path.Combine(d, ServerLog.FileName)));
+        if (setup) Assert.Equal("Configuration", System.Xml.Linq.XDocument.Load(Path.Combine(d, ServerLog.FileName)).Root!.Name.LocalName);
+    }
+
+    [Theory]
+    [InlineData("Segoe UI", true)]
+    [InlineData("游ゴシック", true)]
+    [InlineData("Bahnschrift SemiBold (x)", true)]
+    [InlineData("//pc/share/#Font", false)]
+    [InlineData("\\\\pc\\share\\#Font", false)]
+    [InlineData("file:x", false)]
+    [InlineData("A, B", false)]
+    public void A_theme_can_only_name_a_font(string font, bool ok)
+    {
+        var l = new Look { Font = font };
+        l.Tidy();
+        Assert.Equal(ok ? font : "", l.Font);
+    }
+
+    [Fact]
+    public void Saves_from_elsewhere_go_only_where_saves_belong()
+    {
+        var p = _box.Paths;
+        var g = new GameSaves(_db, p, _box.Dir("backups"), new NoLog());
+        Assert.True(g.Trusted(Path.Combine(p.UserProfile, "Saved Games", "Portal 2")));
+        Assert.True(g.Trusted(Path.Combine(p.LocalAppData, "Company", "Game", "Saved")));
+        foreach (var bad in new[] { Path.Combine(p.UserProfile, "Saved Games"), p.LocalAppData, Path.Combine(p.UserProfile, "Desktop", "x"), Path.Combine(p.UserProfile, ".ssh"), Path.Combine(p.UserProfile, "Documents", "WindowsPowerShell"), Path.Combine(p.UserProfile, "Documents", "PowerShell. "),
+            Path.Combine(p.RoamingAppData, "Microsoft", "Windows", "Start Menu", "Programs", "Startup"), Path.Combine(p.RoamingAppData, "MICROS~1", "x"), Path.Combine(p.LocalAppData, "x", "..", "..", "..", "y"), Path.Combine(p.LocalAppData, ".hidden", "x") }) Assert.False(g.Trusted(bad), bad);
+        foreach (var n in new[] { "a/b.exe", "a.BAT", "x.lnk", "x.exe. ", "x.ps1", "save.dat:x.exe" }) Assert.True(GameSaves.IsProgram(n), n);
+        foreach (var n in new[] { "a.exe/slot.sav", "slot1", "1.sav", "x.json", "a.b.dat" }) Assert.False(GameSaves.IsProgram(n), n);
+
+        // One that is in the list already does not get out of it either.
+        var id = Manual("Game");
+        g.SetFolder(id, new(Path.Combine(p.UserProfile, "Saved Games", "Game"), false));
+        var zip = Path.Combine(_box.Root, "from.zip");
+        using (var z = ZipFile.Open(zip, ZipArchiveMode.Create)) z.CreateEntry("start.bat");
+        Assert.Throws<IOException>(() => g.Restore(id, g.Adopt(id, zip, T0)));
+        Assert.False(Directory.Exists(Path.Combine(p.UserProfile, "Saved Games", "Game")));
+        Assert.Single(g.List(id));
+    }
+
     [Fact]
     public void Files_from_elsewhere_bring_no_surprises()
     {

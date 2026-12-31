@@ -43,6 +43,26 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
         string[] shared = [.. Roots().Select(r => r.Dir), paths.UserProfile, Path.Combine(paths.UserProfile, "Desktop"), Path.Combine(paths.UserProfile, "Downloads"), Path.Combine(paths.UserProfile, "AppData"), paths.ProgramData, paths.ProgramFiles, paths.ProgramFilesX86, root];
         return shared.Any(s => Same(p, s) || SafeIo.IsInside(s, p)) ? "Other apps keep their files in that folder too. Choose the game's own folder inside it." : null;
     }
+    private const string Elsewhere = "-moved";
+    private static readonly string[] NotForSaves = ["Microsoft", "Windows", "Startup", "Start Menu", "Programs", "WindowsPowerShell", "PowerShell"];
+    private static readonly HashSet<string> Runs = new(StringComparer.OrdinalIgnoreCase) { "exe", "dll", "com", "scr", "pif", "cpl", "ocx", "sys", "bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "vbs", "vbe", "js", "jse", "wsf", "wsh", "hta", "msi", "msp", "mst", "msc", "jar", "jnlp", "py", "pyw", "lnk", "url", "scf", "inf", "reg", "chm", "xll", "application", "appref-ms", "library-ms", "search-ms", "settingcontent-ms", "msix", "appx", "appinstaller" };
+
+    /// <summary>Whether a folder named by a file from elsewhere is one where games keep saves. Nothing there starts by itself.</summary>
+    public bool Trusted(string folder)
+    {
+        string p;
+        try { p = Path.GetFullPath(folder); } catch (Exception e) when (SafeIo.IsExpected(e)) { return false; }
+        if (Roots().Any(r => Same(p, r.Dir)) || Roots().Where(r => SafeIo.IsInside(p, r.Dir)).Select(r => r.Dir).MaxBy(d => d.Length) is not { } root) return false;
+        return Path.GetRelativePath(root, p).Split('\\', '/').All(n => n.Length > 0 && n[0] != '.' && n.IndexOfAny([':', '~']) < 0 && !NotForSaves.Contains(n.TrimEnd('.', ' '), StringComparer.OrdinalIgnoreCase));
+    }
+
+    /// <summary>A program, script or shortcut, or a name that hides one. Windows ignores dots and spaces at the end.</summary>
+    public static bool IsProgram(string name)
+    {
+        var n = name[(name.LastIndexOfAny(['/', '\\']) + 1)..];
+        return n.Contains(':') || Runs.Contains(Path.GetExtension(n.TrimEnd('.', ' ')).TrimStart('.'));
+    }
+
     private static bool Same(string a, string b) => a.TrimEnd('\\', '/').Equals(b.TrimEnd('\\', '/'), StringComparison.OrdinalIgnoreCase);
 
     private IEnumerable<(string Dir, int Depth)> Roots()
@@ -135,7 +155,7 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
     public SaveBackup Adopt(long game, string zip, DateTime madeUtc)
     {
         var folder = Folder(game)?.Path ?? throw new IOException("Choose the save folder first.");
-        var to = Path.Combine(Dir(folder), madeUtc.ToString(Stamp, CultureInfo.InvariantCulture) + ".zip");
+        var to = Path.Combine(Dir(folder), madeUtc.ToString(Stamp, CultureInfo.InvariantCulture) + Elsewhere + ".zip");
         Directory.CreateDirectory(Path.GetDirectoryName(to)!);
         if (!File.Exists(to)) File.Copy(zip, to);
         return new SaveBackup(to, madeUtc, new FileInfo(to).Length, false);
@@ -146,6 +166,13 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
     public string? Restore(long game, SaveBackup b, IProgress<string>? progress = null, CancellationToken ct = default)
     {
         var folder = Folder(game)?.Path.TrimEnd('\\', '/') ?? throw new IOException("Choose the save folder first.");
+        // This one came with a file from another PC, and that file also named the folder.
+        if (Path.GetFileNameWithoutExtension(b.Path).EndsWith(Elsewhere, StringComparison.Ordinal))
+        {
+            if (!Trusted(folder)) throw new IOException("Saves from another PC only go into folders where games keep saves. Unpack it yourself if you trust it.");
+            using var z = System.IO.Compression.ZipFile.OpenRead(b.Path);
+            if (z.Entries.Any(e => IsProgram(e.FullName))) throw new IOException("This backup from another PC holds programs, not only saves. Unpack it yourself if you trust it.");
+        }
         var there = Directory.Exists(folder);
         if (there && Problem(folder) is { } why) throw new IOException(why);
         if (there && FolderZip.Files(folder).Count > 0) Create(game, false, null, progress, ct);

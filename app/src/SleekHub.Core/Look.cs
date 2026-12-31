@@ -28,6 +28,9 @@ public sealed class Look
     /// <summary>Only in theme files: "Dark" or "Light", when the theme was made for one of them.</summary>
     public string? Mode { get; set; }
 
+    /// <summary>A plain name and nothing else. Windows would also take a path, even one to another computer, and themes come from strangers.</summary>
+    public static bool IsFontName(string? s) => s is { Length: <= 60 } && s.All(c => char.IsLetterOrDigit(c) || char.GetUnicodeCategory(c) is System.Globalization.UnicodeCategory.NonSpacingMark or System.Globalization.UnicodeCategory.SpacingCombiningMark || c is ' ' or '-' or '_' or '.' or '&' or '\'' or '(' or ')' or '+');
+
     public void Tidy()
     {
         (TintStrength, Blur, Cover, Glass) = (Math.Clamp(TintStrength, 0, 100), Math.Clamp(Blur, 0, 40), Math.Clamp(Cover, 0, 90), Math.Clamp(Glass, 0, 70));
@@ -36,7 +39,7 @@ public sealed class Look
         if (Rgb.Parse(Tint) is null) Tint = "";
         if (Picture is not ("File" or "Game")) Picture = "None";
         if (File is not null && File != Path.GetFileName(File)) File = null;
-        if (Font.Length > 60) Font = "";
+        if (!IsFontName(Font)) Font = "";
         if (Mode is not ("Dark" or "Light")) Mode = null;
     }
 }

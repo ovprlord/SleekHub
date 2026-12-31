@@ -312,6 +312,9 @@ public sealed class Artwork : FrameworkElement
     /// <summary>Shows the whole picture instead of filling the space.</summary>
     public bool Fit { get; set; }
     public bool Edge { get; set; } = true;
+    /// <summary>Blurred, for a picture that is only there for its colours, behind text.</summary>
+    public bool Soft { get; set; }
+    private const int SoftWidth = 128;
     /// <summary>Darkens the left side so text on top stays readable over any picture.</summary>
     public double Dim { get => (double)GetValue(DimProperty); set => SetValue(DimProperty, value); }
 
@@ -329,7 +332,7 @@ public sealed class Artwork : FrameworkElement
     protected override void OnRenderSizeChanged(SizeChangedInfo i) { base.OnRenderSizeChanged(i); if (Wanted() != _width) Reload(); }
 
     // Round up to coarse steps so a resize does not decode the same picture over and over.
-    private int Wanted() => (int)(Math.Ceiling(Math.Max(ActualWidth, ActualHeight * 0.67) * VisualTreeHelper.GetDpi(this).DpiScaleX / 128) * 128);
+    private int Wanted() => Soft ? SoftWidth : (int)(Math.Ceiling(Math.Max(ActualWidth, ActualHeight * 0.67) * VisualTreeHelper.GetDpi(this).DpiScaleX / 128) * 128);
 
     private async void Reload()
     {
@@ -373,7 +376,7 @@ public sealed class Artwork : FrameworkElement
             if (whole) dc.DrawRectangle((Brush)GetValue(BackBrush), null, r);
             var k = whole ? Math.Min(r.Width / img.Width, r.Height / img.Height) : Math.Max(r.Width / img.Width, r.Height / img.Height);
             if (Fit) k = Math.Min(k, 2); // small pictures are not blown up into mush
-            dc.DrawImage(img, new Rect((r.Width - img.Width * k) / 2, (r.Height - img.Height * k) / 2, img.Width * k, img.Height * k));
+            dc.DrawImage(Soft && img is BitmapSource sharp ? Glow.Soft(sharp) : img, new Rect((r.Width - img.Width * k) / 2, (r.Height - img.Height * k) / 2, img.Width * k, img.Height * k));
         }
         else
         {

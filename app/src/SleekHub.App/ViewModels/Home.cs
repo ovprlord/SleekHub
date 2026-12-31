@@ -135,6 +135,7 @@ public sealed partial class HomeViewModel : PageViewModel
         var played = games.Where(g => g.LastPlayedUtc is not null || running.Contains(g.Id)).OrderByDescending(g => running.Contains(g.Id)).ThenByDescending(g => g.LastPlayedUtc).ToList();
         var hero = played.FirstOrDefault() ?? games.OrderByDescending(g => g.Favorite).ThenByDescending(g => g.AddedUtc).FirstOrDefault();
         Hero = hero is null ? null : _cache.For(hero);
+        Hero?.FindScene();
         HeroLabel = Hero is null ? "" : Hero.Running ? "Playing now" : played.Count > 0 ? "Continue playing" : "Ready to play";
         var recent = _cache.For(played.Skip(1).Take(9));
         if (!recent.SequenceEqual(Recent)) Recent = recent;

@@ -17,7 +17,7 @@ public sealed class DataBackup(Database db)
     internal static readonly string[] OfThisPc = ["changes", "measurements", "pc_state", "pc_log", "drive_log"];
     /// <summary>Every table must be in one of the two lists; a test holds new ones to it.</summary>
     public static IEnumerable<string> Known => [.. Tables, .. OfThisPc, "settings"];
-    private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.SessionToEnd)];
+    private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.SessionToEnd), nameof(AppSettings.PrismPath)];
 
     public void Save(string file)
     {

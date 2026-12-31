@@ -164,4 +164,28 @@ public sealed class ServerTests(ITestOutputHelper o) : IAsyncLifetime
         Assert.True(colours.Count > 10_000);
         Assert.True(colours.Distinct().Count() > 5);
     }
+
+    /// <summary>The log library in this version runs code from chat lines (CVE-2021-44228). Asked for the Java version, it must not answer, and the rest of the log must work as ever.</summary>
+    [Theory]
+    [InlineData("1.12.2", 8)]
+    [InlineData("1.17.1", 17)]
+    public async Task An_old_server_has_a_safe_log(string version, int major)
+    {
+        if (!Allowed || Environment.GetEnvironmentVariable($"JAVA_HOME_{major}_X64") is not { } home) return;
+        var java = new JavaHome(Path.Combine(home, "bin", "java.exe"), major);
+        var s = await _s.Servers.CreateAsync(new ServerPlan { Name = "Old", Minecraft = version, MemoryMb = 1024, Port = 25571, AcceptedEula = true }, [java], new Progress<string>(p => { }), default);
+        using var run = ServerRun.Start(_s.Servers, s, java);
+        for (var i = 0; i < 700 && run.State == ServerState.Starting; i++) await Task.Delay(300);
+        run.Send("say before");
+        run.Send("say ${java:version}");
+        run.Send("say after");
+        for (var i = 0; i < 60 && !run.Lines.Any(l => l.Contains("after")); i++) await Task.Delay(250);
+        foreach (var l in run.Lines.TakeLast(8)) o.WriteLine(l);
+        Assert.Equal(ServerState.Running, run.State);
+        Assert.True(await run.StopAsync(TimeSpan.FromSeconds(60)));
+        var log = await File.ReadAllTextAsync(Path.Combine(_s.Servers.Dir(s), "logs", "latest.log"));
+        Assert.All(new[] { "Done (", "before", "after" }, t => { Assert.Contains(t, log); Assert.Contains(run.Lines, l => l.Contains(t)); });
+        Assert.DoesNotContain("Java version", log);
+        Assert.DoesNotContain(run.Lines, l => l.Contains("Java version"));
+    }
 }

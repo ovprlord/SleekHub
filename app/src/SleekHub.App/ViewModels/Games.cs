@@ -84,6 +84,26 @@ public sealed partial class GameItem : ObservableObject, Controls.IPictured
     public string? Wide { get => _shell.S.Looks.Picture is null ? WideInCard : null; }
     /// <summary>The same for a card, which covers the user's own picture anyway.</summary>
     public string? WideInCard { get { if (!_looked) (_looked, _wide) = (true, _shell.S.Steam.FindWide(Game)); return _shell.S.Looks.Dark ? _wide : null; } }
+    private string? _scene;
+    private DateTime? _sceneAt = DateTime.MaxValue;
+    /// <summary>For behind the name on the Home page: the newest screenshot you took in this game, else a scene from the store, else Steam's wide picture.</summary>
+    public string? Backdrop => _shell.S.Looks.Dark ? _scene ?? WideInCard : null;
+    /// <summary>Looks for a scene, again after every time the game was played.</summary>
+    public async void FindScene()
+    {
+        if (_sceneAt == Game.LastPlayedUtc) return;
+        _sceneAt = Game.LastPlayedUtc;
+        var (g, s) = (Game, _shell.S);
+        try
+        {
+            var found = await Task.Run(() => ScreenshotLibrary.Find([g], s.Paths, s.Steam.FindSteam(), x => x.Platform is GamePlatform.Prism or GamePlatform.Minecraft ? s.Minecraft.Resolve(x)?.GameDir : null).FirstOrDefault(p => p.Game == g.Title)?.Path)
+                ?? await s.Artwork.SceneAsync(g, default);
+            if (found == _scene || found is null) return;
+            _scene = found;
+            OnPropertyChanged(nameof(Backdrop));
+        }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { s.Log.Error($"Scene for {g.Title}", e); }
+    }
     public string Platform => PlatformInfo.Name(Game.Platform);
     /// <summary>The launcher it came from, or for Minecraft its mod loader.</summary>
     public string? Logo => Game.Platform is GamePlatform.Minecraft or GamePlatform.Prism ? Marks.Loader(Game.Subtitle) : Marks.Name(Game.Platform);

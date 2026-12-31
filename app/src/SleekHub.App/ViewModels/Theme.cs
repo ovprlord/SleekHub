@@ -40,7 +40,7 @@ public sealed partial class ThemeViewModel : PageViewModel
     public IReadOnlyList<ThemePreset> Presets { get; }
     public ColorChoice Accent { get; }
     public ColorChoice Tint { get; }
-    public IReadOnlyList<string> Fonts { get; } = [Usual, .. System.Windows.Media.Fonts.SystemFontFamilies.Select(f => f.Source).Where(f => f.Length is > 0 and <= 60 && !f.StartsWith("Global", StringComparison.Ordinal)).Order(StringComparer.CurrentCultureIgnoreCase)];
+    public IReadOnlyList<string> Fonts { get; } = [Usual, .. System.Windows.Media.Fonts.SystemFontFamilies.Select(f => f.Source).Where(f => f.Length > 0 && Look.IsFontName(f) && !f.StartsWith("Global", StringComparison.Ordinal)).Order(StringComparer.CurrentCultureIgnoreCase)];
     private const string Usual = "Segoe UI (usual)";
     public static IReadOnlyList<KeyValuePair<string, int>> Scales { get; } = [new("Small", 90), new("Normal", 100), new("Large", 112), new("Very large", 125)];
 

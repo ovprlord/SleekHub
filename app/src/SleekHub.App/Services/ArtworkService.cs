@@ -74,6 +74,32 @@ public sealed partial class ArtworkService(HttpClient http, GameStore store, Set
         finally { _gate.Release(); }
     }
 
+    /// <summary>A scene from the game, for behind its name on the Home page: one of the pictures on its page in Steam's store. Fetched once, and only for the game that stands there.</summary>
+    public async Task<string?> SceneAsync(Game g, CancellationToken ct)
+    {
+        if (!settings.Current.DownloadArtwork || g.Platform is GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Roblox) return null;
+        var key = Key(g.DetectedTitle);
+        if (key.Length == 0) return null;
+        var file = Path.Combine(folder, $"scene-{key[..Math.Min(60, key.Length)]}.jpg");
+        var none = Path.ChangeExtension(file, ".none");
+        if (File.Exists(file)) return file;
+        if (File.Exists(none) && DateTime.UtcNow - File.GetLastWriteTimeUtc(none) < TimeSpan.FromDays(14)) return null;
+        try
+        {
+            Directory.CreateDirectory(folder);
+            var app = g.Platform == GamePlatform.Steam && g.PlatformId.Length > 0 && g.PlatformId.All(char.IsAsciiDigit) ? g.PlatformId : await SteamAppAsync(g, ct);
+            if (app is not null && await JsonAsync($"https://store.steampowered.com/api/appdetails?appids={app}&filters=screenshots", ct) is { } d)
+                using (d)
+                    if (d.RootElement.ValueKind == JsonValueKind.Object && d.RootElement.TryGetProperty(app, out var x) && x.TryGetProperty("data", out var data) && data.ValueKind == JsonValueKind.Object
+                        && data.TryGetProperty("screenshots", out var shots) && shots.ValueKind == JsonValueKind.Array)
+                        foreach (var s in shots.EnumerateArray().Take(3))
+                            if (s.Str("path_thumbnail") is { } url && await SaveAsync(url, file, ct)) return file; // the small one, as it is only shown blurred
+            await File.WriteAllTextAsync(none, "", ct);
+        }
+        catch (Exception e) when (e is HttpRequestException or IOException or JsonException or InvalidOperationException or UnauthorizedAccessException || (e is OperationCanceledException && !ct.IsCancellationRequested)) { log.Error($"Scene for {g.Title}", e); }
+        return null;
+    }
+
     private string Marker(long id) => Path.Combine(folder, id + ".none");
     private bool TriedLately(long id) => File.Exists(Marker(id)) && DateTime.UtcNow - File.GetLastWriteTimeUtc(Marker(id)) < TimeSpan.FromDays(14);
 
@@ -86,12 +112,19 @@ public sealed partial class ArtworkService(HttpClient http, GameStore store, Set
                 if (gog.RootElement.TryGetProperty("_links", out var l) && l.TryGetProperty("boxArtImage", out var b) && b.Str("href") is { } href) urls.Add(href);
         // Other launchers keep no cover on disk. Steam's store usually has the same game; only an exact title match is used.
         if (urls.Count == 0 && g.Platform is not (GamePlatform.Steam or GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Roblox)
-            && await JsonAsync($"https://store.steampowered.com/api/storesearch/?l=english&cc=US&term={Uri.EscapeDataString(g.DetectedTitle)}", ct) is { } s)
+            && await SteamAppAsync(g, ct) is { } app) urls.Add($"https://cdn.cloudflare.steamstatic.com/steam/apps/{app}/library_600x900.jpg");
+        return urls;
+    }
+
+    /// <summary>The number of the same game in Steam's store, by its exact title.</summary>
+    private async Task<string?> SteamAppAsync(Game g, CancellationToken ct)
+    {
+        if (await JsonAsync($"https://store.steampowered.com/api/storesearch/?l=english&cc=US&term={Uri.EscapeDataString(g.DetectedTitle)}", ct) is { } s)
             using (s)
                 if (s.RootElement.TryGetProperty("items", out var items) && items.ValueKind == JsonValueKind.Array)
                     foreach (var i in items.EnumerateArray())
-                        if (Key(i.Str("name") ?? "") == Key(g.DetectedTitle) && i.TryGetProperty("id", out var id) && id.TryGetInt64(out var app)) { urls.Add($"https://cdn.cloudflare.steamstatic.com/steam/apps/{app}/library_600x900.jpg"); break; }
-        return urls;
+                        if (Key(i.Str("name") ?? "") == Key(g.DetectedTitle) && i.TryGetProperty("id", out var id) && id.TryGetInt64(out var app)) return app.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        return null;
     }
 
     [GeneratedRegex("[^a-z0-9]")] private static partial Regex NonWord();

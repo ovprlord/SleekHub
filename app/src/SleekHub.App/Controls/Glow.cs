@@ -150,6 +150,27 @@ public sealed class Glow : FrameworkElement
         return made;
     }
 
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<BitmapSource, BitmapSource> Softened = [];
+    /// <summary>A blurred copy of a small picture, worked out once. Stretched over a big area it is smooth and costs nothing to show.</summary>
+    internal static BitmapSource Soft(BitmapSource p) => Softened.GetValue(p, static b =>
+    {
+        var flat = new FormatConvertedBitmap(b, PixelFormats.Pbgra32, null, 0);
+        int w = flat.PixelWidth, h = flat.PixelHeight;
+        var px = new byte[w * h * 4];
+        flat.CopyPixels(px, w * 4, 0);
+        var a = Blur(Blur(Array.ConvertAll(px, x => (float)x), w, h, 4, w * 4), h, w, w * 4, 4);
+        // There is less to average at the edges, which must not make them see-through.
+        for (var i = 0; i < a.Length; i += 4)
+        {
+            var up = 255 / Math.Max(1, a[i + 3]);
+            for (var c = 0; c < 3; c++) px[i + c] = (byte)Math.Clamp(a[i + c] * up + 0.5f, 0, 255);
+            px[i + 3] = 255;
+        }
+        var made = BitmapSource.Create(w, h, 96, 96, PixelFormats.Pbgra32, null, px, w * 4);
+        made.Freeze();
+        return made;
+    });
+
     /// <summary>Blurs along lines of <paramref name="n"/> dots that are <paramref name="step"/> apart.</summary>
     private static float[] Blur(float[] a, int n, int lines, int step, int next)
     {

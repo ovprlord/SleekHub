@@ -140,8 +140,8 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
         var folder = saves.Folder(s.GameId)?.Path ?? throw new IOException("Take over the library first.");
         using var z = ZipFile.OpenRead(file);
         var free = !Directory.Exists(folder) || FolderZip.Files(folder).Count == 0;
-        // Only folders of this account. Anything else belongs to a game that has to be installed first.
-        if (free && SafeIo.IsInside(folder, paths.UserProfile))
+        // The file names the folder, so only places where games keep saves, and nothing that Windows could run. Everything else waits in the list.
+        if (free && saves.Trusted(folder) && !z.Entries.Any(e => e.FullName.StartsWith($"saves/{s.GameId}/", StringComparison.Ordinal) && GameSaves.IsProgram(e.FullName)))
         {
             Unpack(z, $"saves/{s.GameId}/", folder, false, ct);
             if (saves.Problem(folder) is { } why) throw new IOException(why);

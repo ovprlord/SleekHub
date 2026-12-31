@@ -432,7 +432,7 @@ public sealed partial class ServerRun : IDisposable
     public static ServerRun Start(ServerStore store, ServerInfo s, JavaHome java)
     {
         var si = new ProcessStartInfo(java.Exe) { WorkingDirectory = store.Dir(s), UseShellExecute = false, CreateNoWindow = true, RedirectStandardInput = true, RedirectStandardOutput = true, RedirectStandardError = true, StandardOutputEncoding = System.Text.Encoding.UTF8, StandardErrorEncoding = System.Text.Encoding.UTF8, StandardInputEncoding = new System.Text.UTF8Encoding(false) };
-        foreach (var a in new[] { $"-Xms{Math.Min(1024, s.MemoryMb)}M", $"-Xmx{s.MemoryMb}M", "-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-Dstdin.encoding=UTF-8" }.Concat(s.Launch)) si.ArgumentList.Add(a);
+        foreach (var a in new[] { $"-Xms{Math.Min(1024, s.MemoryMb)}M", $"-Xmx{s.MemoryMb}M", "-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-Dstdin.encoding=UTF-8" }.Concat(ServerLog.Protect(store.Dir(s), s.Minecraft)).Concat(s.Launch)) si.ArgumentList.Add(a);
         return new ServerRun(store, s, si);
     }
 
