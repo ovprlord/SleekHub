@@ -127,7 +127,7 @@ public sealed class AppSettings
 
     /// <summary>Off until the user turns it on: a small strip in a corner while a game is in front.</summary>
     public bool Overlay { get; set; }
-    public HashSet<string> OverlayItems { get; set; } = ["Clock", "Session", "Cpu", "Gpu", "Clips"];
+    public HashSet<string> OverlayItems { get; set; } = ["Fps", "Cpu", "Gpu", "Clips"];
     /// <summary>TopLeft, TopRight, BottomLeft or BottomRight.</summary>
     public string OverlayCorner { get; set; } = "TopRight";
     /// <summary>How solid it is, in percent.</summary>

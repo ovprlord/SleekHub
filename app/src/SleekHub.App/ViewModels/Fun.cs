@@ -240,10 +240,10 @@ public sealed partial class ClipViewModel : PageViewModel
     {
         try
         {
+            Sounds = [.. (await Task.Run(() => Platform.Recording.ClipFile.Sounds(Path))).Select(s => new ClipSoundItem(s, Mix))];
             _info = await VideoTool.InfoAsync(Path);
             Length = End = _info.Length.TotalSeconds;
             Info = $"{T(Length)}  ·  {_info.Width} × {_info.Height}  ·  {Format.Bytes(Clip.Size)}{(_info.HasSound ? "" : "  ·  no sound")}";
-            Sounds = [.. (await Task.Run(() => Platform.Recording.ClipFile.Sounds(Path))).Select(s => new ClipSoundItem(s, Mix))];
             Update();
         }
         catch (IOException e) { Problem = e.Message; }
@@ -305,6 +305,14 @@ public sealed partial class ClipViewModel : PageViewModel
             for (var round = 0; ; round++)
             {
                 if (plan is null && HasSounds && Start <= 0.05 && End >= Length - 0.05) { var levels = Sounds.Select(s => s.Level).ToArray(); await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, dest, levels, true, _stop.Token)); }
+                else if (HasSounds)
+                {
+                    // Windows may pick any of the sounds, so it gets a file that only has the chosen mix.
+                    var levels = Sounds.Select(s => s.Level).ToArray();
+                    var one = dest + ".mix.mp4";
+                    try { await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, one, levels, true, _stop.Token)); await Task.Run(() => VideoTool.WriteAsync(one, dest, start, end, plan, progress, _stop.Token)); }
+                    finally { try { File.Delete(one); } catch (Exception e) when (SafeIo.IsExpected(e)) { } }
+                }
                 else await Task.Run(() => VideoTool.WriteAsync(Path, dest, start, end, plan, progress, _stop.Token));
                 var size = new FileInfo(dest).Length;
                 // Graphics card encoders do not always keep to the size they were asked for. One more go, with what was learned.

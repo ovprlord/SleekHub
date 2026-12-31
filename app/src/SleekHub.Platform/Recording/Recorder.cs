@@ -47,6 +47,8 @@ public sealed unsafe class Recorder : IDisposable
     public string? Problem { get; private set; }
     public bool OnGraphicsCard { get; private set; }
     public (uint Width, uint Height) Size => (_outW, _outH);
+    /// <summary>How many pictures the game has shown since this began, also those that are not kept.</summary>
+    public long Shown => _source?.Count ?? 0;
     public int Dropped { get; private set; }
     public TimeSpan Held => _buffer.Held;
     public long Bytes => _buffer.Bytes;

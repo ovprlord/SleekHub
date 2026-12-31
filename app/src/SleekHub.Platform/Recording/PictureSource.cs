@@ -20,10 +20,13 @@ internal sealed unsafe partial class PictureSource : IDisposable
     private readonly IDirect3DDevice _device;
     private readonly Direct3D11CaptureFramePool _pool;
     private readonly GraphicsCaptureSession _session;
-    private readonly Action<nint, long, uint, uint> _got;
+    private readonly Action<nint, long, uint, uint>? _got;
     private readonly Lock _gate = new();
     private SizeInt32 _size;
     private bool _gone;
+    private long _count;
+    /// <summary>How many pictures there were so far.</summary>
+    public long Count => Interlocked.Read(ref _count);
     /// <summary>The window was closed.</summary>
     public event Action? Closed;
 
@@ -31,7 +34,7 @@ internal sealed unsafe partial class PictureSource : IDisposable
 
     /// <param name="handle">Of a window, or with <paramref name="screen"/> of a screen.</param>
     /// <param name="got">Gets the picture, its time and its size, on a thread of Windows. The picture is only there during the call.</param>
-    public PictureSource(nint device, nint handle, bool screen, bool mouse, Action<nint, long, uint, uint> got)
+    public PictureSource(nint device, nint handle, bool screen, bool mouse, Action<nint, long, uint, uint>? got)
     {
         _got = got;
         nint dxgi = 0, d = 0;
@@ -49,8 +52,21 @@ internal sealed unsafe partial class PictureSource : IDisposable
         _session = _pool.CreateCaptureSession(_item);
         _session.IsCursorCaptureEnabled = mouse;
         // Windows 11 can leave out the yellow frame around what is recorded.
-        try { if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 20348)) _session.IsBorderRequired = false; }
-        catch (Exception e) when (e is COMException or UnauthorizedAccessException) { }
+        try
+        {
+            if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 20348))
+            {
+                // It has to be asked for first. That shows nothing to programs from outside the Store, and the answer comes at once.
+                Task.Run(() => GraphicsCaptureAccess.RequestAccessAsync(GraphicsCaptureAccessKind.Borderless).AsTask()).Wait(2000);
+                _session.IsBorderRequired = false;
+            }
+        }
+        catch (Exception e) when (e is COMException or UnauthorizedAccessException or AggregateException or InvalidCastException or TypeLoadException) { }
+        // Newer versions of Windows stop at 60 pictures a second unless told otherwise.
+        var own = ((IWinRTObject)_session).NativeObject.ThisPtr;
+        var newer = new Guid("67C0EA62-1F85-5061-925A-239BE0AC09CB");
+        nint five;
+        if (((delegate* unmanaged<nint, Guid*, nint*, int>)Fn(own, 0))(own, &newer, &five) >= 0) { _ = ((delegate* unmanaged<nint, long, int>)Fn(five, 7))(five, TimeSpan.TicksPerMillisecond); Release(ref five); }
         _item.Closed += OnClosed;
         _session.StartCapture();
     }
@@ -76,8 +92,9 @@ internal sealed unsafe partial class PictureSource : IDisposable
             if (_gone) return;
             using var f = pool.TryGetNextFrame();
             if (f is null) return;
+            Interlocked.Increment(ref _count);
             var size = f.ContentSize;
-            using (var surface = f.Surface)
+            if (_got is not null) using (var surface = f.Surface)
             {
                 nint access = 0, texture = 0;
                 try

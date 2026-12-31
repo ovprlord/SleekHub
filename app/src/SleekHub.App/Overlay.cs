@@ -16,7 +16,7 @@ namespace SleekHub.App;
 
 /// <summary>
 /// A small strip in a corner above the game. It is an ordinary window of SleekHub that clicks go through: nothing is put into the game, so anti-cheats have nothing to
-/// find. It exists only while a game is in front, and draws once every two seconds.
+/// find. It exists only while a game is in front, and draws at most once a second.
 /// </summary>
 public sealed partial class Overlay : IDisposable
 {
@@ -35,6 +35,10 @@ public sealed partial class Overlay : IDisposable
     private bool _noteBad, _hidden;
     private DateTime _noteUntil;
     private (int, int, int, int) _at;
+    private FrameCounter? _frames;
+    private nint _noFrames;
+    private object? _countOf;
+    private long _shown, _since;
 
     public Overlay(AppServices s)
     {
@@ -84,10 +88,24 @@ public sealed partial class Overlay : IDisposable
         var front = GameWindow.InFront(_s.Library.Running.SelectMany(r => r.Pids).ToHashSet());
         if (front == 0 || GameWindow.Place(front) is not { } place) { Hide(); return; }
         if (_w is null) Open();
-        _strip!.Show(c, strip ? StripView.Texts(c, _s.Monitor.Latest, game.Played, _s.Clips, DateTime.Now) : [], _note, _noteBad);
+        _strip!.Show(c, strip ? StripView.Texts(c, _s.Monitor.Latest, game.Played, _s.Clips, DateTime.Now, c.OverlayItems.Contains("Fps") ? Rate(front, c) : null) : [], _note, _noteBad);
         _w!.UpdateLayout();
         if (!_w.IsVisible) _w.Show();
         Put(place, c.OverlayCorner);
+    }
+
+    /// <summary>Frames per second since the last look. The clip recorder already gets every picture; without it, they are only counted.</summary>
+    private double? Rate(nint window, AppSettings c)
+    {
+        var rec = c.ClipScreen ? null : _s.Clips.Recorder;
+        if (rec is not null || _frames is { } f && f.Window != window) { _frames?.Dispose(); _frames = null; }
+        if (rec is null && _frames is null && _noFrames != window && (_frames = FrameCounter.Of(window)) is null) _noFrames = window;
+        object? of = (object?)rec ?? _frames;
+        if (of is null) return null;
+        var (n, now) = (rec?.Shown ?? _frames!.Shown, System.Diagnostics.Stopwatch.GetTimestamp());
+        double? rate = of == _countOf ? (n - _shown) / System.Diagnostics.Stopwatch.GetElapsedTime(_since, now).TotalSeconds : null;
+        (_countOf, _shown, _since) = (of, n, now);
+        return rate;
     }
 
     private void Open()
@@ -114,37 +132,36 @@ public sealed partial class Overlay : IDisposable
         _at = at;
         _ = SetWindowPos(_h, -1, at.Item1, at.Item2, 0, 0, 0x1 | 0x10); // only moves, and stays on top
     }
-    private void Hide() { if (_w is { IsVisible: true }) _w.Hide(); _at = default; }
-    private void Close() { _w?.Close(); (_w, _strip, _h) = (null, null, 0); }
+    private void Hide() { _frames?.Dispose(); (_frames, _countOf) = (null, null); if (_w is { IsVisible: true }) _w.Hide(); _at = default; }
+    private void Close() { Hide(); _w?.Close(); (_w, _strip, _h) = (null, null, 0); }
     public void Dispose() { _timer.Stop(); Close(); }
 }
 
 /// <summary>The strip itself, also shown as a preview on its page.</summary>
 public sealed class StripView : Border
 {
-    public static readonly IReadOnlyList<(string Key, string Name)> All = [("Clock", "Clock"), ("Session", "Time played"), ("Cpu", "Processor"), ("Gpu", "Graphics"), ("GpuTemp", "GPU temperature"), ("Ram", "Memory"), ("Clips", "Clip recorder")];
+    public static readonly IReadOnlyList<(string Key, string Name)> All = [("Fps", "Frames per second"), ("Clock", "Clock"), ("Session", "Time played"), ("Cpu", "Processor"), ("Gpu", "Graphics"), ("GpuTemp", "GPU temperature"), ("Ram", "Memory"), ("Clips", "Clip recorder")];
     public static readonly string[] Readings = ["Cpu", "Gpu", "GpuTemp", "Ram"];
     private readonly StackPanel _row = new() { Orientation = Orientation.Horizontal };
     private string _shown = "";
 
     public StripView()
     {
-        CornerRadius = new CornerRadius(9);
-        Padding = new Thickness(10, 5, 10, 6);
-        Background = new SolidColorBrush(Color.FromRgb(12, 15, 14));
-        BorderBrush = new SolidColorBrush(Color.FromArgb(38, 255, 255, 255));
-        BorderThickness = new Thickness(1);
+        // No box: only the text, with a thin dark edge so that it can be read above anything.
+        Padding = new Thickness(5);
+        Effect = new System.Windows.Media.Effects.DropShadowEffect { ShadowDepth = 0, BlurRadius = 4, Color = Colors.Black, Opacity = 1 };
         SnapsToDevicePixels = true;
         Child = _row;
         TextOptions.SetTextFormattingMode(this, TextFormattingMode.Display);
     }
 
-    public static IReadOnlyList<(string? Icon, string? Label, string Text)> Texts(AppSettings c, MetricsSnapshot? m, TimeSpan played, ClipService clips, DateTime now)
+    public static IReadOnlyList<(string? Icon, string? Label, string Text)> Texts(AppSettings c, MetricsSnapshot? m, TimeSpan played, ClipService clips, DateTime now, double? fps)
     {
         var l = new List<(string?, string?, string)>();
         foreach (var (key, _) in All.Where(a => c.OverlayItems.Contains(a.Key)))
             if (key switch
                 {
+                    "Fps" => fps is { } v ? (null, "FPS", $"{v:0}") : null,
                     "Clock" => (null, null, now.ToString("t")),
                     "Session" => ("gamepad-2", null, $"{(int)played.TotalHours}:{played.Minutes:00}"),
                     "Cpu" => m?.CpuPercent is { } v ? (null, "CPU", $"{v:0}%") : null,
@@ -166,11 +183,11 @@ public sealed class StripView : Border
         _row.Children.Clear();
         var accent = (Brush)FindResource("Accent");
         TextBlock T(string s, Brush b, bool strong) => new() { Text = s, FontFamily = (FontFamily)FindResource("Font"), FontSize = 12.5, FontWeight = strong ? FontWeights.SemiBold : FontWeights.Normal, Foreground = b, VerticalAlignment = VerticalAlignment.Center };
-        var (white, grey) = (new SolidColorBrush(Color.FromRgb(240, 244, 242)), new SolidColorBrush(Color.FromRgb(160, 171, 165)));
+        var (white, grey) = (new SolidColorBrush(Color.FromRgb(240, 244, 242)), new SolidColorBrush(Color.FromRgb(205, 212, 208)));
         void Icon(string k, Brush b) => _row.Children.Add(new Icon { Kind = k, Width = 13, Height = 13, Foreground = b, VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 5, 0) });
         foreach (var (icon, label, text) in items)
         {
-            if (_row.Children.Count > 0) _row.Children.Add(new Border { Width = 1, Height = 11, Background = new SolidColorBrush(Color.FromArgb(46, 255, 255, 255)), Margin = new Thickness(9, 1, 9, 0) });
+            if (_row.Children.Count > 0) _row.Children.Add(new Border { Width = 1, Height = 11, Background = new SolidColorBrush(Color.FromArgb(110, 255, 255, 255)), Margin = new Thickness(9, 1, 9, 0) });
             if (icon is not null) Icon(icon, icon == "clapperboard" ? accent : grey);
             if (label is not null) { var t = T(label, grey, false); t.Margin = new Thickness(0, 0, 5, 0); _row.Children.Add(t); }
             _row.Children.Add(T(text, white, true));

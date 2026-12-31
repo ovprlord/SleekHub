@@ -131,7 +131,7 @@ public sealed partial class OverlayViewModel : PageViewModel
     {
         Preview.HorizontalAlignment = C.OverlayCorner.EndsWith("Left") ? HorizontalAlignment.Left : HorizontalAlignment.Right;
         Preview.VerticalAlignment = C.OverlayCorner.StartsWith("Top") ? VerticalAlignment.Top : VerticalAlignment.Bottom;
-        Preview.Show(C, StripView.Texts(C, S.Monitor.Latest, S.Library.Running.LastOrDefault()?.Played ?? TimeSpan.Zero, S.Clips, DateTime.Now), null, false);
+        Preview.Show(C, StripView.Texts(C, S.Monitor.Latest, S.Library.Running.LastOrDefault()?.Played ?? TimeSpan.Zero, S.Clips, DateTime.Now, 144), null, false);
     }
 }
 
