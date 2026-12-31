@@ -103,7 +103,7 @@ public sealed class TwentyTwoTests : IDisposable
         Assert.Equal(StartFix.FreeSpace, Assert.Single(Check(g, null, 100L << 20)).Fix); // one drive, said once
         var l = Check(g, new() { Running = ["shooter.exe"], Blocked = ["a.dll", "b.dll"], Compatibility = "Windows 7", Marked = true, Meddlers = ["RivaTuner"], NoLauncher = "Steam", ServicesOff = ["BattlEye"], Hijacked = "tool.exe", Crash = "It crashed." });
         Assert.Equal([2, 2, 2, 2, 2, 1, 1, 1, 0], l.Select(x => x.Weight));
-        Assert.Contains(l, x => x.Text.Contains("a.dll and b.dll"));
+        Assert.Contains(l, x => x.Text.Contains("a.dll, b.dll"));
         File.Delete(g.ExePath!);
         Assert.Equal("The game's program is missing", Assert.Single(Check(g)).Title);
         _box.File("half", "Games", "Shooter", "shooter.exe");
@@ -200,7 +200,7 @@ public sealed class TwentyTwoTests : IDisposable
     [Fact]
     public void A_backup_says_how_much_was_built_since()
     {
-        static byte[] Region(params (int Chunk, byte Time)[] c) { var b = new byte[12288]; foreach (var (i, t) in c) b[4096 + i * 4 + 3] = t; return b; }
+        static byte[] Region(params (int Chunk, byte Time)[] c) { var b = new byte[12288]; foreach (var (i, t) in c) { b[i * 4 + 2] = 2; b[i * 4 + 3] = 1; b[4096 + i * 4 + 3] = t; } return b; }
         _box.File("x", "mc", "saves", "W", "level.dat");
         var r = _box.Bytes(Region((0, 1), (1, 1)), "mc", "saves", "W", "region", "r.0.0.mca");
         _box.Bytes(Region((0, 1)), "mc", "saves", "W", "DIM-1", "region", "r.0.0.mca");

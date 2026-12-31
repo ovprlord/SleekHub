@@ -264,7 +264,7 @@ $sql = 0..45 | Where-Object { $_ % 3 } | ForEach-Object { "INSERT INTO sessions(
 "SESSIONS $([Db]::Run("$data\sleekhub.db", ($sql -join "`n")))"
 # A game whose program needs a file that is not there.
 New-Item -ItemType Directory -Force 'C:\Broken' | Out-Null
-$b = [IO.File]::ReadAllBytes("$env:WINDIR\System32\PING.EXE"); $t = [Text.Encoding]::GetEncoding(28591).GetString($b); $k = $t.IndexOf('IPHLPAPI.DLL', [StringComparison]::OrdinalIgnoreCase); "IMPORT AT $k"; [Text.Encoding]::ASCII.GetBytes('MSVCP140.dll').CopyTo($b, $k); [IO.File]::WriteAllBytes('C:\Broken\broken.exe', $b)
+$b = [IO.File]::ReadAllBytes("$env:WINDIR\System32\PING.EXE"); $t = [Text.Encoding]::GetEncoding(28591).GetString($b); $k = $t.IndexOf('IPHLPAPI.DLL', [StringComparison]::OrdinalIgnoreCase); "IMPORT AT $k"; [Text.Encoding]::ASCII.GetBytes('physx_99.dll').CopyTo($b, $k); [IO.File]::WriteAllBytes('C:\Broken\broken.exe', $b)
 Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
 $boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Broken\broken.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Broken Game'); Start-Sleep 1; Click 'Add game' 2000 -Last
 Click 'Broken Game' 2500; Click "Why won't it start?" 5000; Shot 'start-check'

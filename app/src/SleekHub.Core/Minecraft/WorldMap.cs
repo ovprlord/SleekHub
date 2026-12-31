@@ -35,8 +35,20 @@ public sealed class WorldMap
         var dir = RegionDir(world, dimension);
         var l = new List<(int, int)>();
         foreach (var f in SafeIo.Files(dir, "r.*.mca"))
-            if (Path.GetFileName(f).Split('.') is [_, var x, var z, _] && int.TryParse(x, out var rx) && int.TryParse(z, out var rz) && new FileInfo(f).Length > 8192) l.Add((rx, rz));
+            if (Path.GetFileName(f).Split('.') is [_, var x, var z, _] && int.TryParse(x, out var rx) && int.TryParse(z, out var rz) && HasLand(f)) l.Add((rx, rz));
         return new WorldMap(dir, l, ReadMarkers(world, dimension));
+    }
+
+    /// <summary>Minecraft can leave files behind that hold no chunk at all.</summary>
+    private static bool HasLand(string file)
+    {
+        try
+        {
+            using var s = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete, 1);
+            Span<byte> b = stackalloc byte[4096];
+            return s.Length > 8192 && s.ReadAtLeast(b, 4096, false) == 4096 && b.ContainsAnyExcept((byte)0);
+        }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { return false; }
     }
 
     private static List<MapMarker> ReadMarkers(string world, string dimension)

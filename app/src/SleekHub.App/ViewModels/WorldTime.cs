@@ -94,9 +94,10 @@ public sealed partial class WorldTimeViewModel(ShellViewModel shell) : PageViewM
                 }
             }
             if (ct.IsCancellationRequested) return;
-            if (!WorldMap.Dimensions(dir).Contains("Overworld")) { Nothing = "There is no land in here that SleekHub can draw."; return; }
-            Map = WorldMap.Open(dir, "Overworld");
-            Nothing = null;
+            var map = await Task.Run(() => WorldMap.Open(dir, "Overworld"), ct);
+            if (ct.IsCancellationRequested) return;
+            if (map.Regions.Count == 0) { Nothing = "There is no land in here that SleekHub can draw."; return; }
+            (Map, Nothing) = (map, null);
         }
         catch (OperationCanceledException) { }
         catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException) { S.Log.Error("World time machine", e); if (!ct.IsCancellationRequested) Nothing = "This backup could not be opened. " + e.Message; }

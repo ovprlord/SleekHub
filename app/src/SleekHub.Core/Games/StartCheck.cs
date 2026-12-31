@@ -81,7 +81,7 @@ public static class StartCheck
             if (cpp.Count > 0) Say(2, "Visual C++ is missing", $"The game needs {Names(cpp)}. That is part of a free package from Microsoft. Install the {bits} one.", StartFix.VisualCpp, pe.Machine == PeParts.X86 ? "x86" : "x64");
             if (old.Count > 0) Say(2, "An older Visual C++ is missing", $"The game needs {Names(old)}, from a package a few years older than today's. Microsoft still offers it. Take the {bits} one.", StartFix.OldVisualCpp);
             if (dx.Count > 0) Say(2, "An older part of DirectX is missing", $"The game needs {Names(dx)}. Windows does not bring these files along. Microsoft's free DirectX package from June 2010 adds them, next to the DirectX you have.", StartFix.DirectX);
-            if (rest.Count > 0) Say(2, rest.Count == 1 ? "A file of the game is missing" : "Files of the game are missing", $"{Path.GetFileName(exe)} needs {Names(rest)}, and this PC does not have {(rest.Count == 1 ? "it" : "them")}.", again);
+            if (rest.Count > 0) Say(2, rest.Count == 1 ? "A file of the game is missing" : "Files of the game are missing", $"{Path.GetFileName(exe)} needs something that is not on this PC: {Names(rest)}.", again);
         }
 
         if (facts.Blocked.Count > 0) Say(2, "Windows Security stopped a file of this game", $"It took away or blocked {Names(facts.Blocked)}. Look in its history before you allow anything: only allow it when you are sure where the game came from.", StartFix.SecurityHistory);
@@ -93,13 +93,13 @@ public static class StartCheck
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var (at, what) in new[] { (dir, "the game"), (paths.WindowsDir, "Windows"), (paths.UserProfile, "saves and settings") })
             if (at is { Length: > 1 } && Path.GetPathRoot(at) is { Length: > 0 } root && seen.Add(root) && drives(at) is var (free, _) && free < 2L << 30)
-                Say(free < 300L << 20 ? 2 : 1, $"The drive {root.TrimEnd('\\')} is full", $"Only {Format.Bytes(free)} are left where {what} {(what.EndsWith('s') && what != "Windows" ? "are" : "is")}. Games need room for saves, shaders and temporary files.", StartFix.FreeSpace);
+                Say(free < 300L << 20 ? 2 : 1, $"The drive {root.TrimEnd('\\')} is full", $"Only {Format.Bytes(free)} are left. This drive holds {what}. Games need room for saves, shaders and temporary files.", StartFix.FreeSpace);
 
         if (facts.Crash is { } c) Say(1, "It opened and crashed", c, StartFix.CrashNotes);
         if (minecraft) Say(1, "Look at the mods too", "A missing or doubled mod stops Minecraft before its window opens. The health check finds that.", StartFix.ModCheck);
         if (facts.Compatibility is { } k) Say(1, "Compatibility settings are on", $"Somebody told Windows to run the game with: {k}. New games often do not open that way. Turn it off under Properties, Compatibility.", StartFix.Properties, program);
         if (facts.Marked) Say(1, "Windows marks the program as downloaded", "SmartScreen can hold it back without a message. If you trust where it came from, tick Unblock under Properties.", StartFix.Properties, program);
-        if (facts.Meddlers.Count > 0) Say(0, "Programs that some games do not like are open", $"{Names(facts.Meddlers)}. Close {(facts.Meddlers.Count == 1 ? "it" : "them")} for one try.", StartFix.TaskManager);
+        if (facts.Meddlers.Count > 0) Say(0, "Programs that some games do not like are open", $"Close them for one try: {Names(facts.Meddlers)}.", StartFix.TaskManager);
         return [.. l.OrderByDescending(f => f.Weight)];
     }
 
@@ -136,5 +136,5 @@ public static class StartCheck
         try { return Directory.EnumerateFiles(dir, dll, new EnumerationOptions { RecurseSubdirectories = true, IgnoreInaccessible = true, MaxRecursionDepth = 6 }).Any(); }
         catch (Exception e) when (SafeIo.IsExpected(e)) { return false; }
     }
-    private static string Names(IReadOnlyList<string> l) => l.Count switch { 1 => l[0], 2 => $"{l[0]} and {l[1]}", 3 => $"{l[0]}, {l[1]} and {l[2]}", _ => $"{l[0]}, {l[1]} and {l.Count - 2} more" };
+    private static string Names(IReadOnlyList<string> l) => string.Join(", ", l.Take(4)) + (l.Count > 4 ? ", …" : "");
 }
