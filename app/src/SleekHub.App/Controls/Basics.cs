@@ -265,16 +265,21 @@ public sealed class Artwork : FrameworkElement
     public bool ShowTitle { get => (bool)GetValue(ShowTitleProperty); set => SetValue(ShowTitleProperty, value); }
     /// <summary>Shows the whole picture instead of filling the space.</summary>
     public bool Fit { get; set; }
-    /// <summary>For a large area behind text: without a picture only the game's colour is drawn.</summary>
-    public bool Wash { get; set; }
     public bool Edge { get; set; } = true;
     /// <summary>Darkens the left side so text on top stays readable over any picture.</summary>
     public double Dim { get => (double)GetValue(DimProperty); set => SetValue(DimProperty, value); }
 
+    // The colours of the theme, held so that a new theme is painted straight away.
+    private static DependencyProperty Theme(string name) => DependencyProperty.Register(name, typeof(Brush), typeof(Artwork), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
+    private static readonly DependencyProperty BackBrush = Theme("BackBrush"), InkBrush = Theme("InkBrush"), QuietBrush = Theme("QuietBrush"), LineBrush = Theme("LineBrush"), ToneBrush = Theme("ToneBrush");
     private ImageSource? _img, _icon;
     private int _gen, _width;
 
-    public Artwork() { Loaded += (_, _) => Reload(); RenderOptions.SetBitmapScalingMode(this, BitmapScalingMode.HighQuality); }
+    public Artwork()
+    {
+        SetResourceReference(BackBrush, "Raised"); SetResourceReference(InkBrush, "Text"); SetResourceReference(QuietBrush, "Text2"); SetResourceReference(LineBrush, "Border"); SetResourceReference(ToneBrush, "Accent");
+        Loaded += (_, _) => Reload(); RenderOptions.SetBitmapScalingMode(this, BitmapScalingMode.HighQuality);
+    }
     protected override void OnRenderSizeChanged(SizeChangedInfo i) { base.OnRenderSizeChanged(i); if (Wanted() != _width) Reload(); }
 
     // Round up to coarse steps so a resize does not decode the same picture over and over.
@@ -319,55 +324,60 @@ public sealed class Artwork : FrameworkElement
         {
             // A banner cut down to a square tile would show only its middle, so it is shown whole.
             var whole = Fit || r.Width <= 80 && Math.Abs(r.Width - r.Height) < 1 && (img.Width > img.Height * 1.5 || img.Height > img.Width * 1.5);
-            if (whole) dc.DrawRectangle((Brush)FindResource("Raised"), null, r);
+            if (whole) dc.DrawRectangle((Brush)GetValue(BackBrush), null, r);
             var k = whole ? Math.Min(r.Width / img.Width, r.Height / img.Height) : Math.Max(r.Width / img.Width, r.Height / img.Height);
             if (Fit) k = Math.Min(k, 2); // small pictures are not blown up into mush
             dc.DrawImage(img, new Rect((r.Width - img.Width * k) / 2, (r.Height - img.Height * k) / 2, img.Width * k, img.Height * k));
         }
         else
         {
-            // A game without a picture gets a cover in a colour of its own, always the same one.
-            var cover = Wash || r.Height > r.Width * 1.2;
-            dc.DrawRectangle(cover ? Own() : (Brush)FindResource("Raised"), null, r);
+            // A game without a picture gets a cover in a shade of the theme's colour, always the same one.
+            var cover = r.Height > r.Width * 1.2;
+            dc.DrawRectangle(cover ? Own() : (Brush)GetValue(BackBrush), null, r);
             var size = Math.Min(r.Width, r.Height) * (ShowTitle ? 0.42 : 0.62);
             var cy = ShowTitle ? r.Height * 0.4 : r.Height / 2;
-            if (_icon is { } ic && !Wash) dc.DrawImage(ic, new Rect((r.Width - size) / 2, cy - size / 2, size, size));
-            else if (Title.Length > 0 && !Wash && !(cover && ShowTitle))
+            if (_icon is { } ic) dc.DrawImage(ic, new Rect((r.Width - size) / 2, cy - size / 2, size, size));
+            else if (Title.Length > 0 && !(cover && ShowTitle))
             {
                 var initials = string.Concat(Title.Split([' ', ':', '-'], StringSplitOptions.RemoveEmptyEntries).Where(w => char.IsLetterOrDigit(w[0])).Take(2).Select(w => char.ToUpper(w[0], CultureInfo.CurrentCulture)));
-                var t = Write(initials, Math.Max(9, size * (ShowTitle ? 0.62 : 0.56)), cover ? "OnCover" : "Text2", FontWeights.SemiBold, r.Width);
+                var t = Write(initials, Math.Max(9, size * (ShowTitle ? 0.62 : 0.56)), cover ? InkBrush : QuietBrush, FontWeights.SemiBold, r.Width);
                 dc.DrawText(t, new Point((r.Width - t.WidthIncludingTrailingWhitespace) / 2, cy - t.Height / 2));
             }
             if (ShowTitle && cover && r.Width > 90)
             {
                 var pad = r.Width * 0.09;
-                var t = Write(Title, Math.Clamp(r.Width * 0.125, 13.5, 30), "OnCover", FontWeights.Bold, r.Width - 2 * pad);
+                var t = Write(Title, Math.Clamp(r.Width * 0.125, 13.5, 30), InkBrush, FontWeights.Bold, r.Width - 2 * pad);
                 t.MaxLineCount = _icon is null ? 5 : 3; t.Trimming = TextTrimming.CharacterEllipsis;
                 dc.DrawText(t, new Point(pad, r.Height - pad - t.Height));
             }
         }
         if (Dim > 0) dc.DrawRectangle(new LinearGradientBrush(Color.FromArgb((byte)(255 * Dim), 8, 10, 9), Color.FromArgb((byte)(90 * Dim), 8, 10, 9), 0), null, r);
         dc.Pop();
-        if (Edge) dc.DrawRoundedRectangle(null, new Pen((Brush)FindResource("Border"), 1), Rect.Inflate(r, -0.5, -0.5), Radius, Radius);
+        if (Edge) dc.DrawRoundedRectangle(null, new Pen((Brush)GetValue(LineBrush), 1), Rect.Inflate(r, -0.5, -0.5), Radius, Radius);
     }
 
     private LinearGradientBrush Own()
     {
+        static Color Of(object? b) => b is SolidColorBrush s ? s.Color : Colors.Gray;
+        var tone = Of(GetValue(ToneBrush));
+        var accent = new Core.Rgb(tone.R, tone.G, tone.B);
+        var back = Of(GetValue(BackBrush));
+        var light = back.R + back.G + back.B > 384;
         var h = 0u;
         foreach (var c in Title) h = h * 31 + char.ToLowerInvariant(c);
-        var hue = h % 360;
-        static Color At(double hue, double s, double l)
+        double hue = (accent.Hue + h % 100 + 310) % 360, soft = Math.Min(1, (Math.Max(tone.R, Math.Max(tone.G, tone.B)) - Math.Min(tone.R, Math.Min(tone.G, tone.B))) / 90.0);
+        Color At(double hue, double s, double l)
         {
-            byte F(double n) { var k = (n + hue / 30) % 12; return (byte)Math.Round(255 * (l - s * Math.Min(l, 1 - l) * Math.Max(-1, Math.Min(Math.Min(k - 3, 9 - k), 1)))); }
+            byte F(double n) { var k = (n + hue / 30) % 12; return (byte)Math.Round(255 * (l - s * soft * Math.Min(l, 1 - l) * Math.Max(-1, Math.Min(Math.Min(k - 3, 9 - k), 1)))); }
             return Color.FromRgb(F(0), F(8), F(4));
         }
-        var b = new LinearGradientBrush(At(hue, 0.34, Wash ? 0.24 : 0.30), At((hue + 28) % 360, 0.38, 0.09), new Point(1, 0), new Point(0.1, 1));
+        var b = new LinearGradientBrush(At(hue, light ? 0.5 : 0.34, light ? 0.9 : 0.30), At((hue + 24) % 360, light ? 0.42 : 0.36, light ? 0.76 : 0.10), new Point(1, 0), new Point(0.1, 1));
         b.Freeze();
         return b;
     }
 
-    private FormattedText Write(string s, double size, string brush, FontWeight w, double max) =>
-        new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("FontDisplay"), FontStyles.Normal, w, FontStretches.Normal), size, (Brush)FindResource(brush), VisualTreeHelper.GetDpi(this).PixelsPerDip) { MaxTextWidth = Math.Max(1, max) };
+    private FormattedText Write(string s, double size, DependencyProperty brush, FontWeight w, double max) =>
+        new(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface((FontFamily)FindResource("FontDisplay"), FontStyles.Normal, w, FontStretches.Normal), size, (Brush)GetValue(brush), VisualTreeHelper.GetDpi(this).PixelsPerDip) { MaxTextWidth = Math.Max(1, max) };
 }
 
 public sealed class ToVisibility : IValueConverter
