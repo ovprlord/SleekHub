@@ -49,7 +49,7 @@ internal sealed unsafe partial class PictureSource : IDisposable
         _session = _pool.CreateCaptureSession(_item);
         _session.IsCursorCaptureEnabled = mouse;
         // Windows 11 can leave out the yellow frame around what is recorded.
-        try { if (Windows.Foundation.Metadata.ApiInformation.IsPropertyPresent("Windows.Graphics.Capture.GraphicsCaptureSession", "IsBorderRequired")) _session.IsBorderRequired = false; }
+        try { if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 20348)) _session.IsBorderRequired = false; }
         catch (Exception e) when (e is COMException or UnauthorizedAccessException) { }
         _item.Closed += OnClosed;
         _session.StartCapture();
