@@ -48,10 +48,10 @@
       <Grid x:Name="All" RenderTransformOrigin="0.5,0.5">
         <Border x:Name="Bd" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{DynamicResource RadiusB}" SnapsToDevicePixels="True"/>
         <Border x:Name="Tint" CornerRadius="{DynamicResource RadiusB}" Background="{DynamicResource AccentWash}" Opacity="0"/>
-        <StackPanel Orientation="Horizontal" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center" Margin="{TemplateBinding Padding}">
+        <DockPanel HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center" Margin="{TemplateBinding Padding}">
           <c:Icon x:Name="Ic" Kind="{TemplateBinding c:Ui.Icon}" Width="16" Height="16" Foreground="{TemplateBinding Foreground}" Opacity="0.75" Margin="0,0,9,0"/>
           <ContentPresenter x:Name="Cp" VerticalAlignment="Center" RecognizesAccessKey="True"/>
-        </StackPanel></Grid>
+        </DockPanel></Grid>
       <ControlTemplate.Triggers>
         <Trigger Property="c:Ui.Icon" Value="{x:Null}"><Setter TargetName="Ic" Property="Visibility" Value="Collapsed"/></Trigger>
         <Trigger Property="c:Ui.Icon" Value="play"><Setter TargetName="Ic" Property="Filled" Value="True"/></Trigger>
@@ -112,13 +112,14 @@
 
   <!-- Every page: back button, title, actions, optional toolbar, then content -->
   <Style TargetType="c:PageFrame"><Setter Property="Focusable" Value="False"/><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="c:PageFrame">
-    <DockPanel><Border DockPanel.Dock="Top" Padding="{DynamicResource PadHead}"><StackPanel MaxWidth="1600">
+    <Grid><c:Aura Quiet="True" Open="True" Radius="0" Height="300" Margin="0,-38,0,0" VerticalAlignment="Top"/><DockPanel><Border DockPanel.Dock="Top" Padding="{DynamicResource PadHead}"><StackPanel MaxWidth="1600">
           <c:Spread Room="330" Gap="14"><Button DockPanel.Dock="Left" Style="{StaticResource B.Ghost}" c:Ui.Icon="arrow-left" ToolTip="Back" AutomationProperties.Name="Back" VerticalAlignment="Top" Margin="-8,1,8,0" Command="{Binding Shell.GoBackCommand}" Visibility="{Binding Shell.CanGoBack, Converter={StaticResource Show}}"/>
             <ContentPresenter DockPanel.Dock="Right" Content="{TemplateBinding Actions}" VerticalAlignment="Center"/>
+            <c:Artwork x:Name="Sg" DockPanel.Dock="Left" Mark="{TemplateBinding Sign}" Title="{TemplateBinding Title}" Width="42" Height="42" Radius="11" Edge="False" VerticalAlignment="Top" Margin="0,1,15,0"/>
             <StackPanel VerticalAlignment="Center" Margin="0,0,18,0"><c:Words Text="{TemplateBinding Title}" Style="{StaticResource T.Page}"/><c:Words Text="{TemplateBinding Subtitle}" Style="{StaticResource T.Body}" Margin="0,3,0,0" Visibility="{TemplateBinding Subtitle, Converter={StaticResource Show}}"/></StackPanel></c:Spread>
           <ContentPresenter Content="{TemplateBinding Toolbar}" MinHeight="36" Margin="0,16,0,0" Visibility="{TemplateBinding Toolbar, Converter={StaticResource Show}}"/></StackPanel></Border>
-      <Grid><ScrollViewer x:Name="Sc" Padding="{DynamicResource PadPage}" VerticalScrollBarVisibility="Visible"><ContentPresenter x:Name="Body" MaxWidth="1600" VerticalAlignment="Top" Margin="0,20,10,36"/></ScrollViewer></Grid></DockPanel>
-    <ControlTemplate.Triggers><Trigger Property="Fill" Value="True"><Setter TargetName="Sc" Property="VerticalScrollBarVisibility" Value="Disabled"/><Setter TargetName="Sc" Property="Padding" Value="{DynamicResource PadFill}"/><Setter TargetName="Body" Property="VerticalAlignment" Value="Stretch"/><Setter TargetName="Body" Property="Margin" Value="0,0,10,0"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
+      <Grid><ScrollViewer x:Name="Sc" Padding="{DynamicResource PadPage}" VerticalScrollBarVisibility="Visible"><ContentPresenter x:Name="Body" MaxWidth="1600" VerticalAlignment="Top" Margin="0,20,10,36"/></ScrollViewer></Grid></DockPanel></Grid>
+    <ControlTemplate.Triggers><Trigger Property="Sign" Value="{x:Null}"><Setter TargetName="Sg" Property="Visibility" Value="Collapsed"/></Trigger><Trigger Property="Fill" Value="True"><Setter TargetName="Sc" Property="VerticalScrollBarVisibility" Value="Disabled"/><Setter TargetName="Sc" Property="Padding" Value="{DynamicResource PadFill}"/><Setter TargetName="Body" Property="VerticalAlignment" Value="Stretch"/><Setter TargetName="Body" Property="Margin" Value="0,0,10,0"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style>
 
   <!-- Space around a page. A small window has less of it, see MainWindow. -->
   <Thickness x:Key="PadHead">36,14,36,0</Thickness><Thickness x:Key="PadPage">36,0,16,0</Thickness><Thickness x:Key="PadFill">36,20,20,20</Thickness><Thickness x:Key="PadDetail">36,14,26,0</Thickness>

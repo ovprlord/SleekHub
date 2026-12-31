@@ -408,7 +408,12 @@ public sealed class EqualsConverter : IValueConverter
 /// <summary>The layout every page shares. Fill gives the content the whole height, for pages whose list scrolls by itself.</summary>
 public sealed class PageFrame : ContentControl
 {
-    public static readonly DependencyProperty TitleProperty = DependencyProperty.Register(nameof(Title), typeof(string), typeof(PageFrame));
+    /// <summary>The icon of each page by its title: the same one as in the sidebar or on its card under Tools.</summary>
+    public static IReadOnlyDictionary<string, string> Signs { get; set; } = new Dictionary<string, string>();
+    private static readonly DependencyPropertyKey SignKey = DependencyProperty.RegisterReadOnly(nameof(Sign), typeof(string), typeof(PageFrame), new PropertyMetadata(null));
+    public static readonly DependencyProperty SignProperty = SignKey.DependencyProperty;
+    public string? Sign => (string?)GetValue(SignProperty);
+    public static readonly DependencyProperty TitleProperty = DependencyProperty.Register(nameof(Title), typeof(string), typeof(PageFrame), new PropertyMetadata(null, (o, e) => o.SetValue(SignKey, e.NewValue is string t ? Signs.GetValueOrDefault(t) : null)));
     public static readonly DependencyProperty SubtitleProperty = DependencyProperty.Register(nameof(Subtitle), typeof(string), typeof(PageFrame));
     public static readonly DependencyProperty ActionsProperty = DependencyProperty.Register(nameof(Actions), typeof(object), typeof(PageFrame));
     public static readonly DependencyProperty ToolbarProperty = DependencyProperty.Register(nameof(Toolbar), typeof(object), typeof(PageFrame));

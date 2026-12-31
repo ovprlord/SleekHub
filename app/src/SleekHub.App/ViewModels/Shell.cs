@@ -117,6 +117,10 @@ public sealed partial class ShellViewModel : ObservableObject
         Actions = new GameActions(this);
         Collapsed = s.Settings.Current.SidebarCollapsed;
         PcOpen = s.Settings.Current.SidebarPcOpen;
+        var signs = Sections.ToDictionary(x => x.Label, x => x.Icon);
+        foreach (var (title, icon) in new[] { ("Playtime", "chart-column"), ("Mod updates", "circle-arrow-up"), ("Browse modpacks", "boxes"), ("Quick Optimize", "zap"), ("Themes", "palette"), ("More themes", "palette"), ("Will it update?", "circle-arrow-up") }) signs[title] = icon;
+        foreach (var c in ToolsViewModel.All(this).SelectMany(g => g.Cards)) signs.TryAdd(c.Title, c.Icon);
+        Controls.PageFrame.Signs = signs;
         FillNav();
         s.Settings.Changed += () => Application.Current?.Dispatcher.InvokeAsync(FillNav);
         s.Library.RunningChanged += () => Application.Current?.Dispatcher.InvokeAsync(UpdatePlaying);

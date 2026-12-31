@@ -22,13 +22,17 @@ public sealed class Aura : FrameworkElement
     /// <summary>Fades out before the lower edge, for a glow that has no card around it.</summary>
     public bool Open { get; set; }
 
+    /// <summary>A faint one in the theme's own colour, for the top of every page. A picture of your own needs no light of ours.</summary>
+    public bool Quiet { get; set; }
+    private static readonly DependencyProperty Card = DependencyProperty.Register("Card", typeof(Brush), typeof(Aura), new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.AffectsRender));
+
     private Color? _colour;
     private int _gen;
 
     public Aura()
     {
         IsHitTestVisible = false;
-        SetResourceReference(Tone, "Accent"); SetResourceReference(Back, "Raised");
+        SetResourceReference(Tone, "Accent"); SetResourceReference(Back, "Raised"); SetResourceReference(Card, "Surface");
         Loaded += (_, _) => Find();
     }
 
@@ -38,6 +42,7 @@ public sealed class Aura : FrameworkElement
     {
         if (!IsLoaded) return;
         var gen = ++_gen;
+        if (Quiet) { _colour = (GetValue(Tone) as SolidColorBrush)?.Color; InvalidateVisual(); return; }
         Color? found = null;
         try { if (!string.IsNullOrEmpty(Source) && await ImageLoader.LoadAsync(Source, 128) is BitmapSource b) found = Strongest(b); }
         catch (OperationCanceledException) { }
@@ -71,7 +76,8 @@ public sealed class Aura : FrameworkElement
     {
         double w = ActualWidth, h = ActualHeight;
         if (w < 2 || h < 2 || _colour is not { } c) return;
-        var strong = Light ? 0.24 : 0.42;
+        if (Quiet && GetValue(Card) is SolidColorBrush { Color.A: < 255 }) return;
+        var strong = (Light ? 0.24 : 0.42) * (Quiet ? 0.3 : 1);
         SolidColorBrush Soft(double a) { var b = new SolidColorBrush(Color.FromArgb((byte)(255 * a), c.R, c.G, c.B)); b.Freeze(); return b; }
         Color At(double a) => Color.FromArgb((byte)(255 * a), c.R, c.G, c.B);
         var box = new RectangleGeometry(new Rect(0, 0, w, h), Radius, Radius);
@@ -89,7 +95,7 @@ public sealed class Aura : FrameworkElement
             var g = new StreamGeometry();
             using (var s = g.Open()) { s.BeginFigure(new Point(x, 0), true, true); s.PolyLineTo([new Point(x + thick, 0), new Point(x + thick - lean, h), new Point(x - lean, h)], false, false); }
             g.Freeze();
-            dc.DrawGeometry(Soft((Light ? 0.075 : 0.11) - i * (Light ? 0.015 : 0.022)), null, g);
+            dc.DrawGeometry(Soft(((Light ? 0.075 : 0.11) - i * (Light ? 0.015 : 0.022)) * (Quiet ? 0.42 : 1)), null, g);
         }
         if (Open) dc.Pop();
         dc.Pop();
