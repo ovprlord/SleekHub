@@ -131,15 +131,18 @@ public static unsafe class ClipFile
     /// <summary>Reads the first sound of a file from beginning to end.</summary>
     internal sealed class Reader : IDisposable
     {
-        private const uint First = 0xFFFFFFFD;
+        private readonly uint First;
         private nint _r;
         private short[] _have = [];
         private int _from;
         private bool _end;
-        public Reader(string file)
+        public Reader(string file, uint stream = 0xFFFFFFFD)
         {
+            First = stream;
             Start();
             Check(MFCreateSourceReaderFromURL(file, 0, out _r));
+            Check(((delegate* unmanaged<nint, uint, int, int>)Fn(_r, 4))(_r, 0xFFFFFFFE, 0));
+            Check(((delegate* unmanaged<nint, uint, int, int>)Fn(_r, 4))(_r, First, 1));
             var t = SoundType(Pcm, 192000, 4);
             try { Check(((delegate* unmanaged<nint, uint, uint*, nint, int>)Fn(_r, 7))(_r, First, null, t)); } finally { Release(ref t); }
         }

@@ -343,23 +343,6 @@ if ($Part -in 'all', 'pages') {
 Click 'Home' 1500; Click 'Pin a website or app' 1000; Click 'App on this PC' 5000; Shot 'pin-app'; Click 'Cancel' 1000
 Click 'Game Launcher' 1000; Click 'Browse modpacks' 6000; Shot 'modpacks'
 }
-Click 'Home' 1000
-function Usage([string]$what, [int]$seconds = 15) {
-    $proc.Refresh(); $cpu = $proc.TotalProcessorTime.TotalMilliseconds; Start-Sleep $seconds; $proc.Refresh()
-    "$what CPU $([Math]::Round(($proc.TotalProcessorTime.TotalMilliseconds - $cpu) / ($seconds * 1000) / [Environment]::ProcessorCount * 100, 3))% of the PC, MEMORY $([int]($proc.PrivateMemorySize64 / 1MB)) MB private, $([int]($proc.WorkingSet64 / 1MB)) MB working set"
-}
-if ($Part -in 'all', 'pages') {
-$size = $win.GetCurrentPattern([Windows.Automation.TransformPattern]::Pattern); $was = $win.Current.BoundingRectangle
-foreach ($w in 560, 900) { $size.Resize($w, 780); Start-Sleep 2; Shot "home-$w"; Click 'Game Library' 2000; Shot "library-$w"; Click 'Game Launcher' 2000; Shot "launcher-$w"; Click 'Tools' 2000; Shot "tools-$w"; Click 'Home' 1500 }
-$size.Resize($was.Width, $was.Height); Start-Sleep 1
-}
-Usage 'IDLE'
-Click 'Minimise' 26000
-Usage 'RESTING'
-$win.GetCurrentPattern([Windows.Automation.WindowPattern]::Pattern).SetWindowVisualState('Normal'); Start-Sleep 2; Shot 'after-rest'
-Click 'Close' 4000
-if (-not $proc.HasExited) { $failed += 'closing'; Stop-Process -Id $proc.Id }
-"--- not translated ---"; Get-Content "$data\logs\sleekhub.log" | Select-String 'UNTRANSLATED pt (.*)$' | ForEach-Object { "UNTR $($_.Matches[0].Groups[1].Value)" } | Sort-Object -Unique
 if ($Part -in 'all', 'clips') {
 # A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.
 New-Item -ItemType Directory -Force 'C:\Dash' | Out-Null
@@ -382,6 +365,23 @@ New-Item -ItemType Directory -Force "$HOME\Videos\Rally" | Out-Null; $two = "$HO
 Tool 'Clips' 4000; Shot 'clips-with-new'; Click 'Cut or shrink' 4000; Shot 'clip-sounds'; Click 'Rally' 5000; Shot 'clip-sound-off'; if ((Get-FileHash $two).Hash -eq $was) { $failed += 'the sounds were not changed' }
 Click 'Same quality' 700; Click 'Save a copy' 5000; Shot 'clip-copy'; if (-not (Test-Path "$HOME\Videos\Rally\*(cut)*")) { $failed += 'no copy with the chosen sounds' }
 }
+Click 'Home' 1000
+function Usage([string]$what, [int]$seconds = 15) {
+    $proc.Refresh(); $cpu = $proc.TotalProcessorTime.TotalMilliseconds; Start-Sleep $seconds; $proc.Refresh()
+    "$what CPU $([Math]::Round(($proc.TotalProcessorTime.TotalMilliseconds - $cpu) / ($seconds * 1000) / [Environment]::ProcessorCount * 100, 3))% of the PC, MEMORY $([int]($proc.PrivateMemorySize64 / 1MB)) MB private, $([int]($proc.WorkingSet64 / 1MB)) MB working set"
+}
+if ($Part -in 'all', 'pages') {
+$size = $win.GetCurrentPattern([Windows.Automation.TransformPattern]::Pattern); $was = $win.Current.BoundingRectangle
+foreach ($w in 560, 900) { $size.Resize($w, 780); Start-Sleep 2; Shot "home-$w"; Click 'Game Library' 2000; Shot "library-$w"; Click 'Game Launcher' 2000; Shot "launcher-$w"; Click 'Tools' 2000; Shot "tools-$w"; Click 'Home' 1500 }
+$size.Resize($was.Width, $was.Height); Start-Sleep 1
+}
+Usage 'IDLE'
+Click 'Minimise' 26000
+Usage 'RESTING'
+$win.GetCurrentPattern([Windows.Automation.WindowPattern]::Pattern).SetWindowVisualState('Normal'); Start-Sleep 2; Shot 'after-rest'
+Click 'Close' 4000
+if (-not $proc.HasExited) { $failed += 'closing'; Stop-Process -Id $proc.Id }
+"--- not translated ---"; Get-Content "$data\logs\sleekhub.log" | Select-String 'UNTRANSLATED pt (.*)$' | ForEach-Object { "UNTR $($_.Matches[0].Groups[1].Value)" } | Sort-Object -Unique
 "--- app log ---"; Get-Content "$data\logs\sleekhub.log" | Where-Object { $_ -notmatch 'UNTRANSLATED' } | Select-Object -Last 80
 $sw.Restart(); $again = Start-Process (Resolve-Path $Exe) -ArgumentList '--data', $data -PassThru; while (-not $again.HasExited -and $again.MainWindowHandle -eq 0 -and $sw.Elapsed.TotalSeconds -lt 60) { Start-Sleep -Milliseconds 40; $again.Refresh() }
 if ($again.HasExited) { $failed += "second start, code $($again.ExitCode)"; Get-Content "$data\logs\sleekhub.log" | Select-Object -Last 30 }

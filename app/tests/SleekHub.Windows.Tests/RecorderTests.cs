@@ -99,7 +99,7 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
 
     private static byte[] Click(int frames, int at, int length, double hz) { var s = new short[frames * 2]; for (var i = at; i < at + length && i < frames; i++) s[i * 2] = s[i * 2 + 1] = (short)(20000 * Math.Sin((i - at) * hz * 2 * Math.PI / 48000)); return MemoryMarshal.AsBytes<short>(s).ToArray(); }
     private static int Begin(ReadOnlySpan<short> s, int threshold = 6000) { for (var i = 0; i < s.Length; i++) if (Math.Abs((int)s[i]) > threshold) return i / 2; return -1; }
-    private static short[] All(string file) { using var r = new ClipFile.Reader(file); var b = new short[48000 * 2 * 4]; r.Read(b); return b; }
+    private static short[] All(string file, uint stream = 0xFFFFFFFD) { using var r = new ClipFile.Reader(file, stream); var b = new short[48000 * 2 * 4]; r.Read(b); return b; }
 
     [Fact]
     public void Sounds_stay_apart_and_can_be_mixed_again()
@@ -117,6 +117,7 @@ public sealed class RecorderTests(ITestOutputHelper o) : IDisposable
         var file = Path.Combine(_dir, "two.mp4");
         using (var cut = b.Take(TimeSpan.FromSeconds(60))!) ClipFile.Save(file, cut, new(640, 360, sps, pps), new Dictionary<int, (string, string?)> { [1] = ("Microphone", null), [2] = ("Rally", "rally.exe") });
         Assert.Equal(["Microphone", "Rally"], ClipFile.Sounds(file).Select(s => s.Name));
+        for (uint k = 0; k < 5; k++) try { o.WriteLine($"stream {k} begins {Begin(All(file, k))}"); } catch (Exception e) { o.WriteLine($"stream {k}: {e.Message}"); }
         var both = All(file);
         var without = Path.Combine(_dir, "without.mp4");
         ClipFile.Remix(file, without, [0, 1], false);
