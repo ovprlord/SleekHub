@@ -18,8 +18,8 @@ public sealed class Phrases
     public static IReadOnlyList<Language> All { get; } = 
     [
         new("en", "English", "en-US", true), new("pt", "Português (Brasil)", "pt-BR", true), new("es", "Español", "es-ES", true),
-        new("ru", "Русский", "ru-RU"), new("fr", "Français", "fr-FR"), new("de", "Deutsch", "de-DE"), new("it", "Italiano", "it-IT"), new("pl", "Polski", "pl-PL"), new("tr", "Türkçe", "tr-TR"),
-        new("uk", "Українська", "uk-UA"), new("nl", "Nederlands", "nl-NL"), new("id", "Bahasa Indonesia", "id-ID"), new("zh", "简体中文", "zh-CN"), new("ja", "日本語", "ja-JP"), new("ko", "한국어", "ko-KR"),
+        new("ru", "Русский", "ru-RU", true), new("fr", "Français", "fr-FR", true), new("de", "Deutsch", "de-DE", true), new("it", "Italiano", "it-IT", true), new("pl", "Polski", "pl-PL", true), new("tr", "Türkçe", "tr-TR", true),
+        new("uk", "Українська", "uk-UA", true), new("nl", "Nederlands", "nl-NL", true), new("id", "Bahasa Indonesia", "id-ID", true), new("zh", "简体中文", "zh-CN", true), new("ja", "日本語", "ja-JP", true), new("ko", "한국어", "ko-KR", true),
     ];
 
     private sealed record Pattern(string[] Literals, string[] Holes, string To, int Weight);

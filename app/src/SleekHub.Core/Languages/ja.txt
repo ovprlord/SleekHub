@@ -1,4 +1,4 @@
-# Japanese. English, then the translation, then an empty line. Texts that are not here show in English.
+# Japanese. English, then the translation, then an empty line.
 
 "Record what happened" keeps recording while you play. Turn it off if you do not use it.
 「起きたことを録画する」はプレイ中ずっと録画します。使わないならオフにしてください。
@@ -50,6 +50,12 @@
 
 1 day
 1 日
+
+1 demo
+デモ 1 件
+
+1 demo, {1}
+デモ 1 件、{1}
 
 1 entry
 1 件
@@ -320,6 +326,9 @@ Minecraft {1} 用の更新 1 件。
 
 3.  Tick who is coming, and you see what you can all play.
 3.  来る人にチェックを入れると、全員で遊べるゲームがわかります。
+
+3. Modpacks
+3. Mod パック
 
 30 days
 30 日
@@ -4359,8 +4368,14 @@ MOD の設定
 Mod updates
 Mod の更新
 
+Modpack
+Mod パック
+
 Modpack health
 Mod パックの診断
+
+Modpacks
+Mod パック
 
 Modrinth could not be asked about the others, so some may not belong on a server.
 残りは Modrinth に確認できず、サーバーに不要なものがあるかもしれません。
@@ -7581,6 +7596,9 @@ So your own grenades do not end the round.
 Social interactions
 ソーシャル
 
+Software
+ソフトウェア
+
 Some checks could not run:
 実行できなかった確認：
 
@@ -9489,6 +9507,9 @@ This world could not be opened.
 This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
 読み取れる地形データがありません。統合版のワールドは別の形式です。
 
+Those sounds are on the board already, or they are not sound files.
+すでにボードにあるか、音声ファイルではありません。
+
 Three months
 3 か月
 
@@ -9516,8 +9537,14 @@ Time played
 Tips
 ヒント
 
+Tips interrupt and are often about Microsoft products.
+ヒントは邪魔になり、多くは Microsoft 製品の話です。
+
 Title of the note
 メモのタイトル
+
+To add one, open the instance in Prism Launcher and choose Edit › Version › Install Loader.
+追加するには、Prism Launcher でインスタンスを開き Edit › Version › Install Loader を選びます。
 
 To do
 やること
@@ -9582,6 +9609,9 @@ Transport
 Try again
 もう一度
 
+Try another cable or port, and restart the router.
+別のケーブルか端子を試し、ルーターを再起動してください。
+
 Try the game
 ゲームを試す
 
@@ -9627,6 +9657,9 @@ Turn on
 Turn on {0}
 {0} をオンにする
 
+Turn that overlay or recorder off for this game and try again
+そのオーバーレイか録画をこのゲームでオフにして試してください
+
 Turn this mod on or off
 この Mod をオン/オフ
 
@@ -9639,6 +9672,9 @@ Turned off here with {0}, they have {1}
 Turned off in Task Manager
 タスクマネージャーでオフ
 
+Turned off: does not start with Windows any more
+オフ：Windows と一緒に起動しなくなりました
+
 Turned on
 オンにしました
 
@@ -9648,8 +9684,20 @@ Turned on: starts with Windows again
 Turning one off takes its games out of the library. Turn it back on and they return with their playtime.
 オフにするとそのゲームがライブラリから消えます。オンに戻すとプレイ時間ごと戻ります。
 
+Turns off Game Bar recording and broadcasting.
+Game Bar の録画と配信をオフにします。
+
 Turns off page and hover animations.
 ページとマウスを重ねたときの動きをオフにします。
+
+Turns off the ID apps use to show you personalised adverts.
+アプリが個人向け広告に使う ID をオフにします。
+
+Turns off the widgets board and its news feed.
+ウィジェットとそのニュースをオフにします。
+
+Turns off {0}. Its files stay on the PC so it can be turned on again.
+{0} をオフにします。ファイルは残るので、またオンにできます。
 
 turns {n} off
 {n} 個をオフ
@@ -9662,6 +9710,9 @@ turns {n} on, turns {n1} off
 
 TVmaze found nothing for "{0}"
 TVmaze で「{0}」は見つかりませんでした
+
+TVmaze knows no episodes of this show yet.
+TVmaze にこの作品の話数情報がまだありません。
 
 TVmaze sent an unexpected reply.
 TVmaze から予期しない応答がありました。
@@ -9683,6 +9734,9 @@ Type a command, such as op Steve
 
 Type a game's name and press Enter to play it
 ゲーム名を入力し、Enter で起動
+
+Type a name above. Then choose where you watch it, and it joins your list.
+上に名前を入力し、見る場所を選ぶと、リストに入ります。
 
 Type a name with letters or numbers.
 文字か数字で名前を入れてください。
@@ -9707,6 +9761,9 @@ Type whole numbers.
 
 Type your name first
 先に名前を入れてください
+
+Type your sensitivity and a DPI between 50 and 64000.
+感度と 50～64000 の DPI を入力してください。
 
 Under 1 ms
 1 ミリ秒未満
@@ -9813,6 +9870,9 @@ USB ヘッドセットを外して一度試す
 Untick all
 すべて解除
 
+Until then you can see it in Prism as (update test).
+それまでは Prism に (update test) と表示されます。
+
 Until {d}
 {d} まで
 
@@ -9848,6 +9908,9 @@ Update everything
 
 Update in Prism
 Prism で更新
+
+Update it under Settings, Updates and data.
+設定の「更新とデータ」から更新してください。
 
 Update Minecraft mods
 Minecraft の MOD を更新
@@ -9936,6 +9999,9 @@ Use a controller
 Use fewer resources
 負荷を減らす
 
+Use Find the bad mod on the pack's Mods tab. It finds the mod by turning halves off.
+パックの「Mod」タブで「原因の Mod を探す」を使うと、半分ずつオフにして見つけます。
+
 Use it
 使う
 
@@ -9959,6 +10025,9 @@ Use {0}?
 
 Used
 使用中
+
+Useful for typing commands. It also needs the developer console turned on in the game's settings.
+コマンド入力に便利です。ゲーム設定で開発者コンソールもオンにしてください。
 
 Uses the strongest colour of the picture for buttons and backgrounds
 画像のいちばん強い色をボタンと背景に使います
@@ -9998,6 +10067,9 @@ Version {0} is available.
 
 Version {0} is the newest.
 バージョン {0} が最新です。
+
+Version {0} is there, a newer one is ready
+バージョン {0} が入っています。新しいものがあります
 
 Versions
 バージョン
@@ -10065,6 +10137,9 @@ Wait a moment
 Wait for green
 緑を待つ
 
+Wait for the title screen. The copy has no worlds, so nothing of yours can break. SleekHub reads its log and says here how it went.
+タイトル画面まで待ってください。コピーにワールドはないので、壊れるものはありません。ログを読んで結果をここに出します。
+
 Waiting
 待機中
 
@@ -10088,6 +10163,9 @@ Warning
 
 Warnings and errors
 警告とエラー
+
+Was moved while measuring. Let go and try again.
+測定中に動きました。手を離してもう一度。
 
 Watch for new games
 新しいゲームを見守る
@@ -10160,6 +10238,9 @@ What goes along
 
 What is behind this link is far too big for a mod list.
 リンク先は Mod 一覧にしては大きすぎます。
+
+What is missing was not found by name. Find problems shows the names, with a search for each.
+足りないものは名前で見つかりませんでした。「問題を探す」で名前を確認し、それぞれ検索できます。
 
 What is missing was not found by name. Search for it under Get mods.
 名前では見つかりませんでした。「Mod を探す」で検索してください。
@@ -10338,14 +10419,38 @@ Win + Alt + Print Screen で Xbox Game Bar が撮影します。
 Window and startup
 ウィンドウと起動
 
+Windows accepted the change but the setting did not take effect. Another program or a policy may control it.
+Windows は受け付けましたが、設定が効いていません。別のプログラムかポリシーが管理しているかもしれません。
+
+Windows asks once whether Java may use the network. Allow it for private networks. Friends need the same modpack: the Share button on the pack makes a file for them.
+Java のネットワーク使用を Windows が一度だけ聞くので、プライベートネットワークで許可してください。友だちにも同じ Mod パックが必要です。「共有」でファイルを作れます。
+
 Windows cannot convert this video.
 Windows ではこの動画を変換できません。
+
+Windows cannot open this as a picture. JPG and PNG always work.
+画像として開けません。JPG と PNG なら確実です。
 
 Windows cannot read this video.
 Windows ではこの動画を読めません。
 
+Windows cannot read this video. It may use a format that needs an extra codec from the Microsoft Store.
+この動画を読めません。Microsoft Store の追加コーデックが必要かもしれません。
+
+Windows cannot show this video here. Cutting and shrinking may still work.
+ここでは表示できない動画です。カットや圧縮はできるかもしれません。
+
 Windows could not convert this video.
 Windows がこの動画を変換できませんでした。
+
+Windows could not load a file the game depends on, often from the Visual C++ or DirectX packages.
+ゲームに必要なファイルを読み込めませんでした。多くは Visual C++ か DirectX のものです。
+
+Windows could not move this to the Recycle Bin. It may be open in another program.
+ごみ箱に移せませんでした。別のプログラムで開いているかもしれません。
+
+Windows could not play it. Look whether speakers are connected. If they are, use an MP3 or WAV file.
+再生できませんでした。スピーカーの接続を確認し、つながっているなら MP3 か WAV を使ってください。
 
 Windows could not put the program together
 Windows がプログラムを組み立てられませんでした
@@ -10356,8 +10461,14 @@ Windows が起動できませんでした：
 Windows could not start it: {t}
 Windows が起動できませんでした：{t}
 
+Windows could not start this app. It may have been uninstalled or need an update from the Microsoft Store.
+アプリを起動できませんでした。アンインストール済みか、Microsoft Store で更新が必要かもしれません。
+
 Windows Debloater
 Windows 整理
+
+Windows decides when it may run in the background
+バックグラウンドで動くかは Windows が決めます
 
 Windows did not allow this
 Windows が許可しませんでした
@@ -10371,14 +10482,44 @@ Windows が終了しませんでした：
 Windows did not end it: {t}
 Windows が終了しませんでした：{t}
 
+Windows did not hand out its Store apps and update history, so they are missing here.
+Store アプリと更新履歴を Windows から取得できず、ここにはありません。
+
+Windows did not hand out its update history, so updates are missing here.
+更新履歴を Windows から取得できず、更新はここにありません。
+
+Windows did not hand out the list of Store apps, so they are missing here.
+Store アプリの一覧を Windows から取得できず、ここにはありません。
+
 Windows did not hand out this list.
 Windows がこのリストを出しませんでした。
+
+Windows did not let SleekHub read its list of crashes.
+クラッシュの一覧を Windows から読めませんでした。
+
+Windows did not let the game open a file
+Windows がゲームにファイルを開かせませんでした
+
+Windows did not list Store apps, so Xbox games were skipped.
+Store アプリの一覧が得られず、Xbox のゲームは飛ばしました。
+
+Windows did not start the new version, so the old one was put back.
+新しいバージョンが起動しなかったため、元に戻しました。
 
 Windows does not let SleekHub write to the folder it is in. Move SleekHub.exe to a folder of your own, or download the new version from the release page.
 SleekHub のあるフォルダーに書き込めません。SleekHub.exe を自分のフォルダーへ移すか、リリースページから新しい版を入手してください。
 
+Windows does not say how fast this screen can go
+この画面の最大リフレッシュレートは不明です
+
 Windows does not share CPU temperature with normal apps. If you run LibreHardwareMonitor with its web server on, SleekHub reads it from there. SleekHub never installs a driver.
 Windows は CPU 温度を通常のアプリに渡しません。LibreHardwareMonitor を Web サーバー有効で動かすと、そこから読みます。ドライバーは一切入れません。
+
+Windows does not share this. Reading it from LibreHardwareMonitor is turned off in Settings.
+Windows からは分かりません。LibreHardwareMonitor からの読み取りは設定でオフです。
+
+Windows does not share this. Run LibreHardwareMonitor with its web server on and SleekHub will read it.
+Windows からは分かりません。LibreHardwareMonitor を Web サーバーをオンにして動かすと読み取れます。
 
 Windows Fax and Scan
 Windows FAX とスキャン
@@ -10389,8 +10530,17 @@ Windows の機能
 Windows gives apps no documented way to change these, so SleekHub takes you to the right page.
 アプリから変える公式の方法がないため、該当するページを開きます。
 
+Windows had to restart the graphics driver while the game ran.
+ゲーム中に Windows がグラフィックドライバーを再起動しました。
+
 Windows has been running for {n} days
 Windows が {n} 日間動いています
+
+Windows has no codec for this file. Your own player, such as VLC, can probably play it.
+このファイルのコーデックがありません。VLC などのプレーヤーなら再生できるでしょう。
+
+Windows has no codec for this video. The Microsoft Store has free ones, such as HEVC Video Extensions.
+この動画のコーデックがありません。Microsoft Store に HEVC Video Extensions など無料のものがあります。
 
 Windows is saving power
 Windows が省電力中です
@@ -10401,8 +10551,17 @@ Windows 本体
 Windows itself, drivers, security software and running games are never listed.
 Windows 自体、ドライバー、セキュリティソフト、実行中のゲームは表示しません。
 
+Windows keeps no dates for these. Turn the switch on, and SleekHub notices changes from now on.
+Windows に日付が残りません。スイッチをオンにすると、これからの変化に気づきます。
+
+Windows keeps this for administrators, or the drive does not report it.
+管理者だけが見られるか、ドライブが伝えていません。
+
 Windows lists no drives here.
 ここにドライブは表示されていません。
+
+Windows manages startup for Store apps itself.
+Store アプリの自動起動は Windows が管理します。
 
 Windows Maps
 Windows マップ
@@ -10413,11 +10572,29 @@ Windows がダウンロード品として扱っています
 Windows Media Player Network Sharing
 Windows Media Player のネットワーク共有
 
+Windows named no screens. This happens over some remote connections.
+画面が見つかりません。リモート接続ではこうなることがあります。
+
+Windows noted the crash, but this code does not point at a common cause.
+クラッシュの記録はありますが、このコードからよくある原因は分かりません。
+
 Windows ran out of memory
 Windows のメモリが足りなくなりました
 
+Windows reported error {0} for this feature. {1}
+この機能で Windows がエラー {0} を返しました。{1}
+
+Windows reports no disk counters on this PC.
+この PC ではディスクのカウンターが得られません。
+
+Windows reports no GPU usage counters on this PC.
+この PC では GPU 使用率のカウンターが得られません。
+
 Windows restore point created.
 Windows の復元ポイントを作成しました。
+
+Windows says this drive is failing. Copy what matters to another drive now and plan to replace it.
+このドライブは故障しかけていると Windows が伝えています。今すぐ大事なものを別のドライブにコピーし、交換を考えてください。
 
 Windows Search
 Windows Search
@@ -10427,6 +10604,9 @@ Windows セキュリティがファイルを止めました
 
 Windows Security's virus scan
 Windows セキュリティのウイルススキャン
+
+Windows sees a problem with this drive. Copy what matters to another drive soon, and look at the maker's own check.
+Windows がこのドライブに問題を見つけました。早めに大事なものを別のドライブにコピーし、メーカーの検査も試してください。
 
 Windows services
 Windows のサービス
@@ -10439,6 +10619,9 @@ Windows の設定が開きませんでした
 
 Windows settings that matter for games
 ゲームに関係する Windows の設定
+
+Windows still had a copy of the app. Its old data is not restored.
+Windows にアプリのコピーが残っていました。以前のデータは戻りません。
 
 Windows System Restore
 Windows のシステムの復元
@@ -10458,11 +10641,17 @@ Windows will ask for administrator permission once, for these items only.
 Windows will ask for permission.
 Windows が許可を求めます。
 
+Windows will ask for permission. Say no to leave everything as it is.
+Windows が許可を求めます。「いいえ」を選べば何も変わりません。
+
 Windows' compatibility check
 Windows の互換性チェック
 
 Windows' memory compression
 Windows のメモリ圧縮
+
+Windows' storage service did not answer, so SleekHub cannot say how your drives are doing. Try again later.
+Windows の記憶域サービスが応答せず、ドライブの状態が分かりません。あとで試してください。
 
 Windows' volume mixer did not open
 音量ミキサーが開きませんでした
@@ -10524,8 +10713,17 @@ Worlds
 Worlds and servers
 ワールドとサーバー
 
+Worlds are not copied. A world opened in a newer version cannot go back, so copy one only after a backup.
+ワールドはコピーしません。新しいバージョンで開くと元に戻せないため、必ずバックアップしてからコピーしてください。
+
+Worlds can lose blocks and items from mods that are off. Use a new test world for this, or back up the ones you care about on the Worlds page. Nothing is deleted, and when it ends every mod is put back.
+オフの Mod のブロックやアイテムがワールドから消えることがあります。新しいテスト用ワールドを使うか、大事なものを「ワールド」ページでバックアップしてください。何も削除せず、最後に Mod をすべて戻します。
+
 Writing the pack…
 パックを書き込み中…
+
+Xbox-style controllers, while SleekHub is in front.
+Xbox 型コントローラー（SleekHub が前面のとき）。
 
 Year
 年
@@ -10542,11 +10740,17 @@ yesterday
 You
 自分
 
+You added this game by hand, so its details and tracked playtime here are deleted.
+手動で追加したゲームなので、ここの情報とプレイ時間は削除されます。
+
 You are in the middle of it.
 いま途中まで進んでいます。
 
 You are up to date
 最新の状態です
+
+You can bring it back with Settings › Library › Show removed games.
+設定 › ライブラリ › 外したゲームを表示 で戻せます。
 
 You can still start it yourself.
 自分で起動することもできます。
@@ -10596,6 +10800,9 @@ You have version {0}.
 You have {0}, they have {1}
 自分は {0}、相手は {1}
 
+You have {0}. That file is kept, so you can go back from the Mods tab.
+今は {0} です。ファイルは残るので「Mod」タブで戻せます。
+
 You last played it {0}.
 最後に遊んだのは {0}。
 
@@ -10608,6 +10815,9 @@ You own it, not installed
 You play about {0} hours a week lately.
 最近は週におよそ {0} 時間遊んでいます。
 
+You played for {0} on {1}. Tools, Your month shows the rest.
+{1} で {0} 遊びました。続きはツールの「今月のまとめ」で見られます。
+
 You played for {0}.
 {0} 遊びました。
 
@@ -10616,6 +10826,9 @@ You played it this week.
 
 You played the most
 いちばん遊んだのはあなたです
+
+You played {0} in {1}, most of it on {2}s.
+{1}は {0} 遊び、いちばん多いのは{2}でした。
 
 You played {n} this week.
 今週は {n} 遊びました。
@@ -10635,8 +10848,14 @@ Your account
 Your best is {n} ms
 自己ベストは {n} ms
 
+Your browser opens Minecraft's skin page. Sign in there if it asks
+ブラウザーで Minecraft のスキンのページが開きます。求められたらサインインしてください
+
 Your collection, on this PC. SleekHub never asks for your Minecraft account.
 この PC にあるコレクションです。Minecraft のアカウントは求めません。
+
+Your colours, picture and font are taken away. Save the theme first if you want it back later.
+色、画像、フォントを外します。あとで戻したいなら先にテーマを保存してください。
 
 Your country can get it a little later.
 国によっては少し遅れることがあります。
@@ -10644,14 +10863,26 @@ Your country can get it a little later.
 Your Crunchyroll and Netflix shows in one list. Episodes play on the service itself, in your own browser.
 Crunchyroll と Netflix の作品を 1 つの一覧に。再生は各サービス上、ブラウザーで行います。
 
+Your current saves are backed up first, so you can return to them. If the game syncs saves online, it may ask which ones to keep.
+先に今のセーブをバックアップするので戻せます。オンライン同期があるゲームでは、どちらを残すか聞かれることがあります。
+
 Your data
 あなたのデータ
+
+Your data was last used by a newer SleekHub. Open that one, or download the newest version. Nothing was changed.
+データを最後に使ったのは新しい SleekHub です。そちらを開くか最新版をダウンロードしてください。何も変えていません。
 
 Your drives
 ドライブ
 
 Your drives could not be read
 ドライブを読み取れませんでした
+
+Your friend plays Minecraft {0} and this installation is {1}. You need the same version to play together, so nothing can be matched here. Make an installation for {2} first.
+友だちは Minecraft {0}、このインストールは {1} です。一緒に遊ぶには同じバージョンが必要なので、先に {2} 用のインストールを作ってください。
+
+Your friend uses {0} and this installation uses {1}. Mods for one do not run on the other.
+友だちは {0}、このインストールは {1} です。互いの Mod は動きません。
 
 Your friend's list has changed
 友だちの一覧が変わりました
@@ -10665,11 +10896,17 @@ Your game
 Your graphics card is at {n1}°
 グラフィックボードは {n1}° です
 
+Your home network is fine, so this is your provider or the route beyond.
+家のネットワークは正常なので、プロバイダーかその先の経路の問題です。
+
 Your installation
 あなたの環境
 
 Your installations
 あなたの環境
+
+Your key bindings, video settings and volume
+キー設定、映像設定、音量
 
 Your launchers open when it suits you, so games are up to date before you want to play.
 都合のよい時間にランチャーを開き、遊ぶ前に更新を済ませます。
@@ -10689,6 +10926,9 @@ Your library, themes, saves and modpacks in one file. Games are listed, and inst
 Your list is saved
 リストを保存しました
 
+Your list still works with what was saved.
+リストは保存済みのデータで引き続き使えます。
+
 Your modpack was not changed.
 自分の Mod パックは変わっていません。
 
@@ -10704,6 +10944,9 @@ Your month is saved
 Your name
 あなたの名前
 
+Your new best. It is the middle one of your five times. Click to go again.
+自己ベスト更新です。5 回の真ん中の記録です。クリックでもう一度。
+
 Your own link
 自分のリンク
 
@@ -10716,6 +10959,9 @@ Your own modpack was not changed.
 Your own picture, colours, font and size.
 自分の画像、色、フォント、サイズ。
 
+Your own router takes {n} ms and lost {n1}% of the pings.
+自宅のルーターで {n} ms かかり、ping の {n1}% が失われました。
+
 Your own video files
 自分の動画ファイル
 
@@ -10727,6 +10973,9 @@ Your PC
 
 Your PC could not be turned off
 PC の電源を切れませんでした
+
+Your PC goes to sleep after the downloads
+ダウンロードが終わると PC がスリープします
 
 Your PC goes to sleep after your game
 ゲームの後に PC をスリープします
@@ -10749,6 +10998,9 @@ Your PC turns off in {d}
 Your PC turns off soon
 まもなく PC の電源が切れます
 
+Your previous saves are the newest backup in this list.
+以前のセーブはこの一覧の最新のバックアップです。
+
 Your price
 希望価格
 
@@ -10757,6 +11009,12 @@ CPU は {n1}° です
 
 Your router
 自分のルーター
+
+Your router answers, the internet does not
+ルーターは応答しますが、インターネットは応答しません
+
+Your settings of right now are saved first, so you can go back
+今の設定を先に保存するので、戻せます
 
 Your settings were not saved
 設定は保存されませんでした
@@ -10791,6 +11049,12 @@ Your {0} in games
 {0} (no permission)
 {0}（権限なし）
 
+{0} ({1}), 1 mod
+{0}（{1}）、Mod 1 個
+
+{0} ({1}), {n2} mods
+{0}（{1}）、Mod {n2} 個
+
 {0} / {1} in the Nether
 ネザーでは {0} / {1}
 
@@ -10803,8 +11067,17 @@ Your {0} in games
 {0} and {n1} more
 {0} ほか {n1} 件
 
+{0} are downloaded from Modrinth. {1} not found there are inside the pack: {2}. Before you post the pack publicly, check that their authors allow it.
+{0} は Modrinth からダウンロードされます。そこにない {1} はパックに入っています：{2}。公開する前に作者が許可しているか確認してください。
+
+{0} are downloaded from Modrinth. {1} not found there is inside the pack: {2}. Before you post the pack publicly, check that their authors allow it.
+{0} は Modrinth からダウンロードされます。そこにない {1} はパックに入っています：{2}。公開する前に作者が許可しているか確認してください。
+
 {0} are left. Worlds, shaders and backups need room.
 残り {0}。ワールド、シェーダー、バックアップには空きが必要です。
+
+{0} are still playing. The world is saved first.
+{0} がまだプレイ中です。先にワールドを保存します。
 
 {0} at the quality it was recorded in
 {0}（録画時の画質）
@@ -10812,8 +11085,14 @@ Your {0} in games
 {0} backed up
 {0} をバックアップしました
 
+{0} came less than {1} ms after letting go, the shortest after {n2} ms. Fingers are rarely that fast. If you clicked slowly, the switch is probably worn.
+離してから {1} ms 未満のものが {0}、最短は {n2} ms でした。指ではまず無理な速さです。ゆっくりクリックしていたなら、スイッチの摩耗でしょう。
+
 {0} can be cleaned
 {0} を掃除できます
+
+{0} can only be downloaded from its page, because its author does not allow other apps to download it.
+{0} はページからしかダウンロードできません。作者がほかのアプリでの入手を許可していないためです。
 
 {0} cannot run on this PC.
 {0} はこの PC では動きません。
@@ -10844,6 +11123,15 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 
 {0} could not be moved back
 {0} を元の場所に戻せませんでした
+
+{0} could not be moved. They may be open in another program.
+{0} を移動できませんでした。別のプログラムで開いているかもしれません。
+
+{0} could not be put in the Recycle Bin. Close the game and try again.
+{0} をごみ箱に入れられませんでした。ゲームを閉じて試してください。
+
+{0} could not be reached. Check your internet connection.
+{0} につながりません。インターネット接続を確認してください。
 
 {0} could not be scanned.
 {0} をスキャンできませんでした。
@@ -10902,8 +11190,14 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} goes to the Recycle Bin.
 {0} をごみ箱に移します。
 
+{0} goes to the Recycle Bin. Your worlds stay as they are, and SleekHub does not add it to this pack again by itself.
+{0} をごみ箱に移します。ワールドは変わらず、このパックに自動で入れ直すこともありません。
+
 {0} has been running for {1}
 {0} は {1} 動いています
+
+{0} has changed its page, so SleekHub cannot read it at the moment.
+{0} のページが変わったため、今は読み取れません。
 
 {0} has no mods that are turned on.
 {0} にはオンの Mod がありません。
@@ -10913,6 +11207,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 
 {0} has Sleek Host
 {0} に Sleek Host があります
+
+{0} has to be downloaded from its page, because its author does not allow other apps to do it.
+{0} はページからダウンロードしてください。作者がほかのアプリでの入手を許可していないためです。
 
 {0} has {1} now
 {0} は {1} になりました
@@ -10926,11 +11223,17 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} in a row at best
 最長 {0} 連続
 
+{0} in all. You can get them back from the Recycle Bin until you empty it.
+全部で {0}。ごみ箱を空にするまでは戻せます。
+
 {0} in {1}. Press See what is different to compare.
 {1}：{0}。「違いを見る」で比べられます。
 
 {0} installed
 {0} をインストールしました
+
+{0} is a link to another place, so this folder cannot be moved safely.
+{0} は別の場所へのリンクなので、このフォルダーは安全に移動できません。
 
 {0} is almost full
 {0} はほぼいっぱいです
@@ -10940,6 +11243,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 
 {0} is back where it was
 {0} を元の場所に戻しました
+
+{0} is downloaded from Modrinth. {1} not found there is inside the pack: {2}. Before you post the pack publicly, check that their authors allow it.
+{0} は Modrinth からダウンロードされます。そこにない {1} はパックに入っています：{2}。公開する前に作者が許可しているか確認してください。
 
 {0} is finished
 {0} をクリアしました
@@ -10953,6 +11259,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} is gone
 {0} はもうありません
 
+{0} is having problems right now (error {1}). Try again later.
+{0} で今問題が起きています（エラー {1}）。あとで試してください。
+
 {0} is in use
 {0} は使用中です
 
@@ -10965,8 +11274,14 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} is keeping the processor busy
 {0} が CPU を使っています
 
+{0} is left from an earlier try. Remove it first.
+{0} は前回の残りです。先に削除してください。
+
 {0} is left out
 {0} は対象外です
+
+{0} is left. Windows needs room for updates and for when memory runs out.
+残り {0} です。更新やメモリ不足のときのために Windows には空きが必要です。
 
 {0} is moved
 {0} を移動しました
@@ -10974,11 +11289,23 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} is not a complete Windows program. A download that broke off leaves files like this.
 {0} は不完全なプログラムです。途中で切れたダウンロードで残ります。
 
+{0} is not an ordinary folder, so SleekHub does not use it.
+{0} は通常のフォルダーではないため、使いません。
+
 {0} is not complete in this file.
 このファイルの {0} は不完全です。
 
 {0} is not installed
 {0} は入っていません
+
+{0} is not on the list of optional features.
+{0} は任意の機能の一覧にありません。
+
+{0} is not on the list of optional services.
+{0} は任意のサービスの一覧にありません。
+
+{0} is not on the list of removable apps.
+{0} は削除できるアプリの一覧にありません。
 
 {0} is not on this PC
 この PC に {0} がありません
@@ -11004,6 +11331,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} is ready
 {0} の準備ができました
 
+{0} is still playing. The world is saved first.
+{0} がまだプレイ中です。先にワールドを保存します。
+
 {0} is taken
 {0} は使われています
 
@@ -11012,6 +11342,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 
 {0} is there already.
 {0} はすでにあります。
+
+{0} is too long for {1}. Keep less of it, or pick a bigger size.
+{0} は {1} には長すぎます。短くするか、大きいサイズを選んでください。
 
 {0} is turned off
 {0} はオフです
@@ -11025,8 +11358,20 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} is working hard in the background
 {0} が裏で激しく動いています
 
+{0} It has {1}, more than half of this PC's memory, so the rest of Windows gets squeezed.
+{0} 割り当ては {1} で、この PC のメモリの半分を超え、Windows のほかの部分が苦しくなります。
+
+{0} It has {1}, which can cause stutter or "out of memory" crashes.
+{0} 割り当ては {1} で、カクつきや「out of memory」のクラッシュが起きることがあります。
+
 {0} It has {1}, which is fine.
 {0} 今は {1} で問題ありません。
+
+{0} It has {1}. Far more than needed can make the game pause while Java cleans up.
+{0} 割り当ては {1} です。多すぎると、Java の掃除中にゲームが止まることがあります。
+
+{0} itself does not exist for Minecraft {1}, so no mod can be ready.
+{0} 自体が Minecraft {1} にないため、対応した Mod もありません。
 
 {0} keys do more than one thing
 {0} 個のキーが複数の働きをします
@@ -11048,6 +11393,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 
 {0} left to download, already started
 残り {0}、ダウンロード開始済み
+
+{0} left. The Cleanup Center shows what takes up the space.
+残り {0}。何が容量を使っているかはクリーンアップセンターで分かります。
 
 {0} less than in {1}
 {1} より {0} 少ない
@@ -11076,6 +11424,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} moved
 {0} を移動しました
 
+{0} needs another mod that is no longer listed.
+{0} に必要な別の Mod が、もう掲載されていません。
+
 {0} needs something that is not on this PC: {1}.
 {0} に必要なものがこの PC にありません：{1}。
 
@@ -11088,11 +11439,23 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} no longer lists it on this PC.
 {0} の一覧にもうありません。
 
+{0} no longer lists it. Install it there and it will be ready to play again.
+{0} の一覧にありません。そちらでインストールすればまた遊べます。
+
 {0} no longer lists this item.
 {0} にはもう載っていません。
 
 {0} of 1 mod are the same
 1 個中 {0} 個の Mod が同じ
+
+{0} of that in 1 game not played for six months.
+うち {0} は 6 か月遊んでいないゲーム 1 本です。
+
+{0} of that in {n1} games not played for six months.
+うち {0} は 6 か月遊んでいないゲーム {n1} 本です。
+
+{0} of these cannot be undone from SleekHub: {1}.
+このうち {0} 件は SleekHub で元に戻せません：{1}。
 
 {0} of {1} achievements
 実績 {0} / {1}
@@ -11115,6 +11478,12 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} opens on the show.
 {0} がその作品で開きます。
 
+{0} opens on the show. Pick episode {1} there.
+{0} の作品ページが開きます。そこで第 {1} 話を選んでください。
+
+{0} opens on the show. Pick the episode there.
+{0} の作品ページが開きます。そこで話を選んでください。
+
 {0} opens there from now on.
 今後 {0} はそこで開きます。
 
@@ -11130,6 +11499,12 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} processes
 {0} プロセス
 
+{0} px
+{0} px
+
+{0} reached in {1}, {2} of them complete
+{1} で {0} 獲得、うち {2} はコンプリート
+
 {0} read, {1} written
 読み取り {0}、書き込み {1}
 
@@ -11139,14 +11514,23 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} refused the request.
 {0} に拒否されました。
 
+{0} refused the request. Check the API key in Settings.
+{0} に拒否されました。設定の API キーを確認してください。
+
 {0} removed
 {0} を削除しました
 
 {0} removed from your list
 {0} をリストから外しました
 
+{0} runs {1} on Minecraft {2}. Choose another version to see which of its mods are ready.
+{0} は Minecraft {2} の {1} です。別のバージョンを選ぶと、対応済みの Mod が分かります。
+
 {0} save folders
 セーブフォルダー {0} 個
+
+{0} says so itself. Turn one of them off.
+{0} 自身がそう示しています。どちらかをオフにしてください。
 
 {0} sent an unexpected reply.
 {0} から予期しない応答がありました。
@@ -11171,6 +11555,9 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 
 {0} updated, {n1} failed
 {0} を更新、{n1} 件失敗
+
+{0} uses all of it. That is normal in a game. Lower graphics settings are what would make it smoother.
+{0} がすべて使っています。ゲームでは普通です。画質設定を下げると滑らかになります。
 
 {0} uses one of the standard skins.
 {0} は標準スキンを使っています。
@@ -11205,6 +11592,12 @@ Windows でサービスが無効のため {0} を起動できず、ゲームが�
 {0} with {1} you would get back
 {0}、{1} 空けられます
 
+{0} would like {1}, but this PC has {2} in all, so {3} is the sensible limit.
+{0} には {1} 欲しいところですが、この PC は全部で {2} なので、{3} が妥当な上限です。
+
+{0} Your settings from before are still saved as "{1}".
+{0} 以前の設定は「{1}」として残っています。
+
 {0} {1} free
 {0} 空き {1}
 
@@ -11220,14 +11613,23 @@ Steam で {0}% オフ。
 {0}% on AniList
 AniList で {0}%
 
+{0}'s installer finished without making a server.
+{0} のインストーラーはサーバーを作らずに終わりました。
+
 {0}, episode {n1}
 {0}、第 {n1} 話
 
 {0}, from {1}
 {0}、{1} より
 
+{0}, in {1}. Space is freed once the Recycle Bin is emptied.
+{0}、{1}。ごみ箱を空にすると容量が空きます。
+
 {0}, server
 {0}、サーバー
+
+{0}, so you can play in your worlds with friends. Change this under Settings, Minecraft.
+{0}。友だちと自分のワールドで遊べます。設定の Minecraft で変えられます。
 
 {0}, the game you are playing,
 プレイ中の {0}
@@ -11250,11 +11652,17 @@ AniList で {0}%
 {0}. Noticed at {1}
 {0}。{1} に確認
 
+{0}. Only the end of this large file is shown
+{0}。大きいファイルなので末尾だけ表示しています
+
 {0}. Showing the {n} largest
 {0}。大きいもの {n} 件を表示
 
 {0}. Tools, Why did it crash? has more.
 {0}。詳しくはツールの「クラッシュの原因」へ。
+
+{0}. Windows and game updates need free space.
+{0}。Windows とゲームの更新には空きが必要です。
 
 {0}: episode {1}
 {0}：第 {1} 話
@@ -11337,6 +11745,9 @@ AniList で {0}%
 {d} less
 {d} 少ない
 
+{d} min
+{d} 分
+
 {d} more
 {d} 多い
 
@@ -11397,8 +11808,17 @@ AniList で {0}%
 {d}, {n}% off
 {d}、{n}% オフ
 
+{d}. 1 protected folder could not be read, so they are not counted
+{d}。保護されたフォルダー 1 個は読めず、含まれていません
+
+{d}. {n} protected folders could not be read, so they are not counted
+{d}。保護されたフォルダー {n} 個は読めず、含まれていません
+
 {n} actions
 {n} 件の操作
+
+{n} actions read, as Minecraft last saved them. Mods that keep their keys in a file of their own are not included.
+Minecraft が最後に保存した {n} 個の操作を読みました。独自ファイルにキーを持つ Mod は含みません。
 
 {n} added
 {n} 件追加
@@ -11424,6 +11844,9 @@ AniList で {0}%
 {n} areas
 {n} 個の領域
 
+{n} areas of 512 × 512 blocks. Drag to move, scroll to zoom.
+512 × 512 ブロックの区域が {n} 個。ドラッグで移動、スクロールで拡大縮小。
+
 {n} blocks
 {n} ブロック
 
@@ -11436,6 +11859,9 @@ AniList で {0}%
 {n} clicks
 {n} クリック
 
+{n} copies are there, which stops some loaders from starting
+{n} 個あり、起動しないローダーもあります
+
 {n} copies of {1}
 {1} のコピー {n} 個
 
@@ -11444,6 +11870,12 @@ AniList で {0}%
 
 {n} days ago
 {n} 日前
+
+{n} demos
+デモ {n} 件
+
+{n} demos, {1}
+デモ {n} 件、{1}
 
 {n} entries
 {n} 件
@@ -11490,6 +11922,21 @@ Epic マニフェスト {n} 件を読めませんでした。
 {n} files not recognised
 {n} ファイルを判別できず
 
+{n} files not recognised, so not checked.
+{n} 個のファイルは判別できず、確認していません。
+
+{n} files not recognised, so not checked. A CurseForge key in Settings may recognise more.
+{n} 個のファイルは判別できず、確認していません。設定に CurseForge のキーを入れると増えるかもしれません。
+
+{n} files skipped because they are in use or changed.
+使用中か変更された {n} 個のファイルを飛ばしました。
+
+{n} files with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
+余分なコピーがあるファイル {n} 個、全部で {1}{2}。名前が違っても中身が同じものです。
+
+{n} files with extra copies, {d} in all.
+余分なコピーがあるファイル {n} 個、全部で {d}。
+
 {n} files, {1}
 {n} ファイル、{1}
 
@@ -11513,6 +11960,9 @@ Epic マニフェスト {n} 件を読めませんでした。
 
 {n} games could not be asked. {1}
 {n} 本は問い合わせできませんでした。{1}
+
+{n} games on your wishlist are cheap now
+ほしいものリストの {n} 本が今安くなっています
 
 {n} games, list from {1}
 {n} 本、一覧は {1} 時点
@@ -11559,6 +12009,9 @@ Epic マニフェスト {n} 件を読めませんでした。
 {n} layers
 {n} 層
 
+{n} min
+{n} 分
+
 {n} min ago
 {n} 分前
 
@@ -11571,17 +12024,41 @@ Mod {n} 個
 {n} mods added
 {n} 個の Mod を追加
 
+{n} mods added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+{n} 個の Mod を追加しました。元の「Mod」ページの「別のインスタンスにコピー」でパックと設定も移せます。
+
+{n} mods could not be found and are listed on the page.
+{n} 個の Mod が見つからず、ページに一覧があります。
+
+{n} mods could not be found and is listed on the page.
+{n} 個の Mod が見つからず、ページに一覧があります。
+
+{n} mods could not be looked up, so your friend has to get it by hand.
+{n} 個の Mod は調べられず、友だちが手動で入れる必要があります。
+
+{n} mods could not be looked up, so your friend has to get them by hand.
+{n} 個の Mod は調べられず、友だちが手動で入れる必要があります。
+
 {n} mods matched
 {n} 個の Mod を一致
 
 {n} mods on
 {n} 個の Mod がオン
 
+{n} mods that others here need are missing.
+ほかの Mod に必要な {n} 個が足りません。
+
 {n} mods updated
 {n} 個の Mod を更新
 
 {n} mods will be copied.
 {n} 個の Mod をコピーします。
+
+{n} mods. Send the file to your friend, who opens it here in SleekHub.{1}
+Mod {n} 個。ファイルを友だちに送り、SleekHub のここで開いてもらってください。{1}
+
+{n} ms
+{n} ms
 
 {n} no longer installed
 {n} 件はもうなし
@@ -11595,6 +12072,12 @@ Mod {n} 個
 {n} of {n1} games
 {n} / {n1} 本
 
+{n} of {n1} mods are off for now. Play until it would normally crash, close the game, then say what happened.
+{n1} 個中 {n} 個の Mod を今オフにしています。いつも落ちるあたりまで遊び、閉じてから結果を教えてください。
+
+{n} of {n1} mods is off for now. Play until it would normally crash, close the game, then say what happened.
+{n1} 個中 {n} 個の Mod を今オフにしています。いつも落ちるあたりまで遊び、閉じてから結果を教えてください。
+
 {n} of {n1} playing  ·  {2} ms
 {n} / {n1} 人がプレイ中  ·  {2} ms
 
@@ -11603,6 +12086,9 @@ Mod {n} 個
 
 {n} older versions
 古いバージョン {n} 件
+
+{n} older versions in between not shown.
+間の古いバージョン {n} 個は省略しています。
 
 {n} on TVmaze
 TVmaze で {n}
@@ -11670,8 +12156,11 @@ Steam ゲーム {n} 本
 {n} suggestions
 提案 {n} 件
 
+{n} suggestions. Pick what you want. Nothing changes until you confirm.
+提案 {n} 件。使いたいものを選んでください。確認するまで何も変わりません。
+
 {n} things
-{0} 件
+{n} 件
 
 {n} things worth a look.
 見ておきたい点が {n} 件あります。
@@ -11721,11 +12210,26 @@ Minecraft {1} 用の更新が {n} 件。
 {n}% in use right now.
 現在 {n}% 使用中。
 
+{n}% is in use, so Windows has to move things to the disk, which is much slower. Most of it: {1}.
+{n}% が使用中で、Windows がずっと遅いディスクに退避しています。いちばん多いのは {1} です。
+
+{n}% never arrived, which feels like rubber-banding and freezes. Try again later, and ask your provider if it stays.
+{n}% が届かず、引き戻しや固まりとして感じられます。あとで試し、続くならプロバイダーに聞いてください。
+
+{n}% never arrived, which feels like rubber-banding and freezes. Your home network is fine, so this is your provider or the route beyond. Try again later, and ask your provider if it stays.
+{n}% が届かず、引き戻しや固まりとして感じられます。家のネットワークは正常なので、プロバイダーかその先の経路の問題です。あとで試し、続くなら聞いてください。
+
 {n}% of the processor and {d} of memory right now.
 現在、プロセッサの {n}% と {d} のメモリを使用。
 
 {n}% of the processor right now.
 現在 CPU の {n}%。
+
+{n}% off the middle. Games will likely move by themselves. A bigger dead zone in the game's settings helps.
+中心から {n}% ずれています。ゲームで勝手に動きそうです。ゲーム設定でデッドゾーンを広げると改善します。
+
+{n}% off the middle. Most games ignore this much, but some with a small dead zone may drift.
+中心から {n}% ずれています。多くのゲームでは問題ありませんが、デッドゾーンが小さいとドリフトすることがあります。
 
 {n}% off the middle. That is normal.
 中心から {n}% ずれています。正常です。

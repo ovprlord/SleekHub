@@ -1,4 +1,4 @@
-# French. English, then the translation, then an empty line. Texts that are not here show in English.
+# French. English, then the translation, then an empty line.
 
 "Record what happened" keeps recording while you play. Turn it off if you do not use it.
 « Enregistrer ce qui s'est passé » filme pendant que vous jouez. Désactivez-le si vous ne l'utilisez pas.
@@ -50,6 +50,12 @@
 
 1 day
 1 jour
+
+1 demo
+1 démo
+
+1 demo, {1}
+1 démo, {1}
 
 1 entry
 1 entrée
@@ -320,6 +326,9 @@ il y a 1 heure
 
 3.  Tick who is coming, and you see what you can all play.
 3.  Cochez qui vient et vous voyez à quoi vous pouvez tous jouer.
+
+3. Modpacks
+3. Modpacks
 
 30 days
 30 jours
@@ -4359,8 +4368,14 @@ Réglages des mods
 Mod updates
 Mises à jour des mods
 
+Modpack
+Modpack
+
 Modpack health
 Santé du modpack
+
+Modpacks
+Modpacks
 
 Modrinth could not be asked about the others, so some may not belong on a server.
 Modrinth n'a pas pu être interrogé pour les autres, certains ne vont peut-être pas sur un serveur.
@@ -7581,6 +7596,9 @@ Pour que vos propres grenades ne finissent pas la manche.
 Social interactions
 Interactions sociales
 
+Software
+Logiciels
+
 Some checks could not run:
 Certaines vérifications ont échoué :
 
@@ -9489,6 +9507,9 @@ Ce monde n'a pas pu être ouvert.
 This world has no saved land that SleekHub can read. Worlds from the Bedrock edition use another format.
 Ce monde n'a pas de terrain que SleekHub puisse lire. Les mondes de l'édition Bedrock ont un autre format.
 
+Those sounds are on the board already, or they are not sound files.
+Ces sons sont déjà sur la table, ou ce ne sont pas des fichiers audio.
+
 Three months
 Trois mois
 
@@ -9516,8 +9537,14 @@ Temps de jeu
 Tips
 Astuces
 
+Tips interrupt and are often about Microsoft products.
+Les astuces dérangent et parlent souvent de produits Microsoft.
+
 Title of the note
 Titre de la note
+
+To add one, open the instance in Prism Launcher and choose Edit › Version › Install Loader.
+Pour en ajouter un, ouvrez l'instance dans Prism Launcher et choisissez Edit › Version › Install Loader.
 
 To do
 À faire
@@ -9582,6 +9609,9 @@ Transport
 Try again
 Réessayer
 
+Try another cable or port, and restart the router.
+Essayez un autre câble ou port, et redémarrez la box.
+
 Try the game
 Essayer le jeu
 
@@ -9627,6 +9657,9 @@ Activer
 Turn on {0}
 Activer {0}
 
+Turn that overlay or recorder off for this game and try again
+Désactivez cet overlay ou enregistreur pour ce jeu et réessayez
+
 Turn this mod on or off
 Activer ou désactiver ce mod
 
@@ -9639,6 +9672,9 @@ Désactivé ici avec {0}, l'autre a {1}
 Turned off in Task Manager
 Désactivé dans le Gestionnaire des tâches
 
+Turned off: does not start with Windows any more
+Désactivé : ne démarre plus avec Windows
+
 Turned on
 Activé
 
@@ -9648,8 +9684,20 @@ Activé : redémarre avec Windows
 Turning one off takes its games out of the library. Turn it back on and they return with their playtime.
 En désactiver un retire ses jeux de la bibliothèque. Réactivez-le et ils reviennent avec leur temps de jeu.
 
+Turns off Game Bar recording and broadcasting.
+Désactive l'enregistrement et la diffusion de Game Bar.
+
 Turns off page and hover animations.
 Désactive les animations des pages et du survol.
+
+Turns off the ID apps use to show you personalised adverts.
+Désactive l'identifiant que les applis utilisent pour des pubs personnalisées.
+
+Turns off the widgets board and its news feed.
+Désactive le panneau des widgets et son fil d'actualités.
+
+Turns off {0}. Its files stay on the PC so it can be turned on again.
+Désactive {0}. Ses fichiers restent sur le PC, pour pouvoir le réactiver.
 
 turns {n} off
 en désactive {n}
@@ -9662,6 +9710,9 @@ en active {n}, en désactive {n1}
 
 TVmaze found nothing for "{0}"
 TVmaze n'a rien trouvé pour « {0} »
+
+TVmaze knows no episodes of this show yet.
+TVmaze ne connaît encore aucun épisode de cette série.
 
 TVmaze sent an unexpected reply.
 TVmaze a envoyé une réponse inattendue.
@@ -9683,6 +9734,9 @@ Tapez une commande, comme op Steve
 
 Type a game's name and press Enter to play it
 Tapez le nom d'un jeu et appuyez sur Entrée pour y jouer
+
+Type a name above. Then choose where you watch it, and it joins your list.
+Tapez un nom ci-dessus. Choisissez ensuite où vous la regardez, et elle rejoint votre liste.
 
 Type a name with letters or numbers.
 Tapez un nom avec lettres ou chiffres.
@@ -9707,6 +9761,9 @@ Tapez des nombres entiers.
 
 Type your name first
 Tapez d'abord votre nom
+
+Type your sensitivity and a DPI between 50 and 64000.
+Tapez votre sensibilité et un DPI entre 50 et 64000.
 
 Under 1 ms
 Moins de 1 ms
@@ -9813,6 +9870,9 @@ Débranchez les casques USB pour un essai
 Untick all
 Tout décocher
 
+Until then you can see it in Prism as (update test).
+D'ici là, vous la voyez dans Prism sous (update test).
+
 Until {d}
 Jusqu'à {d}
 
@@ -9848,6 +9908,9 @@ Tout mettre à jour
 
 Update in Prism
 Mettre à jour dans Prism
+
+Update it under Settings, Updates and data.
+Mettez-le à jour dans Paramètres, Mises à jour et données.
 
 Update Minecraft mods
 Mettre à jour les mods Minecraft
@@ -9936,6 +9999,9 @@ Utiliser une manette
 Use fewer resources
 Utiliser moins de ressources
 
+Use Find the bad mod on the pack's Mods tab. It finds the mod by turning halves off.
+Utilisez Trouver le mauvais mod dans l'onglet Mods du pack. Il cherche en désactivant les mods par moitiés.
+
 Use it
 L'utiliser
 
@@ -9959,6 +10025,9 @@ Utiliser {0} ?
 
 Used
 Utilisé
+
+Useful for typing commands. It also needs the developer console turned on in the game's settings.
+Pratique pour taper des commandes. Il faut aussi activer la console développeur dans les réglages du jeu.
 
 Uses the strongest colour of the picture for buttons and backgrounds
 Prend la couleur la plus forte de l'image pour les boutons et les fonds
@@ -9998,6 +10067,9 @@ La version {0} est disponible.
 
 Version {0} is the newest.
 La version {0} est la plus récente.
+
+Version {0} is there, a newer one is ready
+Version {0} en place, une plus récente est prête
 
 Versions
 Versions
@@ -10065,6 +10137,9 @@ Un instant
 Wait for green
 Attendez le vert
 
+Wait for the title screen. The copy has no worlds, so nothing of yours can break. SleekHub reads its log and says here how it went.
+Attendez l'écran titre. La copie n'a aucun monde, rien à vous ne peut casser. SleekHub lit son journal et dit ici ce que ça a donné.
+
 Waiting
 En attente
 
@@ -10088,6 +10163,9 @@ Attention
 
 Warnings and errors
 Avertissements et erreurs
+
+Was moved while measuring. Let go and try again.
+Le stick a bougé pendant la mesure. Lâchez-le et réessayez.
 
 Watch for new games
 Surveiller les nouveaux jeux
@@ -10160,6 +10238,9 @@ Ce qui vient avec
 
 What is behind this link is far too big for a mod list.
 Ce que contient ce lien est bien trop gros pour une liste de mods.
+
+What is missing was not found by name. Find problems shows the names, with a search for each.
+Ce qui manque n'a pas été trouvé par son nom. Chercher les problèmes montre les noms, avec une recherche pour chacun.
 
 What is missing was not found by name. Search for it under Get mods.
 Ce qui manque n'a pas été trouvé par son nom. Cherchez-le dans Obtenir des mods.
@@ -10338,14 +10419,38 @@ Win + Alt + Impr. écran en prend une avec la Xbox Game Bar.
 Window and startup
 Fenêtre et démarrage
 
+Windows accepted the change but the setting did not take effect. Another program or a policy may control it.
+Windows a accepté le changement, mais sans effet. Un autre programme ou une stratégie le contrôle peut-être.
+
+Windows asks once whether Java may use the network. Allow it for private networks. Friends need the same modpack: the Share button on the pack makes a file for them.
+Windows demande une fois si Java peut utiliser le réseau. Autorisez les réseaux privés. Vos amis ont besoin du même modpack : le bouton Partager du pack leur fait un fichier.
+
 Windows cannot convert this video.
 Windows ne peut pas convertir cette vidéo.
+
+Windows cannot open this as a picture. JPG and PNG always work.
+Windows ne peut pas ouvrir ceci comme image. JPG et PNG marchent toujours.
 
 Windows cannot read this video.
 Windows ne peut pas lire cette vidéo.
 
+Windows cannot read this video. It may use a format that needs an extra codec from the Microsoft Store.
+Windows ne peut pas lire cette vidéo. Il lui faut peut-être un codec du Microsoft Store.
+
+Windows cannot show this video here. Cutting and shrinking may still work.
+Windows ne peut pas afficher cette vidéo ici. Couper et réduire peuvent quand même marcher.
+
 Windows could not convert this video.
 Windows n'a pas pu convertir cette vidéo.
+
+Windows could not load a file the game depends on, often from the Visual C++ or DirectX packages.
+Windows n'a pas pu charger un fichier dont le jeu dépend, souvent issu de Visual C++ ou DirectX.
+
+Windows could not move this to the Recycle Bin. It may be open in another program.
+Windows n'a pas pu le mettre à la Corbeille. Un autre programme l'a peut-être ouvert.
+
+Windows could not play it. Look whether speakers are connected. If they are, use an MP3 or WAV file.
+Windows n'a pas pu le jouer. Vérifiez que des haut-parleurs sont branchés. Si oui, prenez un MP3 ou WAV.
 
 Windows could not put the program together
 Windows n'a pas pu assembler le programme
@@ -10356,8 +10461,14 @@ Windows n'a pas pu le démarrer :
 Windows could not start it: {t}
 Windows n'a pas pu le démarrer : {t}
 
+Windows could not start this app. It may have been uninstalled or need an update from the Microsoft Store.
+Windows n'a pas pu lancer cette appli. Elle est peut-être désinstallée ou à mettre à jour dans le Microsoft Store.
+
 Windows Debloater
 Nettoyeur de Windows
+
+Windows decides when it may run in the background
+Windows décide quand elle peut tourner en arrière-plan
 
 Windows did not allow this
 Windows ne l'a pas permis
@@ -10371,14 +10482,44 @@ Windows ne l'a pas arrêté :
 Windows did not end it: {t}
 Windows ne l'a pas arrêté : {t}
 
+Windows did not hand out its Store apps and update history, so they are missing here.
+Windows n'a pas donné ses applis du Store ni l'historique des mises à jour, ils manquent donc ici.
+
+Windows did not hand out its update history, so updates are missing here.
+Windows n'a pas donné l'historique des mises à jour, elles manquent donc ici.
+
+Windows did not hand out the list of Store apps, so they are missing here.
+Windows n'a pas donné la liste des applis du Store, elles manquent donc ici.
+
 Windows did not hand out this list.
 Windows n'a pas donné cette liste.
+
+Windows did not let SleekHub read its list of crashes.
+Windows n'a pas laissé SleekHub lire sa liste de plantages.
+
+Windows did not let the game open a file
+Windows n'a pas laissé le jeu ouvrir un fichier
+
+Windows did not list Store apps, so Xbox games were skipped.
+Windows n'a pas listé les applis du Store, les jeux Xbox ont donc été ignorés.
+
+Windows did not start the new version, so the old one was put back.
+Windows n'a pas lancé la nouvelle version, l'ancienne a donc été remise.
 
 Windows does not let SleekHub write to the folder it is in. Move SleekHub.exe to a folder of your own, or download the new version from the release page.
 Windows n'autorise pas SleekHub à écrire dans son dossier. Déplacez SleekHub.exe dans un dossier à vous, ou téléchargez la nouvelle version depuis la page des versions.
 
+Windows does not say how fast this screen can go
+Windows ne dit pas jusqu'où cet écran peut aller
+
 Windows does not share CPU temperature with normal apps. If you run LibreHardwareMonitor with its web server on, SleekHub reads it from there. SleekHub never installs a driver.
 Windows ne partage pas la température du processeur avec les applis normales. Si LibreHardwareMonitor tourne avec son serveur web, SleekHub la lit là. SleekHub n'installe jamais de pilote.
+
+Windows does not share this. Reading it from LibreHardwareMonitor is turned off in Settings.
+Windows ne le donne pas. La lecture via LibreHardwareMonitor est désactivée dans Paramètres.
+
+Windows does not share this. Run LibreHardwareMonitor with its web server on and SleekHub will read it.
+Windows ne le donne pas. Lancez LibreHardwareMonitor avec son serveur web, et SleekHub le lira.
 
 Windows Fax and Scan
 Télécopie et numérisation Windows
@@ -10389,8 +10530,17 @@ Fonctionnalités Windows
 Windows gives apps no documented way to change these, so SleekHub takes you to the right page.
 Windows n'offre aux applis aucun moyen documenté de changer cela : SleekHub vous mène à la bonne page.
 
+Windows had to restart the graphics driver while the game ran.
+Windows a dû redémarrer le pilote graphique pendant le jeu.
+
 Windows has been running for {n} days
 Windows tourne depuis {n} jours
+
+Windows has no codec for this file. Your own player, such as VLC, can probably play it.
+Windows n'a pas de codec pour ce fichier. Votre lecteur, comme VLC, peut sans doute le lire.
+
+Windows has no codec for this video. The Microsoft Store has free ones, such as HEVC Video Extensions.
+Windows n'a pas de codec pour cette vidéo. Le Microsoft Store en a de gratuits, comme HEVC Video Extensions.
 
 Windows is saving power
 Windows économise l'énergie
@@ -10401,8 +10551,17 @@ Windows lui-même
 Windows itself, drivers, security software and running games are never listed.
 Windows, les pilotes, la sécurité et les jeux en cours ne sont jamais listés.
 
+Windows keeps no dates for these. Turn the switch on, and SleekHub notices changes from now on.
+Windows ne garde pas de dates pour cela. Activez l'option, et SleekHub remarquera les changements dès maintenant.
+
+Windows keeps this for administrators, or the drive does not report it.
+Windows réserve cela aux administrateurs, ou le disque ne le donne pas.
+
 Windows lists no drives here.
 Windows ne liste aucun disque ici.
+
+Windows manages startup for Store apps itself.
+Windows gère lui-même le démarrage des applis du Store.
 
 Windows Maps
 Cartes Windows
@@ -10413,11 +10572,29 @@ Windows marque le programme comme téléchargé
 Windows Media Player Network Sharing
 Partage réseau du Lecteur Windows Media
 
+Windows named no screens. This happens over some remote connections.
+Windows n'a nommé aucun écran. Cela arrive avec certaines connexions à distance.
+
+Windows noted the crash, but this code does not point at a common cause.
+Windows a noté le plantage, mais ce code ne désigne pas de cause courante.
+
 Windows ran out of memory
 Windows a manqué de mémoire
 
+Windows reported error {0} for this feature. {1}
+Windows a signalé l'erreur {0} pour cette fonctionnalité. {1}
+
+Windows reports no disk counters on this PC.
+Windows ne donne pas de compteurs de disque sur ce PC.
+
+Windows reports no GPU usage counters on this PC.
+Windows ne donne pas de compteurs d'usage du GPU sur ce PC.
+
 Windows restore point created.
 Point de restauration Windows créé.
+
+Windows says this drive is failing. Copy what matters to another drive now and plan to replace it.
+Windows dit que ce disque lâche. Copiez l'important ailleurs dès maintenant et prévoyez de le remplacer.
 
 Windows Search
 Recherche Windows
@@ -10427,6 +10604,9 @@ Sécurité Windows a bloqué un fichier de ce jeu
 
 Windows Security's virus scan
 L'analyse antivirus de Sécurité Windows
+
+Windows sees a problem with this drive. Copy what matters to another drive soon, and look at the maker's own check.
+Windows voit un problème sur ce disque. Copiez bientôt l'important ailleurs et essayez l'outil du fabricant.
 
 Windows services
 Services Windows
@@ -10439,6 +10619,9 @@ Les paramètres Windows ne se sont pas ouverts
 
 Windows settings that matter for games
 Réglages Windows qui comptent pour les jeux
+
+Windows still had a copy of the app. Its old data is not restored.
+Windows avait encore une copie de l'appli. Ses anciennes données ne reviennent pas.
 
 Windows System Restore
 Restauration du système Windows
@@ -10458,11 +10641,17 @@ Windows demandera une fois les droits d'administrateur, seulement pour ces élé
 Windows will ask for permission.
 Windows demandera l'autorisation.
 
+Windows will ask for permission. Say no to leave everything as it is.
+Windows va demander une autorisation. Refusez pour tout laisser en l'état.
+
 Windows' compatibility check
 Vérification de compatibilité de Windows
 
 Windows' memory compression
 La compression de mémoire de Windows
+
+Windows' storage service did not answer, so SleekHub cannot say how your drives are doing. Try again later.
+Le service de stockage de Windows n'a pas répondu, SleekHub ne peut donc pas dire l'état de vos disques. Réessayez plus tard.
 
 Windows' volume mixer did not open
 Le mélangeur de Windows ne s'est pas ouvert
@@ -10524,8 +10713,17 @@ Mondes
 Worlds and servers
 Mondes et serveurs
 
+Worlds are not copied. A world opened in a newer version cannot go back, so copy one only after a backup.
+Les mondes ne sont pas copiés. Un monde ouvert dans une version plus récente ne peut pas revenir, ne le copiez donc qu'après une sauvegarde.
+
+Worlds can lose blocks and items from mods that are off. Use a new test world for this, or back up the ones you care about on the Worlds page. Nothing is deleted, and when it ends every mod is put back.
+Un monde peut perdre les blocs et objets des mods désactivés. Utilisez un nouveau monde d'essai, ou sauvegardez ceux qui comptent dans la page Mondes. Rien n'est supprimé, et tous les mods reviennent à la fin.
+
 Writing the pack…
 Écriture du pack…
+
+Xbox-style controllers, while SleekHub is in front.
+Manettes de type Xbox, quand SleekHub est au premier plan.
 
 Year
 Année
@@ -10542,11 +10740,17 @@ hier
 You
 Vous
 
+You added this game by hand, so its details and tracked playtime here are deleted.
+Vous avez ajouté ce jeu à la main, ses détails et son temps de jeu sont donc supprimés ici.
+
 You are in the middle of it.
 Vous êtes en plein dedans.
 
 You are up to date
 Vous êtes à jour
+
+You can bring it back with Settings › Library › Show removed games.
+Vous pouvez le retrouver via Paramètres › Bibliothèque › Afficher les jeux retirés.
 
 You can still start it yourself.
 Vous pouvez toujours le lancer vous-même.
@@ -10596,6 +10800,9 @@ Vous avez la version {0}.
 You have {0}, they have {1}
 Vous avez {0}, l'autre a {1}
 
+You have {0}. That file is kept, so you can go back from the Mods tab.
+Vous avez {0}. Ce fichier est gardé, l'onglet Mods permet d'y revenir.
+
 You last played it {0}.
 Vous y avez joué la dernière fois {0}.
 
@@ -10608,6 +10815,9 @@ Vous le possédez, non installé
 You play about {0} hours a week lately.
 Vous jouez environ {0} heures par semaine ces temps-ci.
 
+You played for {0} on {1}. Tools, Your month shows the rest.
+Vous avez joué {0} sur {1}. Outils, Votre mois montre le reste.
+
 You played for {0}.
 Vous avez joué {0}.
 
@@ -10616,6 +10826,9 @@ Vous y avez joué cette semaine.
 
 You played the most
 C'est vous qui avez le plus joué
+
+You played {0} in {1}, most of it on {2}s.
+Vous avez joué {0} en {1}, surtout le {2}.
 
 You played {n} this week.
 Vous avez joué {n} cette semaine.
@@ -10635,8 +10848,14 @@ Votre compte
 Your best is {n} ms
 Votre record : {n} ms
 
+Your browser opens Minecraft's skin page. Sign in there if it asks
+Votre navigateur ouvre la page des skins de Minecraft. Connectez-vous-y si elle le demande
+
 Your collection, on this PC. SleekHub never asks for your Minecraft account.
 Votre collection, sur ce PC. SleekHub ne demande jamais votre compte Minecraft.
+
+Your colours, picture and font are taken away. Save the theme first if you want it back later.
+Vos couleurs, image et police sont retirées. Enregistrez d'abord le thème si vous voulez le retrouver.
 
 Your country can get it a little later.
 Votre pays peut l'avoir un peu plus tard.
@@ -10644,14 +10863,26 @@ Votre pays peut l'avoir un peu plus tard.
 Your Crunchyroll and Netflix shows in one list. Episodes play on the service itself, in your own browser.
 Vos séries Crunchyroll et Netflix dans une seule liste. Les épisodes se lisent sur le service, dans votre navigateur.
 
+Your current saves are backed up first, so you can return to them. If the game syncs saves online, it may ask which ones to keep.
+Vos sauvegardes actuelles sont d'abord copiées, vous pourrez y revenir. Si le jeu les synchronise en ligne, il peut demander lesquelles garder.
+
 Your data
 Vos données
+
+Your data was last used by a newer SleekHub. Open that one, or download the newest version. Nothing was changed.
+Vos données ont servi en dernier à un SleekHub plus récent. Ouvrez celui-là, ou téléchargez la dernière version. Rien n'a changé.
 
 Your drives
 Vos disques
 
 Your drives could not be read
 Vos disques n'ont pas pu être lus
+
+Your friend plays Minecraft {0} and this installation is {1}. You need the same version to play together, so nothing can be matched here. Make an installation for {2} first.
+Votre ami joue sur Minecraft {0} et cette installation est en {1}. Il faut la même version pour jouer ensemble, rien ne peut donc être aligné ici. Créez d'abord une installation pour {2}.
+
+Your friend uses {0} and this installation uses {1}. Mods for one do not run on the other.
+Votre ami utilise {0} et cette installation {1}. Les mods de l'un ne marchent pas sur l'autre.
 
 Your friend's list has changed
 La liste de votre ami a changé
@@ -10665,11 +10896,17 @@ Votre jeu
 Your graphics card is at {n1}°
 Votre carte graphique est à {n1}°
 
+Your home network is fine, so this is your provider or the route beyond.
+Votre réseau est bon, cela vient donc de votre opérateur ou de la route au-delà.
+
 Your installation
 Votre installation
 
 Your installations
 Vos installations
+
+Your key bindings, video settings and volume
+Vos touches, réglages vidéo et volume
 
 Your launchers open when it suits you, so games are up to date before you want to play.
 Vos launchers s'ouvrent quand cela vous arrange, pour des jeux à jour avant de jouer.
@@ -10689,6 +10926,9 @@ Bibliothèque, thèmes, sauvegardes et modpacks dans un fichier. Les jeux sont l
 Your list is saved
 Votre liste est enregistrée
 
+Your list still works with what was saved.
+Votre liste marche encore avec ce qui était enregistré.
+
 Your modpack was not changed.
 Votre modpack n'a pas changé.
 
@@ -10704,6 +10944,9 @@ Votre mois est enregistré
 Your name
 Votre nom
 
+Your new best. It is the middle one of your five times. Click to go again.
+Votre nouveau record. C'est le temps médian de vos cinq essais. Cliquez pour recommencer.
+
 Your own link
 Votre propre lien
 
@@ -10716,6 +10959,9 @@ Votre propre modpack n'a pas changé.
 Your own picture, colours, font and size.
 Votre image, vos couleurs, police et taille.
 
+Your own router takes {n} ms and lost {n1}% of the pings.
+Votre propre box met {n} ms et a perdu {n1} % des pings.
+
 Your own video files
 Vos propres vidéos
 
@@ -10727,6 +10973,9 @@ Votre PC
 
 Your PC could not be turned off
 Votre PC n'a pas pu être éteint
+
+Your PC goes to sleep after the downloads
+Votre PC se met en veille après les téléchargements
 
 Your PC goes to sleep after your game
 Votre PC se met en veille après votre jeu
@@ -10749,6 +10998,9 @@ Votre PC s'éteint dans {d}
 Your PC turns off soon
 Votre PC s'éteint bientôt
 
+Your previous saves are the newest backup in this list.
+Vos sauvegardes précédentes sont la copie la plus récente de cette liste.
+
 Your price
 Votre prix
 
@@ -10757,6 +11009,12 @@ Votre processeur est à {n1}°
 
 Your router
 Votre routeur
+
+Your router answers, the internet does not
+Votre box répond, internet non
+
+Your settings of right now are saved first, so you can go back
+Vos réglages actuels sont d'abord enregistrés, vous pourrez y revenir
 
 Your settings were not saved
 Vos réglages n'ont pas été enregistrés
@@ -10791,6 +11049,12 @@ Votre {0} en jeux
 {0} (no permission)
 {0} (accès refusé)
 
+{0} ({1}), 1 mod
+{0} ({1}), 1 mod
+
+{0} ({1}), {n2} mods
+{0} ({1}), {n2} mods
+
 {0} / {1} in the Nether
 {0} / {1} dans le Nether
 
@@ -10803,8 +11067,17 @@ Votre {0} en jeux
 {0} and {n1} more
 {0} et {n1} de plus
 
+{0} are downloaded from Modrinth. {1} not found there are inside the pack: {2}. Before you post the pack publicly, check that their authors allow it.
+{0} viennent de Modrinth. {1} introuvables là-bas sont dans le pack : {2}. Avant de publier le pack, vérifiez que leurs auteurs le permettent.
+
+{0} are downloaded from Modrinth. {1} not found there is inside the pack: {2}. Before you post the pack publicly, check that their authors allow it.
+{0} viennent de Modrinth. {1} introuvable là-bas est dans le pack : {2}. Avant de publier le pack, vérifiez que l'auteur le permet.
+
 {0} are left. Worlds, shaders and backups need room.
 Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
+
+{0} are still playing. The world is saved first.
+{0} jouent encore. Le monde est d'abord enregistré.
 
 {0} at the quality it was recorded in
 {0} à la qualité d'origine
@@ -10812,8 +11085,14 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} backed up
 {0} sauvegardé
 
+{0} came less than {1} ms after letting go, the shortest after {n2} ms. Fingers are rarely that fast. If you clicked slowly, the switch is probably worn.
+{0} sont arrivés moins de {1} ms après le relâchement, le plus court après {n2} ms. Les doigts vont rarement si vite. Si vous cliquiez lentement, l'interrupteur est sans doute usé.
+
 {0} can be cleaned
 {0} peuvent être nettoyés
+
+{0} can only be downloaded from its page, because its author does not allow other apps to download it.
+{0} ne se télécharge que depuis sa page, car son auteur n'autorise pas d'autres applis à le faire.
 
 {0} cannot run on this PC.
 {0} ne peut pas tourner sur ce PC.
@@ -10844,6 +11123,15 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {0} could not be moved back
 {0} n'a pas pu être remis en place
+
+{0} could not be moved. They may be open in another program.
+{0} n'ont pas pu être déplacés. Un autre programme les a peut-être ouverts.
+
+{0} could not be put in the Recycle Bin. Close the game and try again.
+{0} n'a pas pu aller à la Corbeille. Fermez le jeu et réessayez.
+
+{0} could not be reached. Check your internet connection.
+{0} est injoignable. Vérifiez votre connexion internet.
 
 {0} could not be scanned.
 {0} n'a pas pu être analysé.
@@ -10902,8 +11190,14 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} goes to the Recycle Bin.
 {0} va à la Corbeille.
 
+{0} goes to the Recycle Bin. Your worlds stay as they are, and SleekHub does not add it to this pack again by itself.
+{0} va à la Corbeille. Vos mondes ne changent pas, et SleekHub ne le remet pas de lui-même dans ce pack.
+
 {0} has been running for {1}
 {0} tourne depuis {1}
+
+{0} has changed its page, so SleekHub cannot read it at the moment.
+{0} a changé sa page, SleekHub ne peut donc pas la lire pour l'instant.
 
 {0} has no mods that are turned on.
 {0} n'a aucun mod activé.
@@ -10913,6 +11207,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {0} has Sleek Host
 {0} a Sleek Host
+
+{0} has to be downloaded from its page, because its author does not allow other apps to do it.
+{0} se télécharge depuis sa page, car son auteur n'autorise pas d'autres applis à le faire.
 
 {0} has {1} now
 {0} a maintenant {1}
@@ -10926,11 +11223,17 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} in a row at best
 {0} de suite au mieux
 
+{0} in all. You can get them back from the Recycle Bin until you empty it.
+{0} en tout. Récupérables dans la Corbeille jusqu'à ce que vous la vidiez.
+
 {0} in {1}. Press See what is different to compare.
 {0} dans {1}. Appuyez sur Voir les différences pour comparer.
 
 {0} installed
 {0} installé
+
+{0} is a link to another place, so this folder cannot be moved safely.
+{0} est un lien vers un autre endroit, ce dossier ne peut donc pas être déplacé sans risque.
 
 {0} is almost full
 {0} est presque plein
@@ -10940,6 +11243,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {0} is back where it was
 {0} est revenu à sa place
+
+{0} is downloaded from Modrinth. {1} not found there is inside the pack: {2}. Before you post the pack publicly, check that their authors allow it.
+{0} vient de Modrinth. {1} introuvable là-bas est dans le pack : {2}. Avant de publier le pack, vérifiez que les auteurs le permettent.
 
 {0} is finished
 {0} est terminé
@@ -10953,6 +11259,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} is gone
 {0} n'est plus là
 
+{0} is having problems right now (error {1}). Try again later.
+{0} a des soucis en ce moment (erreur {1}). Réessayez plus tard.
+
 {0} is in use
 {0} est utilisé
 
@@ -10965,8 +11274,14 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} is keeping the processor busy
 {0} occupe le processeur
 
+{0} is left from an earlier try. Remove it first.
+{0} reste d'un essai précédent. Supprimez-le d'abord.
+
 {0} is left out
 {0} est laissé de côté
+
+{0} is left. Windows needs room for updates and for when memory runs out.
+Il reste {0}. Windows a besoin de place pour les mises à jour et quand la mémoire manque.
 
 {0} is moved
 {0} est déplacé
@@ -10974,11 +11289,23 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} is not a complete Windows program. A download that broke off leaves files like this.
 {0} n'est pas un programme Windows complet. Un téléchargement interrompu laisse de tels fichiers.
 
+{0} is not an ordinary folder, so SleekHub does not use it.
+{0} n'est pas un dossier ordinaire, SleekHub ne l'utilise donc pas.
+
 {0} is not complete in this file.
 {0} n'est pas complet dans ce fichier.
 
 {0} is not installed
 {0} n'est pas installé
+
+{0} is not on the list of optional features.
+{0} n'est pas dans la liste des fonctionnalités facultatives.
+
+{0} is not on the list of optional services.
+{0} n'est pas dans la liste des services facultatifs.
+
+{0} is not on the list of removable apps.
+{0} n'est pas dans la liste des applis à retirer.
 
 {0} is not on this PC
 {0} n'est pas sur ce PC
@@ -11004,6 +11331,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} is ready
 {0} est prêt
 
+{0} is still playing. The world is saved first.
+{0} joue encore. Le monde est d'abord enregistré.
+
 {0} is taken
 {0} est déjà pris
 
@@ -11012,6 +11342,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {0} is there already.
 {0} est déjà là.
+
+{0} is too long for {1}. Keep less of it, or pick a bigger size.
+{0}, c'est trop long pour {1}. Gardez-en moins ou prenez une taille plus grande.
 
 {0} is turned off
 {0} est désactivé
@@ -11025,8 +11358,20 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} is working hard in the background
 {0} travaille fort en arrière-plan
 
+{0} It has {1}, more than half of this PC's memory, so the rest of Windows gets squeezed.
+{0} Il a {1}, plus de la moitié de la mémoire de ce PC, le reste de Windows est donc à l'étroit.
+
+{0} It has {1}, which can cause stutter or "out of memory" crashes.
+{0} Il a {1}, ce qui peut causer des saccades ou des plantages « out of memory ».
+
 {0} It has {1}, which is fine.
 {0} Il a {1}, ce qui convient.
+
+{0} It has {1}. Far more than needed can make the game pause while Java cleans up.
+{0} Il a {1}. Bien plus que nécessaire peut figer le jeu quand Java fait le ménage.
+
+{0} itself does not exist for Minecraft {1}, so no mod can be ready.
+{0} lui-même n'existe pas pour Minecraft {1}, aucun mod ne peut donc être prêt.
 
 {0} keys do more than one thing
 {0} touches font plusieurs choses
@@ -11048,6 +11393,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {0} left to download, already started
 {0} à télécharger, déjà commencé
+
+{0} left. The Cleanup Center shows what takes up the space.
+Il reste {0}. Le Centre de nettoyage montre ce qui prend la place.
 
 {0} less than in {1}
 {0} de moins qu'en {1}
@@ -11076,6 +11424,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} moved
 {0} est déplacé
 
+{0} needs another mod that is no longer listed.
+{0} demande un autre mod qui n'est plus listé.
+
 {0} needs something that is not on this PC: {1}.
 {0} a besoin de ce qui n'est pas sur ce PC : {1}.
 
@@ -11088,11 +11439,23 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} no longer lists it on this PC.
 {0} ne le liste plus sur ce PC.
 
+{0} no longer lists it. Install it there and it will be ready to play again.
+{0} ne le liste plus. Installez-le là-bas et il sera de nouveau prêt à jouer.
+
 {0} no longer lists this item.
 {0} n'affiche plus cet élément.
 
 {0} of 1 mod are the same
 {0} mod sur 1 est identique
+
+{0} of that in 1 game not played for six months.
+Dont {0} pour 1 jeu pas lancé depuis six mois.
+
+{0} of that in {n1} games not played for six months.
+Dont {0} pour {n1} jeux pas lancés depuis six mois.
+
+{0} of these cannot be undone from SleekHub: {1}.
+{0} de ces éléments ne peuvent pas être annulés depuis SleekHub : {1}.
 
 {0} of {1} achievements
 {0} succès sur {1}
@@ -11115,6 +11478,12 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} opens on the show.
 {0} s'ouvre sur la série.
 
+{0} opens on the show. Pick episode {1} there.
+{0} s'ouvre sur la série. Choisissez-y l'épisode {1}.
+
+{0} opens on the show. Pick the episode there.
+{0} s'ouvre sur la série. Choisissez-y l'épisode.
+
 {0} opens there from now on.
 {0} s'ouvrira là désormais.
 
@@ -11130,6 +11499,12 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} processes
 {0} processus
 
+{0} px
+{0} px
+
+{0} reached in {1}, {2} of them complete
+{0} obtenus dans {1}, dont {2} complets
+
 {0} read, {1} written
 {0} lus, {1} écrits
 
@@ -11139,14 +11514,23 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} refused the request.
 {0} a refusé la demande.
 
+{0} refused the request. Check the API key in Settings.
+{0} a refusé la demande. Vérifiez la clé API dans Paramètres.
+
 {0} removed
 {0} retiré
 
 {0} removed from your list
 {0} retiré de votre liste
 
+{0} runs {1} on Minecraft {2}. Choose another version to see which of its mods are ready.
+{0} tourne avec {1} sur Minecraft {2}. Choisissez une autre version pour voir lesquels de ses mods sont prêts.
+
 {0} save folders
 {0} dossiers de sauvegardes
+
+{0} says so itself. Turn one of them off.
+{0} le dit lui-même. Désactivez l'un des deux.
 
 {0} sent an unexpected reply.
 {0} a envoyé une réponse inattendue.
@@ -11171,6 +11555,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {0} updated, {n1} failed
 {0} mis à jour, {n1} échecs
+
+{0} uses all of it. That is normal in a game. Lower graphics settings are what would make it smoother.
+{0} l'utilise entièrement. C'est normal pour un jeu. Baisser les graphismes le rendrait plus fluide.
 
 {0} uses one of the standard skins.
 {0} utilise un des skins par défaut.
@@ -11205,6 +11592,12 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0} with {1} you would get back
 {0}, soit {1} récupérables
 
+{0} would like {1}, but this PC has {2} in all, so {3} is the sensible limit.
+{0} voudrait {1}, mais ce PC a {2} en tout, {3} est donc la limite raisonnable.
+
+{0} Your settings from before are still saved as "{1}".
+{0} Vos réglages d'avant restent enregistrés sous « {1} ».
+
 {0} {1} free
 {0} {1} libres
 
@@ -11220,14 +11613,23 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0}% on AniList
 {0} % sur AniList
 
+{0}'s installer finished without making a server.
+L'installateur de {0} a fini sans créer de serveur.
+
 {0}, episode {n1}
 {0}, épisode {n1}
 
 {0}, from {1}
 {0}, de {1}
 
+{0}, in {1}. Space is freed once the Recycle Bin is emptied.
+{0}, soit {1}. L'espace se libère une fois la Corbeille vidée.
+
 {0}, server
 {0}, serveur
+
+{0}, so you can play in your worlds with friends. Change this under Settings, Minecraft.
+{0}, pour jouer dans vos mondes avec des amis. À changer dans Paramètres, Minecraft.
 
 {0}, the game you are playing,
 {0}, le jeu en cours,
@@ -11250,11 +11652,17 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {0}. Noticed at {1}
 {0}. Remarqué à {1}
 
+{0}. Only the end of this large file is shown
+{0}. Seule la fin de ce gros fichier est affichée
+
 {0}. Showing the {n} largest
 {0}. Les {n} plus gros
 
 {0}. Tools, Why did it crash? has more.
 {0}. Voir Outils, Pourquoi ce plantage ?
+
+{0}. Windows and game updates need free space.
+{0}. Windows et les mises à jour de jeux ont besoin d'espace libre.
 
 {0}: episode {1}
 {0} : épisode {1}
@@ -11337,6 +11745,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {d} less
 {d} de moins
 
+{d} min
+{d} min
+
 {d} more
 {d} de plus
 
@@ -11397,8 +11808,17 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {d}, {n}% off
 {d}, remise de {n} %
 
+{d}. 1 protected folder could not be read, so they are not counted
+{d}. 1 dossier protégé est illisible et n'est pas compté
+
+{d}. {n} protected folders could not be read, so they are not counted
+{d}. {n} dossiers protégés sont illisibles et ne sont pas comptés
+
 {n} actions
 {n} actions
+
+{n} actions read, as Minecraft last saved them. Mods that keep their keys in a file of their own are not included.
+{n} actions lues, telles que Minecraft les a enregistrées. Les mods qui gardent leurs touches dans leur propre fichier ne sont pas inclus.
 
 {n} added
 {n} ajoutés
@@ -11424,6 +11844,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {n} areas
 {n} zones
 
+{n} areas of 512 × 512 blocks. Drag to move, scroll to zoom.
+{n} zones de 512 × 512 blocs. Glissez pour déplacer, faites défiler pour zoomer.
+
 {n} blocks
 {n} blocs
 
@@ -11436,6 +11859,9 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 {n} clicks
 {n} clics
 
+{n} copies are there, which stops some loaders from starting
+Il y a {n} exemplaires, ce qui empêche certains chargeurs de démarrer
+
 {n} copies of {1}
 {n} copies de {1}
 
@@ -11444,6 +11870,12 @@ Il reste {0}. Mondes, shaders et sauvegardes ont besoin de place.
 
 {n} days ago
 il y a {n} jours
+
+{n} demos
+{n} démos
+
+{n} demos, {1}
+{n} démos, {1}
 
 {n} entries
 {n} entrées
@@ -11490,6 +11922,21 @@ il y a {n} jours
 {n} files not recognised
 {n} fichiers non reconnus
 
+{n} files not recognised, so not checked.
+{n} fichiers non reconnus, donc non vérifiés.
+
+{n} files not recognised, so not checked. A CurseForge key in Settings may recognise more.
+{n} fichiers non reconnus, donc non vérifiés. Une clé CurseForge dans Paramètres peut en reconnaître plus.
+
+{n} files skipped because they are in use or changed.
+{n} fichiers ignorés car utilisés ou modifiés.
+
+{n} files with extra copies, {1} in all{2}. Copies with the same contents, whatever their names.
+{n} fichiers en double, {1} en tout{2}. Des copies au contenu identique, quel que soit leur nom.
+
+{n} files with extra copies, {d} in all.
+{n} fichiers en double, {d} en tout.
+
 {n} files, {1}
 {n} fichiers, {1}
 
@@ -11513,6 +11960,9 @@ il y a {n} jours
 
 {n} games could not be asked. {1}
 {n} jeux n'ont pas pu être interrogés. {1}
+
+{n} games on your wishlist are cheap now
+{n} jeux de votre liste d'envies sont en promo
 
 {n} games, list from {1}
 {n} jeux, liste du {1}
@@ -11559,6 +12009,9 @@ il y a {n} heures
 {n} layers
 {n} couches
 
+{n} min
+{n} min
+
 {n} min ago
 il y a {n} min
 
@@ -11571,17 +12024,41 @@ il y a {n} minutes
 {n} mods added
 {n} mods ajoutés
 
+{n} mods added. Copy to another instance, on the old one's Mods page, brings packs and settings over.
+{n} mods ajoutés. Copier vers une autre instance, dans la page Mods de l'ancienne, transfère packs et réglages.
+
+{n} mods could not be found and are listed on the page.
+{n} mods introuvables, listés sur la page.
+
+{n} mods could not be found and is listed on the page.
+{n} mod introuvable, listé sur la page.
+
+{n} mods could not be looked up, so your friend has to get it by hand.
+{n} mod introuvable, votre ami devra le prendre à la main.
+
+{n} mods could not be looked up, so your friend has to get them by hand.
+{n} mods introuvables, votre ami devra les prendre à la main.
+
 {n} mods matched
 {n} mods alignés
 
 {n} mods on
 {n} mods actifs
 
+{n} mods that others here need are missing.
+{n} mods requis par d'autres manquent.
+
 {n} mods updated
 {n} mods mis à jour
 
 {n} mods will be copied.
 {n} mods seront copiés.
+
+{n} mods. Send the file to your friend, who opens it here in SleekHub.{1}
+{n} mods. Envoyez le fichier à votre ami, qui l'ouvre ici dans SleekHub.{1}
+
+{n} ms
+{n} ms
 
 {n} no longer installed
 {n} plus installés
@@ -11595,6 +12072,12 @@ il y a {n} minutes
 {n} of {n1} games
 {n} sur {n1} jeux
 
+{n} of {n1} mods are off for now. Play until it would normally crash, close the game, then say what happened.
+{n} mods sur {n1} sont désactivés. Jouez jusqu'au moment où ça plante d'habitude, fermez le jeu, puis dites ce qui s'est passé.
+
+{n} of {n1} mods is off for now. Play until it would normally crash, close the game, then say what happened.
+{n} mod sur {n1} est désactivé. Jouez jusqu'au moment où ça plante d'habitude, fermez le jeu, puis dites ce qui s'est passé.
+
 {n} of {n1} playing  ·  {2} ms
 {n} joueurs sur {n1}  ·  {2} ms
 
@@ -11603,6 +12086,9 @@ il y a {n} minutes
 
 {n} older versions
 {n} versions plus anciennes
+
+{n} older versions in between not shown.
+{n} versions intermédiaires non affichées.
 
 {n} on TVmaze
 {n} sur TVmaze
@@ -11670,8 +12156,11 @@ il y a {n} s
 {n} suggestions
 {n} suggestions
 
+{n} suggestions. Pick what you want. Nothing changes until you confirm.
+{n} suggestions. Choisissez ce que vous voulez. Rien ne change avant votre confirmation.
+
 {n} things
-{0} choses
+{n} choses
 
 {n} things worth a look.
 {n} points à regarder.
@@ -11721,11 +12210,26 @@ il y a {n} s
 {n}% in use right now.
 {n} % utilisés en ce moment.
 
+{n}% is in use, so Windows has to move things to the disk, which is much slower. Most of it: {1}.
+{n} % est utilisé, Windows doit donc déplacer des choses sur le disque, bien plus lent. Le plus gourmand : {1}.
+
+{n}% never arrived, which feels like rubber-banding and freezes. Try again later, and ask your provider if it stays.
+{n} % ne sont jamais arrivés, d'où retours en arrière et blocages. Réessayez plus tard, et demandez à votre opérateur si ça dure.
+
+{n}% never arrived, which feels like rubber-banding and freezes. Your home network is fine, so this is your provider or the route beyond. Try again later, and ask your provider if it stays.
+{n} % ne sont jamais arrivés, d'où retours en arrière et blocages. Votre réseau est bon, cela vient donc de votre opérateur ou de la route au-delà. Réessayez plus tard, et demandez-lui si ça dure.
+
 {n}% of the processor and {d} of memory right now.
 {n} % du processeur et {d} de mémoire en ce moment.
 
 {n}% of the processor right now.
 {n} % du processeur en ce moment.
+
+{n}% off the middle. Games will likely move by themselves. A bigger dead zone in the game's settings helps.
+{n} % hors du centre. Les jeux bougeront sans doute tout seuls. Une zone morte plus grande dans le jeu aide.
+
+{n}% off the middle. Most games ignore this much, but some with a small dead zone may drift.
+{n} % hors du centre. La plupart des jeux l'ignorent, mais avec une petite zone morte, ça peut dériver.
 
 {n}% off the middle. That is normal.
 {n} % du centre. C'est normal.
