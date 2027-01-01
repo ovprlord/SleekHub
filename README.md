@@ -2,7 +2,7 @@
 
 A free Windows 11 app for people who play. It puts the games from all your launchers in one library, manages the mods in your Minecraft instances, and cleans up Windows with changes you can undo. Open source, no account, no ads, no tracking.
 
-### [⬇ Download SleekHub for Windows 11](https://github.com/ovprlord/SleekHub/releases/latest/download/SleekHub.zip)
+### [⬇ Download SleekHub for Windows](https://github.com/ovprlord/SleekHub/releases/latest/download/SleekHub.zip)
 
 About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to install.
 

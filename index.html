@@ -8,7 +8,7 @@
 <meta name="google-site-verification" content="kKEegbloRgl5hafIzzIUqwfQdRsMfBxijwslRHlxn7s">
 <link rel="canonical" href="https://ovprlord.github.io/SleekHub/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SleekHub","operatingSystem":"Windows 11","applicationCategory":"UtilitiesApplication","description":"Game library, Minecraft mod manager and clean-up tool for Windows 11.","url":"https://ovprlord.github.io/SleekHub/","downloadUrl":"https://github.com/ovprlord/SleekHub/releases/latest","image":"https://ovprlord.github.io/SleekHub/img/preview.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"SleekHub","operatingSystem":"Windows 11, Windows 10","applicationCategory":"UtilitiesApplication","description":"Game library, Minecraft mod manager and clean-up tool for Windows 11.","url":"https://ovprlord.github.io/SleekHub/","downloadUrl":"https://github.com/ovprlord/SleekHub/releases/latest","image":"https://ovprlord.github.io/SleekHub/img/preview.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="SleekHub for Windows 11">
@@ -36,12 +36,13 @@
 <main id="main">
 <section class="hero wide">
 <h1>All your games on one screen, and a PC that stays tidy</h1>
-<p class="lead">SleekHub is a free program for Windows 11. It puts the games from all your launchers in one library, looks after your Minecraft mods, saves clips, and helps you remove the parts of Windows you don't use. No ads and no account.</p>
+<p class="lead">SleekHub is a free program for Windows 11 and 10. It puts the games from all your launchers in one library, looks after your Minecraft mods, saves clips, and helps you remove the parts of Windows you don't use. No ads and no account.</p>
 <div class="get" data-download="app" data-label="Download for Windows">
   <span class="soon" data-soon>Not released yet</span>
-  <p data-note data-note-ready="Windows 11, 64-bit. A zip of about 78 MB, nothing to install.">Windows 11, 64-bit.</p>
+  <p data-note data-note-ready="Windows 11 and 10. A zip of about 78 MB, nothing to install.">Windows 11 and 10.</p>
 </div>
 <p class="next" data-until="0.19.0" hidden>This page already shows version 0.19.0, which comes out soon. The download is still the version before it.</p>
+<p class="next" data-from="0.19.0" hidden>Another kind of PC? <a href="https://github.com/ovprlord/SleekHub/releases/latest/download/SleekHub-arm64.zip">Windows on ARM</a> (Snapdragon) and <a href="https://github.com/ovprlord/SleekHub/releases/latest/download/SleekHub-x86.zip">32-bit Windows 10</a> have their own download. If you're not sure, take the big button.</p>
 <figure class="shot first" style="--pic:url(img/home.webp)"><a href="img/home.webp"><img src="img/home.webp" width="1356" height="856" alt="The Home page: a big card to continue the last game with art from the game behind it, a short health check of the PC, and a row of recently played games."></a></figure>
 </section>
 
@@ -173,6 +174,7 @@
 <div class="get" data-download="app" data-label="Download for Windows"><span data-soon></span></div>
 <p>It looks for new versions once a day and updates when you press Update. To remove it, undo your changes in the Restore Center if you want them undone, then delete the exe and the folder <code>%LOCALAPPDATA%\SleekHub</code>.</p></div>
 <div id="questions"><h2>Questions</h2>
+<details><summary>Which Windows does it need?</summary><p>Windows 11, or Windows 10 from version 2004. It is made for Windows 11, and a few things are missing on 10: some switches don't exist there, and recordings show a yellow frame. There are separate downloads for PCs with an ARM processor and for 32-bit Windows 10. Windows 7 and 8 don't work.</p></details>
 <details><summary>Does it send anything anywhere?</summary><p>There is no usage tracking and no SleekHub server. It does talk to the sites it gets things from: Modrinth and CurseForge for mods, Steam and Epic for covers and prices, AniList and TVmaze for shows. They see the search and your IP address, like when you visit them in a browser.</p></details>
 <details><summary>Will it get me banned?</summary><p>SleekHub doesn't inject into games or change anti-cheat files. The overlay is off by default. It is a separate window above the game and puts nothing into it, but every anti-cheat has its own rules and I can't promise anything for them. If you want to be sure in a competitive game, leave it off.</p></details>
 <details><summary>Can I see the code?</summary><p>Yes, SleekHub is open source. The code is <a href="https://github.com/ovprlord/SleekHub/tree/main/app">on GitHub</a> under the GPL 3.0: you can change it and share your version, as long as its code is public too.</p></details>

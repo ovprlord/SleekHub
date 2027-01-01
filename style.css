@@ -38,6 +38,7 @@ section { padding-block: 72px; }
 .lead { margin: 22px 0 28px; max-width: 41em; font-size: 19px; color: var(--soft); }
 .hero .get p { margin: 12px 0 0; font-size: 14px; color: var(--soft); }
 .next { margin: 14px 0 0; font-size: 14px; color: #f0b429; max-width: 46em; }
+.next[data-from] { color: inherit; opacity: .75; }
 .say { max-width: 44em; margin-bottom: 36px; }
 .say p { color: var(--soft); margin: 0; }
 .launchers { margin: -12px 0 34px; color: var(--text); font-weight: 600; max-width: 60em; }
