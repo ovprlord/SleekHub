@@ -212,7 +212,7 @@ Click 'Collapse or expand*' 800; Shot 'sidebar-small'; Click 'Collapse or expand
 Click 'Game Library' 1500; Click 'Team Fortress 2' 2500; Shot 'game-page'
 Click 'Game Launcher'; Click 'Fabric Sample' 2500; Click 'Get mods' 6000; Shot 'get-mods'; Click 'Logs' 2000; Shot 'logs'
 Click 'Screenshots' 2500; Shot 'screenshots'
-Click 'Mods' 2000; Click 'Mod sets' 1000; [Windows.Forms.SendKeys]::SendWait('All on{ENTER}'); Start-Sleep 1; Shot 'mod-sets'; Click 'Close' 1000 -Last
+Click 'Mods' 2000; if (-not $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Mod sets')))) { 'The click on Mods was lost'; Click 'Mods' 2500 }; Click 'Mod sets' 1000; [Windows.Forms.SendKeys]::SendWait('All on{ENTER}'); Start-Sleep 1; Shot 'mod-sets'; Click 'Close' 1000 -Last
 Click 'Find problems' 2000; Shot 'mod-problems'; Click 'Find it' 5000; Shot 'find-missing'
 Click 'Mods' 2000; Shot 'mods'; Click 'Add what is missing' 6000; Shot 'missing-ask'; Click 'Install*' 9000; Shot 'missing-done'
 "MISSING $((Get-ChildItem "$env:APPDATA\PrismLauncher\instances\Sample\minecraft\mods" -File -Name) -join ' | ')"
@@ -461,7 +461,7 @@ while ($t.Elapsed.TotalSeconds -lt 420 -and $quiet -lt 12) {
     Start-Sleep 2
 }
 "TUNER took $([int]$t.Elapsed.TotalSeconds) s"; "TRIED"; Get-Content "$mc\logs\tried.txt"
-(New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 2; Shot 'tuner-result'; Down; Shot 'tuner-result-below'
+Start-Sleep 2; "AFTER THE TUNER $($win.GetCurrentPattern([Windows.Automation.WindowPattern]::Pattern).Current.WindowVisualState)"; Shot 'tuner-result'; Down; Shot 'tuner-result-below'
 if (@(Get-Content "$mc\logs\tried.txt").Count -ne 2) { $failed += 'the tuner did not stop at the second try' }
 if ((Get-Content "$mc\options.txt" -Raw).Trim() -ne $before.Trim()) { $failed += 'the tuner left settings behind'; Get-Content "$mc\options.txt" } else { 'TUNER old settings are back' }
 Click 'Use these' 3000; Shot 'tuner-used'; $now = Get-Content "$mc\options.txt" -Raw; if ($now -match 'entityShadows:false' -and $now -match 'enableVsync:true' -and $now -match 'maxFps:120') { 'TUNER the best settings are used' } else { $failed += 'use these'; $now }

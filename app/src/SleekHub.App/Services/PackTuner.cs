@@ -30,10 +30,14 @@ public sealed class PackTuner(AppServices s)
     /// <summary>Whether the last run came to its end, so that there is something to choose.</summary>
     public bool Finished { get; private set; }
     public event Action? Changed;
+    /// <summary>The run is over and there is something to read.</summary>
+    public event Action? Ended;
+    /// <summary>Until when a game that was told to open may still appear. Settings put back before that would be overwritten when it closes.</summary>
+    private DateTime _opening;
     private void Tell(string status, double percent = 0) { (Status, Percent) = (status, percent); Changed?.Invoke(); }
 
     public void Stop() => _stop?.Cancel();
-    private bool Open(Game g) => s.Library.Running.Any(r => r.Game.Id == g.Id);
+    private bool Open(Game g) { var on = s.Library.Running.Any(r => r.Game.Id == g.Id); if (on) _opening = default; return on; }
     private nint Front(Game g) => s.Library.Running.FirstOrDefault(r => r.Game.Id == g.Id) is { } r ? GameWindow.InFront(r.Pids.ToHashSet()) : 0;
     public static bool PrismOpen()
     {
@@ -55,6 +59,7 @@ public sealed class PackTuner(AppServices s)
         Results.Clear();
         try
         {
+            if (Owes) Tell("Your old settings come back as soon as Minecraft and Prism Launcher are closed.");
             await SettleAsync(ct); // Of an earlier run.
             var prism = await Task.Run(() => s.Minecraft.FindPrism(g), ct);
             var debt = await Task.Run(() => new TuneDebt(g.Id, dir, prism?.Instance.Dir, PackTune.Touched(SameSettings.Read(dir), steps), null), ct);
@@ -77,6 +82,7 @@ public sealed class PackTuner(AppServices s)
                 var since = DateTime.UtcNow;
                 var spec = world is not null && prism is var (install, x) && PrismService.SupportsJoinWorld(install, x) ? PrismService.JoinWorld(install, x.Id, world) : null;
                 if (!await play(spec)) { Problem = "Minecraft did not open, so the test stopped."; return; }
+                _opening = DateTime.UtcNow.AddMinutes(3);
                 await WaitForWorldAsync(g, dir, since, spec is not null, ct);
                 if (await CountAsync(g, ct) is not var (average, low)) return;
                 Results.Add(new(i, average, low));
@@ -97,6 +103,7 @@ public sealed class PackTuner(AppServices s)
             if (PackTune.Load(s.Database) is not null) _ = SettleAsync(CancellationToken.None);
             _stop = null;
             Tell("");
+            if (Finished || Problem is not null) Ended?.Invoke();
         }
     }
 
@@ -105,12 +112,14 @@ public sealed class PackTuner(AppServices s)
     {
         var seen = false;
         var until = DateTime.UtcNow.AddMinutes(30);
-        while (!await Task.Run(() => PackTune.InWorld(dir, since), ct))
+        while (true)
         {
+            var world = await Task.Run(() => PackTune.InWorld(dir, since), ct);
             if (DateTime.UtcNow > until) throw new TimeoutException("No world was opened for half an hour, so the test stopped.");
             var open = Open(g);
             if (seen && !open) throw new Closed();
             seen |= open;
+            if (seen && world) return; // a quick game can be in its world before the library has noticed it
             Tell(!seen ? "Minecraft is starting…" : joins ? "Waiting for the world to open…" : "Open your test world. Use the same one each time.");
             await Task.Delay(2000, ct);
         }
@@ -159,9 +168,11 @@ public sealed class PackTuner(AppServices s)
             {
                 while (await Task.Run(() => PackTune.Load(s.Database), ct) is { } d)
                 {
-                    if (!s.Library.Running.Any(r => r.Game.Id == d.GameId) && (d.Memory is null || !PrismOpen()))
+                    bool Free() { var on = s.Library.Running.Any(r => r.Game.Id == d.GameId); if (on) _opening = default; return !on && DateTime.UtcNow >= _opening && (d.Memory is null || !PrismOpen()); }
+                    if (Free())
                     {
                         await Task.Delay(3000, ct);
+                        if (!Free()) continue;
                         await Task.Run(() => { PackTune.Settle(d); PackTune.Save(s.Database, null); }, ct);
                         s.Log.Info($"Modpack tuner: the settings in {d.GameDir} are as they were");
                         Changed?.Invoke();

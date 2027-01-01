@@ -112,6 +112,7 @@ public partial class App : Application
         SystemEvents.UserPreferenceChanged += (_, a) => { if (a.Category == UserPreferenceCategory.General) Dispatcher.InvokeAsync(ApplySettings); };
 
         _shell = new ShellViewModel(_s);
+        _s.Tuner.Ended += () => Dispatcher.BeginInvoke(ShowWindow); // it was minimised when the game opened, and now there is a result
         _shell.MinimizeRequested += () => { if (_window is { IsVisible: true } w) w.WindowState = WindowState.Minimized; };
         _s.Changes.ResolveInterrupted();
         _s.Monitor.Start();
