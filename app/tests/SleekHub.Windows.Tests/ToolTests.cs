@@ -78,9 +78,11 @@ public sealed class ToolTests(ITestOutputHelper o) : IAsyncLifetime
         o.WriteLine($"{w}x{h} and {w2}x{h2}; corner {b[4 * (w2 * 4 + 4)]},{b[4 * (w2 * 4 + 4) + 1]},{b[4 * (w2 * 4 + 4) + 2]}");
         Assert.Equal((w, h), (w2, h2));
         double right = 0, turned = 0;
-        for (var y = h / 4; y < h; y++) for (var x = w / 4; x < w; x++) for (var c = 0; c < 3; c++) { right += Math.Abs(a[(y * w + x) * 4 + c] - b[(y * w + x) * 4 + c]); turned += Math.Abs(a[(y * w + x) * 4 + c] - b[((h - 1 - y) * w + x) * 4 + c]); }
-        o.WriteLine($"difference {right:0}, upside down {turned:0}");
-        Assert.True(right < turned / 2);
+        // Only the part of the test picture that stands still: Explorer takes its pictures from different moments of the two videos.
+        for (var y = h / 10; y < h / 2; y++) for (var x = w / 4; x < w * 6 / 10; x++) for (var c = 0; c < 3; c++) { right += Math.Abs(a[(y * w + x) * 4 + c] - b[(y * w + x) * 4 + c]); turned += Math.Abs(a[(y * w + x) * 4 + c] - b[((h - 1 - y) * w + x) * 4 + c]); }
+        var points = (h / 2 - h / 10) * (w * 6 / 10 - w / 4) * 3.0;
+        o.WriteLine($"difference {right / points:0.0}, upside down {turned / points:0.0}");
+        Assert.True(right / points < 8 && right < turned / 2);
         Assert.True(b[4 * (w * 4 + 4) + 2] > 180 && b[4 * (w * 4 + 4) + 1] < 80);
 
         // Tall, from the middle, with a limit.
