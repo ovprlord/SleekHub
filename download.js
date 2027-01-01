@@ -23,3 +23,10 @@ for (const [name, address] of Object.entries({ app: DOWNLOAD, mod: MOD_DOWNLOAD 
     if (note) note.textContent = note.dataset.noteReady;
   }
 }
+
+// Says so while the page is ahead of the newest release. This only asks for the version and downloads nothing.
+const ahead = document.querySelector("[data-until]");
+if (ahead) fetch("https://api.github.com/repos/ovprlord/SleekHub/releases/latest").then(r => r.ok ? r.json() : null).then(r => {
+  const number = v => v.replace(/^v/, "").split(".").reduce((n, p) => n * 1000 + parseInt(p), 0);
+  if (r?.tag_name) ahead.hidden = !(number(r.tag_name) < number(ahead.dataset.until));
+}).catch(() => {});

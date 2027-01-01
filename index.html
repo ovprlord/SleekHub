@@ -16,105 +16,117 @@
 <meta property="og:url" content="https://ovprlord.github.io/SleekHub/">
 <meta property="og:image" content="https://ovprlord.github.io/SleekHub/img/preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
 <link rel="icon" type="image/png" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="stylesheet" href="style.css">
 <!-- The download addresses are at the top of this file. -->
 <script src="download.js" defer></script>
+<script src="themes.js" defer></script>
 <script src="dev.js?2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="page">
-
-<header class="side">
-  <a class="name" href="#main"><img src="img/icon-180.png" width="40" height="40" alt="">SleekHub</a>
-  <div class="get" data-download="app" data-label="Download for Windows">
-    <span class="soon" data-soon>Not released yet</span>
-    <p data-note data-note-ready="Zip, about 78 MB. Windows 11, 64-bit.">Windows 11, 64-bit.</p>
-  </div>
-  <nav aria-label="On this page">
-    <a href="#library">Library</a>
-    <a href="#looks">Themes</a>
-    <a href="#minecraft">Minecraft</a>
-    <a href="#sleek-host">Sleek Host mod</a>
-    <a href="#windows">Windows clean-up</a>
-    <a href="#clips">Clips</a>
-    <a href="#else">Everything else</a>
-    <a href="#install">Installing</a>
-    <a href="#questions">Questions</a>
-    <a href="themes.html">All themes</a>
-    <a href="#changes">What's new</a>
-  </nav>
-</header>
+<header class="bar"><div class="wide">
+  <a class="name" href="#main"><img src="img/icon-64.png" width="28" height="28" alt="">SleekHub</a>
+  <nav aria-label="Site"><a href="#big-picture">Big picture</a><a href="#minecraft">Minecraft</a><a href="#clips">Clips</a><a href="#windows">Windows</a><a href="themes.html">Themes</a><a href="news.html">News</a></nav>
+  <span class="get" data-download="app" data-label="Download"><span data-soon></span></span>
+</div></header>
 
 <main id="main">
-<h1>Game library, Minecraft mod manager and clean-up tool for Windows 11</h1>
-<p class="lead">SleekHub keeps the games from all your launchers in one place, looks after the mods in your Minecraft instances, and helps you get rid of the parts of Windows you don't use. It's free, there is no account, and it doesn't show ads.</p>
+<section class="hero wide">
+<h1>All your games on one screen, and a PC that stays tidy</h1>
+<p class="lead">SleekHub is a free program for Windows 11. It puts the games from all your launchers in one library, looks after your Minecraft mods, saves clips, and helps you remove the parts of Windows you don't use. No ads and no account.</p>
+<div class="get" data-download="app" data-label="Download for Windows">
+  <span class="soon" data-soon>Not released yet</span>
+  <p data-note data-note-ready="Windows 11, 64-bit. A zip of about 78 MB, nothing to install.">Windows 11, 64-bit.</p>
+</div>
+<p class="next" data-until="0.19.0" hidden>This page already shows version 0.19.0, which comes out soon. The download is still the version before it.</p>
+<figure class="shot first" style="--pic:url(img/home.webp)"><a href="img/home.webp"><img src="img/home.webp" width="1356" height="856" alt="The Home page: a big card to continue the last game with art from the game behind it, a short health check of the PC, and a row of recently played games."></a></figure>
+</section>
 
-<figure><a href="img/home.webp"><img src="img/home.webp" width="1356" height="856" alt="The Home page: a big card to continue the last game, a short health check of the PC, and a row of recently played games. Every cover glows in its own colours."></a>
-<figcaption>The Home page. Covers glow in the colours of their own edges.</figcaption></figure>
+<section class="wide" id="library">
+<div class="say"><h2>It finds your games by itself</h2>
+<p>New installs show up while SleekHub is open. Anything it misses can be added by hand, and websites or other programs can be pinned next to your games.</p></div>
+<p class="launchers">Steam, Epic Games, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, Rockstar, Amazon, itch.io, Roblox, Prism Launcher, Minecraft Launcher</p>
+<figure class="shot" style="--pic:url(img/library.webp)"><a href="img/library.webp"><img loading="lazy" src="img/library.webp" width="1356" height="856" alt="The Game Library with covers of real games, each glowing in its own colours."></a></figure>
+<div class="cols">
+<div><h3>Start with the keyboard</h3><p><kbd>Ctrl</kbd> <kbd>K</kbd> finds any game, page or setting. Type a few letters and press Enter.</p></div>
+<div><h3>Your last five games</h3><p>Swipe through them on Home. Each brings its own art and colours, and tells you if it needs an update before you can play.</p></div>
+<div><h3>Kept for you</h3><p>Playtime, saves, screenshots, achievements and news for every game, and what Epic and Steam are giving away this week.</p></div>
+</div>
+</section>
 
-<h2 id="library">Library</h2>
-<p>SleekHub looks for installed games from Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, Rockstar, Amazon, itch.io, Roblox, Prism Launcher and the Minecraft Launcher. New installs show up while it is open. Anything it misses can be added by hand, and websites and other programs can be pinned next to your games.</p>
-<p>To start something, type a few letters and press Enter. <kbd>Ctrl</kbd>+<kbd>K</kbd> searches everything in the program, and <kbd>F11</kbd> opens a full-screen view that works with an Xbox controller.</p>
-<p>It also counts playtime, backs up save folders, shows Steam news for the games you own, and lists what Epic and Steam are giving away.</p>
-<figure><a href="img/library.webp"><img loading="lazy" src="img/library.webp" width="1356" height="856" alt="The Game Library with covers of twenty games, among them Hades, Hollow Knight, Stardew Valley, Elden Ring, Portal 2 and Terraria."></a></figure>
+<section class="full" id="big-picture">
+<div class="wide"><div class="say"><h2>Big picture mode</h2>
+<p>For a TV, a sofa and a controller. The art of the game you are on fills the screen, and your library, apps, clips and screenshots are one button away. Press <kbd>F11</kbd> or the controller's menu button.</p></div></div>
+<figure class="shot edge" style="--pic:url(img/big.webp)"><a href="img/big.webp"><img loading="lazy" src="img/big.webp" width="1920" height="1080" alt="Big picture mode: the art of a game across the whole screen, its name in large letters, and a row of covers below."></a></figure>
+<div class="wide"><div class="cols">
+<div><h3>Your controller</h3><p>Xbox, PlayStation 4 and 5, Switch Pro and Joy-Con, and VR controllers while SteamVR runs. The signs on screen match the one you hold.</p></div>
+<div><h3>Everything from the sofa</h3><p>Start games, watch clips, change the volume, and put the PC to sleep without getting up.</p></div>
+<div><h3>While you're away</h3><p>After a few minutes it shows your own screenshots with a large clock.</p></div>
+</div>
+<div class="pair"><figure class="shot" style="--pic:url(img/big-game.webp)"><a href="img/big-game.webp"><img loading="lazy" src="img/big-game.webp" width="1920" height="1080" alt="The page of one game in big picture mode, with its cover, playtime and a large Play button."></a></figure><figure class="shot" style="--pic:url(img/big-library.webp)"><a href="img/big-library.webp"><img loading="lazy" src="img/big-library.webp" width="1920" height="1080" alt="The library in big picture mode: rows of covers, the chosen one larger and glowing."></a></figure></div></div>
+</section>
 
-<h2 id="looks">Themes</h2>
-<p>Twelve themes are ready to use with one click. Or put your own picture behind the program and choose blur, colours, font, size and corners. A theme is one file, so you can send yours to a friend.</p>
-<ul class="shots">
-<li><a href="img/theme-northern-lights.webp"><img loading="lazy" src="img/theme-northern-lights.webp" width="900" height="568" alt="SleekHub with the theme Northern lights"></a><b>Northern lights</b></li>
-<li><a href="img/theme-deep-water.webp"><img loading="lazy" src="img/theme-deep-water.webp" width="900" height="568" alt="SleekHub with the theme Deep water"></a><b>Deep water</b></li>
-<li><a href="img/theme-dunes.webp"><img loading="lazy" src="img/theme-dunes.webp" width="900" height="568" alt="SleekHub with the theme Dunes"></a><b>Dunes</b></li>
-<li><a href="img/theme-city-at-dusk.webp"><img loading="lazy" src="img/theme-city-at-dusk.webp" width="900" height="568" alt="SleekHub with the theme City at dusk"></a><b>City at dusk</b></li>
-<li><a href="img/theme-paper-hills.webp"><img loading="lazy" src="img/theme-paper-hills.webp" width="900" height="568" alt="SleekHub with the theme Paper hills"></a><b>Paper hills</b></li>
-<li><a href="img/theme-morning-mist.webp"><img loading="lazy" src="img/theme-morning-mist.webp" width="900" height="568" alt="SleekHub with the theme Morning mist"></a><b>Morning mist</b></li>
+<section class="wide" id="minecraft">
+<div class="say"><h2>Minecraft, looked after</h2>
+<p>The part with the most in it. It works directly on your Prism Launcher instances, so nothing has to be imported. Instances from the CurseForge and Modrinth apps and the official launcher's folder work too.</p></div>
+<figure class="shot" style="--pic:url(img/mods.webp)"><a href="img/mods.webp"><img loading="lazy" src="img/mods.webp" width="1356" height="856" alt="The mods page of a Fabric 1.21.1 instance. A bar at the top says: Finding the bad mod, try 1, at most 4 tries left."></a><figcaption>Something crashes the pack. SleekHub turns half the mods off, asks what happened, and repeats until one is left.</figcaption></figure>
+<div class="split">
+<ul class="ticks">
+<li><b>Modrinth and CurseForge in one list.</b> You only see files that fit, and the mods a mod needs come with it.</li>
+<li><b>Updates you can take back.</b> Read what changed, try them on a copy of the pack, go back if the new one is worse.</li>
+<li><b>Modpack health.</b> Missing mods, duplicates, conflicts, memory, and mods that use the same key.</li>
 </ul>
-<p><a href="themes.html">See all themes</a></p>
+<ul class="ticks">
+<li><b>World time machine.</b> Look at your world on an earlier day, and bring that day back beside the current one.</li>
+<li><b>A server from your pack.</b> With console, players, and backups on a schedule.</li>
+<li><b>Packs with friends.</b> Change the pack once, and everybody is asked whether they want the same mods.</li>
+</ul></div>
+<figure class="shot" style="--pic:url(img/update.webp)"><a href="img/update.webp"><img loading="lazy" src="img/update.webp" width="1356" height="650" alt="Will it update? Five of six mods are ready for Minecraft 26.4.1. For the sixth, SleekHub cannot tell."></a><figcaption>Checking a 1.21.1 instance against 26.4.1, before touching it.</figcaption></figure>
+</section>
 
-<h2 id="minecraft">Minecraft</h2>
-<p>This is the part with the most in it. It works directly on your existing Prism Launcher instances, so nothing has to be imported. Instances from the CurseForge and Modrinth apps and the official launcher's folder work too.</p>
-<ul>
-  <li>Search Modrinth and CurseForge in one list. You only see files that fit the instance, and the mods a mod needs are installed with it.</li>
-  <li>Update one instance or all of them, read what changed first, and go back to the old version if the new one is worse.</li>
-  <li>Find missing and duplicate mods, or mods that use the same key.</li>
-  <li>If the game crashes and the log doesn't say why, <b>Find the bad mod</b> turns half the mods off, asks what happened, and repeats until one is left.</li>
-  <li>Check which of your mods exist for another Minecraft version, then make a copy of the instance for it.</li>
-  <li>Share an instance as an <code>.mrpack</code> file, or compare yours with a friend's.</li>
-  <li>Back up worlds, look at them from above, and turn a pack into a server.</li>
-</ul>
-<figure><a href="img/mods.webp"><img loading="lazy" src="img/mods.webp" width="1356" height="856" alt="The mods page of a Fabric 1.21.1 instance. A bar at the top says: Finding the bad mod, try 1, at most 4 tries left. Below it are the installed mods, three of them turned off."></a>
-<figcaption>A Prism instance in SleekHub, while it finds out which mod crashes it.</figcaption></figure>
-<figure><a href="img/update.webp"><img loading="lazy" src="img/update.webp" width="1356" height="650" alt="Will it update? Five of six mods are ready for Minecraft 26.4.1. For the sixth, SleekHub cannot tell."></a>
-<figcaption>Checking a 1.21.1 instance against 26.4.1.</figcaption></figure>
+<section class="wide" id="sleek-host">
+<div class="panel"><div><h2>Play your world with friends, without a server</h2>
+<p>Sleek Host is a small mod that comes with SleekHub and also works on its own. Press Minecraft's own <i>Open to LAN</i> and your friends can join over the internet, straight from PC to PC. See who is online, ask to join, or invite somebody.</p>
+<p>For Fabric, Forge, NeoForge and Quilt, from Minecraft 1.7.10 to 26.4.1. It can't get through every connection, and it tells you when yours is one of those.</p></div>
+<div class="do"><a class="button quiet" href="sleek-host.html">How it works</a><span data-download="mod" data-label="Download the mod"><span data-soon></span></span></div></div>
+</section>
 
-<h2 id="sleek-host">Sleek Host</h2>
-<p>Sleek Host is a small mod that lets friends join your singleplayer world over the internet. You use Minecraft's own <i>Open to LAN</i> button, and a window asks whether to share the world. If your router allows it, you get an address that friends add to their server list, and they don't need the mod. If not, you get an invite code, and they need Sleek Host too. After the first time, friends you remember can come back without a new code. You have to allow each person before they can reach your world.</p>
-<p>From 0.17.0, SleekHub adds it to every modpack it fits. If you delete it from a pack it isn't put back, and there is a switch for the whole thing in Settings, Minecraft.</p>
-<p>The connection goes directly between the two PCs. That means nothing to pay for, but also that it can't work everywhere: phone hotspots and some internet providers block direct connections, and then there is no way around it. The mod tells you if yours looks like one of those. An invite contains your IP address, so only send it to people you know.</p>
+<section class="wide" id="clips">
+<div class="say"><h2>Something good happened? Press one key</h2>
+<p>Turn on the clip recorder and SleekHub holds the last 15 seconds to 10 minutes of your game. Alt F8 makes it a video in your Videos folder.</p></div>
+<div class="cols">
+<div><h3>Every program has its own sound</h3><p>Somebody talked over the best moment on Discord? Turn Discord off in the finished clip and keep the game and your microphone.</p></div>
+<div><h3>Made to send</h3><p>Cut it, make it tall for TikTok or square, put text on it, and save a copy small enough for Discord.</p></div>
+<div><h3>Stays on your PC</h3><p>It is off until you turn it on, and nothing is uploaded. Tell your friends that they can be heard.</p></div>
+</div>
+<div class="cols">
+<div><h3>A quiet overlay</h3><p>Frames per second, load and playtime as small text in a corner, without a box behind it. Games in exclusive full screen cover it.</p></div>
+<div><h3>Did it help?</h3><p>Count a game's frames for a minute, change one setting, count again. You see the real difference, also when there is none.</p></div>
+<div><h3>Your year</h3><p>Hours, longest session, best month and your best clips on one picture to share.</p></div>
+</div>
+</section>
 
-<h3>Friends</h3>
-<p>From version 1.3.0 you can add friends. One of you sends a friend code, the other pastes it, and after that you both see who is online and who has a world open. You can ask to join, or invite somebody, and the host always decides.</p>
-<p>It is off until you turn it on. There is no server of mine behind it: the PCs find each other through the public BitTorrent network, the same one torrent programs use, and what they leave there is encrypted for your friends. You can appear offline, or get a new code. So far it has been tested on simulated networks, so tell me if it doesn't work for you.</p>
+<section class="wide" id="looks">
+<div class="say"><h2>Make it look like yours</h2>
+<p>Pick a theme below to see it. Or put your own picture behind the program and choose blur, colours, font, size and corners. A theme is one file, so you can send yours to a friend.</p></div>
+<div class="try" data-themes>
+<div class="picks" role="group" aria-label="Themes">
+<button type="button" data-pic="northern-lights" aria-pressed="true">Northern lights</button><button type="button" data-pic="deep-water" aria-pressed="false">Deep water</button><button type="button" data-pic="dunes" aria-pressed="false">Dunes</button><button type="button" data-pic="city-at-dusk" aria-pressed="false">City at dusk</button><button type="button" data-pic="paper-hills" aria-pressed="false">Paper hills</button><button type="button" data-pic="morning-mist" aria-pressed="false">Morning mist</button>
+</div>
+<figure class="shot" style="--pic:url(img/theme-northern-lights.webp)"><a href="img/theme-northern-lights.webp"><img loading="lazy" src="img/theme-northern-lights.webp" width="1356" height="856" alt="SleekHub with the theme Northern lights"></a></figure>
+</div>
+<p><a href="themes.html">See all twelve themes</a></p>
+</section>
 
-<h3>Tested versions</h3>
-<p>Each of these started the real game and joined a server through the mod. Versions in between should work but weren't tried one by one.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="Tested versions">
-<table class="fit">
-<tr><th scope="row">Fabric</th><td>1.14.4, 1.16.5, 1.18.2, 1.20.1, 1.21.1, 1.21.11, 26.4.1</td></tr>
-<tr><th scope="row">Forge</th><td>1.7.10, 1.8.9, 1.12.2, 1.16.5, 1.20.1</td></tr>
-<tr><th scope="row">NeoForge</th><td>1.21.1, 26.4.1</td></tr>
-<tr><th scope="row">Quilt</th><td>1.20.1</td></tr>
-</table></div>
-<div data-download="mod" data-label="Download the mod on its own"><span data-soon></span>
-<p class="small" data-note data-note-ready="One .jar for all four loaders. You don't need this if you use SleekHub.">SleekHub will include it. It will also be available as a separate .jar.</p></div>
-
-<h2 id="windows">Windows clean-up</h2>
-<p>There are three pages for this: one for startup and background programs, one for preinstalled apps and Windows promotions, and one for files. Every item says what it is, what you lose by turning it off, and how to get it back. Nothing is ticked for you.</p>
-<figure><a href="img/debloater.webp"><img loading="lazy" src="img/debloater.webp" width="1356" height="856" alt="The Windows Debloater page, listing Feedback Hub, tailored suggestions, the advertising ID, the widgets board and game recording, each with a risk label and a Details link."></a></figure>
-<p>This is the complete list of what SleekHub can change in Windows:</p>
+<section class="wide" id="windows">
+<div class="say"><h2>Clean up Windows, and take it back</h2>
+<p>Every item says what it is, what you lose by turning it off, and how to get it back. Nothing is ticked for you, and nothing happens until you confirm.</p></div>
+<figure class="shot" style="--pic:url(img/debloater.webp)"><a href="img/debloater.webp"><img loading="lazy" src="img/debloater.webp" width="1356" height="856" alt="The Windows Debloater page, listing Feedback Hub, tailored suggestions, the advertising ID, the widgets board and game recording, each with a risk label and a Details link."></a></figure>
+<div class="split">
+<div><h3>Everything it can change</h3>
 <div class="scroll" tabindex="0" role="region" aria-label="Changes to Windows">
 <table>
 <thead><tr><th scope="col">Change</th><th scope="col">Undo</th></tr></thead>
@@ -127,122 +139,52 @@
 <tr><td>Start SleekHub with Windows (off by default)</td><td>Yes</td></tr>
 <tr><td>Remove a preinstalled app</td><td><b>No</b>, but SleekHub offers to reinstall it from the Store</td></tr>
 <tr><td>Delete temporary files older than a day</td><td><b>No</b></td></tr>
-</tbody></table></div>
-<p>It doesn't touch drivers, Defender, the firewall, Windows Update, the Store or anti-cheat. It runs without administrator rights and asks through the normal Windows prompt when a change needs them.</p>
-<p>Don't expect more FPS from this. If your PC is short on memory, closing background programs helps. Otherwise you won't notice much.</p>
+</tbody></table></div></div>
+<div><h3>What it never touches</h3>
+<p>Drivers, Defender, the firewall, Windows Update, the Store and anti-cheat. It runs without administrator rights and asks through the normal Windows prompt when a change needs them.</p>
+<h3>Will I get more FPS?</h3>
+<p>Probably not. If your PC is short on memory, closing background programs helps. Otherwise you won't notice much.</p></div>
+</div>
+</section>
 
-<h2 id="clips">Clips</h2>
-<p>Turn on the clip recorder and SleekHub keeps the last 15 seconds to 10 minutes of your game. Press Alt+F8 when something good happens and it becomes a file in your Videos folder.</p>
-<p>The game, your microphone and every other program get a sound of their own. If somebody talked over the best moment on Discord, turn Discord off in the finished clip. Then cut it and save a copy that is small enough to send.</p>
-<p>It is off until you turn it on, and nothing is uploaded. Tell your friends that they can be heard in your clips.</p>
-
-<h2 id="else">Everything else</h2>
-<dl>
-<dt>Counter-Strike</dt><dd>Reads crosshair codes, including old CS:GO ones, shows them, and converts them for CS2. Keeps copies of your settings and lists your demos. It never touches the running game.</dd>
-<dt>Performance</dt><dd>Graphs for processor, graphics card, memory, disk and network, and a check for which program is slowing things down.</dd>
-<dt>Connection test</dt><dd>Tells you whether lag comes from your Wi-Fi or your provider.</dd>
-<dt>Drives</dt><dd>Health as reported by the drive, what takes up space, duplicate files, and when it will be full.</dd>
-<dt>Keyboard, mouse, controller</dt><dd>A test for every key, button and stick.</dd>
-<dt>Crashes</dt><dd>Says in plain words why a game probably crashed, from what Windows and Minecraft wrote down.</dd>
-<dt>Overlay</dt><dd>Frames per second, load and playtime as small text in a corner, without a box behind it. Off until you turn it on. Games in exclusive full screen cover it.</dd>
-<dt>Screenshots</dt><dd>The screenshots of all your games in one place.</dd>
-<dt>Anime and series</dt><dd>Optional; turn the Anime page on in Settings. One watch list across Crunchyroll, Netflix and others. Opens the service in your browser. Episodes are ticked off by hand, because the services don't share what you've watched.</dd>
+<section class="wide" id="else">
+<div class="say"><h2>And a drawer full of tools</h2></div>
+<dl class="tools">
+<div><dt>Counter-Strike</dt><dd>Reads and converts crosshair codes, keeps copies of your settings and lists your demos. It never touches the running game.</dd></div>
+<div><dt>Why did it crash?</dt><dd>Likely reasons in plain words, from what Windows and Minecraft wrote down.</dd></div>
+<div><dt>Game sessions</dt><dd>One button opens the game, your voice chat and your music.</dd></div>
+<div><dt>Connection test</dt><dd>Tells you whether lag comes from your Wi-Fi or your provider.</dd></div>
+<div><dt>Performance</dt><dd>Graphs for processor, graphics card, memory, disk and network, and which program is slowing things down.</dd></div>
+<div><dt>Drives</dt><dd>Health, what takes up space, duplicate files, and when it will be full.</dd></div>
+<div><dt>Test your gear</dt><dd>Every key, button and stick, and whether each screen runs as fast as it can.</dd></div>
+<div><dt>Anime and series</dt><dd>Optional. One watch list across Crunchyroll, Netflix and others. Opens the service in your browser; episodes are ticked off by hand.</dd></div>
+<div><dt>On a USB stick</dt><dd>SleekHub, your library and your settings, on any Windows 11 PC.</dd></div>
 </dl>
+</section>
 
-<h2 id="install">Installing</h2>
+<section class="wide split" id="install">
+<div><h2>Installing</h2>
 <ol>
 <li>Download the zip and unpack it.</li>
 <li>Run <code>SleekHub.exe</code>. There is no installer.</li>
 <li>Windows will probably show a blue "Windows protected your PC" box, because the program isn't code signed. Choose <i>More info</i>, then <i>Run anyway</i>. If you'd rather check the file first, its SHA-256 is on the release page.</li>
 </ol>
-<p>From version 0.18.0, SleekHub looks for new versions once a day and updates when you press Update. In older versions, close SleekHub and replace the exe. To remove SleekHub, undo your changes in the Restore Center if you want them undone, then delete the exe and the folder <code>%LOCALAPPDATA%\SleekHub</code>.</p>
-
-<h2 id="questions">Questions</h2>
-<h3>Does it send anything anywhere?</h3>
-<p>There is no usage tracking and no SleekHub server. It does talk to the sites it gets things from: Modrinth and CurseForge for mods, Steam and Epic for covers and prices, AniList and TVmaze for shows. They see the search and your IP address, like when you visit them in a browser.</p>
-<h3>Which languages does it have?</h3>
-<p>Fifteen, all of them complete: English, Portuguese (Brazil), Spanish, Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean. Everything but English was translated by AI and has not been read by native speakers, so tell me on GitHub if something reads wrong.</p>
-<h3>Can I see the code?</h3>
-<p>Yes, SleekHub is open source. The code is <a href="https://github.com/ovprlord/SleekHub/tree/main/app">on GitHub</a> under the GPL 3.0: you can change it and share your version, as long as its code is public too.</p>
-<h3>Why does CurseForge ask for a key?</h3>
-<p>CurseForge gives keys to people, not to programs like this one. It's free: sign in at console.curseforge.com, copy the key and paste it into Settings, Minecraft. Modrinth works without one.</p>
-<h3>Why is there no CPU temperature?</h3>
-<p>Windows only gives that to kernel drivers, and SleekHub doesn't install any. If you run LibreHardwareMonitor with its web server on, SleekHub shows the value from there.</p>
-<h3>Can I use it with a PlayStation controller?</h3>
-<p>Only through Steam or another program that makes it look like an Xbox controller.</p>
-<h3>Will it get me banned?</h3>
-<p>SleekHub doesn't inject into games or change anti-cheat files. The overlay is off by default. It is a separate window above the game and puts nothing into it, but every anti-cheat has its own rules and I can't promise anything for them. If you want to be sure in a competitive game, leave it off.</p>
-
-<h2 id="changes">What's new</h2>
-<h3>0.19.0</h3>
-<ul>
-<li>Clip recorder: save the last seconds or minutes of your game, with a switch for the sound of each program.</li>
-<li>Overlay: a few small numbers in a corner of the game. Off until you turn it on.</li>
-<li>Friends in Sleek Host 1.3.0: see who is online, ask to join a world, invite somebody.</li>
-<li>Safer: Minecraft servers, and themes, saves, modpacks, videos and archives from other people, are handled much more carefully.</li>
-<li>A new look: covers glow in the colours of their own edges, and the big card on Home and its Play button take the colours of the game. Behind it is a blurred picture from the game, your own newest screenshot if there is one. New buttons, launcher logos, and drawn covers for games without a picture.</li>
-<li>The sidebar is shorter: everything about your PC is in one group.</li>
-<li>Every page works in a small window and uses the room of a big one.</li>
-<li>More themes from this website, one click to use.</li>
-<li>Why won't it start? Looks for the usual reasons when a game doesn't open.</li>
-<li>Modpack health: missing mods, conflicts, old mods, memory and keys in one look.</li>
-<li>World time machine: see your world on an earlier day, and bring that day back beside the current one.</li>
-<li>Shared modpack: change it once, and your friends are asked if they want the same mods.</li>
-<li>Game sessions: one button opens the game, your voice chat and your music.</li>
-<li>A volume for each program, remembered.</li>
-<li>Backlog planner, storage advisor and a monthly challenge with friends.</li>
-<li>Move to a new PC: library, themes, saves and modpacks in one file.</li>
-<li>Themes: your own background picture, blur, colours, font, size, corners and see-through cards. Save a theme and share it.</li>
-<li>Why did it crash? Likely reasons in plain words for all your games.</li>
-<li>Modpack updates can be tried on a copy first, so your own pack stays as it is until you know they work.</li>
-<li>Friends can come back to your Minecraft world without new codes, with Sleek Host 1.2.0 or newer on both sides.</li>
-<li>What to play tonight, your month as a picture, and Steam achievements.</li>
-<li>Soundboard. Friends hear it only if you have a virtual audio cable.</li>
-<li>Saves of every game can be backed up after you play.</li>
-<li>Clips can be sorted into a folder for each game.</li>
-<li>Games without a launcher can be moved to another drive.</li>
-<li>Your mod list as a picture.</li>
-<li>New to Sleek Host? A line in Minecraft's Multiplayer list now says how to start.</li>
-<li>Sleek Host 1.1.0 can carry voice chat mods. Both sides need it.</li>
-<li>SleekHub can run from a USB stick: Settings, Updates and data, Copy to a stick.</li>
-<li>The Anime page is off unless you turn it on in Settings. If you already follow a show, it stays.</li>
-<li>Turn the PC off later: after a time, when Steam has finished downloading, or when you close your game.</li>
-<li>Mouse sensitivity: get the same aim in another game.</li>
-<li>Reaction test.</li>
-<li>Minecraft calculator: linked portals, levels, stacks, fuel and beacons.</li>
-<li>Teams and tournaments: random teams and a small knockout bracket.</li>
-<li>Fifteen languages, all complete: Portuguese (Brazil), Spanish, Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean beside English. SleekHub follows the language of Windows, and you can change it in Settings.</li>
-</ul>
-<h3>0.18.0</h3>
-<ul>
-<li>SleekHub can update itself. It asks before it downloads anything.</li>
-<li>New logo.</li>
-<li>Playtime no longer counts the hours your PC was asleep.</li>
-<li>A game that was already running when you added it is now tracked.</li>
-<li>Turning a launcher off in Settings takes its games out of the library until you turn it back on.</li>
-<li>Sleek Host is recognised when you check mods for updates.</li>
-</ul>
-<h3>0.17.0</h3>
-<ul>
-<li>New name. This program used to be called SleekOS. Your data carries over.</li>
-<li>Sleek Host is added to every modpack it fits.</li>
-<li>Pasting a friend's invite starts joining straight away.</li>
-<li>The Screenshots page needs much less memory.</li>
-<li>Anime folders on slow network drives no longer freeze the window.</li>
-<li>The power plan is put back correctly when two games are open.</li>
-<li>If you decline the administrator prompt, nothing at all is changed.</li>
-<li>Smaller download, slightly faster start.</li>
-</ul>
-<h3>0.16.0</h3>
-<ul>
-<li>New pages: Counter-Strike, anime, series, screenshots, play limits, drive health, what changed on this PC, gear test, screen check, game news, key conflicts, match a friend.</li>
-<li>Fixed: restoring a backup erased the status of every game.</li>
-</ul>
-
-<footer>
-<p>Not affiliated with Microsoft, Mojang, Valve, Epic Games, Netflix, Crunchyroll, Prism Launcher, Modrinth, CurseForge or anyone else mentioned here. Screenshots were taken on a test PC. Icons in the program are from Lucide.</p>
- Game names and covers belong to their publishers, who have nothing to do with SleekHub.</footer>
-</main>
+<div class="get" data-download="app" data-label="Download for Windows"><span data-soon></span></div>
+<p>It looks for new versions once a day and updates when you press Update. To remove it, undo your changes in the Restore Center if you want them undone, then delete the exe and the folder <code>%LOCALAPPDATA%\SleekHub</code>.</p></div>
+<div id="questions"><h2>Questions</h2>
+<details><summary>Does it send anything anywhere?</summary><p>There is no usage tracking and no SleekHub server. It does talk to the sites it gets things from: Modrinth and CurseForge for mods, Steam and Epic for covers and prices, AniList and TVmaze for shows. They see the search and your IP address, like when you visit them in a browser.</p></details>
+<details><summary>Will it get me banned?</summary><p>SleekHub doesn't inject into games or change anti-cheat files. The overlay is off by default. It is a separate window above the game and puts nothing into it, but every anti-cheat has its own rules and I can't promise anything for them. If you want to be sure in a competitive game, leave it off.</p></details>
+<details><summary>Can I see the code?</summary><p>Yes, SleekHub is open source. The code is <a href="https://github.com/ovprlord/SleekHub/tree/main/app">on GitHub</a> under the GPL 3.0: you can change it and share your version, as long as its code is public too.</p></details>
+<details><summary>Which languages does it have?</summary><p>Fifteen: English, Portuguese (Brazil), Spanish, Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean. Everything but English was translated by AI and has not been read by native speakers, so tell me on GitHub if something reads wrong.</p></details>
+<details><summary>Can I use it with a PlayStation or Nintendo controller?</summary><p>Yes, from version 0.19.0, by cable or Bluetooth. It was built from how these controllers describe themselves and hasn't been tried on every model. Vibration works on Xbox controllers and on PlayStation ones with a cable. The Switch 2 Pro controller isn't supported yet.</p></details>
+<details><summary>Why does CurseForge ask for a key?</summary><p>CurseForge gives keys to people, not to programs like this one. It's free: sign in at console.curseforge.com, copy the key and paste it into Settings, Minecraft. Modrinth works without one.</p></details>
+<details><summary>Why is there no CPU temperature?</summary><p>Windows only gives that to kernel drivers, and SleekHub doesn't install any. If you run LibreHardwareMonitor with its web server on, SleekHub shows the value from there.</p></details>
 </div>
+</section>
+</main>
+<footer><div class="wide">
+<p class="links"><a href="./">SleekHub</a><a href="sleek-host.html">Sleek Host mod</a><a href="themes.html">Themes</a><a href="news.html">What's new</a><a href="https://github.com/ovprlord/SleekHub">Code on GitHub</a><a href="https://github.com/ovprlord/SleekHub/issues">Report a problem</a></p>
+<p>Made by UhmRaf, with a lot of the code written by AI. Not affiliated with Microsoft, Mojang, Valve, Epic Games, Netflix, Crunchyroll, Prism Launcher, Modrinth, CurseForge or anyone else mentioned here. Game names and covers belong to their publishers, who have nothing to do with SleekHub. Screenshots were taken on a test PC; the hours on them are made up. Icons in the program are from Lucide.</p>
+</div></footer>
 </body>
 </html>
