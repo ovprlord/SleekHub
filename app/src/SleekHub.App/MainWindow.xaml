@@ -37,7 +37,8 @@
                 <StackPanel Margin="13,0,0,0"><c:Words Text="Playing now" Style="{StaticResource T.Small}"/><TextBlock Text="{Binding NowPlaying}" Style="{StaticResource T.Strong}"/></StackPanel></DockPanel></Border></Button>
             <ItemsControl ItemsSource="{Binding NavEnd}" ItemTemplate="{StaticResource NavRow}" Focusable="False" Margin="0,8,0,1"/>
             <Button x:Name="CollapseBtn" Style="{StaticResource NavButton}" c:Ui.Icon="panel-left" Command="{Binding ToggleSidebarCommand}" ToolTip="Collapse or expand the sidebar (Ctrl+B)" AutomationProperties.Name="Collapse or expand the sidebar (Ctrl+B)" Content="Collapse"/></StackPanel>
-          <ScrollViewer><StackPanel><ItemsControl ItemsSource="{Binding NavTop}" ItemTemplate="{StaticResource NavRow}" Focusable="False"/>
+          <!-- Narrow, there is no room for a bar beside the icons. The wheel still scrolls. -->
+          <ScrollViewer><ScrollViewer.Style><Style TargetType="ScrollViewer" BasedOn="{StaticResource {x:Type ScrollViewer}}"><Style.Triggers><DataTrigger Binding="{Binding IsCollapsed}" Value="True"><Setter Property="VerticalScrollBarVisibility" Value="Hidden"/></DataTrigger></Style.Triggers></Style></ScrollViewer.Style><StackPanel><ItemsControl ItemsSource="{Binding NavTop}" ItemTemplate="{StaticResource NavRow}" Focusable="False"/>
             <Rectangle Height="1" Margin="10,9" Fill="{DynamicResource Border}"/>
             <Button x:Name="PcBtn" Click="OnPc" FocusVisualStyle="{StaticResource FocusRingInside}" AutomationProperties.Name="This PC" Height="38" FontSize="14" Foreground="{DynamicResource Text2}" Cursor="Hand">
               <Button.ToolTip><ToolTip Content="This PC" Placement="Right" Visibility="{Binding IsCollapsed, Converter={StaticResource Show}}"/></Button.ToolTip>
