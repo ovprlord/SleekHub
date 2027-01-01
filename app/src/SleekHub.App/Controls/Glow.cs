@@ -151,14 +151,14 @@ public sealed class Glow : FrameworkElement
     }
 
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<BitmapSource, BitmapSource> Softened = [];
-    /// <summary>A blurred copy of a small picture, worked out once. Stretched over a big area it is smooth and costs nothing to show.</summary>
+    /// <summary>A slightly blurred copy of a picture, worked out once, so it costs nothing to show.</summary>
     internal static BitmapSource Soft(BitmapSource p) => Softened.GetValue(p, static b =>
     {
         var flat = new FormatConvertedBitmap(b, PixelFormats.Pbgra32, null, 0);
         int w = flat.PixelWidth, h = flat.PixelHeight;
         var px = new byte[w * h * 4];
         flat.CopyPixels(px, w * 4, 0);
-        var a = Blur(Blur(Array.ConvertAll(px, x => (float)x), w, h, 4, w * 4), h, w, w * 4, 4);
+        var a = Blur(Blur(Array.ConvertAll(px, x => (float)x), w, h, 4, w * 4, 1.4), h, w, w * 4, 4, 1.4);
         // There is less to average at the edges, which must not make them see-through.
         for (var i = 0; i < a.Length; i += 4)
         {
@@ -172,9 +172,8 @@ public sealed class Glow : FrameworkElement
     });
 
     /// <summary>Blurs along lines of <paramref name="n"/> dots that are <paramref name="step"/> apart.</summary>
-    private static float[] Blur(float[] a, int n, int lines, int step, int next)
+    private static float[] Blur(float[] a, int n, int lines, int step, int next, double sigma = 2.5)
     {
-        const double sigma = 2.5;
         Span<float> k = stackalloc float[Pad + 1];
         double sum = 0;
         for (var i = 0; i <= Pad; i++) sum += (k[i] = (float)Math.Exp(-i * i / (2 * sigma * sigma))) * (i == 0 ? 1 : 2);

@@ -312,9 +312,9 @@ public sealed class Artwork : FrameworkElement
     /// <summary>Shows the whole picture instead of filling the space.</summary>
     public bool Fit { get; set; }
     public bool Edge { get; set; } = true;
-    /// <summary>Blurred, for a picture that is only there for its colours, behind text.</summary>
+    /// <summary>Slightly blurred, for a picture that stands behind text.</summary>
     public bool Soft { get; set; }
-    private const int SoftWidth = 256;
+    private const int SoftWidth = 640;
     /// <summary>Darkens the left side so text on top stays readable over any picture.</summary>
     public double Dim { get => (double)GetValue(DimProperty); set => SetValue(DimProperty, value); }
 
@@ -340,7 +340,7 @@ public sealed class Artwork : FrameworkElement
         var gen = ++_gen;
         _width = Wanted();
         var (src, ico) = (Stand.IsMark(Source) ? null : Source, Stand.IsMark(IconSource) ? null : IconSource);
-        _img = src is null ? null : ImageLoader.TryCached(src, _width);
+        _img = src is null || Soft ? null : ImageLoader.TryCached(src, _width);
         _icon = ico is null ? null : ImageLoader.TryCached(ico, 128);
         InvalidateVisual();
         try
@@ -348,6 +348,7 @@ public sealed class Artwork : FrameworkElement
             if (_img is null && !string.IsNullOrEmpty(src))
             {
                 var i = await ImageLoader.LoadAsync(src, _width);
+                if (Soft && i is BitmapSource sharp) i = await Task.Run(() => Glow.Soft(sharp));
                 if (gen != _gen) return;
                 _img = i;
                 if (i is not null && !Ui.ReduceMotion) BeginAnimation(OpacityProperty, new DoubleAnimation(0.35, 1, TimeSpan.FromMilliseconds(180)) { FillBehavior = FillBehavior.Stop });
@@ -376,7 +377,7 @@ public sealed class Artwork : FrameworkElement
             if (whole) dc.DrawRectangle((Brush)GetValue(BackBrush), null, r);
             var k = whole ? Math.Min(r.Width / img.Width, r.Height / img.Height) : Math.Max(r.Width / img.Width, r.Height / img.Height);
             if (Fit) k = Math.Min(k, 2); // small pictures are not blown up into mush
-            dc.DrawImage(Soft && img is BitmapSource sharp ? Glow.Soft(sharp) : img, new Rect((r.Width - img.Width * k) / 2, (r.Height - img.Height * k) / 2, img.Width * k, img.Height * k));
+            dc.DrawImage(img, new Rect((r.Width - img.Width * k) / 2, (r.Height - img.Height * k) / 2, img.Width * k, img.Height * k));
         }
         else
         {
