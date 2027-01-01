@@ -224,7 +224,7 @@ public sealed partial class ChallengeViewModel(ShellViewModel shell) : PageViewM
     {
         if (Month is not { } m || _achievements is null) return;
         var from = m.Month.ToDateTime(TimeOnly.MinValue, DateTimeKind.Local).ToUniversalTime();
-        _me = Challenge.Mine(Name.Length > 0 ? Name : "You", m.Month, S.Games.SessionsSince(from.AddDays(-2)), S.Library.Games.ToDictionary(g => g.Id, g => g.Title), _achievements.Count == 0 ? null : _achievements.GetValueOrDefault(m.Month), DateTime.UtcNow, TimeZoneInfo.Local);
+        _me = Challenge.Mine(Name.Length > 0 ? Name : Controls.Words.Say("You"), m.Month, S.Games.SessionsSince(from.AddDays(-2)), S.Library.Games.ToDictionary(g => g.Id, g => g.Title), _achievements.Count == 0 ? null : _achievements.GetValueOrDefault(m.Month), DateTime.UtcNow, TimeZoneInfo.Local);
         var friends = S.Challenge.Friends(m.Month);
         IReadOnlyList<FriendMonth> all = [_me, .. friends];
         People = [new(_me.Name, null), .. friends.Select(f => new ChallengePerson(f.Name, new RelayCommand(() => { S.Challenge.Remove(f.Name, m.Month); Show(); })))];
