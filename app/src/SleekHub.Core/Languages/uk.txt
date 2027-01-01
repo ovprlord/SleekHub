@@ -11649,9 +11649,6 @@ Your {0} in games
 {0}. Keep one and turn the others off.
 {0}. Залиште одне й вимкніть інші.
 
-{0}. Noticed at {1}
-{0}. Помічено о {1}
-
 {0}. Only the end of this large file is shown
 {0}. Показано лише кінець цього великого файлу
 
@@ -13679,4 +13676,448 @@ The server list cannot be read.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 Перевірено: {0}, {1}. Один повністю збігається з тим, що зараз пропонує Modrinth або CurseForge.
+
+Why does a game run worse?
+Чому гра стала працювати гірше?
+
+What changed since it ran well, the likeliest first.
+Що змінилося відтоді, як вона працювала добре: найімовірніше згори.
+
+Say when it still ran well.
+Вкажіть, коли вона ще працювала добре.
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub покаже, що змінилося відтоді, починаючи з найімовірнішого.
+
+It still ran well on
+Ще працювала добре
+
+played
+грали
+
+Nothing that usually slows a game down has changed
+Нічого з того, що зазвичай сповільнює ігри, не змінилося
+
+One thing to look at
+Одне варто перевірити
+
+{0} things to look at
+Варто перевірити: {0}
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+Можливо, річ у тому, що відбувається просто зараз: нагрів, повний диск або зайнята програма.
+
+The likeliest first.
+Найімовірніше згори.
+
+This says what came before the trouble, not what is to blame.
+Тут видно, що було до проблеми, а не що в ній винне.
+
+Change one thing at a time, then play again.
+Змінюйте по одному й пробуйте знову.
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+Ваші тести FPS це підтверджують: {1} було {0}, {3} стало {2}.
+
+There are no installed games in your library yet.
+У бібліотеці ще немає встановлених ігор.
+
+All changes on this PC
+Усі зміни на цьому ПК
+
+Also new, but rarely the reason
+Теж нове, але рідко причина
+
+Test the FPS
+Перевірити FPS
+
+Open startup apps
+Відкрити автозапуск
+
+Open the mods
+Відкрити моди
+
+Undo the update
+Скасувати оновлення
+
+Read the news
+Читати новини
+
+Installed apps
+Встановлені застосунки
+
+Windows does not write down when a driver or a startup app changed.
+Windows не записує, коли змінився драйвер або автозапуск.
+
+With this on, SleekHub looks once a day and remembers.
+Якщо це ввімкнено, SleekHub перевіряє раз на день і запам'ятовує.
+
+The list stays on this PC.
+Список залишається на цьому ПК.
+
+{0} was added
+Додано {0}
+
+{0} mods were added
+Додано модів: {0}
+
+Turn them off for a try.
+Вимкніть їх для перевірки.
+
+A new version of a mod can cost speed, and it is quick to undo.
+Нова версія мода може коштувати швидкості, а скасувати її швидко.
+
+Updates can be heavier, and they often reset the graphics settings.
+Оновлення бувають важчими й часто скидають налаштування графіки.
+
+Look at those first.
+Перевірте їх насамперед.
+
+The notes of the update may say more.
+Більше може бути в описі оновлення.
+
+The first start after that can stutter, which passes.
+Перший запуск після цього може пригальмовувати, це минає.
+
+If it stays, the maker of your graphics card offers older versions.
+Якщо не минає, у виробника відеокарти є старіші версії.
+
+SleekHub does not touch drivers.
+SleekHub не чіпає драйверів.
+
+Programs that start with Windows keep running while you play.
+Програми з автозапуску працюють і під час гри.
+
+After a big update Windows has work to do in the background for a day or two.
+Після великого оновлення Windows день-два працює у фоні.
+
+It is the kind of program that works while you play.
+Такі програми працюють і під час гри.
+
+Close it for a try.
+Закрийте її для перевірки.
+
+Undo mod updates
+Скасування оновлень модів
+
+Put old mod versions back, all of them or just one.
+Поверніть старі версії модів: усі або одну.
+
+SleekHub keeps the old files when it updates mods.
+Під час оновлення модів SleekHub зберігає старі файли.
+
+Put them all back, or just the one that makes trouble.
+Поверніть усі або лише той, з яким проблеми.
+
+There is nothing to undo.
+Немає що скасовувати.
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+Коли SleekHub оновлює моди, він зберігає старі файли, і вони з'являються тут.
+
+{0} updated on {1}
+Оновлено: {0}, {1}
+
+Put 1 old version back
+Повернути 1 стару версію
+
+Put {0} old versions back
+Повернути старі версії: {0}
+
+Put back the old {0}?
+Повернути стару версію {0}?
+
+Put {0} old versions back?
+Повернути старі версії ({0})?
+
+The new files are replaced by the ones you had before.
+Нові файли замінюються тими, що були раніше.
+
+A world you played since then may hold blocks or items that only the new version knows.
+У світі, де ви відтоді грали, можуть бути блоки чи предмети, відомі лише новій версії.
+
+Back it up first if you care about it.
+Якщо він вам дорогий, спершу зробіть копію.
+
+Mods that need the new version can complain at the start.
+Моди, яким потрібна нова версія, можуть поскаржитися під час запуску.
+
+Updated again later.
+Пізніше оновлено ще раз.
+
+It was updated again later.
+Пізніше його оновили ще раз.
+
+Undo that update first.
+Спершу скасуйте те оновлення.
+
+The crash names this mod
+Збій вказує на цей мод
+
+The new file is gone already.
+Нового файлу вже немає.
+
+The old one comes back.
+Повернеться старий.
+
+It crashed after this update.
+Після цього оновлення був збій.
+
+It crashed after this update, and the crash names {0}.
+Після цього оновлення був збій, і він вказує на {0}.
+
+Only that one is ticked.
+Позначено лише його.
+
+The crash names none of these mods, but one of them may still be the reason.
+Збій не вказує на жоден із цих модів, але причина все ж може бути в одному з них.
+
+The mods that the crash names are ticked.
+Позначено моди, на які вказує збій.
+
+The last three updates of each modpack are kept.
+Зберігаються три останні оновлення кожної збірки.
+
+Updates made in Prism Launcher itself are not known here.
+Оновлення, зроблені в самому Prism Launcher, тут не видно.
+
+Some of your mods are off for now.
+Частину модів зараз вимкнено.
+
+Answer the question on the Mods tab, or put them all back.
+Дайте відповідь на вкладці модів або поверніть усі.
+
+{0} crashed after a mod update
+{0}: збій після оновлення модів
+
+The crash names {0}.
+Збій вказує на {0}.
+
+Put its old version back under Tools, Undo mod updates.
+Поверніть стару версію: Інструменти, Скасування оновлень модів.
+
+You can put the old versions back under Tools, Undo mod updates.
+Старі версії можна повернути: Інструменти, Скасування оновлень модів.
+
+Modpack tuner
+Налаштовувач збірок
+
+Tries settings, counts the FPS and keeps the best.
+Пробує налаштування, рахує FPS і знаходить найкращі.
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+Пробує кілька налаштувань, рахує FPS з кожним і показує, яке того варте.
+
+World to test in
+Світ для перевірки
+
+I open it myself
+Відкрию самостійно
+
+FPS you want
+Бажаний FPS
+
+It stops at the first try that is fast enough.
+Зупиняється на першій достатньо швидкій спробі.
+
+Limits such as VSync are off while counting and come back afterwards.
+Обмеження на кшталт VSync під час підрахунку вимкнені й потім повертаються.
+
+No Minecraft installation with settings was found.
+Встановлень Minecraft із налаштуваннями не знайдено.
+
+Minecraft writes them when it is opened for the first time.
+Minecraft створює їх під час першого запуску.
+
+You open the world yourself each time.
+Світ щоразу відкриваєте ви.
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+Для автоматичного відкриття потрібні Prism Launcher і Minecraft 1.20 або новіший.
+
+Up to {0} tries of about three minutes each: {1}.
+До {0} спроб приблизно по три хвилини: {1}.
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+Усе, що SleekHub знизив би, уже знижено, пробувати нічого.
+
+The settings of this modpack could not be read.
+Не вдалося прочитати налаштування цієї збірки.
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+Попередні налаштування повернуться, щойно закриються Minecraft і Prism Launcher.
+
+It is fast enough as it is
+Уже достатньо швидко
+
+{0} FPS with your own settings.
+{0} FPS з вашими налаштуваннями.
+
+There is no reason to make the picture worse.
+Погіршувати картинку немає потреби.
+
+None of these made a real difference
+Нічого з цього помітно не допомогло
+
+{0} FPS before, {1} at best.
+Було {0} FPS, у найкращому разі {1}.
+
+The processor, a shader or a single heavy mod is the more likely limit.
+Найімовірніше обмежує процесор, шейдер або один важкий мод.
+
+{0}: {1} FPS instead of {2}
+{0}: {1} FPS замість {2}
+
+It is the first that was fast enough, so it costs the least of the picture.
+Це перше достатньо швидке налаштування, тож картинка страждає найменше.
+
+None of them reached your goal, and this one came closest.
+Мети не досягло жодне, це найближче.
+
+Your old settings stay until you press Use these.
+Попередні налаштування лишаються, доки ви не натиснете «Використати ці».
+
+Use these
+Використати ці
+
+This one now
+Зараз це
+
+Not tried
+Не перевірялося
+
+Tune {0}?
+Налаштувати {0}?
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub змінює налаштування, відкриває Minecraft, рахує хвилину й просить вас закрити його.
+
+Then comes the next try.
+Потім наступна спроба.
+
+It never closes the game itself.
+Сам він гру ніколи не закриває.
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+Світ відкривається насправді, і час у ньому йде, тож візьміть той, де вам нічого не загрожує.
+
+Use a world where nothing can happen to you.
+Візьміть світ, де вам нічого не загрожує.
+
+Your settings come back at the end, also if you stop.
+Наприкінці ваші налаштування повертаються, навіть якщо ви зупините.
+
+They would write their own copy of these settings back.
+Вони записали б назад свою копію цих налаштувань.
+
+Close Minecraft and Prism Launcher first
+Спершу закрийте Minecraft і Prism Launcher
+
+{0} uses these settings now
+{0} тепер використовує ці налаштування
+
+As it is now
+Як зараз
+
+Your own settings, to compare with.
+Ваші налаштування, для порівняння.
+
+{0} of memory
+{0} пам'яті
+
+Fewer effects
+Менше ефектів
+
+No clouds and shadows, simpler leaves and fewer particles.
+Без хмар і тіней, простіше листя й менше частинок.
+
+A shorter view
+Менша дальність
+
+You see {0} chunks far instead of {1}.
+Видно на {0} чанків замість {1}.
+
+Animals and plants far away stand still.
+Тварини й рослини вдалині стоять нерухомо.
+
+Both together
+І те, й інше
+
+Fewer effects and a shorter view.
+Менше ефектів і менша дальність.
+
+Close Prism Launcher for a moment.
+Закрийте Prism Launcher ненадовго.
+
+It would write its own copy of the memory setting back.
+Він записав би назад свою копію налаштування пам'яті.
+
+Opening Minecraft…
+Відкриваю Minecraft…
+
+Minecraft is starting…
+Minecraft запускається…
+
+Waiting for the world to open…
+Чекаю, поки відкриється світ…
+
+Open your test world.
+Відкрийте світ для перевірки.
+
+Use the same one each time.
+Щоразу той самий.
+
+Go back to Minecraft.
+Поверніться в Minecraft.
+
+Counting needs the game in front.
+Для підрахунку гра має бути на передньому плані.
+
+Stand still and look at the same place each time.
+Стійте на місці й щоразу дивіться в одну точку.
+
+Counting starts in {0} seconds.
+Підрахунок почнеться через {0} с.
+
+Counting for one minute
+Рахую одну хвилину
+
+Counting…
+Підрахунок…
+
+Counting starts again when you return.
+Підрахунок почнеться заново, коли ви повернетеся.
+
+Done.
+Готово.
+
+Close Minecraft, and the next try opens by itself.
+Закрийте Minecraft, і наступна спроба відкриється сама.
+
+That was the last one.
+Це була остання.
+
+Close Minecraft to see the result.
+Закрийте Minecraft, щоб побачити результат.
+
+Minecraft did not open, so the test stopped.
+Minecraft не відкрився, перевірку зупинено.
+
+Minecraft was closed before the minute was over, so the test stopped.
+Minecraft закрили раніше, ніж минула хвилина, перевірку зупинено.
+
+No world was opened for half an hour, so the test stopped.
+Пів години не відкривали жодного світу, перевірку зупинено.
+
+The graphics driver changed
+Змінився графічний драйвер
+
+The game was updated
+Гра оновилася
+
+{0} mods were updated
+Оновлено модів: {0}
+
+Noticed at {0}
+Помічено о {0}
 

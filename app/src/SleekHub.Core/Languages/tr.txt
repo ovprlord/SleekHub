@@ -11649,9 +11649,6 @@ AniList'te %{0}
 {0}. Keep one and turn the others off.
 {0}. Birini bırak, diğerlerini kapat.
 
-{0}. Noticed at {1}
-{0}. Fark edildi: {1}
-
 {0}. Only the end of this large file is shown
 {0}. Bu büyük dosyanın yalnızca sonu gösteriliyor
 
@@ -13679,4 +13676,448 @@ Sunucu listesi okunamıyor.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 {1} içinde {0} denetlendi. Biri Modrinth veya CurseForge'un bugün sunduğunun aynısı.
+
+Why does a game run worse?
+Bir oyun neden daha kötü çalışıyor?
+
+What changed since it ran well, the likeliest first.
+İyi çalıştığından beri ne değişti, en olası olan en üstte.
+
+Say when it still ran well.
+Ne zaman hâlâ iyi çalıştığını söyle.
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub o zamandan beri değişenleri en olasıdan başlayarak listeler.
+
+It still ran well on
+Hâlâ iyi çalıştığı gün
+
+played
+oynandı
+
+Nothing that usually slows a game down has changed
+Genelde oyunları yavaşlatan hiçbir şey değişmedi
+
+One thing to look at
+Bakılacak bir şey
+
+{0} things to look at
+Bakılacak {0} şey
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+Şu anda olan bir şey olabilir: ısınma, dolu bir sürücü ya da meşgul bir program.
+
+The likeliest first.
+En olası olan en üstte.
+
+This says what came before the trouble, not what is to blame.
+Bu, sorundan önce ne olduğunu söyler, suçlunun ne olduğunu değil.
+
+Change one thing at a time, then play again.
+Her seferinde tek şeyi değiştir, sonra yine oyna.
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+FPS testlerin de öyle diyor: {1} günü {0}, {3} günü {2}.
+
+There are no installed games in your library yet.
+Kütüphanende henüz yüklü oyun yok.
+
+All changes on this PC
+Bu PC'deki tüm değişiklikler
+
+Also new, but rarely the reason
+Bunlar da yeni ama nadiren sebep olur
+
+Test the FPS
+FPS'i test et
+
+Open startup apps
+Başlangıç uygulamalarını aç
+
+Open the mods
+Modları aç
+
+Undo the update
+Güncellemeyi geri al
+
+Read the news
+Haberleri oku
+
+Installed apps
+Yüklü uygulamalar
+
+Windows does not write down when a driver or a startup app changed.
+Windows bir sürücünün ya da başlangıç uygulamasının ne zaman değiştiğini kaydetmez.
+
+With this on, SleekHub looks once a day and remembers.
+Bu açıkken SleekHub günde bir kez bakar ve hatırlar.
+
+The list stays on this PC.
+Liste bu PC'de kalır.
+
+{0} was added
+{0} eklendi
+
+{0} mods were added
+{0} mod eklendi
+
+Turn them off for a try.
+Denemek için onları kapat.
+
+A new version of a mod can cost speed, and it is quick to undo.
+Bir modun yeni sürümü hıza mal olabilir ve geri almak kolaydır.
+
+Updates can be heavier, and they often reset the graphics settings.
+Güncellemeler daha ağır olabilir ve çoğu zaman grafik ayarlarını sıfırlar.
+
+Look at those first.
+Önce onlara bak.
+
+The notes of the update may say more.
+Güncelleme notlarında daha fazlası olabilir.
+
+The first start after that can stutter, which passes.
+Sonraki ilk açılış takılabilir, bu geçer.
+
+If it stays, the maker of your graphics card offers older versions.
+Geçmezse ekran kartının üreticisi eski sürümleri sunar.
+
+SleekHub does not touch drivers.
+SleekHub sürücülere dokunmaz.
+
+Programs that start with Windows keep running while you play.
+Windows ile açılan programlar sen oynarken çalışmaya devam eder.
+
+After a big update Windows has work to do in the background for a day or two.
+Büyük bir güncellemeden sonra Windows bir iki gün arka planda çalışır.
+
+It is the kind of program that works while you play.
+Sen oynarken çalışan türden bir program.
+
+Close it for a try.
+Denemek için kapat.
+
+Undo mod updates
+Mod güncellemelerini geri al
+
+Put old mod versions back, all of them or just one.
+Eski mod sürümlerini geri getir, hepsini ya da yalnız birini.
+
+SleekHub keeps the old files when it updates mods.
+SleekHub modları güncellerken eski dosyaları saklar.
+
+Put them all back, or just the one that makes trouble.
+Hepsini ya da yalnızca sorun çıkaranı geri koy.
+
+There is nothing to undo.
+Geri alınacak bir şey yok.
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+SleekHub modları güncellediğinde eski dosyaları saklar ve burada gösterir.
+
+{0} updated on {1}
+{0} güncellendi: {1}
+
+Put 1 old version back
+1 eski sürümü geri koy
+
+Put {0} old versions back
+{0} eski sürümü geri koy
+
+Put back the old {0}?
+{0} modunun eski sürümü geri konsun mu?
+
+Put {0} old versions back?
+{0} eski sürüm geri konsun mu?
+
+The new files are replaced by the ones you had before.
+Yeni dosyaların yerine öncekiler konur.
+
+A world you played since then may hold blocks or items that only the new version knows.
+O zamandan beri oynadığın bir dünyada yalnızca yeni sürümün bildiği bloklar ya da eşyalar olabilir.
+
+Back it up first if you care about it.
+Senin için önemliyse önce yedekle.
+
+Mods that need the new version can complain at the start.
+Yeni sürüme ihtiyaç duyan modlar açılışta şikâyet edebilir.
+
+Updated again later.
+Sonra yeniden güncellendi.
+
+It was updated again later.
+Sonra yeniden güncellendi.
+
+Undo that update first.
+Önce o güncellemeyi geri al.
+
+The crash names this mod
+Çökme bu modu anıyor
+
+The new file is gone already.
+Yeni dosya zaten yok.
+
+The old one comes back.
+Eskisi geri gelir.
+
+It crashed after this update.
+Bu güncellemeden sonra çöktü.
+
+It crashed after this update, and the crash names {0}.
+Bu güncellemeden sonra çöktü ve çökme {0} modunu anıyor.
+
+Only that one is ticked.
+Yalnızca o işaretli.
+
+The crash names none of these mods, but one of them may still be the reason.
+Çökme bu modlardan hiçbirini anmıyor, yine de sebep biri olabilir.
+
+The mods that the crash names are ticked.
+Çökmenin andığı modlar işaretli.
+
+The last three updates of each modpack are kept.
+Her mod paketinin son üç güncellemesi saklanır.
+
+Updates made in Prism Launcher itself are not known here.
+Prism Launcher'ın kendisinde yapılan güncellemeler burada bilinmez.
+
+Some of your mods are off for now.
+Modlarından bazıları şimdilik kapalı.
+
+Answer the question on the Mods tab, or put them all back.
+Modlar sekmesindeki soruyu yanıtla ya da hepsini geri koy.
+
+{0} crashed after a mod update
+{0} bir mod güncellemesinden sonra çöktü
+
+The crash names {0}.
+Çökme {0} modunu anıyor.
+
+Put its old version back under Tools, Undo mod updates.
+Eski sürümünü Araçlar, Mod güncellemelerini geri al altında geri koy.
+
+You can put the old versions back under Tools, Undo mod updates.
+Eski sürümleri Araçlar, Mod güncellemelerini geri al altında geri koyabilirsin.
+
+Modpack tuner
+Mod paketi ayarlayıcı
+
+Tries settings, counts the FPS and keeps the best.
+Ayarları dener, FPS'i sayar ve en iyisini bulur.
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+Birkaç ayarı dener, her birinde FPS'i sayar ve hangisinin değdiğini gösterir.
+
+World to test in
+Deneme dünyası
+
+I open it myself
+Kendim açarım
+
+FPS you want
+İstediğin FPS
+
+It stops at the first try that is fast enough.
+Yeterince hızlı olan ilk denemede durur.
+
+Limits such as VSync are off while counting and come back afterwards.
+VSync gibi sınırlar sayım sırasında kapalıdır, sonra geri gelir.
+
+No Minecraft installation with settings was found.
+Ayarları olan bir Minecraft kurulumu bulunamadı.
+
+Minecraft writes them when it is opened for the first time.
+Minecraft bunları ilk açılışta yazar.
+
+You open the world yourself each time.
+Dünyayı her seferinde kendin açarsın.
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+Otomatik açmak için Prism Launcher ve Minecraft 1.20 ya da üstü gerekir.
+
+Up to {0} tries of about three minutes each: {1}.
+Her biri yaklaşık üç dakika süren en çok {0} deneme: {1}.
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+SleekHub'ın düşüreceği her şey zaten düşük, burada denenecek bir şey yok.
+
+The settings of this modpack could not be read.
+Bu mod paketinin ayarları okunamadı.
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+Eski ayarların, Minecraft ve Prism Launcher kapanır kapanmaz geri gelir.
+
+It is fast enough as it is
+Bu hâliyle yeterince hızlı
+
+{0} FPS with your own settings.
+Kendi ayarlarınla {0} FPS.
+
+There is no reason to make the picture worse.
+Görüntüyü kötüleştirmek için bir neden yok.
+
+None of these made a real difference
+Bunların hiçbiri gerçek bir fark yaratmadı
+
+{0} FPS before, {1} at best.
+Önce {0} FPS, en iyi {1}.
+
+The processor, a shader or a single heavy mod is the more likely limit.
+Asıl sınır büyük olasılıkla işlemci, bir shader ya da tek bir ağır mod.
+
+{0}: {1} FPS instead of {2}
+{0}: {2} yerine {1} FPS
+
+It is the first that was fast enough, so it costs the least of the picture.
+Yeterince hızlı olan ilki bu, yani görüntüden en az o götürür.
+
+None of them reached your goal, and this one came closest.
+Hiçbiri hedefine ulaşmadı, en çok bu yaklaştı.
+
+Your old settings stay until you press Use these.
+Bunları kullan'a basana kadar eski ayarların kalır.
+
+Use these
+Bunları kullan
+
+This one now
+Şimdi bu
+
+Not tried
+Denenmedi
+
+Tune {0}?
+{0} ayarlansın mı?
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub bazı ayarları değiştirir, Minecraft'ı açar, bir dakika sayar ve kapatmanı ister.
+
+Then comes the next try.
+Sonra sıradaki deneme gelir.
+
+It never closes the game itself.
+Oyunu asla kendisi kapatmaz.
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+Dünya gerçekten açılır ve içinde zaman geçer, başına bir şey gelmeyecek bir dünya seç.
+
+Use a world where nothing can happen to you.
+Başına bir şey gelmeyecek bir dünya kullan.
+
+Your settings come back at the end, also if you stop.
+Ayarların sonunda geri gelir, durdursan bile.
+
+They would write their own copy of these settings back.
+Bu ayarların kendi kopyalarını geri yazarlar.
+
+Close Minecraft and Prism Launcher first
+Önce Minecraft'ı ve Prism Launcher'ı kapat
+
+{0} uses these settings now
+{0} artık bu ayarları kullanıyor
+
+As it is now
+Şimdiki hâli
+
+Your own settings, to compare with.
+Karşılaştırmak için kendi ayarların.
+
+{0} of memory
+{0} bellek
+
+Fewer effects
+Daha az efekt
+
+No clouds and shadows, simpler leaves and fewer particles.
+Bulut ve gölge yok, yapraklar daha sade, parçacıklar daha az.
+
+A shorter view
+Daha kısa görüş
+
+You see {0} chunks far instead of {1}.
+{1} yerine {0} chunk uzağı görürsün.
+
+Animals and plants far away stand still.
+Uzaktaki hayvanlar ve bitkiler hareketsiz kalır.
+
+Both together
+İkisi birden
+
+Fewer effects and a shorter view.
+Daha az efekt ve daha kısa görüş.
+
+Close Prism Launcher for a moment.
+Prism Launcher'ı kısa süreliğine kapat.
+
+It would write its own copy of the memory setting back.
+Bellek ayarının kendi kopyasını geri yazar.
+
+Opening Minecraft…
+Minecraft açılıyor…
+
+Minecraft is starting…
+Minecraft başlıyor…
+
+Waiting for the world to open…
+Dünyanın açılması bekleniyor…
+
+Open your test world.
+Deneme dünyanı aç.
+
+Use the same one each time.
+Her seferinde aynısını kullan.
+
+Go back to Minecraft.
+Minecraft'a dön.
+
+Counting needs the game in front.
+Saymak için oyun önde olmalı.
+
+Stand still and look at the same place each time.
+Kıpırdama ve her seferinde aynı yere bak.
+
+Counting starts in {0} seconds.
+Sayım {0} saniye sonra başlıyor.
+
+Counting for one minute
+Bir dakika sayılıyor
+
+Counting…
+Sayılıyor…
+
+Counting starts again when you return.
+Döndüğünde sayım yeniden başlar.
+
+Done.
+Bitti.
+
+Close Minecraft, and the next try opens by itself.
+Minecraft'ı kapat, sıradaki deneme kendiliğinden açılır.
+
+That was the last one.
+Bu sonuncusuydu.
+
+Close Minecraft to see the result.
+Sonucu görmek için Minecraft'ı kapat.
+
+Minecraft did not open, so the test stopped.
+Minecraft açılmadı, bu yüzden deneme durdu.
+
+Minecraft was closed before the minute was over, so the test stopped.
+Dakika dolmadan Minecraft kapatıldı, bu yüzden deneme durdu.
+
+No world was opened for half an hour, so the test stopped.
+Yarım saat boyunca dünya açılmadı, bu yüzden deneme durdu.
+
+The graphics driver changed
+Grafik sürücüsü değişti
+
+The game was updated
+Oyun güncellendi
+
+{0} mods were updated
+{0} mod güncellendi
+
+Noticed at {0}
+Fark edildi: {0}
 

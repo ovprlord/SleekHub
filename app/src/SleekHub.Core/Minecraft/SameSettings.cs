@@ -42,6 +42,8 @@ public sealed partial class SameSettings(string backups)
         var at = line.IndexOf(':');
         return at <= 0 ? null : (line[..at], line[(at + 1)..]);
     }
+    /// <summary>The settings in options.txt by their name. Empty when there is no such file.</summary>
+    public static IReadOnlyDictionary<string, string> Read(string gameDir) => Options(gameDir);
     private static Dictionary<string, string> Options(string gameDir)
     {
         var d = new Dictionary<string, string>(StringComparer.Ordinal);
@@ -116,16 +118,7 @@ public sealed partial class SameSettings(string backups)
             return to;
         }
         var undo = new SettingUndo(p.GameDir, p.Lines.Count > 0 ? Keep("options.txt") : null, p.Servers.Count > 0 ? Keep("servers.dat") : null);
-        if (p.Lines.Count > 0)
-        {
-            var f = GameKeys.OptionsOf(p.GameDir);
-            var text = File.ReadAllText(f);
-            var left = new Dictionary<string, string>(p.Lines, StringComparer.Ordinal);
-            var all = text.Split('\n');
-            for (var i = 0; i < all.Length; i++)
-                if (Split(all[i]) is var (n, _) && left.Remove(n, out var v)) all[i] = $"{n}:{v}" + (all[i].EndsWith('\r') ? "\r" : "");
-            Write(f, t => File.WriteAllText(t, string.Join('\n', all), new UTF8Encoding(false)));
-        }
+        if (p.Lines.Count > 0) SetLines(p.GameDir, p.Lines);
         if (p.Servers.Count > 0)
         {
             var f = Path.Combine(p.GameDir, "servers.dat");
@@ -136,6 +129,16 @@ public sealed partial class SameSettings(string backups)
             Write(f, t => File.WriteAllBytes(t, Nbt.Write(root)));
         }
         return undo;
+    }
+    /// <summary>Changes single settings that are in options.txt already. Every other line stays as it is.</summary>
+    public static void SetLines(string gameDir, IReadOnlyDictionary<string, string> lines)
+    {
+        var f = GameKeys.OptionsOf(gameDir);
+        var left = new Dictionary<string, string>(lines, StringComparer.Ordinal);
+        var all = File.ReadAllText(f).Split('\n');
+        for (var i = 0; i < all.Length; i++)
+            if (Split(all[i]) is var (n, _) && left.Remove(n, out var v)) all[i] = $"{n}:{v}" + (all[i].EndsWith('\r') ? "\r" : "");
+        Write(f, t => File.WriteAllText(t, string.Join('\n', all), new UTF8Encoding(false)));
     }
     public static void PutBack(SettingUndo u)
     {

@@ -88,17 +88,32 @@ public sealed class Phrases
     private string? Find(string s, int depth, bool report)
     {
         if (_exact.TryGetValue(s, out var e)) return e;
-        if (_starts.TryGetValue(s[0], out var l) && Match(l, s, depth) is { } a) return a;
-        if (Match(_open, s, depth) is { } b) return b;
+        _starts.TryGetValue(s[0], out var l);
+        List<(string Text, string Gap, string? To)>? done = null;
+        // "It crashed {0}" must not take the sentences that follow for its changing part, so the sentences alone go first when most of them are known. The rest are names.
+        if ((l is null ? null : Match(l, s, depth, whole: true)) is { } wa) return wa;
+        if (Match(_open, s, depth, whole: true) is { } wb) return wb;
         if (depth < 4 && Pieces(s) is { } pieces)
         {
-            var done = pieces.Select(p => (p.Text, p.Gap, To: p.Text.Length > 1 ? Find(p.Text, depth + 1, report) : null)).ToList();
-            return done.Any(p => p.To is not null) ? string.Concat(done.Select(p => (p.To ?? p.Text) + p.Gap)) : null;
+            done = [.. pieces.Select(p => (p.Text, p.Gap, p.Text.Length > 1 ? Find(p.Text, depth + 1, false) : null))];
+            if (done.Count(p => p.To is not null) * 2 > done.Count) { if (report) Forgotten(done, depth); return Join(done); }
+        }
+        // A short text that became a sentence: "Installed" is known, "Installed." is the same with a full stop.
+        if (done is null && s.Length > 2 && s[^1] == '.' && s[^2] != '.' && depth < 4 && Find(s[..^1], depth + 1, false) is { } dot) return dot + (Code is "zh" or "ja" ? "。" : ".");
+        if ((l is null ? null : Match(l, s, depth)) is { } a) return a;
+        if (Match(_open, s, depth) is { } b) return b;
+        if (done is not null)
+        {
+            if (report) Forgotten(done, depth);
+            return done.Any(p => p.To is not null) ? Join(done) : null;
         }
         if (Part(s, depth) is { } list) return list;
         if (report) Missing?.Invoke(s);
         return null;
     }
+
+    private void Forgotten(List<(string Text, string Gap, string? To)> l, int depth) { foreach (var p in l) if (p.To is null && p.Text.Length > 1) Find(p.Text, depth + 1, true); }
+    private static string Join(List<(string Text, string Gap, string? To)> l) => string.Concat(l.Select(p => (p.To ?? p.Text) + p.Gap));
 
     /// <summary>What fills a hole is often the name of a game or mod, so only whole known texts and counts such as "3 mods" are looked up there.</summary>
     private string? Part(string s, int depth)
@@ -110,7 +125,7 @@ public sealed class Phrases
         return l.Contains(null) ? null : string.Join(", ", l);
     }
 
-    private string? Match(List<Pattern> patterns, string s, int depth, bool counts = false)
+    private string? Match(List<Pattern> patterns, string s, int depth, bool counts = false, bool whole = false)
     {
         foreach (var p in patterns)
         {
@@ -123,6 +138,7 @@ public sealed class Phrases
                 var next = i == n - 1 ? end : s.IndexOf(p.Literals[i + 1], Math.Min(at + 1, s.Length), StringComparison.Ordinal);
                 if (next <= at || next > end) { ok = false; break; }
                 parts[i] = s[at..next];
+                if (whole && (SeveralPieces(parts[i]) || parts[i][^1] == '.')) { ok = false; break; }
                 ok = p.Holes[i][0] switch
                 {
                     'n' => parts[i].Any(char.IsDigit) && parts[i].All(c => char.IsDigit(c) || c is '.' or ',' or '\u00A0' or '\u202F' or '-'),
@@ -153,10 +169,19 @@ public sealed class Phrases
             if (s.Contains(g, StringComparison.Ordinal)) { var p = s.Split(g); return [.. p.Select((x, i) => (x, i < p.Length - 1 ? g : ""))]; }
         List<(string, string)> l = []; var from = 0;
         for (var i = 1; i < s.Length - 2; i++)
-            if (s[i] is '.' or '!' or '?' && s[i + 1] == ' ' && (char.IsUpper(s[i + 2]) || char.IsDigit(s[i + 2])) && !char.IsDigit(s[i - 1])) { l.Add((s[from..(i + 1)], " ")); from = i + 2; }
+            if (Ends(s, i, from)) { l.Add((s[from..(i + 1)], " ")); from = i + 2; }
         if (l.Count == 0) return null;
         l.Add((s[from..], ""));
         return l;
+    }
+
+    /// <summary>A full stop with a new sentence after it. The one in "1. First" belongs to the number.</summary>
+    private static bool Ends(string s, int i, int from) => s[i] is '.' or '!' or '?' && s[i + 1] == ' ' && (char.IsUpper(s[i + 2]) || char.IsDigit(s[i + 2])) && !(i - from < 3 && char.IsDigit(s[i - 1]));
+    private static bool SeveralPieces(string s)
+    {
+        if (Gaps.Any(g => s.Contains(g, StringComparison.Ordinal))) return true;
+        for (var i = 1; i < s.Length - 1; i++) if (i < s.Length - 2 ? Ends(s, i, 0) : s[i] is '.' && s[i + 1] == ' ') return true;
+        return false;
     }
 
     /// <summary>"a {0} b" is the fixed parts "a " and " b" around the changing part "0".</summary>

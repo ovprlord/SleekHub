@@ -11649,9 +11649,6 @@ AniList で {0}%
 {0}. Keep one and turn the others off.
 {0}。1 つ残してほかはオフにしてください。
 
-{0}. Noticed at {1}
-{0}。{1} に確認
-
 {0}. Only the end of this large file is shown
 {0}。大きいファイルなので末尾だけ表示しています
 
@@ -13679,4 +13676,448 @@ The server list cannot be read.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 {1}の{0}を確認しました。1 個は Modrinth または CurseForge が今配布しているものと同じです。
+
+Why does a game run worse?
+ゲームの動きが悪くなったのはなぜ？
+
+What changed since it ran well, the likeliest first.
+快適だった頃から変わったものを、可能性の高い順に。
+
+Say when it still ran well.
+まだ快適だった日を選んでください。
+
+SleekHub lists what changed since, the likeliest first.
+それ以降に変わったものを可能性の高い順に並べます。
+
+It still ran well on
+まだ快適だった日
+
+played
+プレイ
+
+Nothing that usually slows a game down has changed
+ゲームを遅くしがちなものは何も変わっていません
+
+One thing to look at
+見てほしい点が1つ
+
+{0} things to look at
+見てほしい点が{0}つ
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+発熱、空きのないドライブ、忙しいプログラムなど、今起きていることが原因かもしれません。
+
+The likeliest first.
+可能性の高い順です。
+
+This says what came before the trouble, not what is to blame.
+問題の前に何があったかを示すもので、原因の断定ではありません。
+
+Change one thing at a time, then play again.
+一度に1つだけ変えて、また遊んでみてください。
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+FPSテストでも同じ結果です：{1}は{0}、{3}は{2}。
+
+There are no installed games in your library yet.
+ライブラリにインストール済みのゲームがまだありません。
+
+All changes on this PC
+このPCのすべての変更
+
+Also new, but rarely the reason
+これも新しいものですが、原因になることはまれです
+
+Test the FPS
+FPSをテスト
+
+Open startup apps
+スタートアップアプリを開く
+
+Open the mods
+Modを開く
+
+Undo the update
+更新を元に戻す
+
+Read the news
+ニュースを読む
+
+Installed apps
+インストール済みアプリ
+
+Windows does not write down when a driver or a startup app changed.
+Windowsはドライバーやスタートアップアプリがいつ変わったかを記録しません。
+
+With this on, SleekHub looks once a day and remembers.
+オンにすると、SleekHubが1日1回確認して記録します。
+
+The list stays on this PC.
+一覧はこのPCにだけ残ります。
+
+{0} was added
+{0} が追加されました
+
+{0} mods were added
+Modが{0}個追加されました
+
+Turn them off for a try.
+試しにオフにしてみてください。
+
+A new version of a mod can cost speed, and it is quick to undo.
+Modの新しいバージョンは遅くなることがあり、すぐに元に戻せます。
+
+Updates can be heavier, and they often reset the graphics settings.
+更新で重くなったり、画質設定が元に戻ったりすることがよくあります。
+
+Look at those first.
+まずそこを確認してください。
+
+The notes of the update may say more.
+更新の説明に詳しく書かれているかもしれません。
+
+The first start after that can stutter, which passes.
+その後の最初の起動はカクつくことがありますが、じきに収まります。
+
+If it stays, the maker of your graphics card offers older versions.
+続く場合は、グラフィックカードのメーカーが古いバージョンを配布しています。
+
+SleekHub does not touch drivers.
+SleekHubはドライバーには触れません。
+
+Programs that start with Windows keep running while you play.
+Windowsと一緒に起動するプログラムは、プレイ中も動き続けます。
+
+After a big update Windows has work to do in the background for a day or two.
+大きな更新のあと、Windowsは1〜2日ほど裏で作業をします。
+
+It is the kind of program that works while you play.
+プレイ中も働く種類のプログラムです。
+
+Close it for a try.
+試しに閉じてみてください。
+
+Undo mod updates
+Modの更新を元に戻す
+
+Put old mod versions back, all of them or just one.
+Modの古いバージョンを、全部または1つだけ戻します。
+
+SleekHub keeps the old files when it updates mods.
+SleekHubはModを更新するとき、古いファイルを残します。
+
+Put them all back, or just the one that makes trouble.
+全部でも、問題のある1つだけでも戻せます。
+
+There is nothing to undo.
+元に戻すものはありません。
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+SleekHubがModを更新すると、残した古いファイルがここに表示されます。
+
+{0} updated on {1}
+{0}を{1}に更新
+
+Put 1 old version back
+古いバージョンを1つ戻す
+
+Put {0} old versions back
+古いバージョンを{0}つ戻す
+
+Put back the old {0}?
+{0} の古いバージョンを戻しますか？
+
+Put {0} old versions back?
+古いバージョンを{0}つ戻しますか？
+
+The new files are replaced by the ones you had before.
+新しいファイルが以前のものに置き換わります。
+
+A world you played since then may hold blocks or items that only the new version knows.
+それ以降に遊んだワールドには、新しいバージョンにしかないブロックやアイテムがあるかもしれません。
+
+Back it up first if you care about it.
+大事なワールドなら、先にバックアップしてください。
+
+Mods that need the new version can complain at the start.
+新しいバージョンが必要なModは、起動時に警告を出すことがあります。
+
+Updated again later.
+その後また更新されています。
+
+It was updated again later.
+その後また更新されています。
+
+Undo that update first.
+先にその更新を元に戻してください。
+
+The crash names this mod
+クラッシュ記録にこのModの名前があります
+
+The new file is gone already.
+新しいファイルはもうありません。
+
+The old one comes back.
+古いものが戻ります。
+
+It crashed after this update.
+この更新のあとにクラッシュしました。
+
+It crashed after this update, and the crash names {0}.
+この更新のあとにクラッシュし、記録に {0} の名前があります。
+
+Only that one is ticked.
+それだけにチェックが入っています。
+
+The crash names none of these mods, but one of them may still be the reason.
+記録にこれらのModの名前はありませんが、どれかが原因の可能性はあります。
+
+The mods that the crash names are ticked.
+記録に名前のあるModにチェックが入っています。
+
+The last three updates of each modpack are kept.
+各Modパックの直近3回の更新を残します。
+
+Updates made in Prism Launcher itself are not known here.
+Prism Launcher側で行った更新はここには出ません。
+
+Some of your mods are off for now.
+今は一部のModがオフになっています。
+
+Answer the question on the Mods tab, or put them all back.
+Modタブの質問に答えるか、全部戻してください。
+
+{0} crashed after a mod update
+{0} がModの更新後にクラッシュしました
+
+The crash names {0}.
+記録に {0} の名前があります。
+
+Put its old version back under Tools, Undo mod updates.
+「ツール」の「Modの更新を元に戻す」で古いバージョンに戻せます。
+
+You can put the old versions back under Tools, Undo mod updates.
+「ツール」の「Modの更新を元に戻す」で古いバージョンに戻せます。
+
+Modpack tuner
+Modパックのチューニング
+
+Tries settings, counts the FPS and keeps the best.
+設定を試し、FPSを数えて一番よいものを見つけます。
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+いくつかの設定を試してそれぞれのFPSを数え、どれに価値があるかを示します。
+
+World to test in
+テストに使うワールド
+
+I open it myself
+自分で開く
+
+FPS you want
+目標のFPS
+
+It stops at the first try that is fast enough.
+十分に速くなった時点で終わります。
+
+Limits such as VSync are off while counting and come back afterwards.
+計測中はVSyncなどの制限をオフにし、あとで戻します。
+
+No Minecraft installation with settings was found.
+設定のあるMinecraftが見つかりませんでした。
+
+Minecraft writes them when it is opened for the first time.
+Minecraftは最初に開いたときに設定を作ります。
+
+You open the world yourself each time.
+ワールドは毎回自分で開きます。
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+自動で開くにはPrism LauncherとMinecraft 1.20以降が必要です。
+
+Up to {0} tries of about three minutes each: {1}.
+最大{0}回、1回約3分：{1}。
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+SleekHubが下げる設定はすべて低いので、試すものがありません。
+
+The settings of this modpack could not be read.
+このModパックの設定を読めませんでした。
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+MinecraftとPrism Launcherを閉じると、元の設定に戻ります。
+
+It is fast enough as it is
+今のままで十分な速さです
+
+{0} FPS with your own settings.
+自分の設定で{0} FPSです。
+
+There is no reason to make the picture worse.
+画質を下げる理由はありません。
+
+None of these made a real difference
+どれも大きな違いはありませんでした
+
+{0} FPS before, {1} at best.
+以前は{0} FPS、最高で{1}でした。
+
+The processor, a shader or a single heavy mod is the more likely limit.
+原因はプロセッサー、シェーダー、または重いMod1つの可能性が高いです。
+
+{0}: {1} FPS instead of {2}
+{0}：{2} → {1} FPS
+
+It is the first that was fast enough, so it costs the least of the picture.
+最初に十分速くなった設定なので、画質への影響が一番小さいです。
+
+None of them reached your goal, and this one came closest.
+目標に届いたものはなく、これが一番近い結果でした。
+
+Your old settings stay until you press Use these.
+「この設定を使う」を押すまで、元の設定のままです。
+
+Use these
+この設定を使う
+
+This one now
+今はこれ
+
+Not tried
+試していません
+
+Tune {0}?
+{0} をチューニングしますか？
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHubが設定を変えてMinecraftを開き、1分間数えてから、閉じるようお願いします。
+
+Then comes the next try.
+そのあと次を試します。
+
+It never closes the game itself.
+ゲームを勝手に閉じることはありません。
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+ワールドは実際に開かれ時間も進むので、危険のないワールドを選んでください。
+
+Use a world where nothing can happen to you.
+危険のないワールドを使ってください。
+
+Your settings come back at the end, also if you stop.
+途中で止めても、最後に元の設定に戻ります。
+
+They would write their own copy of these settings back.
+開いたままだと、それぞれが持つ設定で上書きされます。
+
+Close Minecraft and Prism Launcher first
+先にMinecraftとPrism Launcherを閉じてください
+
+{0} uses these settings now
+{0} でこの設定を使うようにしました
+
+As it is now
+今のまま
+
+Your own settings, to compare with.
+比べるための、自分の設定です。
+
+{0} of memory
+メモリ{0}
+
+Fewer effects
+エフェクトを減らす
+
+No clouds and shadows, simpler leaves and fewer particles.
+雲と影をなくし、葉を簡単にし、粒子を減らします。
+
+A shorter view
+見える距離を短く
+
+You see {0} chunks far instead of {1}.
+見える距離が{1}から{0}チャンクになります。
+
+Animals and plants far away stand still.
+遠くの動物や植物は止まったままになります。
+
+Both together
+両方まとめて
+
+Fewer effects and a shorter view.
+エフェクトを減らし、見える距離も短くします。
+
+Close Prism Launcher for a moment.
+Prism Launcherを少しのあいだ閉じてください。
+
+It would write its own copy of the memory setting back.
+開いたままだと、メモリ設定が上書きされます。
+
+Opening Minecraft…
+Minecraftを開いています…
+
+Minecraft is starting…
+Minecraftが起動しています…
+
+Waiting for the world to open…
+ワールドが開くのを待っています…
+
+Open your test world.
+テスト用のワールドを開いてください。
+
+Use the same one each time.
+毎回同じものを使ってください。
+
+Go back to Minecraft.
+Minecraftに戻ってください。
+
+Counting needs the game in front.
+計測中はゲームを前面にしておく必要があります。
+
+Stand still and look at the same place each time.
+動かず、毎回同じ場所を見てください。
+
+Counting starts in {0} seconds.
+{0}秒後に計測を始めます。
+
+Counting for one minute
+1分間計測します
+
+Counting…
+計測中…
+
+Counting starts again when you return.
+戻ると計測をやり直します。
+
+Done.
+完了。
+
+Close Minecraft, and the next try opens by itself.
+Minecraftを閉じると、次が自動で開きます。
+
+That was the last one.
+これで最後です。
+
+Close Minecraft to see the result.
+Minecraftを閉じると結果が出ます。
+
+Minecraft did not open, so the test stopped.
+Minecraftが開かなかったため、テストを止めました。
+
+Minecraft was closed before the minute was over, so the test stopped.
+1分たつ前にMinecraftが閉じられたため、テストを止めました。
+
+No world was opened for half an hour, so the test stopped.
+30分間ワールドが開かれなかったため、テストを止めました。
+
+The graphics driver changed
+グラフィックドライバーが変わりました
+
+The game was updated
+ゲームが更新されました
+
+{0} mods were updated
+Modが{0}個更新されました
+
+Noticed at {0}
+{0} に確認
 

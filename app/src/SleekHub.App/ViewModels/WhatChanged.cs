@@ -11,7 +11,7 @@ public sealed record ChangeRow(string? Day, string Icon, string Title, string Te
 
 public sealed partial class WhatChangedViewModel(ShellViewModel shell) : PageViewModel(shell)
 {
-    private sealed record Fact(DateTime AtUtc, PcKind Kind, string Icon, string Title, string Text, bool Gone);
+    internal sealed record Fact(DateTime AtUtc, PcKind Kind, string Icon, string Title, string Text, bool Gone);
     private static readonly (string Name, int Days)[] Spans = [("Last 7 days", 7), ("Last 30 days", 30), ("Last 3 months", 91), ("Last year", 365), ("Everything", 0)];
 
     public override string Title => "What changed?";
@@ -64,7 +64,7 @@ public sealed partial class WhatChangedViewModel(ShellViewModel shell) : PageVie
     }
 
     /// <summary>What SleekHub noticed itself, together with the days Windows and installers wrote down.</summary>
-    private static List<Fact> Facts(IReadOnlyDictionary<PcKind, IReadOnlyList<PcItem>> now, IReadOnlyList<PcItem> updates, IReadOnlyList<PcChange> log, DateTime? since)
+    internal static List<Fact> Facts(IReadOnlyDictionary<PcKind, IReadOnlyList<PcItem>> now, IReadOnlyList<PcItem> updates, IReadOnlyList<PcChange> log, DateTime? since)
     {
         var l = log.Select(c => new Fact(c.AtUtc, c.Kind, c.Removed ? "minus" : c.Added ? "plus" : "refresh-cw", c.Name, $"{c.Text}. Noticed at {c.AtUtc.ToLocalTime():HH:mm}", c.Removed)).ToList();
         // After the day SleekHub started looking, its own notes count. Nothing should be on the list twice.

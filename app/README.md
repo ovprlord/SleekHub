@@ -47,7 +47,7 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Safer modpack updates | Updates are tried on a copy of the modpack. Yours changes only once you have seen the copy work |
 | Soundboard | Your own sounds on keys that work in any game, through a virtual audio cable if you have one |
 | Why won't it start? | Looks for missing files, packages and settings when a game does not open |
-| Minecraft, looked after | Modpack health in one look, a World time machine that shows and brings back older days of a world, and one modpack shared with friends who are asked about each change |
+| Minecraft, looked after | Modpack health in one look, a tuner that tries settings and counts the FPS, mod updates that can be undone one by one, a World time machine that shows and brings back older days of a world, and one modpack shared with friends who are asked about each change |
 | Sessions and sound | One button opens a game with your voice chat and music. A volume for each program that is remembered |
 | Measuring | Counts the frames per second of a game for one minute, so two tests show whether a change helped |
 | Planning | How long your unfinished games will take, which big games you no longer play, and your month against a friend's by swapping a small file |

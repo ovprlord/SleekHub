@@ -11649,9 +11649,6 @@ Ada di {0}, {1}, dan {n2} modpack lain
 {0}. Keep one and turn the others off.
 {0}. Simpan satu dan matikan yang lain.
 
-{0}. Noticed at {1}
-{0}. Terlihat pukul {1}
-
 {0}. Only the end of this large file is shown
 {0}. Hanya bagian akhir file besar ini yang ditampilkan
 
@@ -13679,4 +13676,448 @@ Daftar server tidak bisa dibaca.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 {0} di {1} diperiksa. Satu sama persis dengan yang ditawarkan Modrinth atau CurseForge saat ini.
+
+Why does a game run worse?
+Mengapa game berjalan lebih buruk?
+
+What changed since it ran well, the likeliest first.
+Apa yang berubah sejak masih lancar, yang paling mungkin di atas.
+
+Say when it still ran well.
+Katakan kapan terakhir masih lancar.
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub mendaftar apa yang berubah sejak itu, yang paling mungkin di atas.
+
+It still ran well on
+Masih lancar pada
+
+played
+dimainkan
+
+Nothing that usually slows a game down has changed
+Tidak ada perubahan yang biasanya memperlambat game
+
+One thing to look at
+Satu hal untuk dilihat
+
+{0} things to look at
+{0} hal untuk dilihat
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+Mungkin sesuatu yang sedang terjadi sekarang, seperti panas, drive penuh, atau program yang sibuk.
+
+The likeliest first.
+Yang paling mungkin di atas.
+
+This says what came before the trouble, not what is to blame.
+Ini menunjukkan apa yang terjadi sebelum masalah, bukan penyebab pastinya.
+
+Change one thing at a time, then play again.
+Ubah satu per satu, lalu main lagi.
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+Tes FPS Anda juga begitu: {0} pada {1}, {2} pada {3}.
+
+There are no installed games in your library yet.
+Belum ada game terpasang di pustaka Anda.
+
+All changes on this PC
+Semua perubahan di PC ini
+
+Also new, but rarely the reason
+Juga baru, tetapi jarang jadi penyebab
+
+Test the FPS
+Uji FPS
+
+Open startup apps
+Buka aplikasi startup
+
+Open the mods
+Buka mod
+
+Undo the update
+Batalkan pembaruan
+
+Read the news
+Baca berita
+
+Installed apps
+Aplikasi terpasang
+
+Windows does not write down when a driver or a startup app changed.
+Windows tidak mencatat kapan driver atau aplikasi startup berubah.
+
+With this on, SleekHub looks once a day and remembers.
+Jika ini aktif, SleekHub memeriksa sekali sehari dan mengingatnya.
+
+The list stays on this PC.
+Daftar ini tetap di PC ini.
+
+{0} was added
+{0} ditambahkan
+
+{0} mods were added
+{0} mod ditambahkan
+
+Turn them off for a try.
+Matikan untuk mencoba.
+
+A new version of a mod can cost speed, and it is quick to undo.
+Versi baru mod bisa mengurangi kecepatan, dan mudah dibatalkan.
+
+Updates can be heavier, and they often reset the graphics settings.
+Pembaruan bisa lebih berat dan sering mengatur ulang grafis.
+
+Look at those first.
+Periksa itu dulu.
+
+The notes of the update may say more.
+Catatan pembaruan mungkin menjelaskan lebih banyak.
+
+The first start after that can stutter, which passes.
+Peluncuran pertama setelahnya bisa tersendat, lalu hilang.
+
+If it stays, the maker of your graphics card offers older versions.
+Jika tetap begitu, pembuat kartu grafis Anda menyediakan versi lama.
+
+SleekHub does not touch drivers.
+SleekHub tidak menyentuh driver.
+
+Programs that start with Windows keep running while you play.
+Program yang mulai bersama Windows tetap berjalan saat Anda bermain.
+
+After a big update Windows has work to do in the background for a day or two.
+Setelah pembaruan besar, Windows bekerja di latar belakang sehari dua hari.
+
+It is the kind of program that works while you play.
+Ini jenis program yang bekerja saat Anda bermain.
+
+Close it for a try.
+Tutup untuk mencoba.
+
+Undo mod updates
+Batalkan pembaruan mod
+
+Put old mod versions back, all of them or just one.
+Kembalikan versi lama mod, semuanya atau satu saja.
+
+SleekHub keeps the old files when it updates mods.
+SleekHub menyimpan file lama saat memperbarui mod.
+
+Put them all back, or just the one that makes trouble.
+Kembalikan semuanya, atau hanya yang bermasalah.
+
+There is nothing to undo.
+Tidak ada yang perlu dibatalkan.
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+Saat SleekHub memperbarui mod, file lama disimpan dan muncul di sini.
+
+{0} updated on {1}
+{0} diperbarui pada {1}
+
+Put 1 old version back
+Kembalikan 1 versi lama
+
+Put {0} old versions back
+Kembalikan {0} versi lama
+
+Put back the old {0}?
+Kembalikan versi lama {0}?
+
+Put {0} old versions back?
+Kembalikan {0} versi lama?
+
+The new files are replaced by the ones you had before.
+File baru diganti dengan yang sebelumnya.
+
+A world you played since then may hold blocks or items that only the new version knows.
+Dunia yang Anda mainkan sejak itu mungkin berisi blok atau item yang hanya dikenal versi baru.
+
+Back it up first if you care about it.
+Cadangkan dulu jika dunia itu penting.
+
+Mods that need the new version can complain at the start.
+Mod yang membutuhkan versi baru bisa mengeluh saat mulai.
+
+Updated again later.
+Diperbarui lagi setelahnya.
+
+It was updated again later.
+Sudah diperbarui lagi setelahnya.
+
+Undo that update first.
+Batalkan pembaruan itu dulu.
+
+The crash names this mod
+Crash menyebut mod ini
+
+The new file is gone already.
+File baru sudah tidak ada.
+
+The old one comes back.
+Yang lama akan kembali.
+
+It crashed after this update.
+Terjadi crash setelah pembaruan ini.
+
+It crashed after this update, and the crash names {0}.
+Terjadi crash setelah pembaruan ini, dan crash menyebut {0}.
+
+Only that one is ticked.
+Hanya itu yang dicentang.
+
+The crash names none of these mods, but one of them may still be the reason.
+Crash tidak menyebut satu pun mod ini, tetapi salah satunya tetap bisa jadi penyebab.
+
+The mods that the crash names are ticked.
+Mod yang disebut crash sudah dicentang.
+
+The last three updates of each modpack are kept.
+Tiga pembaruan terakhir tiap modpack disimpan.
+
+Updates made in Prism Launcher itself are not known here.
+Pembaruan yang dibuat di Prism Launcher sendiri tidak diketahui di sini.
+
+Some of your mods are off for now.
+Beberapa mod Anda sedang dimatikan.
+
+Answer the question on the Mods tab, or put them all back.
+Jawab pertanyaan di tab Mod, atau kembalikan semuanya.
+
+{0} crashed after a mod update
+{0} crash setelah pembaruan mod
+
+The crash names {0}.
+Crash menyebut {0}.
+
+Put its old version back under Tools, Undo mod updates.
+Kembalikan versi lamanya di Alat, Batalkan pembaruan mod.
+
+You can put the old versions back under Tools, Undo mod updates.
+Anda bisa mengembalikan versi lama di Alat, Batalkan pembaruan mod.
+
+Modpack tuner
+Penyetel modpack
+
+Tries settings, counts the FPS and keeps the best.
+Mencoba pengaturan, menghitung FPS, dan menemukan yang terbaik.
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+Mencoba beberapa pengaturan, menghitung FPS tiap-tiapnya, dan menunjukkan mana yang layak.
+
+World to test in
+Dunia untuk pengujian
+
+I open it myself
+Saya buka sendiri
+
+FPS you want
+FPS yang diinginkan
+
+It stops at the first try that is fast enough.
+Berhenti pada percobaan pertama yang cukup cepat.
+
+Limits such as VSync are off while counting and come back afterwards.
+Batas seperti VSync dimatikan saat menghitung dan kembali setelahnya.
+
+No Minecraft installation with settings was found.
+Tidak ada instalasi Minecraft yang memiliki pengaturan.
+
+Minecraft writes them when it is opened for the first time.
+Minecraft menulisnya saat pertama kali dibuka.
+
+You open the world yourself each time.
+Anda membuka dunianya sendiri setiap kali.
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+Membuka otomatis memerlukan Prism Launcher dan Minecraft 1.20 atau lebih baru.
+
+Up to {0} tries of about three minutes each: {1}.
+Hingga {0} percobaan, masing-masing sekitar tiga menit: {1}.
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+Semua yang akan diturunkan SleekHub sudah rendah, jadi tidak ada yang perlu dicoba.
+
+The settings of this modpack could not be read.
+Pengaturan modpack ini tidak dapat dibaca.
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+Pengaturan lama kembali begitu Minecraft dan Prism Launcher ditutup.
+
+It is fast enough as it is
+Sudah cukup cepat
+
+{0} FPS with your own settings.
+{0} FPS dengan pengaturan Anda.
+
+There is no reason to make the picture worse.
+Tidak ada alasan menurunkan kualitas gambar.
+
+None of these made a real difference
+Tidak ada yang benar-benar berpengaruh
+
+{0} FPS before, {1} at best.
+Sebelumnya {0} FPS, paling bagus {1}.
+
+The processor, a shader or a single heavy mod is the more likely limit.
+Batasnya lebih mungkin prosesor, shader, atau satu mod berat.
+
+{0}: {1} FPS instead of {2}
+{0}: {1} FPS, sebelumnya {2}
+
+It is the first that was fast enough, so it costs the least of the picture.
+Ini yang pertama cukup cepat, jadi paling sedikit mengurangi gambar.
+
+None of them reached your goal, and this one came closest.
+Tidak ada yang mencapai target, ini yang paling dekat.
+
+Your old settings stay until you press Use these.
+Pengaturan lama tetap sampai Anda menekan Gunakan ini.
+
+Use these
+Gunakan ini
+
+This one now
+Yang ini sekarang
+
+Not tried
+Tidak dicoba
+
+Tune {0}?
+Setel {0}?
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub mengubah beberapa pengaturan, membuka Minecraft, menghitung satu menit, lalu meminta Anda menutupnya.
+
+Then comes the next try.
+Lalu percobaan berikutnya.
+
+It never closes the game itself.
+Ia tidak pernah menutup game sendiri.
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+Dunia benar-benar dibuka dan waktu berjalan di dalamnya, jadi pilih yang aman bagi Anda.
+
+Use a world where nothing can happen to you.
+Gunakan dunia yang aman bagi Anda.
+
+Your settings come back at the end, also if you stop.
+Pengaturan Anda kembali di akhir, juga jika Anda berhenti.
+
+They would write their own copy of these settings back.
+Keduanya akan menulis kembali salinan pengaturannya sendiri.
+
+Close Minecraft and Prism Launcher first
+Tutup dulu Minecraft dan Prism Launcher
+
+{0} uses these settings now
+{0} sekarang memakai pengaturan ini
+
+As it is now
+Seperti sekarang
+
+Your own settings, to compare with.
+Pengaturan Anda sendiri, untuk pembanding.
+
+{0} of memory
+Memori {0}
+
+Fewer effects
+Lebih sedikit efek
+
+No clouds and shadows, simpler leaves and fewer particles.
+Tanpa awan dan bayangan, daun lebih sederhana, partikel lebih sedikit.
+
+A shorter view
+Jarak pandang lebih pendek
+
+You see {0} chunks far instead of {1}.
+Anda melihat sejauh {0} chunk, bukan {1}.
+
+Animals and plants far away stand still.
+Hewan dan tanaman yang jauh diam.
+
+Both together
+Keduanya sekaligus
+
+Fewer effects and a shorter view.
+Lebih sedikit efek dan jarak pandang lebih pendek.
+
+Close Prism Launcher for a moment.
+Tutup Prism Launcher sebentar.
+
+It would write its own copy of the memory setting back.
+Ia akan menulis kembali salinan pengaturan memorinya.
+
+Opening Minecraft…
+Membuka Minecraft…
+
+Minecraft is starting…
+Minecraft sedang dimulai…
+
+Waiting for the world to open…
+Menunggu dunia terbuka…
+
+Open your test world.
+Buka dunia uji Anda.
+
+Use the same one each time.
+Pakai yang sama setiap kali.
+
+Go back to Minecraft.
+Kembali ke Minecraft.
+
+Counting needs the game in front.
+Game harus berada di depan untuk dihitung.
+
+Stand still and look at the same place each time.
+Diam di tempat dan lihat ke titik yang sama setiap kali.
+
+Counting starts in {0} seconds.
+Penghitungan mulai dalam {0} detik.
+
+Counting for one minute
+Menghitung selama satu menit
+
+Counting…
+Menghitung…
+
+Counting starts again when you return.
+Penghitungan dimulai lagi saat Anda kembali.
+
+Done.
+Selesai.
+
+Close Minecraft, and the next try opens by itself.
+Tutup Minecraft, dan percobaan berikutnya terbuka sendiri.
+
+That was the last one.
+Itu yang terakhir.
+
+Close Minecraft to see the result.
+Tutup Minecraft untuk melihat hasilnya.
+
+Minecraft did not open, so the test stopped.
+Minecraft tidak terbuka, jadi pengujian berhenti.
+
+Minecraft was closed before the minute was over, so the test stopped.
+Minecraft ditutup sebelum satu menit selesai, jadi pengujian berhenti.
+
+No world was opened for half an hour, so the test stopped.
+Tidak ada dunia dibuka selama setengah jam, jadi pengujian berhenti.
+
+The graphics driver changed
+Driver grafis berubah
+
+The game was updated
+Game diperbarui
+
+{0} mods were updated
+{0} mod diperbarui
+
+Noticed at {0}
+Terlihat pukul {0}
 

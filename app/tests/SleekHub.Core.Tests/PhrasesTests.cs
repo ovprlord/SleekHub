@@ -87,6 +87,12 @@ public class PhrasesTests
                 pt.Show(System.Net.WebUtility.HtmlDecode(m.Groups[1].Value));
         Assert.Equal([], missing.Distinct().Where(m => m.Length > 5 && m.Contains(' ') && !Same.Contains(m)));
     }
+    [Theory]
+    [InlineData("It crashed after this update. The crash names none of these mods, but one of them may still be the reason.", "Nach diesem Update ist es abgestürzt. Der Absturz nennt keinen dieser Mods, aber einer davon kann trotzdem der Grund sein.")]
+    [InlineData("Installed, version 4.6.6. It is the kind of program that works while you play. Close it for a try.", "Installiert, Version 4.6.6. So ein Programm arbeitet auch, während du spielst. Schließ es zum Testen.")]
+    [InlineData("NVIDIA GeForce RTX 4070. Changed from version 32.0.15.6094 to 32.0.15.7247. Noticed at 09:21. SleekHub does not touch drivers.", "NVIDIA GeForce RTX 4070. Von Version 32.0.15.6094 auf 32.0.15.7247 geändert. Bemerkt um 09:21. SleekHub rührt Treiber nicht an.")]
+    [InlineData("Installed, version 8.9. Noticed at 09:21", "Installiert, Version 8.9. Bemerkt um 09:21")]
+    public void A_changing_part_does_not_swallow_the_next_sentence(string en, string de) => Assert.Equal(de, Phrases.Load("de", "de-DE")!.Show(en));
     private static string Here([CallerFilePath] string f = "") => Path.GetDirectoryName(f)!;
 }
 

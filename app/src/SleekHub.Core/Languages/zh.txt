@@ -11649,9 +11649,6 @@ AniList 评分 {0}%
 {0}. Keep one and turn the others off.
 {0}。保留一个，关闭其他。
 
-{0}. Noticed at {1}
-{0}。发现于 {1}
-
 {0}. Only the end of this large file is shown
 {0}。仅显示这个大文件的末尾
 
@@ -13679,4 +13676,448 @@ The server list cannot be read.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 已检查{1}中的{0}。其中 1 个与 Modrinth 或 CurseForge 现在提供的完全一致。
+
+Why does a game run worse?
+为什么游戏变卡了？
+
+What changed since it ran well, the likeliest first.
+自从还流畅时起有什么变化，最可能的排在前面。
+
+Say when it still ran well.
+告诉我它什么时候还流畅。
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub 会列出此后的变化，最可能的在前。
+
+It still ran well on
+当时还流畅的日期
+
+played
+玩过
+
+Nothing that usually slows a game down has changed
+没有发生通常会拖慢游戏的变化
+
+One thing to look at
+有一项值得查看
+
+{0} things to look at
+有 {0} 项值得查看
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+也可能是当前正在发生的事，比如过热、磁盘已满或某个程序很忙。
+
+The likeliest first.
+最可能的在前。
+
+This says what came before the trouble, not what is to blame.
+这里说明的是问题出现之前发生了什么，而不是谁的错。
+
+Change one thing at a time, then play again.
+一次只改一项，然后再玩玩看。
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+你的 FPS 测试也是如此：{1} 为 {0}，{3} 为 {2}。
+
+There are no installed games in your library yet.
+你的游戏库中还没有已安装的游戏。
+
+All changes on this PC
+此电脑上的所有变化
+
+Also new, but rarely the reason
+也是新的，但很少是原因
+
+Test the FPS
+测试 FPS
+
+Open startup apps
+打开启动应用
+
+Open the mods
+打开模组
+
+Undo the update
+撤销更新
+
+Read the news
+查看新闻
+
+Installed apps
+已安装的应用
+
+Windows does not write down when a driver or a startup app changed.
+Windows 不会记录驱动或启动应用何时发生变化。
+
+With this on, SleekHub looks once a day and remembers.
+开启后，SleekHub 每天查看一次并记住。
+
+The list stays on this PC.
+列表只保存在此电脑上。
+
+{0} was added
+已添加 {0}
+
+{0} mods were added
+已添加 {0} 个模组
+
+Turn them off for a try.
+试着把它们关掉。
+
+A new version of a mod can cost speed, and it is quick to undo.
+模组的新版本可能会拖慢速度，而撤销很快。
+
+Updates can be heavier, and they often reset the graphics settings.
+更新可能更吃配置，还常常重置画面设置。
+
+Look at those first.
+先检查这些设置。
+
+The notes of the update may say more.
+更新说明里可能有更多信息。
+
+The first start after that can stutter, which passes.
+之后第一次启动可能会卡顿，很快就好。
+
+If it stays, the maker of your graphics card offers older versions.
+如果一直如此，显卡厂商提供旧版本驱动。
+
+SleekHub does not touch drivers.
+SleekHub 不会动驱动程序。
+
+Programs that start with Windows keep running while you play.
+随 Windows 启动的程序在你玩游戏时仍在运行。
+
+After a big update Windows has work to do in the background for a day or two.
+大更新之后，Windows 会在后台忙上一两天。
+
+It is the kind of program that works while you play.
+这类程序会在你玩游戏时工作。
+
+Close it for a try.
+试着关掉它。
+
+Undo mod updates
+撤销模组更新
+
+Put old mod versions back, all of them or just one.
+恢复模组的旧版本，全部或仅一个。
+
+SleekHub keeps the old files when it updates mods.
+SleekHub 更新模组时会保留旧文件。
+
+Put them all back, or just the one that makes trouble.
+可以全部恢复，也可以只恢复有问题的那个。
+
+There is nothing to undo.
+没有可撤销的内容。
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+SleekHub 更新模组时会保留旧文件，它们会显示在这里。
+
+{0} updated on {1}
+{0}，更新于 {1}
+
+Put 1 old version back
+恢复 1 个旧版本
+
+Put {0} old versions back
+恢复 {0} 个旧版本
+
+Put back the old {0}?
+恢复 {0} 的旧版本？
+
+Put {0} old versions back?
+恢复 {0} 个旧版本？
+
+The new files are replaced by the ones you had before.
+新文件会被替换为你之前的文件。
+
+A world you played since then may hold blocks or items that only the new version knows.
+此后玩过的世界里可能有只有新版本才认识的方块或物品。
+
+Back it up first if you care about it.
+如果它对你很重要，请先备份。
+
+Mods that need the new version can complain at the start.
+需要新版本的模组可能会在启动时报错。
+
+Updated again later.
+之后又更新过。
+
+It was updated again later.
+它之后又更新过。
+
+Undo that update first.
+请先撤销那次更新。
+
+The crash names this mod
+崩溃信息提到了这个模组
+
+The new file is gone already.
+新文件已经不在了。
+
+The old one comes back.
+旧文件会恢复。
+
+It crashed after this update.
+这次更新后崩溃过。
+
+It crashed after this update, and the crash names {0}.
+这次更新后崩溃过，崩溃信息提到了 {0}。
+
+Only that one is ticked.
+只勾选了它。
+
+The crash names none of these mods, but one of them may still be the reason.
+崩溃信息没有提到这些模组，但原因仍可能是其中之一。
+
+The mods that the crash names are ticked.
+崩溃信息提到的模组已勾选。
+
+The last three updates of each modpack are kept.
+每个整合包保留最近三次更新。
+
+Updates made in Prism Launcher itself are not known here.
+在 Prism Launcher 里做的更新在这里看不到。
+
+Some of your mods are off for now.
+你的部分模组目前是关闭的。
+
+Answer the question on the Mods tab, or put them all back.
+在“模组”标签页回答问题，或全部恢复。
+
+{0} crashed after a mod update
+{0} 在更新模组后崩溃了
+
+The crash names {0}.
+崩溃信息提到了 {0}。
+
+Put its old version back under Tools, Undo mod updates.
+在“工具”的“撤销模组更新”中恢复旧版本。
+
+You can put the old versions back under Tools, Undo mod updates.
+可在“工具”的“撤销模组更新”中恢复旧版本。
+
+Modpack tuner
+整合包调优
+
+Tries settings, counts the FPS and keeps the best.
+尝试不同设置，统计 FPS 并找出最佳。
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+尝试几种设置，逐一统计 FPS，并显示哪一种值得用。
+
+World to test in
+用于测试的世界
+
+I open it myself
+我自己打开
+
+FPS you want
+想要的 FPS
+
+It stops at the first try that is fast enough.
+遇到第一个足够快的尝试就停止。
+
+Limits such as VSync are off while counting and come back afterwards.
+统计时会关闭 VSync 等限制，之后恢复。
+
+No Minecraft installation with settings was found.
+没有找到带有设置的 Minecraft 安装。
+
+Minecraft writes them when it is opened for the first time.
+Minecraft 首次打开时会写入设置。
+
+You open the world yourself each time.
+每次由你自己打开世界。
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+自动打开需要 Prism Launcher 和 Minecraft 1.20 或更高版本。
+
+Up to {0} tries of about three minutes each: {1}.
+最多 {0} 次尝试，每次约三分钟：{1}。
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+SleekHub 会调低的设置都已经很低，没有可尝试的。
+
+The settings of this modpack could not be read.
+无法读取此整合包的设置。
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+关闭 Minecraft 和 Prism Launcher 后，旧设置就会恢复。
+
+It is fast enough as it is
+现在已经够快了
+
+{0} FPS with your own settings.
+使用你自己的设置为 {0} FPS。
+
+There is no reason to make the picture worse.
+没必要降低画质。
+
+None of these made a real difference
+这些都没有带来明显差别
+
+{0} FPS before, {1} at best.
+之前 {0} FPS，最好 {1}。
+
+The processor, a shader or a single heavy mod is the more likely limit.
+更可能的瓶颈是处理器、光影或某个很重的模组。
+
+{0}: {1} FPS instead of {2}
+{0}：{1} FPS，原来是 {2}
+
+It is the first that was fast enough, so it costs the least of the picture.
+这是第一个足够快的，所以画质损失最小。
+
+None of them reached your goal, and this one came closest.
+都没有达到你的目标，这个最接近。
+
+Your old settings stay until you press Use these.
+在你点击“使用这些设置”之前，旧设置保持不变。
+
+Use these
+使用这些设置
+
+This one now
+正在进行
+
+Not tried
+未尝试
+
+Tune {0}?
+调优 {0}？
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub 会更改一些设置，打开 Minecraft，统计一分钟，然后请你关闭它。
+
+Then comes the next try.
+然后进行下一次尝试。
+
+It never closes the game itself.
+它绝不会自行关闭游戏。
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+世界会真的打开，时间也会流逝，请选一个你不会出事的世界。
+
+Use a world where nothing can happen to you.
+请使用一个你不会出事的世界。
+
+Your settings come back at the end, also if you stop.
+结束时会恢复你的设置，中途停止也一样。
+
+They would write their own copy of these settings back.
+它们会把自己的设置副本写回去。
+
+Close Minecraft and Prism Launcher first
+请先关闭 Minecraft 和 Prism Launcher
+
+{0} uses these settings now
+{0} 现在使用这些设置
+
+As it is now
+保持现状
+
+Your own settings, to compare with.
+你自己的设置，用作对比。
+
+{0} of memory
+{0} 内存
+
+Fewer effects
+减少特效
+
+No clouds and shadows, simpler leaves and fewer particles.
+没有云和阴影，树叶更简单，粒子更少。
+
+A shorter view
+缩短视距
+
+You see {0} chunks far instead of {1}.
+视距为 {0} 个区块，原来是 {1}。
+
+Animals and plants far away stand still.
+远处的动物和植物会静止不动。
+
+Both together
+两者一起
+
+Fewer effects and a shorter view.
+减少特效并缩短视距。
+
+Close Prism Launcher for a moment.
+请先暂时关闭 Prism Launcher。
+
+It would write its own copy of the memory setting back.
+它会把自己的内存设置写回去。
+
+Opening Minecraft…
+正在打开 Minecraft…
+
+Minecraft is starting…
+Minecraft 正在启动…
+
+Waiting for the world to open…
+正在等待世界打开…
+
+Open your test world.
+打开你的测试世界。
+
+Use the same one each time.
+每次都用同一个。
+
+Go back to Minecraft.
+请回到 Minecraft。
+
+Counting needs the game in front.
+统计时游戏必须在最前面。
+
+Stand still and look at the same place each time.
+站着别动，每次都看同一个地方。
+
+Counting starts in {0} seconds.
+{0} 秒后开始统计。
+
+Counting for one minute
+统计一分钟
+
+Counting…
+正在统计…
+
+Counting starts again when you return.
+你回来后会重新开始统计。
+
+Done.
+完成。
+
+Close Minecraft, and the next try opens by itself.
+关闭 Minecraft，下一次尝试会自动打开。
+
+That was the last one.
+这是最后一次。
+
+Close Minecraft to see the result.
+关闭 Minecraft 查看结果。
+
+Minecraft did not open, so the test stopped.
+Minecraft 没有打开，测试已停止。
+
+Minecraft was closed before the minute was over, so the test stopped.
+一分钟未到 Minecraft 就被关闭，测试已停止。
+
+No world was opened for half an hour, so the test stopped.
+半小时内没有打开世界，测试已停止。
+
+The graphics driver changed
+显卡驱动有变化
+
+The game was updated
+游戏已更新
+
+{0} mods were updated
+已更新 {0} 个模组
+
+Noticed at {0}
+发现于 {0}
 

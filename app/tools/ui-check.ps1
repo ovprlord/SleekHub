@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips', 'photos')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips', 'tuner', 'photos')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -433,6 +433,39 @@ Tool 'World map' 6000; Shot 'world-map'
 if ($Part -in 'all', 'pages') {
 Click 'Home' 1500; Click 'Pin a website or app' 1000; Click 'App on this PC' 5000; Shot 'pin-app'; Click 'Cancel' 1000
 Click 'Game Launcher' 1000; Click 'Browse modpacks' 6000; Shot 'modpacks'
+}
+if ($Part -in 'all', 'plans') {
+# A mod update that made the game crash, written the way SleekHub writes one.
+$mc = "$env:APPDATA\PrismLauncher\instances\Sample\minecraft"; $id = [DateTime]::UtcNow.AddHours(-2).ToString('yyyyMMdd-HHmmss-fff'); $bk = "$data\mod-backups\$id"; New-Item -ItemType Directory -Force $bk, "$mc\crash-reports" | Out-Null
+'old' | Set-Content "$bk\000-lamps-1.0.jar"; 'old' | Set-Content "$bk\001-ropes-2.0.jar"; 'new' | Set-Content "$mc\mods\lamps-1.1.jar"; 'new' | Set-Content "$mc\mods\ropes-2.1.jar"
+@{ Id = $id; AtUtc = [DateTime]::UtcNow.AddHours(-2).ToString('o'); GameDir = $mc; Files = @(@{ OriginalPath = "$mc\mods\lamps-1.0.jar"; BackupPath = "$bk\000-lamps-1.0.jar"; InstalledPath = "$mc\mods\lamps-1.1.jar"; Title = 'Lamps'; Old = '1.0'; New = '1.1' }, @{ OriginalPath = "$mc\mods\ropes-2.0.jar"; BackupPath = "$bk\001-ropes-2.0.jar"; InstalledPath = "$mc\mods\ropes-2.1.jar"; Title = 'Ropes'; Old = '2.0'; New = '2.1' }) } | ConvertTo-Json -Depth 5 | Set-Content "$bk\batch.json"
+"---- Minecraft Crash Report ----`nDescription: Ticking entity`njava.lang.NullPointerException: x`n`tat a.b(C.java:2) ~[lamps-1.1.jar%231!/:?]`n-- System Details --" | Set-Content "$mc\crash-reports\crash-update.txt"
+Tool 'Why does a game run worse?' 6000; Shot 'worse'; Down; Shot 'worse-below'
+Tool 'Undo mod updates' 3000; Shot 'undo-updates'; Click 'Put 1 old version back' 1500; Shot 'undo-updates-ask'; Click 'Put back' 3000 -Last; Shot 'undo-updates-done'
+if ((Test-Path "$mc\mods\lamps-1.0.jar") -and -not (Test-Path "$mc\mods\lamps-1.1.jar") -and (Test-Path "$mc\mods\ropes-2.1.jar")) { 'UNDO only the mod that the crash named' } else { $failed += "undo: $((Get-ChildItem "$mc\mods" -Name) -join ' ')" }
+}
+if ($Part -in 'all', 'tuner') {
+# A stand-in for Minecraft that draws slowly with all effects and quickly with fewer, and a stand-in for Prism Launcher that opens it.
+$mc = "$env:APPDATA\PrismLauncher\instances\Sample\minecraft"; $app = "$env:LOCALAPPDATA\Programs\PrismLauncher"; New-Item -ItemType Directory -Force 'C:\Java' | Out-Null
+"version:3955`nrenderDistance:20`nsimulationDistance:12`nentityShadows:true`nrenderClouds:`"true`"`nparticles:0`ngraphicsMode:1`nenableVsync:true`nmaxFps:120" | Set-Content "$mc\options.txt"; $before = Get-Content "$mc\options.txt" -Raw
+$csc = (Get-Item "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe", "$env:WINDIR\Microsoft.NET\FrameworkArm64\v4.0.30319\csc.exe" -ErrorAction SilentlyContinue)[0].FullName
+Set-Content C:\Java\game.cs 'using System; using System.IO; using System.Drawing; using System.Windows.Forms; public class G : Form { int x; DateTime at = DateTime.Now; G(string dir) { string o = File.ReadAllText(Path.Combine(dir, "options.txt")); Text = "Minecraft"; FormBorderStyle = FormBorderStyle.None; StartPosition = FormStartPosition.Manual; Location = new Point(40, 30); ClientSize = new Size(900, 560); DoubleBuffered = true; var t = new Timer(); t.Interval = o.Contains("entityShadows:true") ? 100 : 15; t.Tick += delegate { x = (x + 9) % 900; Invalidate(); if ((DateTime.Now - at).TotalSeconds > 125) Close(); }; t.Start(); Shown += delegate { Activate(); Directory.CreateDirectory(Path.Combine(dir, "logs")); File.WriteAllText(Path.Combine(dir, "logs", "latest.log"), "[12:00:00] [Server thread/INFO]: Alex joined the game\n"); File.AppendAllText(Path.Combine(dir, "logs", "tried.txt"), o.Replace("\r", "").Replace("\n", " ") + "\n"); }; } protected override void OnPaint(PaintEventArgs e) { e.Graphics.Clear(Color.FromArgb(96, 150, 210)); e.Graphics.FillRectangle(Brushes.SeaGreen, 0, 400, 900, 160); e.Graphics.FillRectangle(Brushes.SaddleBrown, x, 320, 80, 80); } [STAThread] static void Main(string[] a) { Application.Run(new G(a[1])); } }'
+Set-Content C:\Java\prism.cs 'using System; using System.IO; using System.Diagnostics; class P { static void Main(string[] a) { string id = "Sample"; for (int i = 0; i + 1 < a.Length; i++) if (a[i] == "--launch" || a[i] == "-l") id = a[i + 1]; Process.Start(new ProcessStartInfo("C:\\Java\\javaw.exe", "-Dx=1 \"" + Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "PrismLauncher", "instances", id, "minecraft") + "\"") { UseShellExecute = false }); } }'
+& $csc /nologo /target:winexe /out:C:\Java\javaw.exe C:\Java\game.cs; & $csc /nologo /target:winexe "/out:$app\prismlauncher.exe" C:\Java\prism.cs
+Tool 'Modpack tuner' 4000; Shot 'tuner'; Click 'FPS you want' 500; [Windows.Forms.SendKeys]::SendWait('{HOME}{ENTER}'); Start-Sleep 1
+Click 'Start' 1500; Shot 'tuner-ask'; Click 'Start' 1000 -Last
+$t = [Diagnostics.Stopwatch]::StartNew(); $shot = 0; $quiet = 0
+while ($t.Elapsed.TotalSeconds -lt 420 -and $quiet -lt 12) {
+    $j = Get-Process javaw -ErrorAction SilentlyContinue | Select-Object -First 1; if ($j) { $quiet = 0; (New-Object -ComObject WScript.Shell).AppActivate($j.Id) | Out-Null } elseif ($t.Elapsed.TotalSeconds -gt 30) { $quiet++ }
+    if ($shot -lt 1 -and $t.Elapsed.TotalSeconds -gt 25) { Full 'tuner-wait'; $shot = 1 }; if ($shot -lt 2 -and $t.Elapsed.TotalSeconds -gt 60) { Full 'tuner-count'; $shot = 2 }
+    Start-Sleep 2
+}
+"TUNER took $([int]$t.Elapsed.TotalSeconds) s"; "TRIED"; Get-Content "$mc\logs\tried.txt"
+(New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 2; Shot 'tuner-result'; Down; Shot 'tuner-result-below'
+if (@(Get-Content "$mc\logs\tried.txt").Count -ne 2) { $failed += 'the tuner did not stop at the second try' }
+if ((Get-Content "$mc\options.txt" -Raw).Trim() -ne $before.Trim()) { $failed += 'the tuner left settings behind'; Get-Content "$mc\options.txt" } else { 'TUNER old settings are back' }
+Click 'Use these' 3000; Shot 'tuner-used'; $now = Get-Content "$mc\options.txt" -Raw; if ($now -match 'entityShadows:false' -and $now -match 'enableVsync:true' -and $now -match 'maxFps:120') { 'TUNER the best settings are used' } else { $failed += 'use these'; $now }
+Click 'Put back' 3000; if ((Get-Content "$mc\options.txt" -Raw).Trim() -ne $before.Trim()) { $failed += 'put back after the tuner' } else { 'TUNER put back' }
 }
 if ($Part -in 'all', 'clips') {
 # A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.

@@ -11649,9 +11649,6 @@ De installatie van {0} eindigde zonder een server te maken.
 {0}. Keep one and turn the others off.
 {0}. Houd er één en zet de andere uit.
 
-{0}. Noticed at {1}
-{0}. Opgemerkt om {1}
-
 {0}. Only the end of this large file is shown
 {0}. Alleen het einde van dit grote bestand wordt getoond
 
@@ -13679,4 +13676,448 @@ De serverlijst kan niet worden gelezen.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 {0} in {1} gecontroleerd. Eén is precies wat Modrinth of CurseForge vandaag aanbiedt.
+
+Why does a game run worse?
+Waarom draait een spel slechter?
+
+What changed since it ran well, the likeliest first.
+Wat er veranderd is sinds het goed draaide, het waarschijnlijkste eerst.
+
+Say when it still ran well.
+Zeg wanneer het nog goed draaide.
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub toont wat er sindsdien veranderd is, het waarschijnlijkste eerst.
+
+It still ran well on
+Het draaide nog goed op
+
+played
+gespeeld
+
+Nothing that usually slows a game down has changed
+Er is niets veranderd dat een spel meestal vertraagt
+
+One thing to look at
+Eén ding om naar te kijken
+
+{0} things to look at
+{0} dingen om naar te kijken
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+Het kan iets zijn dat nu speelt, zoals warmte, een volle schijf of een druk programma.
+
+The likeliest first.
+Het waarschijnlijkste eerst.
+
+This says what came before the trouble, not what is to blame.
+Dit zegt wat er vóór het probleem kwam, niet wat de schuldige is.
+
+Change one thing at a time, then play again.
+Verander één ding tegelijk en speel dan weer.
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+Je FPS-tests zeggen het ook: {0} op {1}, {2} op {3}.
+
+There are no installed games in your library yet.
+Er staan nog geen geïnstalleerde spellen in je bibliotheek.
+
+All changes on this PC
+Alle wijzigingen op deze pc
+
+Also new, but rarely the reason
+Ook nieuw, maar zelden de reden
+
+Test the FPS
+De FPS testen
+
+Open startup apps
+Opstart-apps openen
+
+Open the mods
+De mods openen
+
+Undo the update
+De update ongedaan maken
+
+Read the news
+Het nieuws lezen
+
+Installed apps
+Geïnstalleerde apps
+
+Windows does not write down when a driver or a startup app changed.
+Windows houdt niet bij wanneer een stuurprogramma of opstart-app veranderde.
+
+With this on, SleekHub looks once a day and remembers.
+Met deze optie kijkt SleekHub één keer per dag en onthoudt het.
+
+The list stays on this PC.
+De lijst blijft op deze pc.
+
+{0} was added
+{0} is toegevoegd
+
+{0} mods were added
+{0} mods zijn toegevoegd
+
+Turn them off for a try.
+Zet ze uit om het te proberen.
+
+A new version of a mod can cost speed, and it is quick to undo.
+Een nieuwe versie van een mod kan snelheid kosten en is snel teruggedraaid.
+
+Updates can be heavier, and they often reset the graphics settings.
+Updates kunnen zwaarder zijn en zetten vaak de grafische instellingen terug.
+
+Look at those first.
+Kijk daar eerst naar.
+
+The notes of the update may say more.
+De notities bij de update zeggen misschien meer.
+
+The first start after that can stutter, which passes.
+De eerste start daarna kan haperen, dat gaat over.
+
+If it stays, the maker of your graphics card offers older versions.
+Blijft het, dan biedt de maker van je videokaart oudere versies.
+
+SleekHub does not touch drivers.
+SleekHub komt niet aan stuurprogramma's.
+
+Programs that start with Windows keep running while you play.
+Programma's die met Windows starten blijven draaien terwijl je speelt.
+
+After a big update Windows has work to do in the background for a day or two.
+Na een grote update is Windows een dag of twee op de achtergrond bezig.
+
+It is the kind of program that works while you play.
+Het is het soort programma dat werkt terwijl je speelt.
+
+Close it for a try.
+Sluit het om het te proberen.
+
+Undo mod updates
+Mod-updates ongedaan maken
+
+Put old mod versions back, all of them or just one.
+Zet oude mod-versies terug, allemaal of maar één.
+
+SleekHub keeps the old files when it updates mods.
+SleekHub bewaart de oude bestanden als het mods bijwerkt.
+
+Put them all back, or just the one that makes trouble.
+Zet ze allemaal terug, of alleen die problemen geeft.
+
+There is nothing to undo.
+Er is niets om ongedaan te maken.
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+Als SleekHub mods bijwerkt, bewaart het de oude bestanden en staan ze hier.
+
+{0} updated on {1}
+{0} bijgewerkt op {1}
+
+Put 1 old version back
+1 oude versie terugzetten
+
+Put {0} old versions back
+{0} oude versies terugzetten
+
+Put back the old {0}?
+De oude versie van {0} terugzetten?
+
+Put {0} old versions back?
+{0} oude versies terugzetten?
+
+The new files are replaced by the ones you had before.
+De nieuwe bestanden worden vervangen door die van daarvoor.
+
+A world you played since then may hold blocks or items that only the new version knows.
+Een wereld die je sindsdien speelde kan blokken of voorwerpen bevatten die alleen de nieuwe versie kent.
+
+Back it up first if you care about it.
+Maak eerst een back-up als hij belangrijk voor je is.
+
+Mods that need the new version can complain at the start.
+Mods die de nieuwe versie nodig hebben kunnen bij het starten klagen.
+
+Updated again later.
+Later nog eens bijgewerkt.
+
+It was updated again later.
+Hij is later nog eens bijgewerkt.
+
+Undo that update first.
+Maak eerst die update ongedaan.
+
+The crash names this mod
+De crash noemt deze mod
+
+The new file is gone already.
+Het nieuwe bestand is al weg.
+
+The old one comes back.
+Het oude komt terug.
+
+It crashed after this update.
+Het crashte na deze update.
+
+It crashed after this update, and the crash names {0}.
+Het crashte na deze update, en de crash noemt {0}.
+
+Only that one is ticked.
+Alleen die is aangevinkt.
+
+The crash names none of these mods, but one of them may still be the reason.
+De crash noemt geen van deze mods, maar een ervan kan toch de reden zijn.
+
+The mods that the crash names are ticked.
+De mods die de crash noemt zijn aangevinkt.
+
+The last three updates of each modpack are kept.
+De laatste drie updates van elk modpack blijven bewaard.
+
+Updates made in Prism Launcher itself are not known here.
+Updates die in Prism Launcher zelf zijn gedaan zijn hier niet bekend.
+
+Some of your mods are off for now.
+Sommige van je mods staan nu uit.
+
+Answer the question on the Mods tab, or put them all back.
+Beantwoord de vraag op het tabblad Mods, of zet ze allemaal terug.
+
+{0} crashed after a mod update
+{0} crashte na een mod-update
+
+The crash names {0}.
+De crash noemt {0}.
+
+Put its old version back under Tools, Undo mod updates.
+Zet de oude versie terug bij Hulpmiddelen, Mod-updates ongedaan maken.
+
+You can put the old versions back under Tools, Undo mod updates.
+Je kunt de oude versies terugzetten bij Hulpmiddelen, Mod-updates ongedaan maken.
+
+Modpack tuner
+Modpack-tuner
+
+Tries settings, counts the FPS and keeps the best.
+Probeert instellingen, telt de FPS en vindt de beste.
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+Probeert een paar instellingen, telt bij elk de FPS en laat zien welke de moeite waard is.
+
+World to test in
+Wereld om in te testen
+
+I open it myself
+Ik open hem zelf
+
+FPS you want
+Gewenste FPS
+
+It stops at the first try that is fast enough.
+Stopt bij de eerste poging die snel genoeg is.
+
+Limits such as VSync are off while counting and come back afterwards.
+Limieten zoals VSync staan uit tijdens het tellen en komen daarna terug.
+
+No Minecraft installation with settings was found.
+Er is geen Minecraft-installatie met instellingen gevonden.
+
+Minecraft writes them when it is opened for the first time.
+Minecraft maakt ze aan als het voor het eerst wordt geopend.
+
+You open the world yourself each time.
+Je opent de wereld elke keer zelf.
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+Automatisch openen vraagt Prism Launcher en Minecraft 1.20 of nieuwer.
+
+Up to {0} tries of about three minutes each: {1}.
+Tot {0} pogingen van elk zo'n drie minuten: {1}.
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+Alles wat SleekHub zou verlagen staat al laag, dus hier valt niets te proberen.
+
+The settings of this modpack could not be read.
+De instellingen van dit modpack konden niet worden gelezen.
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+Je oude instellingen komen terug zodra Minecraft en Prism Launcher dicht zijn.
+
+It is fast enough as it is
+Het is snel genoeg zoals het is
+
+{0} FPS with your own settings.
+{0} FPS met je eigen instellingen.
+
+There is no reason to make the picture worse.
+Er is geen reden om het beeld slechter te maken.
+
+None of these made a real difference
+Niets hiervan maakte echt verschil
+
+{0} FPS before, {1} at best.
+Eerst {0} FPS, op zijn best {1}.
+
+The processor, a shader or a single heavy mod is the more likely limit.
+De processor, een shader of één zware mod is eerder de grens.
+
+{0}: {1} FPS instead of {2}
+{0}: {1} FPS in plaats van {2}
+
+It is the first that was fast enough, so it costs the least of the picture.
+Het is de eerste die snel genoeg was, dus die kost het minste beeld.
+
+None of them reached your goal, and this one came closest.
+Geen ervan haalde je doel, deze kwam het dichtst in de buurt.
+
+Your old settings stay until you press Use these.
+Je oude instellingen blijven tot je op Deze gebruiken klikt.
+
+Use these
+Deze gebruiken
+
+This one now
+Nu deze
+
+Not tried
+Niet geprobeerd
+
+Tune {0}?
+{0} tunen?
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub verandert wat instellingen, opent Minecraft, telt een minuut en vraagt je het te sluiten.
+
+Then comes the next try.
+Dan komt de volgende poging.
+
+It never closes the game itself.
+Het sluit het spel nooit zelf.
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+De wereld wordt echt geopend en de tijd loopt door, dus neem er een waar je niets kan overkomen.
+
+Use a world where nothing can happen to you.
+Neem een wereld waar je niets kan overkomen.
+
+Your settings come back at the end, also if you stop.
+Je instellingen komen aan het eind terug, ook als je stopt.
+
+They would write their own copy of these settings back.
+Die zouden hun eigen kopie van deze instellingen terugschrijven.
+
+Close Minecraft and Prism Launcher first
+Sluit eerst Minecraft en Prism Launcher
+
+{0} uses these settings now
+{0} gebruikt nu deze instellingen
+
+As it is now
+Zoals nu
+
+Your own settings, to compare with.
+Je eigen instellingen, om mee te vergelijken.
+
+{0} of memory
+{0} geheugen
+
+Fewer effects
+Minder effecten
+
+No clouds and shadows, simpler leaves and fewer particles.
+Geen wolken en schaduwen, eenvoudigere bladeren en minder deeltjes.
+
+A shorter view
+Korter zicht
+
+You see {0} chunks far instead of {1}.
+Je ziet {0} chunks ver in plaats van {1}.
+
+Animals and plants far away stand still.
+Dieren en planten in de verte staan stil.
+
+Both together
+Allebei samen
+
+Fewer effects and a shorter view.
+Minder effecten en korter zicht.
+
+Close Prism Launcher for a moment.
+Sluit Prism Launcher even.
+
+It would write its own copy of the memory setting back.
+Die zou zijn eigen kopie van de geheugeninstelling terugschrijven.
+
+Opening Minecraft…
+Minecraft wordt geopend…
+
+Minecraft is starting…
+Minecraft start…
+
+Waiting for the world to open…
+Wachten tot de wereld open is…
+
+Open your test world.
+Open je testwereld.
+
+Use the same one each time.
+Neem elke keer dezelfde.
+
+Go back to Minecraft.
+Ga terug naar Minecraft.
+
+Counting needs the game in front.
+Om te tellen moet het spel vooraan staan.
+
+Stand still and look at the same place each time.
+Sta stil en kijk elke keer naar dezelfde plek.
+
+Counting starts in {0} seconds.
+Het tellen begint over {0} seconden.
+
+Counting for one minute
+Er wordt een minuut geteld
+
+Counting…
+Bezig met tellen…
+
+Counting starts again when you return.
+Het tellen begint opnieuw als je terug bent.
+
+Done.
+Klaar.
+
+Close Minecraft, and the next try opens by itself.
+Sluit Minecraft, dan opent de volgende poging vanzelf.
+
+That was the last one.
+Dat was de laatste.
+
+Close Minecraft to see the result.
+Sluit Minecraft om het resultaat te zien.
+
+Minecraft did not open, so the test stopped.
+Minecraft ging niet open, dus de test is gestopt.
+
+Minecraft was closed before the minute was over, so the test stopped.
+Minecraft werd gesloten voor de minuut om was, dus de test is gestopt.
+
+No world was opened for half an hour, so the test stopped.
+Er is een half uur geen wereld geopend, dus de test is gestopt.
+
+The graphics driver changed
+Het grafische stuurprogramma is veranderd
+
+The game was updated
+Het spel is bijgewerkt
+
+{0} mods were updated
+{0} mods zijn bijgewerkt
+
+Noticed at {0}
+Opgemerkt om {0}
 

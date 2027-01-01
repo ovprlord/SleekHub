@@ -27,7 +27,7 @@ jobs:
           exit ($bad + $LASTEXITCODE)
   app:
     name: app-${{ matrix.part }}
-    strategy: { fail-fast: false, matrix: { part: [pages, tools, new, update, languages, more, plans, clips] } }
+    strategy: { fail-fast: false, matrix: { part: [pages, tools, new, update, languages, more, plans, clips, tuner] } }
     runs-on: windows-latest
     timeout-minutes: 20
     defaults: { run: { working-directory: app, shell: pwsh } }

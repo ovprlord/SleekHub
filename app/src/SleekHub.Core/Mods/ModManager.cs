@@ -5,7 +5,8 @@ using SleekHub.Core.Text;
 
 namespace SleekHub.Core.Mods;
 
-public sealed record BackupEntry(string OriginalPath, string BackupPath, string? InstalledPath);
+/// <param name="Old">The version before, as its site calls it. Updates made before 0.21.0 have no names.</param>
+public sealed record BackupEntry(string OriginalPath, string BackupPath, string? InstalledPath, string? Title = null, string? Old = null, string? New = null);
 /// <summary>One update run, with everything needed to put the old files back.</summary>
 public sealed record UpdateBatch(string Id, DateTime AtUtc, string GameDir, IReadOnlyList<BackupEntry> Files);
 
@@ -226,7 +227,7 @@ public sealed class ModManager(IReadOnlyList<IModSource> sources, HttpClient htt
                 catch { File.Delete(tmp); throw; }
                 try { File.Move(tmp, dest); }
                 catch { File.Move(backup, u.Path); File.Delete(tmp); throw; }
-                entries.Add(new BackupEntry(u.Path, backup, dest));
+                entries.Add(new BackupEntry(u.Path, backup, dest, u.Title, u.Current.VersionName, u.New.VersionName));
                 WriteBatch(dir, new UpdateBatch(id, DateTime.UtcNow, target.GameDir, entries));
                 if (target.PrismIndex) PrismIndex.Replace(folder, StripDisabled(Path.GetFileName(u.Path)), u.Title, u.New, StripDisabled(Path.GetFileName(dest)));
                 log.Info($"Updated {u.Title}: {u.Current.VersionName} -> {u.New.VersionName} in {target.Name}");
@@ -245,25 +246,52 @@ public sealed class ModManager(IReadOnlyList<IModSource> sources, HttpClient htt
     private static void WriteBatch(string dir, UpdateBatch b) => File.WriteAllText(Path.Combine(dir, "batch.json"), JsonSerializer.Serialize(b));
 
     /// <summary>The most recent update for this instance that has not been rolled back.</summary>
-    public UpdateBatch? LastBatch(string gameDir)
+    public UpdateBatch? LastBatch(string gameDir) => Batches(gameDir).FirstOrDefault();
+
+    /// <summary>Every update that can still be undone, newest first. Only the files that are still kept are in it.</summary>
+    /// <param name="gameDir">Null for all installations.</param>
+    public IEnumerable<UpdateBatch> Batches(string? gameDir = null)
     {
-        foreach (var d in SafeIo.Dirs(backupRoot).OrderByDescending(d => d, StringComparer.Ordinal))
-        {
-            if (SafeIo.ReadText(Path.Combine(d, "batch.json")) is not { } t) continue;
-            try { if (JsonSerializer.Deserialize<UpdateBatch>(t) is { } b && b.GameDir.Equals(gameDir, StringComparison.OrdinalIgnoreCase) && b.Files.Any(f => File.Exists(f.BackupPath))) return b; }
-            catch (JsonException) { }
-        }
-        return null;
+        foreach (var d in Folders())
+            if (ReadBatch(d) is { } b && (gameDir is null || b.GameDir.Equals(gameDir, StringComparison.OrdinalIgnoreCase)) && b.Files.Where(f => File.Exists(f.BackupPath)).ToList() is { Count: > 0 } left) yield return b with { Files = left };
+    }
+    private IEnumerable<string> Folders() => SafeIo.Dirs(backupRoot).OrderByDescending(d => d, StringComparer.Ordinal);
+    private static UpdateBatch? ReadBatch(string dir)
+    {
+        try { return SafeIo.ReadText(Path.Combine(dir, "batch.json")) is { } t ? JsonSerializer.Deserialize<UpdateBatch>(t) : null; }
+        catch (JsonException) { return null; }
     }
 
-    public IReadOnlyList<string> RollBack(UpdateBatch b)
+    // A batch that was played for a while without a crash is not what a later crash is about.
+    private const string Proven = "played.txt";
+    /// <summary>Notes that the installation ran well with its updates.</summary>
+    public void RanWell(string gameDir)
+    {
+        foreach (var b in Batches(gameDir).ToList())
+            try { if (Path.Combine(backupRoot, b.Id, Proven) is var f && !File.Exists(f)) File.WriteAllText(f, "The game ran well after this update."); } catch (Exception e) when (SafeIo.IsExpected(e)) { }
+    }
+    /// <summary>The newest update of an installation that was not seen to run well yet.</summary>
+    public UpdateBatch? Suspect(string gameDir) => LastBatch(gameDir) is { } b && !File.Exists(Path.Combine(backupRoot, b.Id, Proven)) ? b : null;
+
+    /// <summary>The file an update put in place, also when it was turned off since. Null when it is gone.</summary>
+    public static string? InPlace(BackupEntry f) => f.InstalledPath is not { } p ? null : File.Exists(p) ? p : (p.EndsWith(".disabled", StringComparison.OrdinalIgnoreCase) ? p[..^9] : p + ".disabled") is var q && File.Exists(q) ? q : null;
+
+    /// <summary>A newer update that replaced the same file again. That one has to be undone first.</summary>
+    public UpdateBatch? Later(UpdateBatch b, BackupEntry f) =>
+        f.InstalledPath is not { } p ? null : Batches(b.GameDir).FirstOrDefault(x => string.CompareOrdinal(x.Id, b.Id) > 0 && x.Files.Any(y => StripDisabled(y.OriginalPath).Equals(StripDisabled(p), StringComparison.OrdinalIgnoreCase)));
+
+    /// <param name="only">Just these files of the batch. Null for all.</param>
+    public IReadOnlyList<string> RollBack(UpdateBatch b, IReadOnlyCollection<BackupEntry>? only = null)
     {
         var fails = new List<string>();
-        foreach (var f in b.Files.Reverse())
+        foreach (var x in b.Files.Reverse())
         {
+            if (only is not null && !only.Any(o => o.BackupPath == x.BackupPath)) continue;
+            var f = x with { InstalledPath = InPlace(x) ?? x.InstalledPath };
             try
             {
                 if (!File.Exists(f.BackupPath)) continue;
+                if (Later(b, x) is not null) throw new IOException("It was updated again later. Undo that update first.");
                 // The new file only goes once the old one is back, so a failure never leaves neither.
                 var aside = f.InstalledPath is { } now && File.Exists(now) ? f.BackupPath + ".new" : null;
                 if (aside is not null) File.Move(f.InstalledPath!, aside, true);
@@ -284,10 +312,12 @@ public sealed class ModManager(IReadOnlyList<IModSource> sources, HttpClient htt
         return fails;
     }
 
-    /// <summary>Keeps the last ten update runs.</summary>
+    /// <summary>Keeps the last ten update runs, and the last three of each installation: updating many packs at once is one run for each.</summary>
     private void Prune()
     {
-        foreach (var d in SafeIo.Dirs(backupRoot).OrderByDescending(d => d, StringComparer.Ordinal).Skip(10))
+        var seen = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+        var old = Folders().Select((d, i) => (Dir: d, Keep: (ReadBatch(d) is { } b && (seen[b.GameDir] = seen.GetValueOrDefault(b.GameDir) + 1) <= 3) | i < 10)).ToList();
+        foreach (var d in old.Where(o => !o.Keep).Select(o => o.Dir))
             try { Directory.Delete(d, true); } catch (Exception e) when (SafeIo.IsExpected(e)) { }
     }
 

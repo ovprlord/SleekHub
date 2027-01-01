@@ -32,6 +32,7 @@
     <ResourceDictionary Source="Views/Settings.xaml"/>
     <ResourceDictionary Source="Views/TwentyTwo.xaml"/>
     <ResourceDictionary Source="Views/Twenty.xaml"/>
+    <ResourceDictionary Source="Views/TwentyOne.xaml"/>
     <ResourceDictionary Source="Views/Recording.xaml"/>
   </ResourceDictionary.MergedDictionaries></ResourceDictionary></Application.Resources>
 </Application>

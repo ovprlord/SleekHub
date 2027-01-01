@@ -50,11 +50,14 @@ public static partial class PackMemory
     {
         var file = Path.Combine(instanceDir, "instance.cfg");
         var text = File.ReadAllText(file);
-        var before = new MemoryBefore(Line(text, "OverrideMemory"), Line(text, "MinMemAlloc"), Line(text, "MaxMemAlloc"));
+        var before = Of(text);
         var min = int.TryParse(before.Min, NumberStyles.None, CultureInfo.InvariantCulture, out var m) && m <= mb ? before.Min! : Math.Min(1024, mb).ToString(CultureInfo.InvariantCulture);
         Save(file, Put(Put(Put(text, "OverrideMemory", "true"), "MinMemAlloc", min), "MaxMemAlloc", mb.ToString(CultureInfo.InvariantCulture)));
         return before;
     }
+    /// <summary>The three lines as they are now.</summary>
+    public static MemoryBefore Look(string instanceDir) => Of(File.ReadAllText(Path.Combine(instanceDir, "instance.cfg")));
+    private static MemoryBefore Of(string text) => new(Line(text, "OverrideMemory"), Line(text, "MinMemAlloc"), Line(text, "MaxMemAlloc"));
     public static void Restore(string instanceDir, MemoryBefore b)
     {
         var file = Path.Combine(instanceDir, "instance.cfg");

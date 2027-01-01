@@ -7,7 +7,11 @@ using SleekHub.Core.Games;
 namespace SleekHub.App.ViewModels;
 
 /// <param name="Other">What Ctrl+Enter does, if anything.</param>
-public sealed record SearchHit(string Title, string Kind, string? Picture, string? Icon, string Verb, Action Run, Action? Other = null, string Extra = "");
+public sealed record SearchHit(string Title, string Kind, string? Picture, string? Icon, string Verb, Action Run, Action? Other = null, string Extra = "")
+{
+    /// <summary>The name of a game or a pin is never translated.</summary>
+    public string Shown => Kind is "Page" or "Action" or "Tool" ? Words.Say(Title) : Title;
+}
 
 /// <summary>Ctrl+K: jump to any game, pinned app, page or action by typing a few letters.</summary>
 public sealed partial class SearchDialog : DialogBase

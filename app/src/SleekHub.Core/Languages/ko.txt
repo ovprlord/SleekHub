@@ -11649,9 +11649,6 @@ AniList {0}%
 {0}. Keep one and turn the others off.
 {0}. 하나만 두고 나머지는 끄세요.
 
-{0}. Noticed at {1}
-{0}. {1}에 알게 됨
-
 {0}. Only the end of this large file is shown
 {0}. 큰 파일이라 끝부분만 보입니다
 
@@ -13679,4 +13676,448 @@ The server list cannot be read.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 {1}의 {0}를 확인했습니다. 1개는 Modrinth나 CurseForge가 지금 제공하는 것과 똑같습니다.
+
+Why does a game run worse?
+게임이 왜 더 느려졌나요?
+
+What changed since it ran well, the likeliest first.
+잘 돌아가던 때 이후 바뀐 것, 가능성이 높은 순서로.
+
+Say when it still ran well.
+아직 잘 돌아가던 때를 알려 주세요.
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub가 그 이후 바뀐 것을 가능성 순으로 보여 줍니다.
+
+It still ran well on
+아직 잘 돌아가던 날
+
+played
+플레이함
+
+Nothing that usually slows a game down has changed
+보통 게임을 느리게 하는 것은 바뀌지 않았습니다
+
+One thing to look at
+살펴볼 것 하나
+
+{0} things to look at
+살펴볼 것 {0}개
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+발열, 꽉 찬 드라이브, 바쁜 프로그램처럼 지금 벌어지는 일 때문일 수 있습니다.
+
+The likeliest first.
+가능성이 높은 순서입니다.
+
+This says what came before the trouble, not what is to blame.
+문제 전에 무엇이 있었는지일 뿐, 그것이 원인이라는 뜻은 아닙니다.
+
+Change one thing at a time, then play again.
+한 번에 하나씩 바꾸고 다시 플레이해 보세요.
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+FPS 테스트도 그렇습니다: {1}에 {0}, {3}에 {2}.
+
+There are no installed games in your library yet.
+라이브러리에 설치된 게임이 아직 없습니다.
+
+All changes on this PC
+이 PC의 모든 변경
+
+Also new, but rarely the reason
+역시 새것이지만 원인인 경우는 드묾
+
+Test the FPS
+FPS 테스트
+
+Open startup apps
+시작 앱 열기
+
+Open the mods
+모드 열기
+
+Undo the update
+업데이트 되돌리기
+
+Read the news
+소식 읽기
+
+Installed apps
+설치된 앱
+
+Windows does not write down when a driver or a startup app changed.
+Windows는 드라이버나 시작 앱이 언제 바뀌었는지 기록하지 않습니다.
+
+With this on, SleekHub looks once a day and remembers.
+켜 두면 SleekHub가 하루에 한 번 확인하고 기억합니다.
+
+The list stays on this PC.
+목록은 이 PC에만 남습니다.
+
+{0} was added
+{0} 추가됨
+
+{0} mods were added
+모드 {0}개 추가됨
+
+Turn them off for a try.
+시험 삼아 꺼 보세요.
+
+A new version of a mod can cost speed, and it is quick to undo.
+모드의 새 버전은 속도를 떨어뜨릴 수 있고, 되돌리기는 쉽습니다.
+
+Updates can be heavier, and they often reset the graphics settings.
+업데이트는 더 무거울 수 있고 그래픽 설정을 초기화하는 일이 많습니다.
+
+Look at those first.
+그것부터 확인하세요.
+
+The notes of the update may say more.
+업데이트 노트에 더 자세히 있을 수 있습니다.
+
+The first start after that can stutter, which passes.
+그 뒤 첫 실행은 끊길 수 있지만 곧 나아집니다.
+
+If it stays, the maker of your graphics card offers older versions.
+계속되면 그래픽 카드 제조사에서 이전 버전을 받을 수 있습니다.
+
+SleekHub does not touch drivers.
+SleekHub는 드라이버를 건드리지 않습니다.
+
+Programs that start with Windows keep running while you play.
+Windows와 함께 시작되는 프로그램은 플레이 중에도 계속 실행됩니다.
+
+After a big update Windows has work to do in the background for a day or two.
+큰 업데이트 뒤에는 Windows가 하루 이틀 백그라운드에서 작업합니다.
+
+It is the kind of program that works while you play.
+플레이 중에도 일하는 종류의 프로그램입니다.
+
+Close it for a try.
+시험 삼아 닫아 보세요.
+
+Undo mod updates
+모드 업데이트 되돌리기
+
+Put old mod versions back, all of them or just one.
+모드의 이전 버전을 전부 또는 하나만 되돌립니다.
+
+SleekHub keeps the old files when it updates mods.
+SleekHub는 모드를 업데이트할 때 이전 파일을 보관합니다.
+
+Put them all back, or just the one that makes trouble.
+전부 또는 문제를 일으키는 것만 되돌리세요.
+
+There is nothing to undo.
+되돌릴 것이 없습니다.
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+SleekHub가 모드를 업데이트하면 보관한 이전 파일이 여기에 나타납니다.
+
+{0} updated on {1}
+{0}, {1}에 업데이트
+
+Put 1 old version back
+이전 버전 1개 되돌리기
+
+Put {0} old versions back
+이전 버전 {0}개 되돌리기
+
+Put back the old {0}?
+{0}의 이전 버전을 되돌릴까요?
+
+Put {0} old versions back?
+이전 버전 {0}개를 되돌릴까요?
+
+The new files are replaced by the ones you had before.
+새 파일이 이전 파일로 바뀝니다.
+
+A world you played since then may hold blocks or items that only the new version knows.
+그 뒤에 플레이한 월드에는 새 버전만 아는 블록이나 아이템이 있을 수 있습니다.
+
+Back it up first if you care about it.
+소중한 월드라면 먼저 백업하세요.
+
+Mods that need the new version can complain at the start.
+새 버전이 필요한 모드는 시작할 때 경고할 수 있습니다.
+
+Updated again later.
+나중에 다시 업데이트됨.
+
+It was updated again later.
+나중에 다시 업데이트되었습니다.
+
+Undo that update first.
+먼저 그 업데이트를 되돌리세요.
+
+The crash names this mod
+충돌 기록에 이 모드가 나옵니다
+
+The new file is gone already.
+새 파일은 이미 없습니다.
+
+The old one comes back.
+이전 파일이 돌아옵니다.
+
+It crashed after this update.
+이 업데이트 뒤에 충돌했습니다.
+
+It crashed after this update, and the crash names {0}.
+이 업데이트 뒤에 충돌했고, 기록에 {0}이(가) 나옵니다.
+
+Only that one is ticked.
+그것만 선택되어 있습니다.
+
+The crash names none of these mods, but one of them may still be the reason.
+기록에 이 모드들은 나오지 않지만, 그중 하나가 원인일 수는 있습니다.
+
+The mods that the crash names are ticked.
+기록에 나온 모드가 선택되어 있습니다.
+
+The last three updates of each modpack are kept.
+모드팩마다 최근 업데이트 세 번을 보관합니다.
+
+Updates made in Prism Launcher itself are not known here.
+Prism Launcher에서 직접 한 업데이트는 여기에 나오지 않습니다.
+
+Some of your mods are off for now.
+지금은 일부 모드가 꺼져 있습니다.
+
+Answer the question on the Mods tab, or put them all back.
+모드 탭의 질문에 답하거나 모두 되돌리세요.
+
+{0} crashed after a mod update
+모드 업데이트 뒤 {0} 충돌
+
+The crash names {0}.
+기록에 {0}이(가) 나옵니다.
+
+Put its old version back under Tools, Undo mod updates.
+도구의 ‘모드 업데이트 되돌리기’에서 이전 버전으로 되돌리세요.
+
+You can put the old versions back under Tools, Undo mod updates.
+도구의 ‘모드 업데이트 되돌리기’에서 이전 버전으로 되돌릴 수 있습니다.
+
+Modpack tuner
+모드팩 튜너
+
+Tries settings, counts the FPS and keeps the best.
+설정을 시험하고 FPS를 세어 가장 좋은 것을 찾습니다.
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+몇 가지 설정을 시험해 각각 FPS를 세고, 쓸 만한 것을 보여 줍니다.
+
+World to test in
+테스트할 월드
+
+I open it myself
+직접 열기
+
+FPS you want
+원하는 FPS
+
+It stops at the first try that is fast enough.
+충분히 빠른 첫 시도에서 멈춥니다.
+
+Limits such as VSync are off while counting and come back afterwards.
+세는 동안 VSync 같은 제한을 끄고 나중에 되돌립니다.
+
+No Minecraft installation with settings was found.
+설정이 있는 Minecraft 설치를 찾지 못했습니다.
+
+Minecraft writes them when it is opened for the first time.
+Minecraft는 처음 열릴 때 설정을 만듭니다.
+
+You open the world yourself each time.
+매번 월드를 직접 엽니다.
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+자동으로 열려면 Prism Launcher와 Minecraft 1.20 이상이 필요합니다.
+
+Up to {0} tries of about three minutes each: {1}.
+최대 {0}번, 한 번에 약 3분: {1}.
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+SleekHub가 낮출 만한 것은 이미 모두 낮아서 시험할 것이 없습니다.
+
+The settings of this modpack could not be read.
+이 모드팩의 설정을 읽지 못했습니다.
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+Minecraft와 Prism Launcher를 닫으면 이전 설정이 돌아옵니다.
+
+It is fast enough as it is
+지금도 충분히 빠릅니다
+
+{0} FPS with your own settings.
+내 설정으로 {0} FPS.
+
+There is no reason to make the picture worse.
+화질을 낮출 이유가 없습니다.
+
+None of these made a real difference
+어느 것도 큰 차이가 없었습니다
+
+{0} FPS before, {1} at best.
+이전 {0} FPS, 최고 {1}.
+
+The processor, a shader or a single heavy mod is the more likely limit.
+프로세서, 셰이더, 또는 무거운 모드 하나가 한계일 가능성이 큽니다.
+
+{0}: {1} FPS instead of {2}
+{0}: {2} 대신 {1} FPS
+
+It is the first that was fast enough, so it costs the least of the picture.
+충분히 빨랐던 첫 설정이라 화질 손해가 가장 적습니다.
+
+None of them reached your goal, and this one came closest.
+목표에 도달한 것은 없고, 이것이 가장 가까웠습니다.
+
+Your old settings stay until you press Use these.
+‘이 설정 사용’을 누를 때까지 이전 설정이 유지됩니다.
+
+Use these
+이 설정 사용
+
+This one now
+지금 이것
+
+Not tried
+시험 안 함
+
+Tune {0}?
+{0}을(를) 튜닝할까요?
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub가 설정을 바꾸고 Minecraft를 연 뒤 1분간 세고, 닫아 달라고 합니다.
+
+Then comes the next try.
+그다음 시도가 이어집니다.
+
+It never closes the game itself.
+게임을 스스로 닫는 일은 없습니다.
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+월드가 실제로 열리고 시간이 흐르니, 위험할 일이 없는 월드를 고르세요.
+
+Use a world where nothing can happen to you.
+위험할 일이 없는 월드를 쓰세요.
+
+Your settings come back at the end, also if you stop.
+중간에 멈춰도 끝나면 내 설정이 돌아옵니다.
+
+They would write their own copy of these settings back.
+열려 있으면 각자 가진 설정으로 덮어씁니다.
+
+Close Minecraft and Prism Launcher first
+먼저 Minecraft와 Prism Launcher를 닫으세요
+
+{0} uses these settings now
+{0}에 이 설정을 적용했습니다
+
+As it is now
+지금 그대로
+
+Your own settings, to compare with.
+비교용으로, 내 설정입니다.
+
+{0} of memory
+메모리 {0}
+
+Fewer effects
+효과 줄이기
+
+No clouds and shadows, simpler leaves and fewer particles.
+구름과 그림자 없이, 잎은 단순하게, 입자는 적게.
+
+A shorter view
+짧은 시야
+
+You see {0} chunks far instead of {1}.
+시야가 {1}청크에서 {0}청크가 됩니다.
+
+Animals and plants far away stand still.
+먼 곳의 동물과 식물은 멈춰 있습니다.
+
+Both together
+둘 다
+
+Fewer effects and a shorter view.
+효과를 줄이고 시야도 짧게.
+
+Close Prism Launcher for a moment.
+Prism Launcher를 잠시 닫아 주세요.
+
+It would write its own copy of the memory setting back.
+열려 있으면 메모리 설정을 덮어씁니다.
+
+Opening Minecraft…
+Minecraft 여는 중…
+
+Minecraft is starting…
+Minecraft 시작 중…
+
+Waiting for the world to open…
+월드가 열리기를 기다리는 중…
+
+Open your test world.
+테스트용 월드를 여세요.
+
+Use the same one each time.
+매번 같은 월드를 쓰세요.
+
+Go back to Minecraft.
+Minecraft로 돌아가세요.
+
+Counting needs the game in front.
+세려면 게임이 맨 앞에 있어야 합니다.
+
+Stand still and look at the same place each time.
+가만히 서서 매번 같은 곳을 보세요.
+
+Counting starts in {0} seconds.
+{0}초 뒤에 세기 시작합니다.
+
+Counting for one minute
+1분 동안 셉니다
+
+Counting…
+세는 중…
+
+Counting starts again when you return.
+돌아오면 다시 세기 시작합니다.
+
+Done.
+완료.
+
+Close Minecraft, and the next try opens by itself.
+Minecraft를 닫으면 다음 시도가 저절로 열립니다.
+
+That was the last one.
+이것이 마지막이었습니다.
+
+Close Minecraft to see the result.
+Minecraft를 닫으면 결과가 나옵니다.
+
+Minecraft did not open, so the test stopped.
+Minecraft가 열리지 않아 테스트를 멈췄습니다.
+
+Minecraft was closed before the minute was over, so the test stopped.
+1분이 지나기 전에 Minecraft가 닫혀 테스트를 멈췄습니다.
+
+No world was opened for half an hour, so the test stopped.
+30분 동안 월드가 열리지 않아 테스트를 멈췄습니다.
+
+The graphics driver changed
+그래픽 드라이버가 바뀌었습니다
+
+The game was updated
+게임이 업데이트되었습니다
+
+{0} mods were updated
+모드 {0}개 업데이트됨
+
+Noticed at {0}
+{0}에 알게 됨
 

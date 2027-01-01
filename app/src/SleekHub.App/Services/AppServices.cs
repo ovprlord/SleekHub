@@ -41,6 +41,7 @@ public sealed class AppServices : IAsyncDisposable
     public SaveCloud SaveCloud { get; }
     public SafetyRounds ModSafety => field ??= new(this);
     public PackSettings PackSettings => field ??= new(this);
+    public PackTuner Tuner => field ??= new(this);
     public SteamScanner Steam { get; }
     public ModSets ModSets { get; }
     public StoreApps StoreApps { get; }

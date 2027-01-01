@@ -11649,9 +11649,6 @@ Der Installer von {0} endete, ohne einen Server zu erstellen.
 {0}. Keep one and turn the others off.
 {0}. Behalte einen und schalte die anderen aus.
 
-{0}. Noticed at {1}
-{0}. Bemerkt um {1}
-
 {0}. Only the end of this large file is shown
 {0}. Nur das Ende dieser großen Datei wird gezeigt
 
@@ -13679,4 +13676,448 @@ Die Serverliste kann nicht gelesen werden.
 
 {0} in {1} checked. One is exactly what Modrinth or CurseForge offers today.
 {0} in {1} geprüft. Einer ist genau das, was Modrinth oder CurseForge heute anbietet.
+
+Why does a game run worse?
+Warum läuft ein Spiel schlechter?
+
+What changed since it ran well, the likeliest first.
+Was sich geändert hat, seit es gut lief, das Wahrscheinlichste zuerst.
+
+Say when it still ran well.
+Sag, wann es noch gut lief.
+
+SleekHub lists what changed since, the likeliest first.
+SleekHub listet auf, was sich seitdem geändert hat, das Wahrscheinlichste zuerst.
+
+It still ran well on
+Es lief noch gut am
+
+played
+gespielt
+
+Nothing that usually slows a game down has changed
+Nichts, was ein Spiel sonst bremst, hat sich geändert
+
+One thing to look at
+Eine Sache zum Ansehen
+
+{0} things to look at
+{0} Dinge zum Ansehen
+
+It may be something that is going on right now, such as heat, a full drive or a busy program.
+Es kann etwas sein, das gerade passiert, etwa Hitze, ein volles Laufwerk oder ein beschäftigtes Programm.
+
+The likeliest first.
+Das Wahrscheinlichste zuerst.
+
+This says what came before the trouble, not what is to blame.
+Das zeigt, was vor dem Problem kam, nicht, was daran schuld ist.
+
+Change one thing at a time, then play again.
+Ändere immer nur eine Sache und spiel dann wieder.
+
+Your FPS tests say so too: {0} on {1}, {2} on {3}.
+Deine FPS-Tests sagen das auch: {0} am {1}, {2} am {3}.
+
+There are no installed games in your library yet.
+In deiner Bibliothek sind noch keine installierten Spiele.
+
+All changes on this PC
+Alle Änderungen an diesem PC
+
+Also new, but rarely the reason
+Auch neu, aber selten der Grund
+
+Test the FPS
+FPS testen
+
+Open startup apps
+Autostart-Apps öffnen
+
+Open the mods
+Mods öffnen
+
+Undo the update
+Update rückgängig machen
+
+Read the news
+Neuigkeiten lesen
+
+Installed apps
+Installierte Apps
+
+Windows does not write down when a driver or a startup app changed.
+Windows hält nicht fest, wann sich ein Treiber oder eine Autostart-App geändert hat.
+
+With this on, SleekHub looks once a day and remembers.
+Ist das an, schaut SleekHub einmal am Tag nach und merkt es sich.
+
+The list stays on this PC.
+Die Liste bleibt auf diesem PC.
+
+{0} was added
+{0} kam dazu
+
+{0} mods were added
+{0} Mods kamen dazu
+
+Turn them off for a try.
+Schalte sie zum Testen aus.
+
+A new version of a mod can cost speed, and it is quick to undo.
+Eine neue Version eines Mods kann Tempo kosten und ist schnell rückgängig gemacht.
+
+Updates can be heavier, and they often reset the graphics settings.
+Updates können mehr fordern und setzen oft die Grafikeinstellungen zurück.
+
+Look at those first.
+Sieh dir die zuerst an.
+
+The notes of the update may say more.
+Die Notizen zum Update sagen vielleicht mehr.
+
+The first start after that can stutter, which passes.
+Der erste Start danach kann ruckeln, das gibt sich.
+
+If it stays, the maker of your graphics card offers older versions.
+Wenn es bleibt, bietet der Hersteller deiner Grafikkarte ältere Versionen an.
+
+SleekHub does not touch drivers.
+SleekHub rührt Treiber nicht an.
+
+Programs that start with Windows keep running while you play.
+Programme, die mit Windows starten, laufen beim Spielen weiter.
+
+After a big update Windows has work to do in the background for a day or two.
+Nach einem großen Update arbeitet Windows ein, zwei Tage im Hintergrund.
+
+It is the kind of program that works while you play.
+So ein Programm arbeitet auch, während du spielst.
+
+Close it for a try.
+Schließ es zum Testen.
+
+Undo mod updates
+Mod-Updates rückgängig machen
+
+Put old mod versions back, all of them or just one.
+Hole alte Mod-Versionen zurück, alle oder nur eine.
+
+SleekHub keeps the old files when it updates mods.
+SleekHub behält die alten Dateien, wenn es Mods aktualisiert.
+
+Put them all back, or just the one that makes trouble.
+Hole alle zurück oder nur den, der Ärger macht.
+
+There is nothing to undo.
+Es gibt nichts rückgängig zu machen.
+
+When SleekHub updates mods, it keeps the old files, and they show up here.
+Wenn SleekHub Mods aktualisiert, behält es die alten Dateien, und sie erscheinen hier.
+
+{0} updated on {1}
+{0} aktualisiert am {1}
+
+Put 1 old version back
+1 alte Version zurückholen
+
+Put {0} old versions back
+{0} alte Versionen zurückholen
+
+Put back the old {0}?
+Die alte Version von {0} zurückholen?
+
+Put {0} old versions back?
+{0} alte Versionen zurückholen?
+
+The new files are replaced by the ones you had before.
+Die neuen Dateien werden durch die vorherigen ersetzt.
+
+A world you played since then may hold blocks or items that only the new version knows.
+Eine Welt, die du seitdem gespielt hast, kann Blöcke oder Gegenstände enthalten, die nur die neue Version kennt.
+
+Back it up first if you care about it.
+Sichere sie vorher, wenn sie dir wichtig ist.
+
+Mods that need the new version can complain at the start.
+Mods, die die neue Version brauchen, können sich beim Start beschweren.
+
+Updated again later.
+Später noch einmal aktualisiert.
+
+It was updated again later.
+Er wurde später noch einmal aktualisiert.
+
+Undo that update first.
+Mach zuerst jenes Update rückgängig.
+
+The crash names this mod
+Der Absturz nennt diesen Mod
+
+The new file is gone already.
+Die neue Datei ist schon weg.
+
+The old one comes back.
+Die alte kommt zurück.
+
+It crashed after this update.
+Nach diesem Update ist es abgestürzt.
+
+It crashed after this update, and the crash names {0}.
+Nach diesem Update ist es abgestürzt, und der Absturz nennt {0}.
+
+Only that one is ticked.
+Nur der ist angehakt.
+
+The crash names none of these mods, but one of them may still be the reason.
+Der Absturz nennt keinen dieser Mods, aber einer davon kann trotzdem der Grund sein.
+
+The mods that the crash names are ticked.
+Die Mods, die der Absturz nennt, sind angehakt.
+
+The last three updates of each modpack are kept.
+Die letzten drei Updates jedes Modpacks bleiben erhalten.
+
+Updates made in Prism Launcher itself are not known here.
+Updates, die im Prism Launcher selbst gemacht wurden, sind hier nicht bekannt.
+
+Some of your mods are off for now.
+Einige deiner Mods sind gerade aus.
+
+Answer the question on the Mods tab, or put them all back.
+Beantworte die Frage im Tab Mods oder hole alle zurück.
+
+{0} crashed after a mod update
+{0} ist nach einem Mod-Update abgestürzt
+
+The crash names {0}.
+Der Absturz nennt {0}.
+
+Put its old version back under Tools, Undo mod updates.
+Hole die alte Version zurück unter Werkzeuge, Mod-Updates rückgängig machen.
+
+You can put the old versions back under Tools, Undo mod updates.
+Die alten Versionen bekommst du unter Werkzeuge, Mod-Updates rückgängig machen zurück.
+
+Modpack tuner
+Modpack-Tuner
+
+Tries settings, counts the FPS and keeps the best.
+Probiert Einstellungen, zählt die FPS und findet die beste.
+
+Tries a few settings, counts the FPS with each, and shows which one is worth it.
+Probiert ein paar Einstellungen, zählt mit jeder die FPS und zeigt, welche sich lohnt.
+
+World to test in
+Welt zum Testen
+
+I open it myself
+Ich öffne sie selbst
+
+FPS you want
+Gewünschte FPS
+
+It stops at the first try that is fast enough.
+Er hört beim ersten Versuch auf, der schnell genug ist.
+
+Limits such as VSync are off while counting and come back afterwards.
+Grenzen wie VSync sind beim Zählen aus und kommen danach zurück.
+
+No Minecraft installation with settings was found.
+Es wurde keine Minecraft-Installation mit Einstellungen gefunden.
+
+Minecraft writes them when it is opened for the first time.
+Minecraft schreibt sie beim ersten Öffnen.
+
+You open the world yourself each time.
+Du öffnest die Welt jedes Mal selbst.
+
+Opening it automatically needs Prism Launcher and Minecraft 1.20 or newer.
+Automatisch geht das nur mit Prism Launcher und Minecraft 1.20 oder neuer.
+
+Up to {0} tries of about three minutes each: {1}.
+Bis zu {0} Versuche von je etwa drei Minuten: {1}.
+
+Everything SleekHub would lower is low already, so there is nothing to try here.
+Alles, was SleekHub senken würde, ist schon niedrig, hier gibt es nichts zu probieren.
+
+The settings of this modpack could not be read.
+Die Einstellungen dieses Modpacks ließen sich nicht lesen.
+
+Your old settings come back as soon as Minecraft and Prism Launcher are closed.
+Deine alten Einstellungen kommen zurück, sobald Minecraft und Prism Launcher zu sind.
+
+It is fast enough as it is
+Es ist schnell genug, so wie es ist
+
+{0} FPS with your own settings.
+{0} FPS mit deinen Einstellungen.
+
+There is no reason to make the picture worse.
+Es gibt keinen Grund, das Bild schlechter zu machen.
+
+None of these made a real difference
+Nichts davon hat wirklich etwas gebracht
+
+{0} FPS before, {1} at best.
+Vorher {0} FPS, bestenfalls {1}.
+
+The processor, a shader or a single heavy mod is the more likely limit.
+Eher bremsen der Prozessor, ein Shader oder ein einzelner schwerer Mod.
+
+{0}: {1} FPS instead of {2}
+{0}: {1} FPS statt {2}
+
+It is the first that was fast enough, so it costs the least of the picture.
+Es ist die erste, die schnell genug war, und kostet deshalb am wenigsten Bild.
+
+None of them reached your goal, and this one came closest.
+Keine hat dein Ziel erreicht, diese kam am nächsten.
+
+Your old settings stay until you press Use these.
+Deine alten Einstellungen bleiben, bis du auf Diese nutzen klickst.
+
+Use these
+Diese nutzen
+
+This one now
+Jetzt diese
+
+Not tried
+Nicht probiert
+
+Tune {0}?
+{0} tunen?
+
+SleekHub changes some settings, opens Minecraft, counts for a minute and asks you to close it.
+SleekHub ändert ein paar Einstellungen, öffnet Minecraft, zählt eine Minute und bittet dich, es zu schließen.
+
+Then comes the next try.
+Dann kommt der nächste Versuch.
+
+It never closes the game itself.
+Es schließt das Spiel nie selbst.
+
+The world is really opened and time passes in it, so take one where nothing can happen to you.
+Die Welt wird wirklich geöffnet und die Zeit läuft darin, nimm also eine, in der dir nichts passieren kann.
+
+Use a world where nothing can happen to you.
+Nimm eine Welt, in der dir nichts passieren kann.
+
+Your settings come back at the end, also if you stop.
+Deine Einstellungen kommen am Ende zurück, auch wenn du abbrichst.
+
+They would write their own copy of these settings back.
+Sie würden ihre eigene Kopie dieser Einstellungen zurückschreiben.
+
+Close Minecraft and Prism Launcher first
+Schließ erst Minecraft und Prism Launcher
+
+{0} uses these settings now
+{0} nutzt jetzt diese Einstellungen
+
+As it is now
+So wie jetzt
+
+Your own settings, to compare with.
+Deine eigenen Einstellungen zum Vergleichen.
+
+{0} of memory
+{0} Speicher
+
+Fewer effects
+Weniger Effekte
+
+No clouds and shadows, simpler leaves and fewer particles.
+Keine Wolken und Schatten, einfachere Blätter und weniger Partikel.
+
+A shorter view
+Kürzere Sicht
+
+You see {0} chunks far instead of {1}.
+Du siehst {0} statt {1} Chunks weit.
+
+Animals and plants far away stand still.
+Tiere und Pflanzen in der Ferne stehen still.
+
+Both together
+Beides zusammen
+
+Fewer effects and a shorter view.
+Weniger Effekte und kürzere Sicht.
+
+Close Prism Launcher for a moment.
+Schließ den Prism Launcher für einen Moment.
+
+It would write its own copy of the memory setting back.
+Er würde seine eigene Kopie der Speichereinstellung zurückschreiben.
+
+Opening Minecraft…
+Minecraft wird geöffnet…
+
+Minecraft is starting…
+Minecraft startet…
+
+Waiting for the world to open…
+Warte, bis die Welt offen ist…
+
+Open your test world.
+Öffne deine Testwelt.
+
+Use the same one each time.
+Nimm jedes Mal dieselbe.
+
+Go back to Minecraft.
+Geh zurück zu Minecraft.
+
+Counting needs the game in front.
+Zum Zählen muss das Spiel vorne sein.
+
+Stand still and look at the same place each time.
+Bleib stehen und schau jedes Mal auf dieselbe Stelle.
+
+Counting starts in {0} seconds.
+Das Zählen beginnt in {0} Sekunden.
+
+Counting for one minute
+Es wird eine Minute gezählt
+
+Counting…
+Es wird gezählt…
+
+Counting starts again when you return.
+Das Zählen beginnt neu, wenn du zurück bist.
+
+Done.
+Fertig.
+
+Close Minecraft, and the next try opens by itself.
+Schließ Minecraft, dann öffnet sich der nächste Versuch von selbst.
+
+That was the last one.
+Das war der letzte.
+
+Close Minecraft to see the result.
+Schließ Minecraft, um das Ergebnis zu sehen.
+
+Minecraft did not open, so the test stopped.
+Minecraft ging nicht auf, deshalb wurde der Test beendet.
+
+Minecraft was closed before the minute was over, so the test stopped.
+Minecraft wurde geschlossen, bevor die Minute um war, deshalb wurde der Test beendet.
+
+No world was opened for half an hour, so the test stopped.
+Eine halbe Stunde lang wurde keine Welt geöffnet, deshalb wurde der Test beendet.
+
+The graphics driver changed
+Der Grafiktreiber hat sich geändert
+
+The game was updated
+Das Spiel wurde aktualisiert
+
+{0} mods were updated
+{0} Mods wurden aktualisiert
+
+Noticed at {0}
+Bemerkt um {0}
 

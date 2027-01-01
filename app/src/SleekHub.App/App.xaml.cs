@@ -161,12 +161,13 @@ public partial class App : Application
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.BackUpWorldsAfterPlaying && g.Platform is GamePlatform.Prism or GamePlatform.Minecraft) _ = BackUpWorldsAsync(g, t); };
         lib.SessionEnded += (g, t) => { if (_s.Saves.Folder(g.Id) is { Automatic: true }) _ = BackUpSavesAsync(g, t); };
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.BackUpAllSaves && _s.Saves.Folder(g.Id) is null && g.Platform is not (GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Roblox)) _ = BackUpSavesAsync(g, t); };
-        lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyCrashes) _ = LookAtCrashAsync(g, t); };
+        lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyCrashes || g.Platform is GamePlatform.Prism or GamePlatform.Minecraft) _ = LookAtCrashAsync(g, t); };
         lib.Changed += WatchMoves;
         // Whoever plays from the sofa comes back to where they started.
         lib.SessionEnded += (_, _) => Dispatcher.InvokeAsync(async () => { await Task.Delay(1500); if (_shell.Big is not null && _s.Library.Running.Count == 0) ShowWindow(); });
         _s.Sounds.Changed += () => Dispatcher.InvokeAsync(SetSoundKeys);
         _ = Task.Run(async () => { await Task.Delay(TimeSpan.FromSeconds(30)); ClearTestCopies(); });
+        _ = _s.Tuner.SettleAsync(_stop.Token); // left over if SleekHub or the PC went down while settings were tried
         // Starting a game lifts efficiency mode; once the game is up SleekHub steps back again.
         lib.Launched += (_, _) => Dispatcher.InvokeAsync(async () => { await Task.Delay(15_000); if (_shell.Resting) Efficiency.Set(true); });
         _s.PacksFilled += l => Notify("Sleek Host was added", $"{(l.Count > 3 ? $"{l[0]}, {l[1]} and {l.Count - 2} more modpacks have it" : string.Join(", ", l) + (l.Count == 1 ? " has it" : " have it"))}, so you can play in your worlds with friends. Change this under Settings, Minecraft.");
@@ -617,12 +618,30 @@ public partial class App : Application
         catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException or Microsoft.Data.Sqlite.SqliteException) { _s.Log.Error("Automatic save backup", e); Notify($"The saves of {g.Title} were not backed up", e.Message); }
     }
 
+    /// <summary>A crash right after an update of the mods has a likely reason, and a quick way out.</summary>
+    /// <returns>Whether the user was told.</returns>
+    private bool LookAtUpdate(Game g, TimeSpan played, DateTime since)
+    {
+        if (_s.Minecraft.Resolve(g) is not { } t || _s.Mods.Suspect(t.GameDir) is not { } b) return false;
+        if (ModHunt.CrashSince(t.GameDir, since) is null && PackTrial.Look(t.GameDir, since) != TrialState.Crashed)
+        {
+            if (played >= TimeSpan.FromMinutes(10) && b.AtUtc < since) _s.Mods.RanWell(t.GameDir);
+            return false;
+        }
+        if (!_s.Settings.Current.NotifyCrashes) return false;
+        var named = UpdateBlame.Named(b, since);
+        Notify($"{g.Title} crashed after a mod update", named is [{ Title: { } one }] ? $"The crash names {one}. Put its old version back under Tools, Undo mod updates." : "You can put the old versions back under Tools, Undo mod updates.");
+        return true;
+    }
+
     private async Task LookAtCrashAsync(Game g, TimeSpan played)
     {
         try
         {
             await Task.Delay(8000, _stop.Token); // Windows writes its note a little after the crash
             var since = DateTime.UtcNow - played - TimeSpan.FromMinutes(2);
+            if (g.Platform is GamePlatform.Prism or GamePlatform.Minecraft && await Task.Run(() => LookAtUpdate(g, played, since))) return;
+            if (!_s.Settings.Current.NotifyCrashes) return;
             var note = await Task.Run(() =>
             {
                 if (g.Platform is GamePlatform.Prism or GamePlatform.Minecraft) return _s.Minecraft.Resolve(g) is { } t && ModHunt.CrashSince(t.GameDir, since) is not null ? "Minecraft wrote a crash report" : null;
