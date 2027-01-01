@@ -1,5 +1,5 @@
 name: Photos
-# Takes the pictures for the website: the real program with a sample library of real games, in several themes. Runs by hand, or when this file is changed.
+# Takes the pictures for the website: the real program with a sample library of real games, in several themes. Runs by hand, or when this file changes.
 on:
   workflow_dispatch:
   push:

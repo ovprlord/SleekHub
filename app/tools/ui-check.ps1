@@ -61,6 +61,8 @@ if ($Part -eq 'photos') {
         @(1145360, 'Hades', 4210, 1), @(367520, 'Hollow Knight', 2890, 2), @(413150, 'Stardew Valley', 9120, 4), @(1245620, 'ELDEN RING', 6480, 6), @(620, 'Portal 2', 1260, 9), @(105600, 'Terraria', 15300, 12),
         @(504230, 'Celeste', 1740, 20), @(264710, 'Subnautica', 2310, 31), @(548430, 'Deep Rock Galactic', 5530, 44), @(730, 'Counter-Strike 2', 31200, 60), @(1091500, 'Cyberpunk 2077', 5880, 75), @(292030, 'The Witcher 3: Wild Hunt', 7440, 90),
         @(252950, 'Rocket League', 8820, 120), @(753640, 'Outer Wilds', 1980, 150), @(427520, 'Factorio', 12840, 180), @(400, 'Portal', 540, 300), @(588650, 'Dead Cells', 3060, 210), @(268910, 'Cuphead', 1320, 250))
+    # The sample videos are test pictures, which have no place on a photo.
+    Remove-Item "$HOME\Videos\*" -Recurse -ErrorAction SilentlyContinue
     $now = [DateTimeOffset]::UtcNow; $apps = ''
     foreach ($g in $games) {
         New-Item -ItemType Directory -Force "$st\steamapps\common\$($g[0])" | Out-Null
@@ -154,7 +156,7 @@ if ($Part -eq 'photos') {
     }
     # Off to the side, so nothing looks pointed at.
     function Away { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + 6)); Start-Sleep 1 }
-    Start-Sleep 25; Away; Shot 'photo-home'; Click 'Choose the picture' 9000; Shot 'photo-pictures'; Click 'Cancel' 1000 -Last; Click 'Game Launcher' 2000; Click 'Big picture' 9000; Shot 'photo-big'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 7; Shot 'photo-big-game'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 6; Shot 'photo-big-library'; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 2; Click 'Game Library' 6000; Away; Shot 'photo-library'; Click 'Hades' 5000; Away; Shot 'photo-game'
+    Start-Sleep 25; Away; Shot 'photo-home'; Click 'Choose the picture' 9000; Shot 'photo-pictures'; Click 'Cancel' 1000 -Last; Click 'Game Launcher' 2000; Click 'Big picture' 9000; Shot 'photo-big'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 7; Shot 'photo-big-game'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 3; [Windows.Forms.SendKeys]::SendWait('{UP}'); Start-Sleep 5; Shot 'photo-big-library'; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 2; Click 'Game Library' 6000; Away; Shot 'photo-library'; Click 'Hades' 5000; Away; Shot 'photo-game'
     Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'More themes' 9000; Away; Shot 'photo-shop'
     foreach ($t in 'Northern lights', 'City at dusk', 'Deep water', 'Dunes', 'Paper hills', 'Morning mist', 'Cherry', 'Night ridge') {
         Use $t; $n = $t.ToLower().Replace(' ', '-'); Click 'Home' 3000; Away; Shot "photo-$n-home"; Click 'Game Library' 3000; Away; Shot "photo-$n-library"
@@ -414,7 +416,7 @@ Set-Content C:\check-dash.cs $code; & "$env:WINDIR\Microsoft.NET\Framework64\v4.
 Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
 $boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Dash\dash.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Dash'); Start-Sleep 1; Click 'Add game' 2000 -Last
 # Started from big picture mode, the way somebody on a sofa does it. SleekHub has to stay alive under it and be there again afterwards.
-Click 'Game Library' 1500; Click 'Dash' 2000; Click 'Home' 1000; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 5; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2; Shot 'big-dash'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep -Milliseconds 900; Shot 'big-launch'; Start-Sleep 9
+Click 'Game Library' 1500; Click 'Dash' 2000; Click 'Home' 1000; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 5; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait('{LEFT}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2; Shot 'big-dash'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep -Milliseconds 900; Shot 'big-launch'; Start-Sleep 9
 $proc.Refresh(); $dash = Get-Process dash -ErrorAction SilentlyContinue; "FROM BIG PICTURE: running $($dash.Count), SleekHub answers $($proc.Responding)"
 if (-not $dash) { $failed += 'the game did not start from big picture' } else { Full 'big-in-game'; $dash | Stop-Process }
 if (-not $proc.Responding) { $failed += 'SleekHub hangs under a game' }

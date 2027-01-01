@@ -204,7 +204,7 @@ public sealed partial class BigScreenViewModel : ObservableObject
     private void Queue() => System.Windows.Application.Current?.Dispatcher.InvokeAsync(() => { if (_here) Fill(); });
     private void Tick()
     {
-        Clock = $"{DateTime.Now:HH:mm}";
+        Clock = $"{DateTime.Now:t}";
         Battery = Platform.Power.BatteryPercent() is { } p ? $"{p}%" : null;
         if (Launch is { } l && DateTime.UtcNow - l.SinceUtc > TimeSpan.FromSeconds(40)) Launch = null; // some games take longer, and some never say that they run
         var window = System.Windows.Application.Current?.MainWindow;
