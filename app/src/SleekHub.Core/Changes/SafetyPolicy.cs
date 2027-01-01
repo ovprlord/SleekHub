@@ -89,6 +89,8 @@ public static class SafetyPolicy
     private const string RunKey32 = @"Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Run";
     public static bool IsRunKey(string key) => key.Equals(RunKey, Ic) || key.Equals(RunKey32, Ic);
 
+    private const string EdgeDocs = "https://learn.microsoft.com/deployedge/microsoft-edge-browser-policies/";
+
     /// <summary>Policy values Microsoft documents publicly. No other registry value outside the Run keys can be written.</summary>
     public static readonly IReadOnlyList<PolicyValue> Policies =
     [
@@ -99,6 +101,22 @@ public static class SafetyPolicy
         new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\AdvertisingInfo", "DisabledByGroupPolicy", Csp("privacy#disableadvertisingid")),
         new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Dsh", "AllowNewsAndInterests", Csp("newsandinterests#allownewsandinterests")),
         new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\GameDVR", "AllowGameDVR", Csp("applicationmanagement#allowgamedvr")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\WindowsAI", "AllowRecallEnablement", Csp("windowsai#allowrecallenablement")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\WindowsAI", "DisableAIDataAnalysis", Csp("windowsai#disableaidataanalysis")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\WindowsAI", "DisableClickToDo", Csp("windowsai#disableclicktodo")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Paint", "DisableCocreator", Csp("windowsai#disablecocreator")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Paint", "DisableImageCreator", Csp("windowsai#disableimagecreator")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Paint", "DisableGenerativeFill", Csp("windowsai#disablegenerativefill")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\DataCollection", "AllowTelemetry", Csp("system#allowtelemetry")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\DataCollection", "DoNotShowFeedbackNotifications", Csp("experience#donotshowfeedbacknotifications")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\System", "EnableActivityFeed", Csp("privacy#enableactivityfeed")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\InputPersonalization", "AllowInputPersonalization", Csp("privacy#allowinputpersonalization")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\Windows Search", "EnableDynamicContentInWSB", Csp("search#allowsearchhighlights")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Windows\Windows Search", "ConnectedSearchUseWeb", Csp("search#donotusewebresults")),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Edge", "DiagnosticData", EdgeDocs + "diagnosticdata"),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Edge", "PersonalizationReportingEnabled", EdgeDocs + "personalizationreportingenabled"),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Edge", "HubsSidebarEnabled", EdgeDocs + "hubssidebarenabled"),
+        new(RegRoot.LocalMachine, @"SOFTWARE\Policies\Microsoft\Edge", "ShowRecommendationsEnabled", EdgeDocs + "showrecommendationsenabled"),
     ];
 
     public const string AppPrivacyKey = @"SOFTWARE\Policies\Microsoft\Windows\AppPrivacy";
@@ -155,6 +173,7 @@ public static class SafetyPolicy
         new("Microsoft.Getstarted", "Tips", "Introductory tips for Windows.", true),
         new("Microsoft.MicrosoftSolitaireCollection", "Solitaire & Casual Games", "Card games with adverts.", true),
         new("Microsoft.MicrosoftOfficeHub", "Microsoft 365 Copilot (Office hub)", "A shortcut to Microsoft 365 online. Installed Office apps are not affected.", true),
+        new("Microsoft.Copilot", "Copilot", "Microsoft's AI assistant.", false),
         new("Microsoft.People", "People", "Old contacts app.", true),
         new("Microsoft.WindowsFeedbackHub", "Feedback Hub", "Sends feedback to Microsoft.", true),
         new("Microsoft.WindowsMaps", "Windows Maps", "Discontinued maps app.", true),

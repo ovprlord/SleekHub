@@ -12987,3 +12987,210 @@ When slowest: {0} before, {1} now.
 Big picture
 大屏幕
 
+AI parts of Windows, turned off with settings Microsoft documents.
+Windows 的 AI 功能，通过微软公开说明的设置关闭。
+
+The Copilot app itself is under Preinstalled apps.
+Copilot 应用本身在“预装应用”中。
+
+What Windows and Edge tell Microsoft about you, turned off with settings Microsoft documents.
+Windows 和 Edge 向微软发送的关于你的信息，通过微软公开说明的设置关闭。
+
+Copilot and AI
+Copilot 和 AI
+
+Tracking
+跟踪
+
+Microsoft's AI assistant.
+微软的 AI 助手。
+
+Recall
+Recall
+
+Removes Recall, which can save pictures of your screen so you can search them later.
+移除 Recall。它会保存屏幕画面供你以后搜索。
+
+It is only on PCs with a special AI chip, and only saves pictures if you agreed to that.
+它只在带有专用 AI 芯片的电脑上提供，且只有在你同意后才会保存画面。
+
+Recall is gone after a restart.
+重启后 Recall 即被移除。
+
+Pictures it already saved are deleted and do not come back with an undo.
+已保存的画面会被删除，撤销后也不会恢复。
+
+Screen pictures for Recall
+Recall 的屏幕画面
+
+Keeps Recall installed but stops it from saving pictures of your screen.
+保留 Recall，但不让它保存屏幕画面。
+
+The pictures show everything you did on the PC.
+这些画面会显示你在电脑上做过的一切。
+
+No new pictures.
+不再保存新画面。
+
+The ones it already saved are deleted and do not come back with an undo.
+已保存的会被删除，撤销后也不会恢复。
+
+Click to Do
+Click to Do
+
+Turns off the AI menu that reads what is on your screen and suggests actions.
+关闭读取屏幕内容并建议操作的 AI 菜单。
+
+It takes a picture of the screen each time it opens.
+它每次打开都会截取屏幕。
+
+The menu and its shortcuts are gone.
+菜单及其快捷方式会消失。
+
+Older versions of Windows 11 may ignore this.
+较旧的 Windows 11 版本可能会忽略此设置。
+
+Cocreator in Paint
+画图中的 Cocreator
+
+Removes the AI drawing helper from Paint.
+从画图中移除 AI 绘画助手。
+
+You can draw without it.
+没有它也能画画。
+
+One AI button less in Paint.
+画图中少一个 AI 按钮。
+
+Image Creator in Paint
+画图中的图像创建器
+
+Removes AI picture making from Paint.
+从画图中移除 AI 生成图片功能。
+
+Generative fill in Paint
+画图中的生成式填充
+
+Removes AI filling from Paint.
+从画图中移除 AI 填充功能。
+
+Sidebar in Edge
+Edge 侧边栏
+
+Hides the bar on the right side of Microsoft Edge.
+隐藏 Microsoft Edge 右侧的栏。
+
+It holds Microsoft's own tools and links.
+里面是微软自己的工具和链接。
+
+More room for websites.
+网页空间更大。
+
+Edge then says it is managed by an organization.
+之后 Edge 会显示由组织管理。
+
+Optional diagnostic data
+可选诊断数据
+
+Windows then sends Microsoft only the diagnostic data it needs to stay secure and up to date.
+此后 Windows 只向微软发送保持安全和更新所需的诊断数据。
+
+The optional part includes how you use apps and Windows, and more detailed error reports.
+可选部分包括你如何使用应用和 Windows，以及更详细的错误报告。
+
+Less about you leaves the PC.
+离开电脑的个人信息更少。
+
+You cannot join the Windows Insider Program while it is off.
+关闭期间无法加入 Windows 预览体验计划。
+
+Questions about Windows
+关于 Windows 的询问
+
+Stops Windows asking what you think of it.
+让 Windows 不再询问你的看法。
+
+The questions interrupt.
+这些询问会打断你。
+
+Activity history
+活动历史记录
+
+Stops Windows keeping a list of the apps and files you open and sharing it with your other devices.
+让 Windows 不再记录你打开的应用和文件，也不再与你的其他设备共享。
+
+Few people use the list.
+很少有人使用这个列表。
+
+Apps can no longer add to it or sync it.
+应用不能再添加或同步记录。
+
+Pictures and news in search
+搜索中的图片和新闻
+
+Removes the changing pictures and links from Windows search.
+从 Windows 搜索中移除不断变化的图片和链接。
+
+They are loaded from the internet.
+它们从网上加载。
+
+A calmer search window.
+更清爽的搜索窗口。
+
+Web results in search
+搜索中的网络结果
+
+Stops Windows search sending what you type to the web.
+让 Windows 搜索不再把你输入的内容发送到网上。
+
+Searches for your own files go to Bing as well.
+搜索自己的文件时，内容也会发送到必应。
+
+Search shows only what is on the PC.
+搜索只显示电脑上的内容。
+
+Online speech recognition
+在线语音识别
+
+Stops Windows sending your voice to Microsoft to turn it into text.
+让 Windows 不再把你的语音发送给微软转成文字。
+
+Dictation uses Microsoft's servers.
+听写使用微软的服务器。
+
+Dictation with Windows key + H stops working.
+Windows 键 + H 听写将无法使用。
+
+Personal adverts from Edge
+来自 Edge 的个性化广告
+
+Stops Microsoft using what you do in Edge to personalise adverts, search and news.
+让微软不再用你在 Edge 中的行为来个性化广告、搜索和新闻。
+
+It includes your browsing history and favourites.
+其中包括你的浏览历史和收藏夹。
+
+Less about you reaches Microsoft.
+微软得到的关于你的信息更少。
+
+Optional diagnostic data from Edge
+Edge 的可选诊断数据
+
+Edge then sends only the diagnostic data it needs to stay secure and up to date.
+此后 Edge 只发送保持安全和更新所需的诊断数据。
+
+The optional part includes the websites you visit.
+可选部分包括你访问的网站。
+
+Tips in Edge
+Edge 中的提示
+
+Stops Edge showing messages about its own features.
+让 Edge 不再显示介绍自身功能的消息。
+
+They interrupt.
+它们会打断你。
+
+Fewer pop-ups.
+弹窗更少。
+

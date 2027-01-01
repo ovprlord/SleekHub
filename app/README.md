@@ -64,6 +64,7 @@ Nothing below happens until you tick it and confirm. The list is closed: `Safety
 |---|---|---|
 | Stop a startup app | Removes its `Run` registry value, or moves its Startup shortcut to a backup folder | Exact value or file is put back |
 | Turn off promotions, widgets, game recording | Policies documented by Microsoft (each item links to its page) | Previous value is put back |
+| Turn off Recall, Click to Do, AI in Paint, the Edge sidebar, optional diagnostic data, activity history and other tracking | Policies documented by Microsoft | Previous value is put back. Pictures Recall had saved are deleted by Windows and stay gone |
 | Set an optional service to manual | Documented service API, for a short fixed list | Previous start type |
 | Turn off an optional Windows feature | Windows' own feature servicing, for a short fixed list | Turned on again; may need a restart |
 | Change the power plan | Power API. A game profile switches it only while the game runs | Previous plan |

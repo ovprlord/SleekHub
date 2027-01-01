@@ -142,8 +142,8 @@ public static unsafe class VideoEdit
             var (w, h) = ((int)(size >> 32), (int)(uint)size);
             if (w <= 0 || h <= 0) throw new IOException("Windows cannot read this video.");
             var k = Stride; uint s;
-            // Without a word about it, Windows' rule for RGB pictures holds: the lowest line comes first.
-            var stride = ((delegate* unmanaged<nint, Guid*, uint*, int>)Fn(t, 7))(t, &k, &s) < 0 || s == 0 ? -w * 4 : (int)s;
+            // Without a word about it, the reader gives the top line first. The test with the striped picture holds this.
+            var stride = ((delegate* unmanaged<nint, Guid*, uint*, int>)Fn(t, 7))(t, &k, &s) < 0 || s == 0 ? w * 4 : (int)s;
             var (num, den) = ((uint)(rate >> 32), (uint)rate);
             return (w, h, stride, num == 0 ? 30 : num, den == 0 ? 1 : den);
         }

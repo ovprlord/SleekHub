@@ -276,10 +276,12 @@ public sealed partial class DebloaterViewModel : PageViewModel
     {
         FindingScanner.Apps => (f.Category, "Apps that came with Windows. The Store, Defender, drivers and shared components are never listed.", 0),
         FindingScanner.Suggestions => (f.Category, "Adverts, tips and feeds, turned off with settings Microsoft documents.", 1),
-        FindingScanner.Startup => (f.Category, "Programs that open when you sign in.", 2),
-        FindingScanner.Background => (f.Category, "Store apps that may run while closed.", 3),
-        FindingScanner.Features => (f.Category, "Older Windows parts most people no longer need.", 4),
-        _ => (f.Category, "Services Microsoft documents as optional.", 5),
+        FindingScanner.Ai => (f.Category, "AI parts of Windows, turned off with settings Microsoft documents. The Copilot app itself is under Preinstalled apps.", 2),
+        FindingScanner.Tracking => (f.Category, "What Windows and Edge tell Microsoft about you, turned off with settings Microsoft documents.", 3),
+        FindingScanner.Startup => (f.Category, "Programs that open when you sign in.", 4),
+        FindingScanner.Background => (f.Category, "Store apps that may run while closed.", 5),
+        FindingScanner.Features => (f.Category, "Older Windows parts most people no longer need.", 6),
+        _ => (f.Category, "Services Microsoft documents as optional.", 7),
     });
 
     // Presets only tick boxes. The review step still lists everything before anything happens.

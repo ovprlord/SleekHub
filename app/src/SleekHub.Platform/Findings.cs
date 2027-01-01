@@ -32,7 +32,7 @@ public sealed record Finding
 public sealed class FindingScanner(StartupApps startup, StoreApps store, IAppLog log)
 {
     public const string Startup = "Startup apps", PowerCat = "Power", Suggestions = "Promotions and suggestions", ServicesCat = "Optional services", Features = "Optional Windows features",
-        Apps = "Preinstalled apps", Background = "Background activity", CleanupCat = "Cleanup";
+        Apps = "Preinstalled apps", Background = "Background activity", Ai = "Copilot and AI", Tracking = "Tracking", CleanupCat = "Cleanup";
 
     /// <summary>Set when part of a scan could not run, so an empty list is never mistaken for "nothing found".</summary>
     public List<string> Problems { get; } = [];
@@ -69,7 +69,12 @@ public sealed class FindingScanner(StartupApps startup, StoreApps store, IAppLog
         }];
     });
 
-    private sealed record PolicyText(string Name, string Title, string Description, string Why, string Benefit, long Value, RiskLevel Risk, bool Recommended, bool EnterpriseOnly = false);
+    private sealed record PolicyText(string Name, string Title, string Description, string Why, string Benefit, long Value, RiskLevel Risk, bool Recommended, bool EnterpriseOnly = false)
+    {
+        public string Category { get; init; } = Suggestions;
+        /// <summary>The first Windows build Microsoft names for it.</summary>
+        public int Build { get; init; }
+    }
     private static readonly PolicyText[] PolicyTexts =
     [
         new("DisableTailoredExperiencesWithDiagnosticData", "Tailored suggestions", "Stops Windows using diagnostic data to show personalised tips, adverts and recommendations.", "These are promotions based on how you use the PC.", "Fewer personalised promotions.", 1, RiskLevel.Low, true),
@@ -79,6 +84,22 @@ public sealed class FindingScanner(StartupApps startup, StoreApps store, IAppLog
         new("DisableThirdPartySuggestions", "Third-party suggestions in Spotlight", "Removes third-party app suggestions from Windows Spotlight.", "These are promotions.", "Fewer promotions on the lock screen.", 1, RiskLevel.Low, false, true),
         new("DisableSoftLanding", "Windows tips", "Stops Windows showing tips and tricks.", "Tips interrupt and are often about Microsoft products.", "Fewer notifications.", 1, RiskLevel.Low, false, true),
         new("AllowGameDVR", "Game recording", "Turns off Game Bar recording and broadcasting.", "Background recording uses the GPU's video encoder while you play.", "No recording overhead. You will not be able to record with Game Bar.", 0, RiskLevel.Moderate, false),
+        new("AllowRecallEnablement", "Recall", "Removes Recall, which can save pictures of your screen so you can search them later.", "It is only on PCs with a special AI chip, and only saves pictures if you agreed to that.", "Recall is gone after a restart. Pictures it already saved are deleted and do not come back with an undo.", 0, RiskLevel.Moderate, false) { Category = Ai, Build = 26100 },
+        new("DisableAIDataAnalysis", "Screen pictures for Recall", "Keeps Recall installed but stops it from saving pictures of your screen.", "The pictures show everything you did on the PC.", "No new pictures. The ones it already saved are deleted and do not come back with an undo.", 1, RiskLevel.Moderate, false) { Category = Ai, Build = 26100 },
+        new("DisableClickToDo", "Click to Do", "Turns off the AI menu that reads what is on your screen and suggests actions.", "It takes a picture of the screen each time it opens.", "The menu and its shortcuts are gone. Older versions of Windows 11 may ignore this.", 1, RiskLevel.Low, false) { Category = Ai, Build = 26100 },
+        new("DisableCocreator", "Cocreator in Paint", "Removes the AI drawing helper from Paint.", "You can draw without it.", "One AI button less in Paint.", 1, RiskLevel.Low, false) { Category = Ai, Build = 22621 },
+        new("DisableImageCreator", "Image Creator in Paint", "Removes AI picture making from Paint.", "You can draw without it.", "One AI button less in Paint.", 1, RiskLevel.Low, false) { Category = Ai, Build = 22621 },
+        new("DisableGenerativeFill", "Generative fill in Paint", "Removes AI filling from Paint.", "You can draw without it.", "One AI button less in Paint.", 1, RiskLevel.Low, false) { Category = Ai, Build = 22621 },
+        new("HubsSidebarEnabled", "Sidebar in Edge", "Hides the bar on the right side of Microsoft Edge.", "It holds Microsoft's own tools and links.", "More room for websites. Edge then says it is managed by an organization.", 0, RiskLevel.Low, false) { Category = Ai },
+        new("AllowTelemetry", "Optional diagnostic data", "Windows then sends Microsoft only the diagnostic data it needs to stay secure and up to date.", "The optional part includes how you use apps and Windows, and more detailed error reports.", "Less about you leaves the PC. You cannot join the Windows Insider Program while it is off.", 1, RiskLevel.Low, true) { Category = Tracking },
+        new("DoNotShowFeedbackNotifications", "Questions about Windows", "Stops Windows asking what you think of it.", "The questions interrupt.", "Fewer notifications.", 1, RiskLevel.Low, true) { Category = Tracking },
+        new("EnableActivityFeed", "Activity history", "Stops Windows keeping a list of the apps and files you open and sharing it with your other devices.", "Few people use the list.", "Apps can no longer add to it or sync it.", 0, RiskLevel.Low, true) { Category = Tracking },
+        new("EnableDynamicContentInWSB", "Pictures and news in search", "Removes the changing pictures and links from Windows search.", "They are loaded from the internet.", "A calmer search window.", 0, RiskLevel.Low, true) { Category = Tracking },
+        new("ConnectedSearchUseWeb", "Web results in search", "Stops Windows search sending what you type to the web.", "Searches for your own files go to Bing as well.", "Search shows only what is on the PC.", 0, RiskLevel.Low, false, true) { Category = Tracking },
+        new("AllowInputPersonalization", "Online speech recognition", "Stops Windows sending your voice to Microsoft to turn it into text.", "Dictation uses Microsoft's servers.", "Dictation with Windows key + H stops working.", 0, RiskLevel.Moderate, false) { Category = Tracking },
+        new("PersonalizationReportingEnabled", "Personal adverts from Edge", "Stops Microsoft using what you do in Edge to personalise adverts, search and news.", "It includes your browsing history and favourites.", "Less about you reaches Microsoft. Edge then says it is managed by an organization.", 0, RiskLevel.Low, false) { Category = Tracking },
+        new("DiagnosticData", "Optional diagnostic data from Edge", "Edge then sends only the diagnostic data it needs to stay secure and up to date.", "The optional part includes the websites you visit.", "Less about you reaches Microsoft. Edge then says it is managed by an organization.", 1, RiskLevel.Low, false) { Category = Tracking },
+        new("ShowRecommendationsEnabled", "Tips in Edge", "Stops Edge showing messages about its own features.", "They interrupt.", "Fewer pop-ups. Edge then says it is managed by an organization.", 0, RiskLevel.Low, false) { Category = Tracking },
     ];
 
     /// <summary>Home, Pro, Enterprise and so on, from the documented EditionID value.</summary>
@@ -93,13 +114,13 @@ public sealed class FindingScanner(StartupApps startup, StoreApps store, IAppLog
         foreach (var t in PolicyTexts)
         {
             // Microsoft documents these as working on Enterprise and Education only; offering them elsewhere would be a button that does nothing.
-            if (t.EnterpriseOnly && !ent) continue;
+            if (t.EnterpriseOnly && !ent || Environment.OSVersion.Version.Build < t.Build) continue;
             var p = SafetyPolicy.Policies.Single(x => x.Name == t.Name);
             var op = new RegistryValueOp(p.Root, p.Key, p.Name, RegData.Dword(t.Value));
             if (RegistryValues.Read(p.Root, p.Key, p.Name).Same(op.New)) continue;
             list.Add(new Finding
             {
-                Id = "policy:" + t.Name, Category = Suggestions, Name = "Turn off: " + t.Title, Description = t.Description, Status = "On", Why = t.Why,
+                Id = "policy:" + t.Name, Category = t.Category, Name = "Turn off: " + t.Title, Description = t.Description, Status = "On", Why = t.Why,
                 Benefit = t.Benefit + (home ? " Microsoft documents this setting for Windows Pro and above, so Windows Home may ignore it." : ""),
                 Risk = t.Risk, Recommended = t.Recommended && !home, Op = op, DocsUrl = p.DocsUrl,
             });

@@ -173,7 +173,7 @@ if ($Part -eq 'update') {
     Import-Certificate "$keys\cert.pem" -CertStoreLocation Cert:\LocalMachine\Root | Out-Null
     Add-Content "$env:WINDIR\System32\drivers\etc\hosts" "`n127.0.0.1 github.com`n127.0.0.1 api.github.com`n127.0.0.1 release-assets.githubusercontent.com`n127.0.0.1 objects.githubusercontent.com"
     Clear-DnsClientCache
-    $own = Start-Process python -ArgumentList "`"$PSScriptRoot\own-release.py`"", "`"$(Resolve-Path newer/SleekHub.exe)`"", '99.0.0', "`"$keys`"" -PassThru -WindowStyle Hidden -RedirectStandardOutput "$keys\log.txt" -RedirectStandardError "$keys\error.txt"; Start-Sleep 12
+    $own = Start-Process python -ArgumentList "`"$PSScriptRoot\own-release.py`"", "`"$(Resolve-Path newer/SleekHub.exe)`"", '99.0.0', "`"$keys`"" -PassThru -WindowStyle Hidden -RedirectStandardOutput "$keys\log.txt" -RedirectStandardError "$keys\error.txt"; for ($i = 0; $i -lt 60 -and -not (Get-NetTCPConnection -LocalPort 443 -State Listen -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }; Start-Sleep 1
     foreach ($h in 'github.com', 'api.github.com', 'release-assets.githubusercontent.com') { if ("$((Resolve-DnsName $h -Type A).IPAddress)" -ne '127.0.0.1') { throw "$h is still the real one, so nothing is tried." } }
     if ((Invoke-RestMethod 'https://api.github.com/releases/latest').tag_name -ne 'v99.0.0') { Get-Content "$keys\error.txt"; throw 'The release page of this machine does not answer.' }
     $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
