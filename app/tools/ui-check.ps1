@@ -390,7 +390,7 @@ Tool 'World time machine' 2500; Shot 'world-time-empty'; Click 'Back up now' 500
 "SAVES $((Get-ChildItem "$mc\saves" -Name) -join ' | ')"; if (@(Get-ChildItem "$mc\saves" -Directory).Count -lt 2) { $failed += 'the old world did not come back' }
 Tool 'Shared modpack' 2000; Shot 'shared-pack'; Click 'Choose where to keep the list' 500; File 'C:\check\pack.json'; Shot 'shared-pack-on'; if (-not (Test-Path 'C:\check\pack.json*')) { $failed += 'shared list' } else { "SHARED LIST $((Get-Item 'C:\check\pack.json*').Length)" }
 # Themes from the website
-Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'By time of day' 1500; Shot 'theme-clock'; Click 'Dark' 1000; Click 'More themes' 6000; Shot 'theme-shop'
+Click 'Settings' 1500; Click 'General' 800; Click 'Make it yours' 2500; Click 'By time of day' 1500; Shot 'theme-clock'; Click 'Dark' 1000; Click 'More themes' 6000; Shot 'theme-shop'
 $use = $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.AndCondition((New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'Northern lights')), (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Button)))))
 if ($use) { $use.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 6; Shot 'theme-shop-used'; Click 'Home' 2000; Shot 'home-lights' } else { $failed += 'themes from the website' }
 # A new PC: everything into one file, and back again here
