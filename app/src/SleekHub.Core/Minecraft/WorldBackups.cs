@@ -71,7 +71,7 @@ public sealed class WorldBackups(string root, IAppLog log, Func<bool>? keepOlder
         var l = new List<WorldDue>();
         foreach (var w in PrismService.ReadWorlds(gameDir, ct))
         {
-            if (openedIn is not null && (w.Version is null || w.Version.Equals(openedIn, StringComparison.OrdinalIgnoreCase))) continue;
+            if (openedIn is not null && !Converts(w.Version, openedIn)) continue;
             var dir = Path.Combine(gameDir, "saves", w.FolderName);
             try
             {
@@ -82,6 +82,10 @@ public sealed class WorldBackups(string root, IAppLog log, Func<bool>? keepOlder
         }
         return l;
     }
+
+    /// <summary>Minecraft writes its version into a world since 1.9. A world without one is older than that, so every later version converts it.</summary>
+    public static bool Converts(string? savedBy, string openedIn) =>
+        savedBy is not null ? !savedBy.Equals(openedIn, StringComparison.OrdinalIgnoreCase) : !(openedIn.StartsWith("1.", StringComparison.Ordinal) && int.TryParse(openedIn.Split('.', '-', ' ')[1], out var n) && n < 9);
 
     /// <summary>When the world was last opened or saved. Minecraft writes session.lock the moment it opens a world.</summary>
     public static DateTime Touched(string world) => new[] { "level.dat", "session.lock" }.Max(n => { var f = new FileInfo(Path.Combine(world, n)); return f.Exists ? f.LastWriteTimeUtc : DateTime.MinValue; });

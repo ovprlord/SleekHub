@@ -131,7 +131,7 @@ public sealed partial class WishViewModel : PageViewModel
             var (best, close) = (hits.Where(h => h.Full).Take(20).ToList(), hits.Where(h => !h.Full).ToList());
             (Best, Close) = ([.. best.Select(Row)], [.. close.Take(Math.Max(6, 16 - best.Count)).Select(Row)]);
             CloseTitle = best.Count == 0 ? "Nothing has all of it. These come close" : "These have a part of it";
-            Searched = "Searched for: " + string.Join(", ", queries.Select(q => q.Text).Distinct());
+            Searched = "Searched for: " + string.Join(", ", queries.Select(q => q.Text).Where(q => q.Length > 0).Distinct());
             Left = wish.Unknown.Count > 0 && wish.Wanted.Count > 0 ? $"Not in SleekHub's word list, so searched for as it is: {string.Join(", ", wish.Unknown)}" : null;
             Message = hits.Count > 0 ? null : problems.Count > 0 ? string.Join(" ", problems) : $"Nothing was found for {p.Target.Loader} {p.Target.MinecraftVersion}. Try other words, or fewer.";
         }

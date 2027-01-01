@@ -55,7 +55,7 @@ public sealed class WorldGuard(AppServices s)
                 if (Version(r.Game) is not { } v || s.Minecraft.Resolve(r.Game) is not { } t) continue;
                 var done = new List<WorldDue>();
                 foreach (var w in s.Worlds.Due(t.GameDir, v, ct)) if (s.Worlds.CreateUnopened(w, r.StartUtc, ct) is not null) done.Add(w);
-                if (done.Count == 1) tell($"{done[0].Name} was backed up", $"Minecraft {done[0].Version} saved it last, and {r.Game.Title} now runs {v}.");
+                if (done.Count == 1) tell($"{done[0].Name} was backed up", done[0].Version is { } old ? $"Minecraft {old} saved it last, and {r.Game.Title} now runs {v}." : $"{r.Game.Title} now runs Minecraft {v}, and another version saved it last.");
                 else if (done.Count > 1) tell($"{done.Count} worlds were backed up", $"{r.Game.Title} now runs Minecraft {v}, and another version saved them last.");
             }
             catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException) { s.Log.Error("World backup at the start", e); }

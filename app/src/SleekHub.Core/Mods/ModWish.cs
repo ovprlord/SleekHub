@@ -9,6 +9,8 @@ namespace SleekHub.Core.Mods;
 public sealed record WishIdea(WishKind Kind, IReadOnlyList<string> Words, IReadOnlyList<string> Also, string? Subject)
 {
     public IReadOnlyList<string> All { get; } = [.. Words.Concat(Also).Distinct()];
+    /// <summary>Stays the same when another of its words goes first.</summary>
+    public string Name { get; } = Words[0];
 }
 public enum WishKind { Feeling, Topic, Complaint }
 
@@ -44,7 +46,8 @@ public sealed class ModWish
     {
         var s = Plain(text);
         var (wanted, unwanted, unknown) = (new List<WishIdea>(), new List<WishIdea>(), new List<string>());
-        void Add(List<WishIdea> to, WishIdea i) { if (!wanted.Contains(i) && !unwanted.Contains(i)) to.Add(i); }
+        // Two words can mean the same idea, and it may be there with its words in another order.
+        void Add(List<WishIdea> to, WishIdea i) { if (!wanted.Concat(unwanted).Any(x => x.Also == i.Also)) to.Add(i); }
         var not = 0;
         foreach (var word in Split(s))
         {
@@ -63,12 +66,15 @@ public sealed class ModWish
             if (Negations.Contains(word)) { not = 2; continue; }
             if (Fillers.Contains(word) || word.Length < 2) continue;
             var idea = Find(word);
-            if (idea is not null) Add(not > 0 && idea.Kind != WishKind.Complaint ? unwanted : wanted, idea);
+            if (idea is not null) Add(not > 0 && idea.Kind != WishKind.Complaint ? unwanted : wanted, First(idea, word));
             else if (not == 0 && word.Length > 2 && !unknown.Contains(word)) unknown.Add(word);
             not = Math.Max(0, not - 1);
         }
         return new ModWish(text.Trim(), [.. wanted.Take(5)], unwanted, [.. unknown.Take(4)]);
     }
+
+    /// <summary>Who types an English word of the idea means just that one most of all.</summary>
+    private static WishIdea First(WishIdea i, string word) => i.Kind == WishKind.Topic && i.All.FirstOrDefault(w => w.Length > 2 && (w == word || word == w + "s")) is { } own && own != i.Words[0] ? i with { Words = [own, .. i.Words.Where(w => w != own)] } : i;
 
     private static WishIdea? Find(string word)
     {
@@ -84,10 +90,13 @@ public sealed class ModWish
         void Add(string q, string? subject = null)
         {
             var c = kind == ContentKind.Mod && subject is not null ? ModCategories.For(kind).FirstOrDefault(x => x.Modrinth == subject) : null;
-            if (!l.Any(x => x.Text == q && x.Category == c)) l.Add(new WishQuery(q, c));
+            // The sites find "caves" with "cave" as well.
+            if (!l.Any(x => x.Text.TrimEnd('s') == q.TrimEnd('s') && x.Category == c)) l.Add(new WishQuery(q, c));
         }
         var topics = Wanted.Where(w => w.Kind == WishKind.Topic).ToList();
         var others = Wanted.Where(w => w.Kind != WishKind.Topic).ToList();
+        // Against lag the best known mods are the best answer, and a search without words lists those.
+        foreach (var c in others.Where(o => o.Kind == WishKind.Complaint)) if (kind == ContentKind.Mod && c.Subject is not null) Add("", c.Subject);
         if (_away)
         {
             foreach (var w in Wanted) { Add("no " + w.Words[0]); Add("disable " + w.Words[0]); Add("remove " + w.Words[0]); }
@@ -124,28 +133,36 @@ public sealed class ModWish
                 seen[key] = seen.TryGetValue(key, out var s) ? (s.Project, Math.Min(4, s.Place + place)) : (l[i], place);
             }
         var hits = new List<WishHit>();
+        var parts = new Dictionary<ModProject, int>();
+        // With a single idea most of what is found fits, and then it matters more what others chose.
+        var known = _away ? 0.9 : Wanted.Count + Unknown.Count == 1 ? 2.5 : 1.2;
         foreach (var (p, place) in seen.Values)
         {
             var (title, about) = (Split(Plain(p.Title)), Split(Plain(p.Summary)));
             if (Unwanted.Any(u => Said(u.All, title) is not null || Said(u.Words, about) is not null)) continue;
-            var (score, had, mentions) = (place, 0, new List<string>());
+            var (score, had, mentions, n, part) = (place, 0, new List<string>(), 0, 0);
             foreach (var w in Wanted.Select(w => w.All).Concat(Unknown.Select(u => (IReadOnlyList<string>)[u])))
             {
+                n++;
                 var (t, a) = (Said(w, title), Said(w, about));
                 if ((t ?? a) is not { } word) continue;
                 had++;
+                part |= 1 << n;
                 score += (t is null ? 0 : 5) + (a is null ? 0 : 3);
                 if (!mentions.Contains(word)) mentions.Add(word);
             }
             if (had == 0) continue;
             if (_away && !title.Concat(about).Any(x => x is "no" or "without" or "anti" or "never" or "stop" or "stops" || x.StartsWith("disabl", StringComparison.Ordinal) || x.StartsWith("remov", StringComparison.Ordinal) || x.StartsWith("prevent", StringComparison.Ordinal))) continue;
             var full = had == Wanted.Count + Unknown.Count;
-            score += had * 6 + Math.Log10(p.Downloads + 1) * 0.9;
+            score += had * 6 + Math.Log10(p.Downloads + 1) * known;
             if (title.Any(x => x is "api" or "lib" or "library")) score -= 8; // what other mods are made with, and nothing to play with
             hits.Add(new WishHit(p, mentions, full, score));
+            parts[p] = part;
         }
         // The same mod is often on both sites. The first one stays.
-        return [.. hits.OrderByDescending(h => h.Full).ThenByDescending(h => h.Score).DistinctBy(h => Plain(h.Project.Title))];
+        var all = hits.OrderByDescending(h => h.Score).DistinctBy(h => Plain(h.Project.Title)).ToList();
+        // Of those with only a part, each part gets its turn. Otherwise well known cave mods would push out every horror mod.
+        return [.. all.Where(h => h.Full), .. all.Where(h => !h.Full).GroupBy(h => parts[h.Project]).SelectMany(g => g.Select((h, i) => (h, i))).OrderBy(x => x.i).ThenByDescending(x => x.h.Score).Select(x => x.h)];
     }
 
     /// <returns>The word as it stands in the text, or null.</returns>

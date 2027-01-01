@@ -47,7 +47,7 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Safer modpack updates | Updates are tried on a copy of the modpack. Yours changes only once you have seen the copy work |
 | Soundboard | Your own sounds on keys that work in any game, through a virtual audio cable if you have one |
 | Why won't it start? | Looks for missing files, packages and settings when a game does not open |
-| Minecraft, looked after | Modpack health in one look, a tuner that tries settings and counts the FPS, mod updates that can be undone one by one, a World time machine that shows and brings back older days of a world, and one modpack shared with friends who are asked about each change |
+| Minecraft, looked after | Modpack health in one look, a mod finder that takes plain words such as “scarier caves”, a tuner that tries settings and counts the FPS, mod updates that can be undone one by one, worlds that are backed up by themselves before mods or the Minecraft version change, a World time machine that shows and brings back older days of a world, and one modpack shared with friends who are asked about each change |
 | Sessions and sound | One button opens a game with your voice chat and music. A volume for each program that is remembered |
 | Measuring | Counts the frames per second of a game for one minute, so two tests show whether a change helped |
 | Planning | How long your unfinished games will take, which big games you no longer play, and your month against a friend's by swapping a small file |
@@ -93,7 +93,8 @@ SleekHub runs without administrator rights. When a confirmed change needs them, 
 - **Instances from the CurseForge and Modrinth apps** open the app, not the instance.
 - **Playtime charts** use sessions SleekHub saw itself. Launchers share a total, not which days it came from.
 - **Save backups** suggest folders by the game's name; you confirm the right one. Games that only save online cannot be backed up.
-- **World backups** need the game closed. Restoring adds a new world and never replaces one.
+- **World backups** need the game closed. Restoring adds a new world and never replaces one. The copy before a newer Minecraft version opens a world is certain when the game is started from SleekHub. Started elsewhere, SleekHub copies it while the game is at its menu, which a very large world may not have time for. Changes made in Prism Launcher itself are not seen beforehand.
+- **Find mods by feeling** matches words with a list on your PC and with the short descriptions on the mod sites. It cannot know how a mod plays.
 - **Free games** use addresses the shops' own sites use, not official interfaces, so they can stop working. Steam does not say when a free offer ends.
 - **Controllers** other than Xbox ones are read the way they report themselves to Windows. This was built from their documentation and has not been tried on every model. Vibration works on Xbox controllers and on PlayStation ones with a cable. The Switch 2 Pro controller is not supported yet. VR controllers need SteamVR running, and the triggers do nothing.
 - **Big picture mode** is a window on your PC like the rest of SleekHub. It does not appear inside a VR headset by itself; SteamVR's desktop view shows it.

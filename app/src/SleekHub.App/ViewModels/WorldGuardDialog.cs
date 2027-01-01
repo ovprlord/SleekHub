@@ -12,11 +12,14 @@ public sealed partial class WorldGuardDialog(WorldGuard guard, IReadOnlyList<Wor
     /// <summary>From here on it takes long and fills the drive, so the user is asked first.</summary>
     private const long Large = 3L << 30;
     private readonly CancellationTokenSource _stop = new();
+    private long _since;
+    /// <summary>The second half of a double click on “Back up” must not stop the backup it has just started.</summary>
+    private bool Early => Step == "Working" && Environment.TickCount64 - _since < 700;
 
     public override string Title => Step switch { "Ask" => "Back up your worlds first?", "Failed" => "Not every world was backed up", _ => "Backing up your worlds first" };
     public string Why => why;
     public string Size { get; } = $"{Format.Count(due.Count, "world")}, {Format.Bytes(due.Sum(w => w.SizeBytes))}. The next time only worlds you played since are copied.";
-    public string OnlyText => $"Only {due[0].Name}";
+    public override double Width => 640;
     public bool Several => due.Count > 1;
     /// <summary>Ask, Working, Failed</summary>
     [ObservableProperty, NotifyPropertyChangedFor(nameof(Title))] public partial string Step { get; private set; } = due.Sum(w => w.SizeBytes) > Large ? "Ask" : "Working";
@@ -34,7 +37,7 @@ public sealed partial class WorldGuardDialog(WorldGuard guard, IReadOnlyList<Wor
 
     private async Task RunAsync(IReadOnlyList<WorldDue> l)
     {
-        Step = "Working";
+        (Step, _since) = ("Working", Environment.TickCount64);
         try
         {
             var bad = await guard.BackUpAsync(l, new Progress<(WorldDue World, int Number, string Text)>(p =>
@@ -50,6 +53,6 @@ public sealed partial class WorldGuardDialog(WorldGuard guard, IReadOnlyList<Wor
     }
     [RelayCommand] private Task All() => RunAsync(due);
     [RelayCommand] private Task Only() => RunAsync([due[0]]);
-    [RelayCommand] private void Skip() => Finish(true);
-    [RelayCommand] private void GiveUp() => Finish(false);
+    [RelayCommand] private void Skip() { if (!Early) Finish(true); }
+    [RelayCommand] private void GiveUp() { if (!Early) Finish(false); }
 }

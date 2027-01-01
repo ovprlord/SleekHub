@@ -14250,9 +14250,6 @@ Tous les mondes n'ont pas été sauvegardés
 The next time only worlds you played since are copied.
 La prochaine fois, seuls les mondes joués depuis seront copiés.
 
-Only {0}
-Seulement {0}
-
 World {0} of {1}
 Monde {0} sur {1}
 
@@ -14297,4 +14294,10 @@ Avant que les mods ou la version de Minecraft changent.
 
 Mods
 Mods
+
+Only the last played
+Seulement le dernier joué
+
+{0} now runs Minecraft {1}, and another version saved it last.
+{0} utilise maintenant Minecraft {1}, et une autre version l'a enregistré en dernier.
 

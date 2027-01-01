@@ -14250,9 +14250,6 @@ Non tutti i mondi hanno un backup
 The next time only worlds you played since are copied.
 La prossima volta vengono copiati solo i mondi giocati nel frattempo.
 
-Only {0}
-Solo {0}
-
 World {0} of {1}
 Mondo {0} di {1}
 
@@ -14297,4 +14294,10 @@ Prima che cambino le mod o la versione di Minecraft.
 
 Mods
 Mod
+
+Only the last played
+Solo l'ultimo giocato
+
+{0} now runs Minecraft {1}, and another version saved it last.
+Ora {0} usa Minecraft {1}, e un'altra versione lo ha salvato per ultima.
 

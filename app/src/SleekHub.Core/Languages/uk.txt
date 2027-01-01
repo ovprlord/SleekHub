@@ -14250,9 +14250,6 @@ Not every world was backed up
 The next time only worlds you played since are copied.
 Наступного разу скопіюються лише світи, у які ви грали після цього.
 
-Only {0}
-Лише {0}
-
 World {0} of {1}
 Світ {0} з {1}
 
@@ -14297,4 +14294,10 @@ Before mods or the Minecraft version change.
 
 Mods
 Моди
+
+Only the last played
+Лише останній
+
+{0} now runs Minecraft {1}, and another version saved it last.
+{0} тепер запускає Minecraft {1}, а востаннє його зберігала інша версія.
 

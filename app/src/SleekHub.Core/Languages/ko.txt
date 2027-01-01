@@ -14250,9 +14250,6 @@ Not every world was backed up
 The next time only worlds you played since are copied.
 다음부터는 그 이후 플레이한 월드만 복사합니다.
 
-Only {0}
-{0}만
-
 World {0} of {1}
 월드 {0} / {1}
 
@@ -14297,4 +14294,10 @@ Before mods or the Minecraft version change.
 
 Mods
 모드
+
+Only the last played
+최근 플레이한 것만
+
+{0} now runs Minecraft {1}, and another version saved it last.
+{0}은(는) 이제 Minecraft {1}(으)로 실행되며, 마지막으로 저장한 것은 다른 버전입니다.
 

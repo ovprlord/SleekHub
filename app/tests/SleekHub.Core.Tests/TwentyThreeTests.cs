@@ -68,7 +68,7 @@ public sealed class TwentyThreeTests : IDisposable
 
     // ---------- wishes ----------
     private static ModProject P(string id, string title, string about, long downloads = 100_000) => new(ModSource.Modrinth, id, id, title, about, null, null, downloads, null, "https://modrinth.com/mod/" + id);
-    private static string Ideas(string wish) => string.Join("+", ModWish.Parse(wish).Wanted.Select(w => w.Words[0]).Order());
+    private static string Ideas(string wish) => string.Join("+", ModWish.Parse(wish).Wanted.Select(w => w.Name).Order());
 
     [Theory]
     [InlineData("scarier caves", "cave+horror")]
@@ -210,10 +210,30 @@ public sealed class TwentyThreeTests : IDisposable
         Assert.Equal(["lib", "dweller", "cave"], l.Select(h => h.Project.Id).OrderBy(i => i == "lib" ? 0 : 1).ThenBy(i => l.Select(h => h.Project.Id).ToList().IndexOf(i)));
         var d = l.First(h => h.Project.Id == "dweller");
         Assert.True(d.Full);
-        Assert.Equal(["cave", "terrifying"], d.Mentions.Order());
+        Assert.Equal(["cave", "dweller"], d.Mentions.Order());
         Assert.False(l.Last().Full);
         Assert.Equal("cave", l.Last().Project.Id);
     }
+
+    [Fact]
+    public void Parts_of_a_wish_take_turns_and_the_typed_word_is_searched_first()
+    {
+        var l = ModWish.Parse("scarier caves").Rank([[P("a", "Better Caves", "New caves", 9_000_000), P("b", "More Caves", "Even more caves", 8_000_000), P("c", "Horror Nights", "Scary", 900)]]);
+        Assert.Equal(["a", "c", "b"], l.Select(h => h.Project.Id));
+        Assert.Equal("beautiful water", ModWish.Parse("prettier water without sharks").Queries(ContentKind.Mod)[0].Text);
+        Assert.Equal("rivers", ModWish.Parse("rivers").Queries(ContentKind.Mod)[0].Text);
+        var lag = ModWish.Parse("less lag");
+        Assert.Equal(("", "optimization"), (lag.Queries(ContentKind.Mod)[0].Text, lag.Queries(ContentKind.Mod)[0].Category!.Modrinth));
+        Assert.Equal(["s", "f"], lag.Rank([[P("f", "FPS Boost", "More performance", 265_000), P("s", "Sodium", "The fastest rendering optimization mod", 90_000_000)]]).Select(h => h.Project.Id));
+    }
+
+    [Theory]
+    [InlineData("1.20.1", "1.21.1", true)]
+    [InlineData("1.21.1", "1.21.1", false)]
+    [InlineData(null, "1.21.1", true)]
+    [InlineData(null, "1.8.9", false)]
+    [InlineData(null, "26.1", true)]
+    public void Only_another_version_converts_a_world(string? saved, string opens, bool converts) => Assert.Equal(converts, WorldBackups.Converts(saved, opens));
 
     [Fact]
     public void Wanting_something_gone_looks_for_mods_that_take_it_away()

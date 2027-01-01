@@ -189,7 +189,10 @@ if ($Part -eq 'update') {
     $own = Start-Process python -ArgumentList "`"$PSScriptRoot\own-release.py`"", "`"$(Resolve-Path newer/SleekHub.exe)`"", '99.0.0', "`"$keys`"" -PassThru -WindowStyle Hidden -RedirectStandardOutput "$keys\log.txt" -RedirectStandardError "$keys\error.txt"; for ($i = 0; $i -lt 60 -and -not (Get-NetTCPConnection -LocalPort 443 -State Listen -ErrorAction SilentlyContinue); $i++) { Start-Sleep 1 }; Start-Sleep 1
     foreach ($h in 'github.com', 'api.github.com', 'release-assets.githubusercontent.com') { if ("$((Resolve-DnsName $h -Type A).IPAddress)" -ne '127.0.0.1') { throw "$h is still the real one, so nothing is tried." } }
     if ((Invoke-RestMethod 'https://api.github.com/releases/latest').tag_name -ne 'v99.0.0') { Get-Content "$keys\error.txt"; throw 'The release page of this machine does not answer.' }
-    $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
+    # Started again: the check at the start may have found the real release and still hold its connection open.
+    $path = $proc.MainModule.FileName; Stop-Process -Id $proc.Id; $proc.WaitForExit(); $proc = Start-Process $path -ArgumentList '--data', $data, '--untranslated' -PassThru
+    for ($i = 0; $i -lt 150 -and -not $proc.HasExited -and $proc.MainWindowHandle -eq 0; $i++) { Start-Sleep -Milliseconds 200; $proc.Refresh() }; Start-Sleep 6; $proc.Refresh(); $win = $auto::FromHandle($proc.MainWindowHandle)
+    $was = (Get-Item $path).VersionInfo.ProductVersion
     Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; 
     Click 'Update' 1500 -Last; if ($proc.HasExited) { 'The update was quicker than this picture' } else { Shot 'update-loading' }
     if (-not $proc.WaitForExit(120000)) { Shot 'update-stuck'; $failed += 'the old version did not close'; Stop-Process -Id $proc.Id } else { "OLD CLOSED with code $($proc.ExitCode)" }
@@ -483,7 +486,7 @@ Tool 'World time machine' 3000; Shot 'world-time-before'
 Set-Content "$env:APPDATA\PrismLauncher\instances\Sample\mmc-pack.json" '{"components":[{"uid":"net.minecraft","version":"1.21.4"},{"uid":"net.fabricmc.fabric-loader","version":"0.16.9"}],"formatVersion":1}'
 Click 'Game Library' 1500; Click 'Fabric Sample' 2500; Click 'Play' 6000; "COPIES after playing an unchanged world $(Copies)"; if ((Copies) -ne 1) { $failed += 'an unchanged world was copied again' }
 Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process -Force; Start-Sleep 5
-(Get-Item "$mc\saves\Hilltop\level.dat").LastWriteTime = (Get-Date).AddSeconds(5); Click 'Play' 8000; Shot 'world-newer'; "COPIES before a newer version $(Copies)"; if ((Copies) -ne 2) { $failed += 'the world was not copied before a newer version' }
+(Get-Item "$mc\saves\Hilltop\level.dat").LastWriteTime = (Get-Date).AddSeconds(5); Click 'Play' 8000; $n = Copies; Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process -Force; (New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 1; Shot 'world-newer'; "COPIES before a newer version $(Copies)"; if ((Copies) -ne 2) { $failed += 'the world was not copied before a newer version' }
 }
 if ($Part -in 'all', 'clips') {
 # A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.
