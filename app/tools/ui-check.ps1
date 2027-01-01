@@ -8,7 +8,18 @@ using System; using System.Runtime.InteropServices;
 public static class Mouse { [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y); [DllImport("user32.dll")] public static extern void mouse_event(uint f, int x, int y, uint d, nint e); [DllImport("user32.dll")] public static extern bool SetProcessDPIAware(); }
 '@
 [void][Mouse]::SetProcessDPIAware()
-if (-not $Small) { try { Set-DisplayResolution -Width 1920 -Height 1080 -Force | Out-Null; Start-Sleep 3 } catch { "Resolution unchanged: $_" } }
+if ($env:CI) {
+    # A new Windows account is first asked about its privacy settings, on top of everything else. Only on GitHub's own throw-away machines.
+    Get-Process CloudExperienceHost*, WWAHost, UserOOBEBroker, WebExperienceHost* -ErrorAction SilentlyContinue | ForEach-Object { "CLOSING Windows' first questions: $($_.Name)"; Stop-Process -Id $_.Id -Force -ErrorAction SilentlyContinue }
+}
+if (-not $Small) {
+    if (Get-Command Set-DisplayResolution -ErrorAction SilentlyContinue) { try { Set-DisplayResolution -Width 1920 -Height 1080 -Force | Out-Null; Start-Sleep 3 } catch { "Resolution unchanged: $_" } }
+    else {
+        Add-Type 'using System; using System.Runtime.InteropServices; public static class Screen0 { [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern int ChangeDisplaySettingsW(byte[] mode, int flags); public static int Set(int w, int h) { var m = new byte[220]; BitConverter.GetBytes((ushort)220).CopyTo(m, 68); BitConverter.GetBytes(0x180000).CopyTo(m, 72); BitConverter.GetBytes(w).CopyTo(m, 172); BitConverter.GetBytes(h).CopyTo(m, 176); return ChangeDisplaySettingsW(m, 0); } }'
+        foreach ($s in (1920, 1080), (1600, 900), (1280, 1024), (1280, 720)) { if ([Screen0]::Set($s[0], $s[1]) -eq 0) { break } }
+        Start-Sleep 3
+    }
+}
 "SCREEN $([Windows.Forms.Screen]::PrimaryScreen.Bounds)"
 New-Item -ItemType Directory -Force $Out | Out-Null
 
@@ -412,7 +423,7 @@ if ($Part -in 'all', 'clips') {
 # A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.
 New-Item -ItemType Directory -Force 'C:\Dash' | Out-Null
 $code = 'using System; using System.Drawing; using System.Windows.Forms; public class G : Form { int x; public G() { Text = "Dash"; FormBorderStyle = FormBorderStyle.None; StartPosition = FormStartPosition.Manual; Location = new Point(60, 40); ClientSize = new Size(1280, 720); DoubleBuffered = true; var t = new Timer(); t.Interval = 16; t.Tick += delegate { x = (x + 9) % 1280; Invalidate(); }; t.Start(); } protected override void OnPaint(PaintEventArgs e) { e.Graphics.Clear(Color.FromArgb(28, 60, 74)); e.Graphics.FillRectangle(Brushes.DarkSlateGray, 0, 520, 1280, 200); e.Graphics.FillEllipse(Brushes.Orange, x, 420, 100, 100); } [STAThread] static void Main() { Application.Run(new G()); } }'
-Set-Content C:\check-dash.cs $code; & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /out:C:\Dash\dash.exe C:\check-dash.cs
+Set-Content C:\check-dash.cs $code; & (Get-Item "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe", "$env:WINDIR\Microsoft.NET\FrameworkArm64\v4.0.30319\csc.exe" -ErrorAction SilentlyContinue)[0].FullName /nologo /target:winexe /out:C:\Dash\dash.exe C:\check-dash.cs
 Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
 $boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Dash\dash.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Dash'); Start-Sleep 1; Click 'Add game' 2000 -Last
 # Started from big picture mode, the way somebody on a sofa does it. SleekHub has to stay alive under it and be there again afterwards.
@@ -463,7 +474,15 @@ $new = Start-Process (Resolve-Path $Exe) -ArgumentList '--updated', $old.Id, '--
 $early = $new.MainWindowHandle -ne 0; Start-Sleep 9; $new.Refresh()
 if ($early -or $new.MainWindowHandle -eq 0) { $failed += 'opening after an update' } else { 'WAITED for the old copy' }
 Stop-Process -Id $new.Id
-if ($env:CI) {
+$head = [IO.File]::OpenRead((Resolve-Path $Exe)); $bytes = New-Object byte[] 4096; [void]$head.Read($bytes, 0, 4096); $head.Close()
+if ([BitConverter]::ToUInt16($bytes, [BitConverter]::ToInt32($bytes, 60) + 4) -eq 0x14c) {
+    # The 32-bit SleekHub says that it is the wrong one on 64-bit Windows, and touches nothing.
+    $one = Start-Process (Resolve-Path $Exe) -PassThru; Start-Sleep 8; $one.Refresh()
+    $box = [Windows.Automation.AutomationElement]::FromHandle($one.MainWindowHandle).FindAll([Windows.Automation.TreeScope]::Descendants, [Windows.Automation.Condition]::TrueCondition) | ForEach-Object { $_.Current.Name }
+    if ($box -match '32-bit Windows' -and -not (Test-Path "$env:LOCALAPPDATA\SleekHub\sleekhub.db")) { '32-BIT says no ok' } else { $failed += '32-bit on 64-bit Windows' }
+    Stop-Process -Id $one.Id
+}
+elseif ($env:CI) {
     # Without --data: the real single-instance path, and a game started from the taskbar list.
     $one = Start-Process (Resolve-Path $Exe) -PassThru; Start-Sleep 12
     $two = Start-Process (Resolve-Path $Exe) -ArgumentList '--play', '999999' -PassThru

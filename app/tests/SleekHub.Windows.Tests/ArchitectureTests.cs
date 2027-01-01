@@ -4,6 +4,9 @@ using SleekHub.Platform;
 using Xunit;
 using Xunit.Abstractions;
 
+// These tests change and measure the same PC, so they take turns.
+[assembly: CollectionBehavior(DisableTestParallelization = true)]
+
 namespace SleekHub.Windows.Tests;
 
 /// <summary>Parts that read Windows' own structures, which are laid out differently on 32-bit Windows.</summary>
