@@ -47,7 +47,7 @@ public sealed partial class ModSafetyViewModel(ShellViewModel shell) : PageViewM
             var (bad, look, mods, known) = (Items.Count(i => i.Bad), Items.Count(i => i.Icon == "triangle-alert"), packs.Sum(p => p.Report.Checked), packs.Sum(p => p.Report.Known));
             Fine = bad + look == 0 && Problem is null && mods > 0;
             Verdict = packs.Count == 0 ? "No Minecraft installation with a mod loader was found on this PC." : mods == 0 ? "No mods are turned on" : bad > 0 ? bad == 1 ? "One mod should be turned off until you know more" : $"{bad} mods should be turned off until you know more" : look > 0 ? "Nothing bad, but a few mods are worth a look" : Problem is not null ? "The check did not finish" : "Nothing suspicious was found";
-            Detail = mods == 0 ? null : Problem is not null ? $"{Format.Count(mods, "mod")} in {Format.Count(packs.Count, "modpack")} looked at, but not every site answered. Try again later." : $"{Format.Count(mods, "mod")} in {Format.Count(packs.Count, "modpack")} checked. {known} are exactly what Modrinth or CurseForge offers today.";
+            Detail = mods == 0 ? null : Problem is not null ? $"{Format.Count(mods, "mod")} in {Format.Count(packs.Count, "modpack")} looked at, but not every site answered. Try again later." : $"{Format.Count(mods, "mod")} in {Format.Count(packs.Count, "modpack")} checked. {(known == 1 ? "One is" : $"{known} are")} exactly what Modrinth or CurseForge offers today.";
         }
         catch (OperationCanceledException) { }
         catch (Exception e) when (e is ModException or InvalidDataException or Microsoft.Data.Sqlite.SqliteException || SafeIo.IsExpected(e)) { S.Log.Error("Mod safety", e); (Verdict, Detail) = ("The check did not finish", e.Message); }
