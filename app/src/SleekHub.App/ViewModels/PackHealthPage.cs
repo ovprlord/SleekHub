@@ -144,7 +144,7 @@ public sealed partial class PackHealthViewModel(ShellViewModel shell, Game? firs
         var plan = await S.Mods.PlanMissingAsync(p.Target, inv.Known, [.. mods.Select(m => m.Name)], S.Settings.Current.AllowBetaMods, default, ids);
         Busy = null;
         if (plan.Steps.Count == 0) { S.Toasts.Show("Nothing could be added by itself", plan.Problems.Count > 0 ? string.Join(" ", plan.Problems) : "What is missing was not found by name. Search for it under Get mods.", ToastKind.Error); return; }
-        if (!await S.Dialogs.ShowAsync(new InstallPlanDialog(plan, p.Target.Name, "Needed by a mod you have"))) return;
+        if (!await S.Dialogs.ShowAsync(new InstallPlanDialog(plan, p.Target.Name, "Needed by a mod you have")) || !await Shell.Actions.WorldsFirstAsync(p.Target.GameDir)) return;
         var files = await S.Mods.InstallAsync(plan, p.Target, new Progress<string>(t => { if (_fixing) Busy = t; }), default);
         S.Toasts.Show($"{Format.Count(files.Count, "mod")} added", null, ToastKind.Success);
     });

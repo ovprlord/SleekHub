@@ -36,6 +36,7 @@ public sealed class AppServices : IAsyncDisposable
     public MinecraftTargets Minecraft { get; }
     public ModManager Mods { get; }
     public WorldBackups Worlds { get; }
+    public WorldGuard WorldGuard { get; }
     public GameSaves Saves { get; }
     public SaveAtlas SaveAtlas { get; }
     public SaveCloud SaveCloud { get; }
@@ -140,6 +141,7 @@ public sealed class AppServices : IAsyncDisposable
         Mods = new ModManager([new ModrinthSource(Http), new CurseForgeSource(Http, () => CurseForgeKey)], Http, Path.Combine(DataDir, "mod-backups"), Log);
         ModSets = new ModSets(Database);
         Worlds = new WorldBackups(Path.Combine(DataDir, "world-backups"), Log, () => Settings.Current.KeepOlderWorlds);
+        WorldGuard = new WorldGuard(this);
         Saves = new GameSaves(Database, Paths, Path.Combine(DataDir, "save-backups"), Log, SaveAtlas = new SaveAtlas(Http, Paths, Path.Combine(DataDir, "save-folders.tsv"), Log));
         SaveCloud = new SaveCloud(() => Settings.Current.SaveCopyFolder, Environment.MachineName, Log);
         Steam = new SteamScanner(reg, Paths);

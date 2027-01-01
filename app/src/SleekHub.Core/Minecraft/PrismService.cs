@@ -218,12 +218,7 @@ public sealed partial class PrismService(IRegistryReader reg, KnownPaths paths, 
 
     public static PrismInstanceDetails ReadGameDir(string game, CancellationToken ct = default)
     {
-        var worlds = new List<MinecraftWorld>();
-        foreach (var w in SafeIo.Dirs(Path.Combine(game, "saves")))
-        {
-            ct.ThrowIfCancellationRequested();
-            if (ReadWorld(w) is { } world) worlds.Add(world);
-        }
+        var worlds = ReadWorlds(game, ct);
         var mods = new List<MinecraftMod>();
         foreach (var f in SafeIo.Files(Path.Combine(game, "mods")))
         {
@@ -235,12 +230,24 @@ public sealed partial class PrismService(IRegistryReader reg, KnownPaths paths, 
         }
         var log = Path.Combine(game, "logs", "latest.log");
         return new PrismInstanceDetails(
-            [.. worlds.OrderByDescending(w => w.LastPlayedUtc ?? DateTime.MinValue)],
+            worlds,
             ReadServers(Path.Combine(game, "servers.dat")),
             [.. mods.OrderBy(m => m.Name, StringComparer.CurrentCultureIgnoreCase)],
             CountPacks(Path.Combine(game, "resourcepacks")), CountPacks(Path.Combine(game, "shaderpacks")),
             Screenshots(game), File.Exists(log) ? log : null,
             [.. SafeIo.Files(Path.Combine(game, "crash-reports"), "*.txt").OrderByDescending(f => f, StringComparer.Ordinal)]);
+    }
+
+    /// <summary>The last played first.</summary>
+    public static IReadOnlyList<MinecraftWorld> ReadWorlds(string game, CancellationToken ct = default)
+    {
+        var worlds = new List<MinecraftWorld>();
+        foreach (var w in SafeIo.Dirs(Path.Combine(game, "saves")))
+        {
+            ct.ThrowIfCancellationRequested();
+            if (ReadWorld(w) is { } world) worlds.Add(world);
+        }
+        return [.. worlds.OrderByDescending(w => w.LastPlayedUtc ?? DateTime.MinValue)];
     }
 
     /// <summary>Newest first. Minecraft names screenshots by timestamp, so name order is date order.</summary>

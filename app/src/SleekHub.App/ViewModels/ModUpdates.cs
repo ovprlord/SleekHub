@@ -123,7 +123,7 @@ public sealed partial class ModUpdatesViewModel(ShellViewModel shell) : PageView
         if (free.Count == 0) return;
         var n = free.Sum(x => x.Updates.Count);
         if (!await S.Dialogs.ConfirmAsync(n == 1 ? "Update 1 mod?" : $"Update {n} mods?", "The current files are kept, so each installation can go back from its Mods tab.", "Update",
-            items: [.. free.SelectMany(x => x.Updates.Select(u => $"{x.Name}: {u.Title} {u.Current.VersionName} to {u.New.VersionName}{(u.New.Channel == ReleaseChannel.Release ? "" : $" ({u.New.Channel})")}"))])) return;
+            items: [.. free.SelectMany(x => x.Updates.Select(u => $"{x.Name}: {u.Title} {u.Current.VersionName} to {u.New.VersionName}{(u.New.Channel == ReleaseChannel.Release ? "" : $" ({u.New.Channel})")}"))]) || !await Shell.Actions.WorldsFirstAsync(free.Select(x => x.Target.GameDir))) return;
         var ct = (_cts = new CancellationTokenSource()).Token;
         (Busy, _updating) = (true, true);
         var (done, bad) = (0, new List<string>());

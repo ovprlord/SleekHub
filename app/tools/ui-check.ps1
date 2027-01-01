@@ -1,6 +1,6 @@
 # Opens SleekHub with a separate data folder, clicks through it, saves a picture of each page and reports start-up time, memory and idle CPU.
 # Adds a sample Prism Launcher instance when Prism is not installed. Meant for CI. With -Log, small pictures are also written to the log as base64.
-param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips', 'tuner', 'photos')][string]$Part = 'all')
+param([string]$Exe, [string]$Out = 'shots', [switch]$Log = $true, [switch]$Small, [ValidateSet('all', 'pages', 'tools', 'new', 'update', 'languages', 'more', 'plans', 'clips', 'tuner', 'wish', 'photos')][string]$Part = 'all')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes, System.Drawing, System.Windows.Forms
 Add-Type @'
@@ -466,6 +466,24 @@ if (@(Get-Content "$mc\logs\tried.txt").Count -ne 2) { $failed += 'the tuner did
 if ((Get-Content "$mc\options.txt" -Raw).Trim() -ne $before.Trim()) { $failed += 'the tuner left settings behind'; Get-Content "$mc\options.txt" } else { 'TUNER old settings are back' }
 Click 'Use these' 3000; Shot 'tuner-used'; $now = Get-Content "$mc\options.txt" -Raw; if ($now -match 'entityShadows:false' -and $now -match 'enableVsync:true' -and $now -match 'maxFps:120') { 'TUNER the best settings are used' } else { $failed += 'use these'; $now }
 Click 'Put back' 3000; if ((Get-Content "$mc\options.txt" -Raw).Trim() -ne $before.Trim()) { $failed += 'put back after the tuner' } else { 'TUNER put back' }
+}
+if ($Part -in 'all', 'wish') {
+# Mods from a wish in plain words, and the world is copied before the first one goes in.
+$mc = "$env:APPDATA\PrismLauncher\instances\Sample\minecraft"; $wb = "$data\world-backups"
+function Copies { @(Get-ChildItem $wb -Recurse -Filter '*-before.zip' -ErrorAction SilentlyContinue).Count }
+Tool 'Find mods by feeling' 4000; Shot 'wish'; Click 'scarier caves' 9000; Shot 'wish-found'; Down; Shot 'wish-found-below'
+$box = $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'What do you want?')))
+foreach ($w in 'cozier villages', 'gruseligere Höhlen', 'no creepers', 'prettier water without sharks', 'backrooms', 'less lag') { Tool 'Find mods by feeling' 2500; $box = $win.FindFirst($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, 'What do you want?'))); $box.GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue($w); Click 'Find mods' 7000 -Last; Shot "wish-$($w -replace '[^a-z]', '-')" }
+$was = @(Get-ChildItem "$mc\mods").Count
+Click 'Install' 9000; Shot 'wish-install'; $b = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Button))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.Name -match '^Install( \d+ files)?$' } | Select-Object -Last 1
+if ($b) { $b.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invoke(); Start-Sleep 12 }; Shot 'wish-installed'
+"WISH mods $was, now $(@(Get-ChildItem "$mc\mods").Count), copies $(Copies)"; if (@(Get-ChildItem "$mc\mods").Count -le $was) { $failed += 'the mod from the wish was not added' }; if ((Copies) -ne 1) { $failed += 'the world was not copied before the mod' }
+# The same world again: nothing changed in it, so there is no second copy. Then another Minecraft version is about to open it.
+Tool 'World time machine' 3000; Shot 'world-time-before'
+Set-Content "$env:APPDATA\PrismLauncher\instances\Sample\mmc-pack.json" '{"components":[{"uid":"net.minecraft","version":"1.21.4"},{"uid":"net.fabricmc.fabric-loader","version":"0.16.9"}],"formatVersion":1}'
+Click 'Game Library' 1500; Click 'Fabric Sample' 2500; Click 'Play' 6000; "COPIES after playing an unchanged world $(Copies)"; if ((Copies) -ne 1) { $failed += 'an unchanged world was copied again' }
+Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process -Force; Start-Sleep 5
+(Get-Item "$mc\saves\Hilltop\level.dat").LastWriteTime = (Get-Date).AddSeconds(5); Click 'Play' 8000; Shot 'world-newer'; "COPIES before a newer version $(Copies)"; if ((Copies) -ne 2) { $failed += 'the world was not copied before a newer version' }
 }
 if ($Part -in 'all', 'clips') {
 # A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.

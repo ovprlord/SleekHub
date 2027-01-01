@@ -5,7 +5,9 @@ using System.Text;
 
 namespace SleekHub.Core.Minecraft;
 
-public sealed record WorldBackup(string Path, string WorldFolder, DateTime CreatedUtc, long SizeBytes, bool Automatic);
+public sealed record WorldBackup(string Path, string WorldFolder, DateTime CreatedUtc, long SizeBytes, bool Automatic, bool BeforeChange = false);
+/// <param name="Version">The Minecraft version that saved it last.</param>
+public sealed record WorldDue(string GameDir, string Folder, string Name, string? Version, long SizeBytes);
 
 /// <summary>
 /// Zip copies of Minecraft worlds. Restoring always makes a new world next to the old one, so nothing is ever overwritten.
@@ -15,6 +17,8 @@ public sealed record WorldBackup(string Path, string WorldFolder, DateTime Creat
 public sealed class WorldBackups(string root, IAppLog log, Func<bool>? keepOlder = null)
 {
     public const int KeepAutomatic = 5;
+    /// <summary>Backups from before a change are counted apart, so that a few evenings of playing do not push them out.</summary>
+    public const int KeepBefore = 3;
     private const string Stamp = "yyyyMMdd-HHmmss";
 
     private string FolderFor(string gameDir, string world)
@@ -33,14 +37,15 @@ public sealed class WorldBackups(string root, IAppLog log, Func<bool>? keepOlder
         foreach (var f in SafeIo.Files(FolderFor(gameDir, world), "*.zip"))
         {
             var n = Path.GetFileNameWithoutExtension(f);
-            var auto = n.EndsWith("-auto", StringComparison.Ordinal);
+            var before = n.EndsWith("-before", StringComparison.Ordinal);
+            var auto = before || n.EndsWith("-auto", StringComparison.Ordinal);
             if (n.Length < Stamp.Length || !DateTime.TryParseExact(n[..Stamp.Length], Stamp, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal, out var at)) continue;
-            try { l.Add(new WorldBackup(f, world, at, new FileInfo(f).Length, auto)); } catch (Exception e) when (SafeIo.IsExpected(e)) { }
+            try { l.Add(new WorldBackup(f, world, at, new FileInfo(f).Length, auto, before)); } catch (Exception e) when (SafeIo.IsExpected(e)) { }
         }
         return [.. l.OrderByDescending(b => b.CreatedUtc)];
     }
 
-    public WorldBackup Create(string gameDir, string world, bool automatic, IProgress<string>? progress = null, CancellationToken ct = default)
+    public WorldBackup Create(string gameDir, string world, bool automatic, IProgress<string>? progress = null, CancellationToken ct = default, bool before = false)
     {
         var source = Path.Combine(gameDir, "saves", CheckName(world));
         if (!File.Exists(Path.Combine(source, "level.dat"))) throw new IOException("This folder has no level.dat, so it is not a complete world.");
@@ -51,12 +56,52 @@ public sealed class WorldBackups(string root, IAppLog log, Func<bool>? keepOlder
         // Names are times, and the newest backup must also have the newest name, even for two in the same second.
         var now = DateTime.UtcNow;
         if (List(gameDir, world).FirstOrDefault() is { } newest && newest.CreatedUtc.AddSeconds(1) > now) now = newest.CreatedUtc.AddSeconds(1);
-        var name = Path.Combine(dir, now.ToString(Stamp, CultureInfo.InvariantCulture) + (automatic ? "-auto" : "") + ".zip");
+        var name = Path.Combine(dir, now.ToString(Stamp, CultureInfo.InvariantCulture) + (before ? "-before" : automatic ? "-auto" : "") + ".zip");
         var total = FolderZip.Pack(source, files, name, [".mca"], progress, ct); // region files are compressed already
         log.Info($"Backed up world {world} ({Format.Bytes(total)})");
-        if (automatic) foreach (var old in Surplus([.. List(gameDir, world).Where(b => b.Automatic)], keepOlder?.Invoke() == true)) TryDelete(old.Path);
-        return new WorldBackup(name, world, now, new FileInfo(name).Length, automatic);
+        if (before) foreach (var old in List(gameDir, world).Where(b => b.BeforeChange).Skip(KeepBefore)) TryDelete(old.Path);
+        else if (automatic) foreach (var old in Surplus([.. List(gameDir, world).Where(b => b is { Automatic: true, BeforeChange: false })], keepOlder?.Invoke() == true)) TryDelete(old.Path);
+        return new WorldBackup(name, world, now, new FileInfo(name).Length, automatic || before, before);
     }
+
+    /// <summary>Worlds that were played after their newest backup, or have none. The last played comes first.</summary>
+    /// <param name="openedIn">Only worlds that another Minecraft version saved last, which this one would convert.</param>
+    public IReadOnlyList<WorldDue> Due(string gameDir, string? openedIn = null, CancellationToken ct = default)
+    {
+        var l = new List<WorldDue>();
+        foreach (var w in PrismService.ReadWorlds(gameDir, ct))
+        {
+            if (openedIn is not null && (w.Version is null || w.Version.Equals(openedIn, StringComparison.OrdinalIgnoreCase))) continue;
+            var dir = Path.Combine(gameDir, "saves", w.FolderName);
+            try
+            {
+                if (List(gameDir, w.FolderName).FirstOrDefault() is { } b && b.CreatedUtc.AddSeconds(1) >= Touched(dir)) continue;
+                l.Add(new WorldDue(gameDir, w.FolderName, w.Name, w.Version, FolderZip.Files(dir).Sum(f => f.Length)));
+            }
+            catch (Exception e) when (SafeIo.IsExpected(e)) { log.Error("Looking at the world " + w.FolderName, e); }
+        }
+        return l;
+    }
+
+    /// <summary>When the world was last opened or saved. Minecraft writes session.lock the moment it opens a world.</summary>
+    public static DateTime Touched(string world) => new[] { "level.dat", "session.lock" }.Max(n => { var f = new FileInfo(Path.Combine(world, n)); return f.Exists ? f.LastWriteTimeUtc : DateTime.MinValue; });
+
+    /// <summary>Copies a world while Minecraft is at its menu. If the world is opened meanwhile the copy may be half old and half new, so it is thrown away.</summary>
+    /// <returns>Null when the world was opened first.</returns>
+    public WorldBackup? CreateUnopened(WorldDue w, DateTime gameStartUtc, CancellationToken ct)
+    {
+        var dir = Path.Combine(w.GameDir, "saves", CheckName(w.Folder));
+        if (Touched(dir) >= gameStartUtc) return null;
+        using var stop = CancellationTokenSource.CreateLinkedTokenSource(ct);
+        WorldBackup b;
+        try { b = Create(w.GameDir, w.Folder, true, new Watch(() => { if (Touched(dir) >= gameStartUtc) stop.Cancel(); }), stop.Token, before: true); }
+        catch (OperationCanceledException) when (!ct.IsCancellationRequested) { return null; }
+        catch (Exception e) when (SafeIo.IsExpected(e) && Touched(dir) >= gameStartUtc) { return null; }
+        if (Touched(dir) < gameStartUtc) return b;
+        TryDelete(b.Path);
+        return null;
+    }
+    private sealed class Watch(Action look) : IProgress<string> { public void Report(string value) => look(); }
 
     /// <returns>The folder name of the new world.</returns>
     public string Restore(WorldBackup b, string gameDir, CancellationToken ct = default)

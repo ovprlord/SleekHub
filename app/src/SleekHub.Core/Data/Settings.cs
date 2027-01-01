@@ -99,6 +99,8 @@ public sealed class AppSettings
     public string? CurseForgeKeyProtected { get; set; }
     public bool AllowBetaMods { get; set; }
     public bool BackUpWorldsAfterPlaying { get; set; }
+    /// <summary>Before mods are added, updated or removed, and before a newer Minecraft version opens a world.</summary>
+    public bool BackUpWorldsBeforeChanges { get; set; } = true;
     /// <summary>Besides the last five automatic backups of a world, one for each of the last seven days and one for each of the last eight weeks.</summary>
     public bool KeepOlderWorlds { get; set; }
     /// <summary>Off until the user turns it on: finds the save folder of every game that is played and backs it up afterwards.</summary>

@@ -14,6 +14,24 @@ public sealed class GameActions(ShellViewModel shell)
     private AppServices S => shell.S;
     private (long Id, long At) _last;
 
+    public const string ModsChange = "Changed mods can damage a world. This way you can go back to how it is now.";
+    /// <summary>Copies the worlds in these folders before something changes that could break them.</summary>
+    /// <param name="openedIn">Only worlds that another version saved last.</param>
+    /// <returns>False when the user gave up, and nothing may be changed.</returns>
+    public async Task<bool> WorldsFirstAsync(IEnumerable<string> gameDirs, string why = ModsChange, string? openedIn = null)
+    {
+        var due = await Task.Run(() => S.WorldGuard.Due(gameDirs, openedIn));
+        if (due.Count == 0) return true;
+        var d = new WorldGuardDialog(S.WorldGuard, due, why);
+        d.Start();
+        // A small world is done before a window could be read.
+        if (d.Step == "Working") await Task.WhenAny(d.Result, Task.Delay(400));
+        var go = d.Result.IsCompleted ? await d.Result : await S.Dialogs.ShowAsync(d);
+        if (d.Made > 0) S.Toasts.Show($"{Format.Count(d.Made, "world")} backed up first", "If something breaks, World time machine brings it back.", ToastKind.Success, "Show", () => shell.Open(new WorldTimeViewModel(shell)));
+        return go;
+    }
+    public Task<bool> WorldsFirstAsync(string gameDir) => WorldsFirstAsync([gameDir]);
+
     public void Open(Game g) => shell.Open(new GameDetailViewModel(shell, g));
 
     /// <returns>Whether the launcher was asked to start it.</returns>
@@ -25,6 +43,8 @@ public sealed class GameActions(ShellViewModel shell)
         if (!g.Installed) { S.Toasts.Show($"{g.Title} is not installed", $"{PlatformInfo.Name(g.Platform)} no longer lists it. Install it there and it will be ready to play again.", ToastKind.Error); return false; }
         var profile = S.Games.Profile(g.Id);
         if (profile.CheckBackgroundApps && !await S.Dialogs.ShowAsync(new BackgroundAppsDialog(S, g.Title))) { _last = default; return false; }
+        if (await Task.Run(() => S.WorldGuard.Version(g) is { } v && S.Minecraft.Resolve(g) is { } t ? (v, t.GameDir) : default) is (var version and not null, var dir)
+            && !await WorldsFirstAsync([dir], $"Another Minecraft version saved them last. Minecraft {version} converts a world when it opens it, and a newer one cannot go back.", version)) { _last = default; return false; }
         try
         {
             await Task.Run(() => S.Library.Launch(g, variant));

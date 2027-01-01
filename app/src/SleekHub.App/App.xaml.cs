@@ -155,6 +155,7 @@ public partial class App : Application
         WatchSharedPacks();
         WatchMods();
         lib.RunningChanged += () => _ = Task.Run(_s.PackSettings.Look);
+        lib.RunningChanged += () => _ = Task.Run(async () => { try { await _s.WorldGuard.LookAsync(Notify, _stop.Token); } catch (OperationCanceledException) { } });
         lib.SessionEnded += (g, t) => _ = KeepSettingsAsync(g);
         lib.Changed += () => { if (_s.Settings.Current.Look is { Picture: "Game" } or { GameColors: true }) Dispatcher.InvokeAsync(Paint, DispatcherPriority.Background); };
         lib.BreakDue += (g, t) => Notify("Time for a short break?", $"You have been playing {g.Title} for {Format.Playtime(t)}.");

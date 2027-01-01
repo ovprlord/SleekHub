@@ -19,7 +19,7 @@ public sealed partial class TimePoint(WorldBackup? backup) : ObservableObject
 {
     public WorldBackup? Backup => backup;
     public string When => backup is null ? "Now" : $"{backup.CreatedUtc.ToLocalTime():dddd d MMMM, HH:mm}";
-    public string Details => backup is null ? "Your world as it is" : string.Join("  ·  ", Format.Ago(backup.CreatedUtc), Format.Bytes(backup.SizeBytes), backup.Automatic ? "Made by itself" : "Made by you");
+    public string Details => backup is null ? "Your world as it is" : string.Join("  ·  ", Format.Ago(backup.CreatedUtc), Format.Bytes(backup.SizeBytes), backup.BeforeChange ? "Before a change" : backup.Automatic ? "Made by itself" : "Made by you");
     [ObservableProperty] public partial string? Built { get; set; }
 }
 
@@ -40,6 +40,7 @@ public sealed partial class WorldTimeViewModel(ShellViewModel shell) : PageViewM
     [ObservableProperty, NotifyPropertyChangedFor(nameof(Ready))] public partial string? Busy { get; private set; }
     public bool Ready => Busy is null;
     public bool Automatic { get => S.Settings.Current.BackUpWorldsAfterPlaying; set { S.Settings.Update(s => s.BackUpWorldsAfterPlaying = value); OnPropertyChanged(); } }
+    public bool Before { get => S.Settings.Current.BackUpWorldsBeforeChanges; set { S.Settings.Update(s => s.BackUpWorldsBeforeChanges = value); OnPropertyChanged(); } }
     public bool Older { get => S.Settings.Current.KeepOlderWorlds; set { S.Settings.Update(s => s.KeepOlderWorlds = value); OnPropertyChanged(); } }
 
     private CancellationTokenSource _cts = new();

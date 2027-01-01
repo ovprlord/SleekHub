@@ -81,7 +81,7 @@ public sealed partial class ShotItem(string file, ShellViewModel shell, Action r
 public sealed partial class BackupItem(WorldBackup b, WorldBackupsDialog owner) : ObservableObject
 {
     public string When { get; } = $"{b.CreatedUtc.ToLocalTime():d MMMM yyyy, HH:mm}";
-    public string Details { get; } = $"{Format.Bytes(b.SizeBytes)}  ·  {(b.Automatic ? "Automatic" : "Made by you")}";
+    public string Details { get; } = $"{Format.Bytes(b.SizeBytes)}  ·  {(b.BeforeChange ? "Before a change" : b.Automatic ? "Automatic" : "Made by you")}";
     [RelayCommand] private Task Restore() => owner.RestoreAsync(b);
     [RelayCommand] private void Delete() => owner.Delete(b);
 }
@@ -306,7 +306,7 @@ public sealed partial class MinecraftViewModel : ObservableObject
         ChooseVersion = t.MinecraftVersion is null || g.PlatformId == "java";
         VersionInput = t.MinecraftVersion ?? "";
         LoaderInput = t.Loader is { } l && Loaders.Contains(l) ? l : Loaders[0];
-        Browser = new ModBrowserViewModel(shell, () => Target, () => _mods.Select(m => m.Known).OfType<KnownFile>().ToList(), Blocked, ReloadAsync);
+        Browser = new ModBrowserViewModel(shell, () => Target, () => _mods.Select(m => m.Known).OfType<KnownFile>().ToList(), Blocked, ReloadAsync, () => _game);
         Logs = new LogsViewModel(shell, t.GameDir);
         _ = ReloadAsync();
     }
@@ -352,7 +352,7 @@ public sealed partial class MinecraftViewModel : ObservableObject
             var plan = await S.Mods.PlanMissingAsync(Target, [.. _mods.Select(m => m.Known).OfType<KnownFile>()], [.. _mods.Select(m => m.Name)], S.Settings.Current.AllowBetaMods, _cts.Token, _missing);
             Busy = null;
             if (plan.Steps.Count == 0) { S.Toasts.Show("Nothing could be added by itself", plan.Problems.Count > 0 ? string.Join(" ", plan.Problems) : "What is missing was not found by name. Find problems shows the names, with a search for each.", ToastKind.Error); return; }
-            if (!await S.Dialogs.ShowAsync(new InstallPlanDialog(plan, Target.Name, "Needed by a mod you have"))) return;
+            if (!await S.Dialogs.ShowAsync(new InstallPlanDialog(plan, Target.Name, "Needed by a mod you have")) || !await _shell.Actions.WorldsFirstAsync(Target.GameDir)) return;
             var files = await S.Mods.InstallAsync(plan, Target, new Progress<string>(p => Busy = p), _cts.Token);
             S.Toasts.Show($"{Format.Count(files.Count, "mod")} added", null, ToastKind.Success);
         }
@@ -567,7 +567,7 @@ public sealed partial class MinecraftViewModel : ObservableObject
         if (Blocked() || items.Count == 0) return;
         var ups = items.Select(i => i.Update).OfType<ModUpdate>().ToList();
         if (!await S.Dialogs.ConfirmAsync(ups.Count == 1 ? $"Update {items[0].Name}?" : $"Update {ups.Count} mods?", "The current files are kept, so you can go back if something breaks.", "Update",
-            items: [.. ups.Select(u => $"{u.Title}: {u.Current.VersionName} to {u.New.VersionName}{(u.New.Channel == ReleaseChannel.Release ? "" : $" ({u.New.Channel})")}")])) return;
+            items: [.. ups.Select(u => $"{u.Title}: {u.Current.VersionName} to {u.New.VersionName}{(u.New.Channel == ReleaseChannel.Release ? "" : $" ({u.New.Channel})")}")]) || !await _shell.Actions.WorldsFirstAsync(Target.GameDir) || Blocked()) return;
         try
         {
             var r = await S.Mods.UpdateAsync(ups, Target, new Progress<string>(p => Busy = p), _cts.Token);
@@ -584,7 +584,7 @@ public sealed partial class MinecraftViewModel : ObservableObject
     private async Task RollBack()
     {
         if (LastBatch is not { } b || Blocked()) return;
-        if (!await S.Dialogs.ConfirmAsync("Go back to the previous versions?", $"This puts back the files replaced {Format.Ago(b.AtUtc)}.", "Go back", items: [.. b.Files.Select(f => Path.GetFileName(f.OriginalPath))])) return;
+        if (!await S.Dialogs.ConfirmAsync("Go back to the previous versions?", $"This puts back the files replaced {Format.Ago(b.AtUtc)}.", "Go back", items: [.. b.Files.Select(f => Path.GetFileName(f.OriginalPath))]) || !await _shell.Actions.WorldsFirstAsync(Target.GameDir) || Blocked()) return;
         var bad = await Task.Run(() => S.Mods.RollBack(b));
         S.Toasts.Show(bad.Count == 0 ? "Previous versions are back" : "Some files could not be put back", bad.Count == 0 ? null : string.Join(" ", bad), bad.Count == 0 ? ToastKind.Success : ToastKind.Error);
         foreach (var m in _mods) { m.Update = null; m.Known = null; }
@@ -626,7 +626,7 @@ public sealed partial class MinecraftViewModel : ObservableObject
 
     public async Task RemoveModAsync(ModItem m)
     {
-        if (Blocked() || !await S.Dialogs.ConfirmAsync($"Remove {m.Name}?", $"{m.FileName} goes to the Recycle Bin.", "Remove")) return;
+        if (Blocked() || !await S.Dialogs.ConfirmAsync($"Remove {m.Name}?", $"{m.FileName} goes to the Recycle Bin.", "Remove") || !await _shell.Actions.WorldsFirstAsync(Target.GameDir) || Blocked()) return;
         _shell.Actions.Try(() =>
         {
             Shell.MoveToRecycleBin(m.Mod.FilePath);
@@ -669,6 +669,8 @@ public sealed partial class ModResult(ModProject p, ContentKind kind, bool insta
     [ObservableProperty, NotifyPropertyChangedFor(nameof(Verb), nameof(CanInstall))] public partial bool Installed { get; set; } = installed;
     [ObservableProperty, NotifyPropertyChangedFor(nameof(CanInstall))] public partial bool Working { get; set; }
     public bool CanInstall => !Installed && !Working;
+    /// <summary>What speaks for it, where that is known.</summary>
+    public string? Why { get; set; }
     [RelayCommand] private Task Install() => install(this);
     [RelayCommand] private void OpenPage() => page(p.PageUrl);
     private static string Short(long n) => n >= 1_000_000 ? $"{n / 1e6:0.#}M" : n >= 1000 ? $"{n / 1e3:0.#}K" : n.ToString();
@@ -682,6 +684,9 @@ public sealed partial class ModBrowserViewModel : ObservableObject
     private readonly Func<IReadOnlyList<KnownFile>> _installed;
     private readonly Func<bool> _blocked;
     private readonly Func<Task> _done;
+    private readonly Func<Game>? _game;
+    /// <summary>Only the page of one installation has the button; the finder itself does not need it.</summary>
+    public bool CanFeel => _game is not null;
     private CancellationTokenSource? _cts;
     private bool _started;
     private AppServices S => _shell.S;
@@ -715,9 +720,9 @@ public sealed partial class ModBrowserViewModel : ObservableObject
     public bool NeedsKey => !S.Mods.Get(ModSource.CurseForge).Available && SourceFilter != "Modrinth";
 
     /// <param name="target">Null to browse modpacks, which Prism Launcher then imports as a new instance.</param>
-    public ModBrowserViewModel(ShellViewModel shell, Func<MinecraftTarget>? target, Func<IReadOnlyList<KnownFile>> installed, Func<bool> blocked, Func<Task> done)
+    public ModBrowserViewModel(ShellViewModel shell, Func<MinecraftTarget>? target, Func<IReadOnlyList<KnownFile>> installed, Func<bool> blocked, Func<Task> done, Func<Game>? game = null)
     {
-        (_shell, _target, _installed, _blocked, _done) = (shell, target, installed, blocked, done);
+        (_shell, _target, _installed, _blocked, _done, _game) = (shell, target, installed, blocked, done, game);
         Kind = target is null ? "Modpack" : target().LoaderId is null ? "ResourcePack" : "Mod";
     }
 
@@ -740,6 +745,7 @@ public sealed partial class ModBrowserViewModel : ObservableObject
         _switching = false;
         if (_started) _ = SearchAsync(false, 0);
     }
+    [RelayCommand] private void ByFeeling() => _shell.Open(new WishViewModel(_shell, _game?.Invoke(), Search.Trim()));
     [RelayCommand] private Task LoadMore() => SearchAsync(true, 0);
     [RelayCommand] private Task Retry() => SearchAsync(false, 0);
     [RelayCommand] private void AddKey() => _shell.Navigate<SettingsViewModel>("Settings", s => s.Tab = "Minecraft");
@@ -797,7 +803,7 @@ public sealed partial class ModBrowserViewModel : ObservableObject
             var kind = r.Kind;
             if (pick is not null && InstalledFile(r.Project) is { } old)
             {
-                if (!await S.Dialogs.ConfirmAsync($"Switch {r.Title} to {pick.VersionName}?", $"You have {old.Current.VersionName}. That file is kept, so you can go back from the Mods tab.", "Switch")) return;
+                if (!await S.Dialogs.ConfirmAsync($"Switch {r.Title} to {pick.VersionName}?", $"You have {old.Current.VersionName}. That file is kept, so you can go back from the Mods tab.", "Switch") || kind == ContentKind.Mod && !await _shell.Actions.WorldsFirstAsync(t.GameDir) || _blocked()) return;
                 var done = await S.Mods.UpdateAsync([new ModUpdate(old.Path, r.Title, old.Current, pick)], t, new Progress<string>(p => Busy = p), default);
                 if (done.Failures.Count > 0) S.Toasts.Show($"{r.Title} was not changed", string.Join(" ", done.Failures), ToastKind.Error);
                 else S.Toasts.Show($"{r.Title} is now {pick.VersionName}", null, ToastKind.Success);
@@ -807,7 +813,7 @@ public sealed partial class ModBrowserViewModel : ObservableObject
             Busy = $"Checking what {r.Title} needs…";
             var plan = await S.Mods.PlanAsync(r.Project, kind, t, _installed(), S.Settings.Current.AllowBetaMods, default, pick);
             Busy = null;
-            if (!await S.Dialogs.ShowAsync(new InstallPlanDialog(plan, t.Name))) return;
+            if (!await S.Dialogs.ShowAsync(new InstallPlanDialog(plan, t.Name)) || kind == ContentKind.Mod && !await _shell.Actions.WorldsFirstAsync(t.GameDir) || _blocked()) return;
             var files = await S.Mods.InstallAsync(plan, t, new Progress<string>(p => Busy = p), default);
             r.Installed = true;
             S.Toasts.Show($"{r.Title} installed", files.Count > 1 ? $"With {files.Count - 1} more it needs." : null, ToastKind.Success);

@@ -94,7 +94,7 @@ public sealed partial class UndoUpdatesViewModel(ShellViewModel shell, Game? onl
         if (ModHunt.Load(S.Database, b.Batch.GameDir) is { End: HuntEnd.None }) { S.Toasts.Show("Finish finding the bad mod first", "Some of your mods are off for now. Answer the question on the Mods tab, or put them all back.", ToastKind.Error); return; }
         var files = b.Files.Where(f => f.Chosen).ToList();
         if (!await S.Dialogs.ConfirmAsync(files.Count == 1 ? $"Put back the old {files[0].Name}?" : $"Put {files.Count} old versions back?", "The new files are replaced by the ones you had before.", "Put back", items: [.. files.Select(f => f.Name == f.Versions ? f.Name : $"{f.Name}: {f.Versions}")],
-            note: "A world you played since then may hold blocks or items that only the new version knows. Back it up first if you care about it. Mods that need the new version can complain at the start.")) return;
+            note: "A world you played since then may hold blocks or items that only the new version knows. Mods that need the new version can complain at the start.") || !await Shell.Actions.WorldsFirstAsync(b.Batch.GameDir)) return;
         Busy = true;
         IReadOnlyList<string> bad;
         try { bad = await Task.Run(() => S.Mods.RollBack(b.Batch, [.. files.Select(f => f.File)])); }

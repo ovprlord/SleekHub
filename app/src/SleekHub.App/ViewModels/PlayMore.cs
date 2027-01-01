@@ -323,6 +323,7 @@ public sealed partial class TryUpdatesDialog(ShellViewModel shell, Game game, Mi
     [ObservableProperty] public partial string? Problem { get; private set; }
     public bool Idle => Busy is null;
     public bool Updated { get; private set; }
+    private bool _without;
     public IReadOnlyList<string> List { get; } = [.. updates.Select(u => $"{u.Title}: {u.Current.VersionName} to {u.New.VersionName}")];
     public string Count => Format.Count(updates.Count, "update");
     private MinecraftTarget CopyTarget => target with { GameDir = _copy!.Value.Dir };
@@ -386,6 +387,13 @@ public sealed partial class TryUpdatesDialog(ShellViewModel shell, Game game, Mi
         (Busy, Problem, _mayStop) = ("Updating your modpack…", null, false);
         try
         {
+            // This is a window already, so the backup shows its progress here and not in one of its own.
+            if (!_without && await Task.Run(() => S.WorldGuard.Due([target.GameDir])) is { Count: > 0 } due)
+            {
+                var bad = await S.WorldGuard.BackUpAsync(due, new Progress<(WorldDue World, int Number, string Text)>(p => { if (Busy is not null) Busy = due.Count > 1 ? $"Backing up your worlds, {p.Number} of {due.Count}" : p.Text; }), CancellationToken.None);
+                if (bad.Count > 0) { _without = true; Problem = $"Nothing was updated, because a world could not be backed up. {string.Join(" ", bad)} Press the button again to update without a backup."; return; }
+                Busy = "Updating your modpack…";
+            }
             var r = await S.Mods.UpdateAsync(updates, target, new Progress<string>(p => { if (Busy is not null) Busy = p; }), CancellationToken.None);
             Updated = r.Updated > 0;
             Problem = r.Failures.Count > 0 ? string.Join(" ", r.Failures) : null;

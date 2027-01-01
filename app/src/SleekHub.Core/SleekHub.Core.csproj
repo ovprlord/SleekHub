@@ -6,6 +6,7 @@
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="Languages/*.txt" LogicalName="Languages.%(Filename).txt" />
+    <EmbeddedResource Include="Mods/Words/wishes.txt" LogicalName="wishes.txt" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.*" />
   </ItemGroup>
 </Project>

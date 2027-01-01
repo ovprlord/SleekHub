@@ -138,7 +138,7 @@ public sealed partial class ModNewsViewModel(ShellViewModel shell) : PageViewMod
     {
         if (Place is not { } p || !CanGo || Running(p)) return;
         var list = Items.Where(i => i.Chosen).Select(i => i.Update).ToList();
-        if (!await S.Dialogs.ConfirmAsync($"Update {Format.Count(list.Count, "mod")}?", "The current files are kept, so you can go back.", "Update", items: [.. list.Select(u => $"{u.Title}: {u.Current.VersionName} to {u.New.VersionName}")]) || Running(p)) return;
+        if (!await S.Dialogs.ConfirmAsync($"Update {Format.Count(list.Count, "mod")}?", "The current files are kept, so you can go back.", "Update", items: [.. list.Select(u => $"{u.Title}: {u.Current.VersionName} to {u.New.VersionName}")]) || !await Shell.Actions.WorldsFirstAsync(p.Target.GameDir) || Running(p)) return;
         (_writing, Busy) = (true, "Updating…");
         try
         {
@@ -154,7 +154,7 @@ public sealed partial class ModNewsViewModel(ShellViewModel shell) : PageViewMod
     private async Task Undo()
     {
         if (Place is not { } p || _batch is not { } b || !Idle || Running(p)) return;
-        if (!await S.Dialogs.ConfirmAsync("Go back to the previous versions?", $"This puts back the files replaced {Format.Ago(b.AtUtc)}.", "Go back", items: [.. b.Files.Select(f => Path.GetFileName(f.OriginalPath))]) || Running(p)) return;
+        if (!await S.Dialogs.ConfirmAsync("Go back to the previous versions?", $"This puts back the files replaced {Format.Ago(b.AtUtc)}.", "Go back", items: [.. b.Files.Select(f => Path.GetFileName(f.OriginalPath))]) || !await Shell.Actions.WorldsFirstAsync(p.Target.GameDir) || Running(p)) return;
         var bad = await Task.Run(() => S.Mods.RollBack(b));
         S.Toasts.Show(bad.Count == 0 ? "Previous versions are back" : "Some files could not be put back", bad.Count == 0 ? null : string.Join("\n", bad), bad.Count == 0 ? ToastKind.Success : ToastKind.Error);
         await CheckAsync();
