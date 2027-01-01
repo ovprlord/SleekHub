@@ -484,9 +484,11 @@ if ($b) { $b.GetCurrentPattern([Windows.Automation.InvokePattern]::Pattern).Invo
 # The same world again: nothing changed in it, so there is no second copy. Then another Minecraft version is about to open it.
 Tool 'World time machine' 3000; Shot 'world-time-before'
 Set-Content "$env:APPDATA\PrismLauncher\instances\Sample\mmc-pack.json" '{"components":[{"uid":"net.minecraft","version":"1.21.4"},{"uid":"net.fabricmc.fabric-loader","version":"0.16.9"}],"formatVersion":1}'
+# A launcher without a window: the console of the usual stand-in stays on top of SleekHub and takes its clicks.
+Set-Content C:\check-quiet.cs 'class Q { static void Main() { System.Threading.Thread.Sleep(3000); } }'; & (Get-Item "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe", "$env:WINDIR\Microsoft.NET\FrameworkArm64\v4.0.30319\csc.exe" -ErrorAction SilentlyContinue)[0].FullName /nologo /target:winexe "/out:$env:LOCALAPPDATA\Programs\PrismLauncher\prismlauncher.exe" C:\check-quiet.cs
 Click 'Game Library' 1500; Click 'Fabric Sample' 2500; Click 'Play' 6000; "COPIES after playing an unchanged world $(Copies)"; if ((Copies) -ne 1) { $failed += 'an unchanged world was copied again' }
-Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process -Force; Start-Sleep 5
-(Get-Item "$mc\saves\Hilltop\level.dat").LastWriteTime = (Get-Date).AddSeconds(5); Click 'Play' 8000; $n = Copies; Get-Process prismlauncher, cmd -ErrorAction SilentlyContinue | Where-Object { $_.Path -like '*PrismLauncher*' } | Stop-Process -Force; (New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 1; Shot 'world-newer'; "COPIES before a newer version $(Copies)"; if ((Copies) -ne 2) { $failed += 'the world was not copied before a newer version' }
+Start-Sleep 3
+(Get-Item "$mc\saves\Hilltop\level.dat").LastWriteTime = (Get-Date).AddSeconds(5); Click 'Play' 2500; Shot 'world-newer'; Start-Sleep 6; "COPIES before a newer version $(Copies)"; if ((Copies) -ne 2) { $failed += 'the world was not copied before a newer version' }
 }
 if ($Part -in 'all', 'clips') {
 # A small game of our own: a window that moves. Then the whole way: it is started, held, saved with the key, and its sounds are chosen in the clip.
