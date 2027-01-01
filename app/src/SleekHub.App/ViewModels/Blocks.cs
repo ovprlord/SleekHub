@@ -319,7 +319,7 @@ public sealed partial class NewServerDialog(AppServices s) : DialogBase
     }
 }
 
-public sealed record BackupRow(string Name, string Details, IRelayCommand Restore, IRelayCommand Delete);
+public sealed record BackupRow(string Name, string Details, bool Automatic, IRelayCommand Restore, IRelayCommand Delete);
 public sealed partial class ServerViewModel : PageViewModel
 {
     public override string Title => Info.Name;
@@ -349,18 +349,33 @@ public sealed partial class ServerViewModel : PageViewModel
     private ServerRun? _run;
     private bool _filling;
 
+    public static IReadOnlyList<KeyValuePair<string, int>> Hours { get; } = [new("Off", 0), new("Every hour", 1), new("Every 2 hours", 2), new("Every 3 hours", 3), new("Every 6 hours", 6), new("Every 12 hours", 12), new("Every day", 24)];
+    public static IReadOnlyList<KeyValuePair<string, int>> Keeps { get; } = [new("Keep 5", 5), new("Keep 10", 10), new("Keep 20", 20), new("Keep 40", 40)];
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(Scheduled))] public partial int Every { get; set; }
+    [ObservableProperty] public partial int Kept { get; set; }
+    public bool Scheduled => Every > 0;
+    partial void OnEveryChanged(int value) => SaveSchedule();
+    partial void OnKeptChanged(int value) => SaveSchedule();
+    private void SaveSchedule()
+    {
+        if (_filling) return;
+        Shell.Actions.Try(() => { Info = (S.Servers.All().FirstOrDefault(x => x.Id == Info.Id) ?? Info) with { BackupHours = Every, BackupsKept = Kept }; S.Servers.Save(Info); }, "The settings were not saved");
+    }
+
     public ServerViewModel(ShellViewModel shell, ServerInfo s) : base(shell) { Section = shell.Page?.Section ?? "Tools"; Info = s; }
 
     public override void Enter()
     {
         S.ServerRuns.Changed += Queue;
+        S.ServerRuns.Copied += OnCopied;
         Fill();
         Attach();
         Refresh();
         LoadBackups();
         _ = Task.Run(ServerStore.LanAddress).ContinueWith(t => OnUi(() => { _lan = t.Result; ShowAddress(); }), TaskScheduler.Default);
     }
-    public override void Leave() { S.ServerRuns.Changed -= Queue; Detach(); }
+    public override void Leave() { S.ServerRuns.Changed -= Queue; S.ServerRuns.Copied -= OnCopied; Detach(); }
+    private void OnCopied(string id) { if (id == Info.Id) OnUi(LoadBackups); }
     public override void Rest() => Leave();
     public override void Wake() => Enter();
     private string? _lan;
@@ -370,6 +385,7 @@ public sealed partial class ServerViewModel : PageViewModel
     {
         _filling = true;
         Memory = Info.MemoryMb;
+        (Every, Kept) = (Info.BackupHours, Info.BackupsKept);
         Port = S.Servers.Port(Info).ToString();
         MaxPlayers = S.Servers.Property(Info, "max-players") ?? "20";
         Whitelist = S.Servers.Property(Info, "white-list") == "true";
@@ -472,7 +488,7 @@ public sealed partial class ServerViewModel : PageViewModel
     }
 
     // ---------- backups ----------
-    private void LoadBackups() => Backups = [.. S.Servers.Backups(Info).Select(f => new BackupRow($"{f.CreationTime:d MMMM yyyy, HH:mm}", Format.Bytes(f.Length), new AsyncRelayCommand(() => RestoreAsync(f)), new AsyncRelayCommand(() => DeleteAsync(f))))];
+    private void LoadBackups() => Backups = [.. S.Servers.Backups(Info).Select(f => new BackupRow($"{f.CreationTime:d MMMM yyyy, HH:mm}", Format.Bytes(f.Length), ServerStore.IsAutomatic(f), new AsyncRelayCommand(() => RestoreAsync(f)), new AsyncRelayCommand(() => DeleteAsync(f))))];
     [RelayCommand]
     private async Task BackUp()
     {

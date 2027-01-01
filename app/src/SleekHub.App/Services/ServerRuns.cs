@@ -11,6 +11,9 @@ public sealed class ServerRuns(ServerStore store, Func<IReadOnlyList<JavaHome>> 
 {
     private readonly ConcurrentDictionary<string, ServerRun> _runs = new();
     public event Action? Changed;
+    /// <summary>A world was copied by itself.</summary>
+    public event Action<string>? Copied;
+    public void Saved(string id) => Copied?.Invoke(id);
     public ServerRun? Get(string id) => _runs.GetValueOrDefault(id);
     public IReadOnlyList<ServerRun> Active => [.. _runs.Values.Where(r => r.State != ServerState.Stopped)];
 

@@ -68,6 +68,8 @@ public sealed partial class ShellViewModel : ObservableObject
     [ObservableProperty, NotifyPropertyChangedFor(nameof(Shown), nameof(BigShown))] public partial BigScreenViewModel? Big { get; private set; }
     public BigScreenViewModel? BigShown => Resting ? null : Big;
     [ObservableProperty] public partial bool HasPad { get; set; }
+    [ObservableProperty] public partial Core.Input.PadKind PadKind { get; set; }
+    partial void OnPadKindChanged(Core.Input.PadKind value) => Big?.Hint();
     partial void OnRestingChanged(bool value) => OnPropertyChanged(nameof(BigShown));
     [RelayCommand]
     public void OpenBig()

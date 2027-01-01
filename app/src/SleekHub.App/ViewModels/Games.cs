@@ -16,21 +16,23 @@ public sealed class GameActions(ShellViewModel shell)
 
     public void Open(Game g) => shell.Open(new GameDetailViewModel(shell, g));
 
-    public async Task PlayAsync(Game g, LaunchSpec? variant = null)
+    /// <returns>Whether the launcher was asked to start it.</returns>
+    public async Task<bool> PlayAsync(Game g, LaunchSpec? variant = null)
     {
         // A double-click must not start the game twice.
-        if (_last.Id == g.Id && Environment.TickCount64 - _last.At < 3000) return;
+        if (_last.Id == g.Id && Environment.TickCount64 - _last.At < 3000) return true;
         _last = (g.Id, Environment.TickCount64);
-        if (!g.Installed) { S.Toasts.Show($"{g.Title} is not installed", $"{PlatformInfo.Name(g.Platform)} no longer lists it. Install it there and it will be ready to play again.", ToastKind.Error); return; }
+        if (!g.Installed) { S.Toasts.Show($"{g.Title} is not installed", $"{PlatformInfo.Name(g.Platform)} no longer lists it. Install it there and it will be ready to play again.", ToastKind.Error); return false; }
         var profile = S.Games.Profile(g.Id);
-        if (profile.CheckBackgroundApps && !await S.Dialogs.ShowAsync(new BackgroundAppsDialog(S, g.Title))) { _last = default; return; }
+        if (profile.CheckBackgroundApps && !await S.Dialogs.ShowAsync(new BackgroundAppsDialog(S, g.Title))) { _last = default; return false; }
         try
         {
             await Task.Run(() => S.Library.Launch(g, variant));
-            S.Toasts.Show($"Starting {g.Title}", g.Platform is GamePlatform.Steam or GamePlatform.Epic or GamePlatform.Prism ? $"Through {PlatformInfo.Name(g.Platform)}" : null);
+            if (shell.Big is null) S.Toasts.Show($"Starting {g.Title}", g.Platform is GamePlatform.Steam or GamePlatform.Epic or GamePlatform.Prism ? $"Through {PlatformInfo.Name(g.Platform)}" : null);
             if (profile.MinimizeOnLaunch) { await Task.Delay(900); shell.RequestMinimize(); }
+            return true;
         }
-        catch (LaunchException e) { _last = default; S.Toasts.Show($"{g.Title} did not start", e.Message, ToastKind.Error, "Find out why", () => shell.Open(new StartCheckViewModel(shell, g))); }
+        catch (LaunchException e) { _last = default; S.Toasts.Show($"{g.Title} did not start", e.Message, ToastKind.Error, "Find out why", () => shell.Open(new StartCheckViewModel(shell, g))); return false; }
     }
 
     public void Start(LaunchSpec spec, string name)
@@ -88,15 +90,18 @@ public sealed partial class GameItem : ObservableObject, Controls.IPictured
     private DateTime? _sceneAt = DateTime.MaxValue;
     /// <summary>For behind the name on the Home page: the newest screenshot you took in this game, else a scene from the store, else Steam's wide picture.</summary>
     public string? Backdrop => _shell.S.Looks.Dark ? _scene ?? WideInCard : null;
+    /// <summary>The same where it is always dark.</summary>
+    public string? Scene { get { _ = WideInCard; return _scene ?? _wide; } }
     /// <summary>Looks for a scene, again after every time the game was played.</summary>
-    public async void FindScene()
+    /// <param name="again">The user chose another picture.</param>
+    public async void FindScene(bool again = false)
     {
-        if (_sceneAt == Game.LastPlayedUtc) return;
+        if (!again && _sceneAt == Game.LastPlayedUtc) return;
         _sceneAt = Game.LastPlayedUtc;
         var (g, s) = (Game, _shell.S);
         try
         {
-            var found = await Task.Run(() => ScreenshotLibrary.Find([g], s.Paths, s.Steam.FindSteam(), x => x.Platform is GamePlatform.Prism or GamePlatform.Minecraft ? s.Minecraft.Resolve(x)?.GameDir : null).FirstOrDefault(p => p.Game == g.Title)?.Path)
+            var found = await Task.Run(() => s.Settings.Current.Backdrops.TryGetValue(g.Id, out var own) && File.Exists(own) ? own : Shots(s, g).FirstOrDefault())
                 ?? await s.Artwork.SceneAsync(g, default);
             if (found == _scene || found is null) return;
             _scene = found;
@@ -104,6 +109,8 @@ public sealed partial class GameItem : ObservableObject, Controls.IPictured
         }
         catch (Exception e) when (SafeIo.IsExpected(e)) { s.Log.Error($"Scene for {g.Title}", e); }
     }
+    /// <summary>The user's own screenshots of a game, newest first.</summary>
+    public static List<string> Shots(AppServices s, Game g) => [.. ScreenshotLibrary.Find([g], s.Paths, s.Steam.FindSteam(), x => x.Platform is GamePlatform.Prism or GamePlatform.Minecraft ? s.Minecraft.Resolve(x)?.GameDir : null).Where(p => p.Game == g.Title).Select(p => p.Path)];
     public string Platform => PlatformInfo.Name(Game.Platform);
     /// <summary>The launcher it came from, or for Minecraft its mod loader.</summary>
     public string? Logo => Game.Platform is GamePlatform.Minecraft or GamePlatform.Prism ? Marks.Loader(Game.Subtitle) : Marks.Name(Game.Platform);

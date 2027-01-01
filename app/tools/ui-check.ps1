@@ -154,7 +154,7 @@ if ($Part -eq 'photos') {
     }
     # Off to the side, so nothing looks pointed at.
     function Away { $r = $win.Current.BoundingRectangle; [void][Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + 6)); Start-Sleep 1 }
-    Start-Sleep 25; Away; Shot 'photo-home'; Click 'Game Library' 6000; Away; Shot 'photo-library'; Click 'Hades' 5000; Away; Shot 'photo-game'
+    Start-Sleep 25; Away; Shot 'photo-home'; Click 'Choose the picture' 9000; Shot 'photo-pictures'; Click 'Cancel' 1000 -Last; Click 'Game Launcher' 2000; Click 'Big picture' 9000; Shot 'photo-big'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 7; Shot 'photo-big-game'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 6; Shot 'photo-big-library'; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 2; Click 'Game Library' 6000; Away; Shot 'photo-library'; Click 'Hades' 5000; Away; Shot 'photo-game'
     Click 'Settings' 1500; Click 'Make it yours' 2500; Click 'More themes' 9000; Away; Shot 'photo-shop'
     foreach ($t in 'Northern lights', 'City at dusk', 'Deep water', 'Dunes', 'Paper hills', 'Morning mist', 'Cherry', 'Night ridge') {
         Use $t; $n = $t.ToLower().Replace(' ', '-'); Click 'Home' 3000; Away; Shot "photo-$n-home"; Click 'Game Library' 3000; Away; Shot "photo-$n-library"
@@ -214,7 +214,7 @@ if (Test-Path $pack) { Add-Type -AssemblyName System.IO.Compression.FileSystem; 
 Click 'About Mod Menu' 7000; Shot 'mod-page'; Click 'What changed' 2500; Shot 'mod-changes'; Click 'Back' 2500; Click 'Packs' 1500; Shot 'packs'
 Click 'Worlds and servers' 6000; Shot 'servers'; Click 'Backups' 1000; Click 'Back up now' 3000; Click 'Restore as new world' 3000; Shot 'backups'; Click 'Close' 1000 -Last
 "SAVES $((Get-ChildItem "$env:APPDATA\PrismLauncher\instances\Sample\minecraft\saves" -Name) -join ' | ')"
-Click 'Game Launcher' 1500; Click 'Free games' 7000; Shot 'free-games'; Click 'Back' 1500; Click 'Full screen' 2500; Shot 'full'; [Windows.Forms.SendKeys]::SendWait('{RIGHT}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('{TAB}'); Start-Sleep 1; Shot 'full-next'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 2; Shot 'full-left'
+Click 'Game Launcher' 1500; Click 'Free games' 7000; Shot 'free-games'; Click 'Back' 1500; Click 'Big picture' 700; Shot 'big-opens'; Start-Sleep 4; Shot 'big'; [Windows.Forms.SendKeys]::SendWait('{RIGHT}'); Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 3; Shot 'big-game'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 3; Shot 'big-library'; [Windows.Forms.SendKeys]::SendWait('ee'); Start-Sleep 3; Shot 'big-clips'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1; Shot 'big-menu'; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 2; Shot 'big-left'
 Click 'Game Library' 1500; Click 'Playtime' 1500; Shot 'playtime'; Click 'Game Library' 1500; Click 'Pick for me' 1500; Shot 'pick'; Click 'Cancel' 1000 -Last
 Click 'Game Launcher' 1500; Click 'Mod updates' 9000; Shot 'mod-updates'; Click 'Update everything' 1000; Shot 'mod-updates-ask'; Click 'Update' 9000 -Last; Shot 'mod-updates-done'
 "MODS $((Get-ChildItem "$env:APPDATA\PrismLauncher\instances\Sample\minecraft\mods" -File -Name) -join ' | ')"
@@ -234,6 +234,8 @@ Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Save a backup' 100;
 Click 'Restore' 100; WaitDialog; [Windows.Forms.SendKeys]::SendWait("$bak{ENTER}"); Start-Sleep 3; Shot 'restore-ask'; Click 'Replace' 3000 -Last; Shot 'restored'
 Click 'General' 1000; Click 'Search shortcut' 500; [Windows.Forms.SendKeys]::SendWait('^%j'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('^%j'); Start-Sleep 1; Shot 'shortcut'; [Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep 1
 [Windows.Forms.SendKeys]::SendWait('^k'); Start-Sleep 1; [Windows.Forms.SendKeys]::SendWait('clean'); Start-Sleep 1; Shot 'search'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2; Shot 'search-went'
+Click 'Home' 2000; Click 'Choose the picture' 5000; Shot 'banner-pictures'; Click 'Cancel' 1000 -Last
+Click 'Settings' 1500; Click 'Notifications' 1000; Shot 'quiet-hours'
 Click 'Home' 2000; Click 'Quick Optimize' 12000; Shot 'quick-optimize'
 
 }
@@ -389,15 +391,15 @@ At $at['Settings'] 1200; At $at['Language'] 500; [Windows.Forms.SendKeys]::SendW
 if ($Part -in 'all', 'tools') {
 Tool 'Why is it slow?' 9000; Shot 'slow'
 Tool 'Connection test' 16000; Shot 'connection'
-Tool 'Before and after' 1000; Click 'Measure now' 13000; Click 'Measure now' 13000; Shot 'measure'
+Tool 'Before and after' 1000; Click 'Measure now' 13000; Click 'Measure now' 13000; Shot 'measure'; Down; Shot 'measure-fps'
 Tool 'Wishlist' 1000; Click 'Find a game on Steam' 500; [Windows.Forms.SendKeys]::SendWait('portal{ENTER}'); Start-Sleep 4; Click 'Add' 1500; Shot 'wishlist'
-Tool 'Clips' 4000; Shot 'clips'; Click 'Cut or shrink' 4000; Shot 'clip'; Click 'Save a copy' 12000; Shot 'clip-saved'
+Tool 'Clips' 4000; Shot 'clips'; Click 'Edit' 4000; Shot 'clip'; Down; Shot 'clip-shape'; Click 'Save a copy' 12000; Shot 'clip-saved'
 Tool 'Your year' 1500; Shot 'year'
 Tool 'Update night' 2500; Shot 'update-night'
 Tool 'Game night' 1500; Shot 'game-night'
 Tool 'Pack memory' 2500; Shot 'pack-memory'
 Tool 'Skins' 1500; Click "Player's name" 500; [Windows.Forms.SendKeys]::SendWait('jeb_{ENTER}'); Start-Sleep 5; Shot 'skins'
-Tool 'Server maker' 1500; Click 'New server' 6000; Shot 'server-new'; Click "I accept Minecraft's licence (EULA), which every server needs" 500; Click 'Make the server' 45000; Shot 'server-made'; Click 'Start' 50000; Shot 'server-runs'; Click 'Stop' 15000; Shot 'server-stopped'
+Tool 'Server maker' 1500; Click 'New server' 6000; Shot 'server-new'; Click "I accept Minecraft's licence (EULA), which every server needs" 500; Click 'Make the server' 45000; Shot 'server-made'; Click 'Start' 50000; Shot 'server-runs'; Click 'Stop' 15000; Shot 'server-stopped'; Down; Shot 'server-backups'
 Tool 'World map' 6000; Shot 'world-map'
 }
 if ($Part -in 'all', 'pages') {
@@ -411,6 +413,12 @@ $code = 'using System; using System.Drawing; using System.Windows.Forms; public 
 Set-Content C:\check-dash.cs $code; & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /out:C:\Dash\dash.exe C:\check-dash.cs
 Click 'Game Library' 1500; Click 'Add game' 1500; $boxes = $win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::ControlTypeProperty, [Windows.Automation.ControlType]::Edit))) | Where-Object { -not $_.Current.IsOffscreen -and $_.Current.IsEnabled }
 $boxes[-5].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('C:\Dash\dash.exe'); $boxes[-3].GetCurrentPattern([Windows.Automation.ValuePattern]::Pattern).SetValue('Dash'); Start-Sleep 1; Click 'Add game' 2000 -Last
+# Started from big picture mode, the way somebody on a sofa does it. SleekHub has to stay alive under it and be there again afterwards.
+Click 'Game Library' 1500; Click 'Dash' 2000; Click 'Home' 1000; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 5; [Windows.Forms.SendKeys]::SendWait('e'); Start-Sleep 2; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep 2; Shot 'big-dash'; [Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep -Milliseconds 900; Shot 'big-launch'; Start-Sleep 9
+$proc.Refresh(); $dash = Get-Process dash -ErrorAction SilentlyContinue; "FROM BIG PICTURE: running $($dash.Count), SleekHub answers $($proc.Responding)"
+if (-not $dash) { $failed += 'the game did not start from big picture' } else { Full 'big-in-game'; $dash | Stop-Process }
+if (-not $proc.Responding) { $failed += 'SleekHub hangs under a game' }
+Start-Sleep 16; (New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 1; Shot 'big-after'; [Windows.Forms.SendKeys]::SendWait('{F11}'); Start-Sleep 2; Shot 'big-closed'
 Tool 'Overlay' 2500; Click 'Show the overlay in games' 800; Click 'Memory' 500; Shot 'overlay'
 Tool 'Clip recorder' 2000; Shot 'recorder-off'; Click 'Hold the last moments of my games' 1000; Click 'Length' 600; [Windows.Forms.SendKeys]::SendWait('{HOME}{ENTER}'); Start-Sleep 1; Shot 'recorder'
 $game = Start-Process C:\Dash\dash.exe -PassThru; Start-Sleep 22; Shot 'recorder-on'
@@ -423,7 +431,7 @@ if (-not $clip) { $failed += 'no clip was saved' } else { "CLIP $($clip.Name) $(
 Stop-Process -Id $game.Id; Start-Sleep 5; if (Test-Path "$data\clip-parts\*.part") { $failed += 'parts left behind' }
 [void][Mouse]::SetCursorPos(500, 12); (New-Object -ComObject WScript.Shell).AppActivate($proc.Id) | Out-Null; Start-Sleep 1
 New-Item -ItemType Directory -Force "$HOME\Videos\Rally" | Out-Null; $two = "$HOME\Videos\Rally\Rally 2026-12-31 20-15-00.mp4"; Copy-Item "$PSScriptRoot\..\tests\samples\sounds.mp4" $two; (Get-Item $two).LastWriteTime = (Get-Date).AddMinutes(3); $was = (Get-FileHash $two).Hash
-Tool 'Clips' 4000; Shot 'clips-with-new'; Click 'Cut or shrink' 4000; Shot 'clip-sounds'; Click 'Rally' 5000; Shot 'clip-sound-off'; if ((Get-FileHash $two).Hash -eq $was) { $failed += 'the sounds were not changed' }
+Tool 'Clips' 4000; Shot 'clips-with-new'; Click 'Edit' 4000; Shot 'clip-sounds'; Click 'Rally' 5000; Shot 'clip-sound-off'; if ((Get-FileHash $two).Hash -eq $was) { $failed += 'the sounds were not changed' }
 Click 'Same quality' 700; Click 'Save a copy' 5000; Shot 'clip-copy'; if (-not (Test-Path "$HOME\Videos\Rally\*(cut)*")) { $failed += 'no copy with the chosen sounds' }
 }
 Click 'Home' 1000
@@ -433,7 +441,7 @@ function Usage([string]$what, [int]$seconds = 15) {
 }
 if ($Part -in 'all', 'pages') {
 $size = $win.GetCurrentPattern([Windows.Automation.TransformPattern]::Pattern); $was = $win.Current.BoundingRectangle
-foreach ($w in 560, 900) { $size.Resize($w, 780); Start-Sleep 2; Shot "home-$w"; Click 'Game Library' 2000; Shot "library-$w"; Click 'Game Launcher' 2000; Shot "launcher-$w"; Click 'Tools' 2000; Shot "tools-$w"; Click 'Home' 1500 }
+foreach ($w in 560, 900) { for ($i = 0; $i -lt 5; $i++) { try { $size.Resize($w, 780); break } catch { "RESIZE again: $_"; Start-Sleep 1 } }; Start-Sleep 2; Shot "home-$w"; Click 'Game Library' 2000; Shot "library-$w"; Click 'Game Launcher' 2000; Shot "launcher-$w"; Click 'Tools' 2000; Shot "tools-$w"; Click 'Home' 1500 }
 $size.Resize($was.Width, $was.Height); Start-Sleep 1
 }
 Usage 'IDLE'

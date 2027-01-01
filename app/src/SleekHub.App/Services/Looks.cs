@@ -107,6 +107,15 @@ public sealed class Looks(AppServices s)
             PictureChanged?.Invoke();
         }
     }
+    /// <summary>Big picture mode is dark whatever the theme: it shows pictures from edge to edge, in a room that often is dark too.</summary>
+    public ResourceDictionary ForTheSofa()
+    {
+        var own = new ResourceDictionary();
+        if (Dark || SystemParameters.HighContrast) return own;
+        own.MergedDictionaries.Add(new ResourceDictionary { Source = new Uri("Themes/Dark.xaml", UriKind.Relative) });
+        foreach (var (k, c) in LookColors.Make(s.Settings.Current.Look, true, Basis(true))) { var b = new SolidColorBrush(Color.FromRgb(c.R, c.G, c.B)); b.Freeze(); own[k] = b; }
+        return own;
+    }
     private static long Stamp(string f) { try { return File.Exists(f) ? File.GetLastWriteTimeUtc(f).Ticks : 0; } catch (Exception e) when (SafeIo.IsExpected(e)) { return 0; } }
 
     private (BitmapSource Picture, int Cover)? Prepare(string source, Look l, int width, Func<string, Rgb> color)

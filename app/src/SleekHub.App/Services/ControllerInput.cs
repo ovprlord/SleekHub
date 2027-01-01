@@ -25,52 +25,54 @@ public sealed class ControllerInput
     private readonly ShellViewModel _shell;
     private readonly DispatcherTimer _timer = new(DispatcherPriority.Input);
     private readonly PadKeys _keys = new();
-    private int? _pad;
-    private bool _looking;
+    private readonly Pads _pads = new();
+    private IPad? _was;
+    private static readonly TimeSpan Look = TimeSpan.FromSeconds(4);
 
     public ControllerInput(MainWindow w, ShellViewModel shell)
     {
         (_w, _shell) = (w, shell);
         _timer.Tick += (_, _) => Tick();
         w.Activated += (_, _) => Start();
-        w.Deactivated += (_, _) => _timer.Stop();
+        w.Deactivated += (_, _) => Stop();
         shell.S.Settings.Changed += () => w.Dispatcher.InvokeAsync(() => { if (w.IsActive) Start(); });
         if (w.IsActive) Start();
     }
 
+    private void Stop() { _timer.Stop(); _pads.Close(); }
     private void Start()
     {
         _timer.Stop();
-        if (!_shell.S.Settings.Current.UseController) { _pad = null; _shell.HasPad = false; return; }
+        if (!_shell.S.Settings.Current.UseController) { _pads.Close(); _shell.HasPad = false; return; }
         _keys.Reset();
         _timer.Interval = TimeSpan.FromMilliseconds(200);
         _timer.Start();
     }
 
-    private async void Tick()
+    private void Tick()
     {
-        if (_pad is not { } pad)
+        // The test page opens every controller for itself.
+        if (_shell is { Page: IUsesController, Dialogs.Current: null, Big: null }) { _pads.Close(); _keys.Reset(); return; }
+        _ = _pads.LookAsync(Look);
+        if (_pads.Read() is not { } state)
         {
-            // Asking Windows about controllers that are not there takes a moment, so that happens rarely and off the UI thread.
-            _timer.Interval = TimeSpan.FromSeconds(3);
-            if (_looking) return;
-            _looking = true;
-            _pad = await Task.Run(Controller.Find);
-            _looking = false;
-            _shell.HasPad = _pad is not null;
-            if (_pad is null) return;
-            _keys.Reset();
-            _timer.Interval = TimeSpan.FromMilliseconds(33);
-            // Said once, not at every start.
-            if (_shell.S.Settings.Current.ControllerTold || _shell.Big is not null) return;
-            _shell.Toasts.Show("Controller ready", "Press the menu button for the full-screen view.");
-            _shell.S.Settings.Update(x => x.ControllerTold = true);
+            (_shell.HasPad, _was) = (false, null);
+            _timer.Interval = TimeSpan.FromMilliseconds(300);
             return;
         }
-        if (Controller.Read(pad) is not { } state) { _pad = null; _shell.HasPad = false; return; }
         if (_timer.Interval.TotalMilliseconds != 33) _timer.Interval = TimeSpan.FromMilliseconds(33);
-        // A page that tests the controller needs every button for itself.
-        if (_shell is { Page: IUsesController, Dialogs.Current: null, Big: null }) { _keys.Reset(); return; }
+        if (_pads.Now is { } now && (now != _was || now.Kind != _shell.PadKind))
+        {
+            if (_was is null) _keys.Reset();
+            _was = now;
+            (_shell.PadKind, _shell.HasPad) = (now.Kind, true);
+            // Said once, not at every start.
+            if (!_shell.S.Settings.Current.ControllerTold && _shell.Big is null && PadCaps.Of(now.Kind, "≡") is { } menu)
+            {
+                _shell.Toasts.Show($"{now.Name} is ready", now.Kind == PadKind.Xbox ? "Press the menu button for big picture mode." : $"Press {menu} for big picture mode.");
+                _shell.S.Settings.Update(x => x.ControllerTold = true);
+            }
+        }
         foreach (var k in _keys.Read(state, Environment.TickCount64)) Press(k);
         if (PadKeys.Scroll(state) is not 0 and var by && (Scroller(Focused) ?? Biggest(_w.InputArea)) is { } s) s.ScrollToVerticalOffset(s.VerticalOffset - by * 34);
     }

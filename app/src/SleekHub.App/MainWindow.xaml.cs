@@ -48,6 +48,7 @@ public partial class MainWindow : Window
     private void FullScreen(bool on)
     {
         if (on == _full) return;
+        BigLayer.Resources = on && DataContext is ShellViewModel v ? v.S.Looks.ForTheSofa() : new ResourceDictionary();
         if (on) (_stateBefore, _chrome) = (WindowState, System.Windows.Shell.WindowChrome.GetWindowChrome(this));
         _full = on;
         WindowState = WindowState.Normal; // a maximised window keeps its size unless it passes through this
@@ -136,7 +137,7 @@ public partial class MainWindow : Window
     private static PadKey? Big(Key k) => k switch
     {
         Key.Left => PadKey.Left, Key.Right => PadKey.Right, Key.Up => PadKey.Up, Key.Down => PadKey.Down, Key.PageUp => PadKey.PageBack, Key.PageDown => PadKey.PageForward,
-        Key.Enter or Key.Space => PadKey.Accept, Key.Escape or Key.Back => PadKey.Back, Key.D => PadKey.Details, Key.F => PadKey.Favorite, _ => null,
+        Key.Enter or Key.Space => PadKey.Accept, Key.Escape or Key.Back => PadKey.Back, Key.D => PadKey.Details, Key.F => PadKey.Favorite, Key.Q => PadKey.PreviousTab, Key.E => PadKey.NextTab, Key.Apps => PadKey.Menu, _ => null,
     };
 
     // Handled here rather than on the dialog, because focus can be lost when a dialog swaps its buttons.

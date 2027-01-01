@@ -67,5 +67,7 @@ public static partial class Power
 
     /// <summary>Null when Windows cannot tell.</summary>
     public static bool? OnBattery() => GetSystemPowerStatus(out var s) && s.AcLine <= 1 ? s.AcLine == 0 : null;
+    /// <summary>Null on a PC without a battery.</summary>
+    public static int? BatteryPercent() => HasBattery() && GetSystemPowerStatus(out var s) && s.BatteryPercent <= 100 ? s.BatteryPercent : null;
     public static bool HasBattery() => GetSystemPowerStatus(out var s) && s.BatteryFlag != 255 && (s.BatteryFlag & 128) == 0;
 }

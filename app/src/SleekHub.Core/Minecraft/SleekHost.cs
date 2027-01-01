@@ -8,6 +8,10 @@ using SleekHub.Core.Mods;
 
 namespace SleekHub.Core.Minecraft;
 
+/// <param name="Key">Tells friends apart, and is what Sleek Host wants to hear to ask this one.</param>
+/// <param name="Open">They have a world open that can be joined.</param>
+public sealed record HostFriend(string Key, string Name, string State, string World, bool Open);
+
 public sealed record HostFile(string Path, string? Version, bool Enabled);
 
 /// <summary>The Sleek Host mod, which comes along with SleekHub: where it fits, where it is, and putting it there. One file serves every loader.</summary>
@@ -134,6 +138,16 @@ public sealed partial class SleekHost(Func<Stream> open, string folder)
         Directory.CreateDirectory(folder);
         File.WriteAllBytes(f, _jar.Value);
         return f;
+    }
+
+    /// <summary>What "sleek-host.jar friends" prints: one line for each friend.</summary>
+    public static IReadOnlyList<HostFriend> Friends(string output)
+    {
+        var l = new List<HostFriend>();
+        foreach (var line in output.Split('\n'))
+            if (line.StartsWith("FRIEND: ", StringComparison.Ordinal) && line.TrimEnd('\r')[8..].Split('\t') is [{ Length: 16 } key, var state, var open, { Length: > 0 } name, var world] && key.All(char.IsAsciiHexDigit))
+                l.Add(new(key, name, state, world, open == "open"));
+        return l;
     }
 
     /// <summary>The window needs Java 17. The lowest that is new enough is the one most likely to be complete.</summary>

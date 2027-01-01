@@ -234,7 +234,7 @@ public sealed class Glow : FrameworkElement
 
     private static async void Tone(FrameworkElement f)
     {
-        if (GetTones(f) is not { } game || Application.Current.TryFindResource("Surface") is not SolidColorBrush back) return;
+        if (GetTones(f) is not { } game || f.TryFindResource("Surface") is not SolidColorBrush back) return; // big picture mode is dark in a light theme too
         var cover = game.Cover;
         var (_, tone) = await Colours(cover, game);
         if (tone is not { } t || GetTones(f) != game || game.Cover != cover) return;

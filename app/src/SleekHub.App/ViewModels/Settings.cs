@@ -30,6 +30,11 @@ public sealed partial class SettingsViewModel : PageViewModel
 
     public static IReadOnlyList<KeyValuePair<string, int>> Breaks { get; } = [new("Off", 0), new("Every 45 minutes", 45), new("Every hour", 60), new("Every 90 minutes", 90), new("Every 2 hours", 120), new("Every 3 hours", 180)];
     public int BreakReminder { get => C.BreakReminderMinutes; set { S.Settings.Update(s => s.BreakReminderMinutes = value); OnPropertyChanged(); } }
+    /// <summary>Every half hour of a day, in the way this PC writes the time.</summary>
+    public static IReadOnlyList<KeyValuePair<string, int>> Clock { get; } = [.. Enumerable.Range(0, 48).Select(i => KeyValuePair.Create(new DateTime(2000, 1, 1).AddMinutes(i * 30).ToString("t"), i * 30))];
+    public bool QuietOn { get => C.QuietHours; set { S.Settings.Update(s => s.QuietHours = value); OnPropertyChanged(); } }
+    public int QuietFrom { get => C.QuietFrom; set { S.Settings.Update(s => s.QuietFrom = value); OnPropertyChanged(); } }
+    public int QuietTo { get => C.QuietTo; set { S.Settings.Update(s => s.QuietTo = value); OnPropertyChanged(); } }
     public static IReadOnlyList<KeyValuePair<string, int>> Heats { get; } = [new("Off", 0), new("Above 80°", 80), new("Above 85°", 85), new("Above 90°", 90), new("Above 95°", 95)];
     public int HeatWarning { get => C.WarnAboveDegrees; set { S.Settings.Update(s => s.WarnAboveDegrees = value); OnPropertyChanged(); } }
     public string? SearchHotkey { get => C.SearchHotkey; set { S.Settings.Update(s => s.SearchHotkey = value); OnPropertyChanged(); } }
@@ -82,8 +87,10 @@ public sealed partial class SettingsViewModel : PageViewModel
         Worlds = [T("Back up worlds after playing", "When a Minecraft session ends, SleekHub copies the worlds you played. It keeps the newest five of each and never removes backups you made yourself.", s => s.BackUpWorldsAfterPlaying, (s, v) => s.BackUpWorldsAfterPlaying = v),
             T("Keep older world backups too", "Besides the newest five, one automatic backup a day for a week and one a week for two months. They need more room.", s => s.KeepOlderWorlds, (s, v) => s.KeepOlderWorlds = v)];
         Packs = [new("Put Sleek Host into every modpack", "New packs and the ones you have get the mod for playing with friends. Take it out of a pack and it stays out.", () => C.SleekHostInPacks, v => { S.Settings.Update(s => s.SleekHostInPacks = v); if (v) _ = Task.Run(S.FillPacks); })];
-        General = [T("Reduce motion", "Turns off page and hover animations.", s => s.ReduceMotion, (s, v) => s.ReduceMotion = v),
-            T("Use a controller", "Xbox-style controllers, while SleekHub is in front. The menu button opens the full-screen view; F11 does too.", s => s.UseController, (s, v) => s.UseController = v),
+        General = [T("Picture on Home follows the mouse", "The picture behind your last game moves a little.", s => s.BannerMoves, (s, v) => s.BannerMoves = v), T("Reduce motion", "Turns off page and hover animations.", s => s.ReduceMotion, (s, v) => s.ReduceMotion = v),
+            T("Use a controller", "Xbox, PlayStation, Nintendo Switch and, while SteamVR runs, VR controllers. Only while SleekHub is in front. The menu button opens big picture mode; F11 does too.", s => s.UseController, (s, v) => s.UseController = v),
+            T("Open in big picture mode", "SleekHub starts full screen, made for a TV and a controller.", s => s.BigAtStart, (s, v) => s.BigAtStart = v),
+            T("Sounds in big picture mode", "Soft clicks while you move around.", s => s.BigSounds, (s, v) => s.BigSounds = v),
             T("Keep running in the notification area", "Closing the window hides SleekHub instead of quitting, so playtime keeps being tracked.", s => s.CloseToTray, (s, v) => s.CloseToTray = v)];
         Pages = [new("Anime page", "Keeps track of anime you watch on Crunchyroll, Netflix and other services, or from your own files. Off means it is gone from the sidebar and search, asks no website and sends no reminders. Your list is kept.", () => S.ShowAnime, v =>
             {

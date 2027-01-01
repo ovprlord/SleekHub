@@ -118,6 +118,9 @@ public sealed partial class ClipItem(Clip c, ClipsViewModel owner) : ObservableO
     public string Where => Game ?? c.Folder;
     [ObservableProperty] public partial bool Selected { get; set; }
     partial void OnSelectedChanged(bool value) => owner.Count();
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(LikeText))] public partial bool Liked { get; set; }
+    public string LikeText => Liked ? "Remove the star" : "Star it. Starred clips are on your year";
+    [RelayCommand] private void Like() => owner.Shell.Actions.Try(() => { owner.Shell.S.LikedPictures.Set(c.Path, !Liked); Liked = !Liked; }, "The clip was not marked");
     [RelayCommand] private void Open() => owner.Shell.Open(new ClipViewModel(owner.Shell, c));
 }
 public sealed record ClipGroup(string Name, string? Key, int Count, long Size) { public string Text => $"{Format.Count(Count, "video")}, {Format.Bytes(Size)}"; }
@@ -137,9 +140,9 @@ public sealed partial class ClipsViewModel(ShellViewModel shell) : PageViewModel
     private async Task Load()
     {
         Busy = true;
-        var l = await Task.Run(() => Clips.Find([Videos]));
+        var (l, liked) = await Task.Run(() => (Clips.Find([Videos]), S.LikedPictures.All()));
         _titles = Clips.Titles(S.Library.Games);
-        _all = [.. l.Select(c => new ClipItem(c, this) { Game = Clips.GameOf(c, _titles) })];
+        _all = [.. l.Select(c => new ClipItem(c, this) { Game = Clips.GameOf(c, _titles), Liked = liked.Contains(c.Path) })];
         var old = Group?.Name;
         Groups = [new("All games", null, _all.Count, _all.Sum(i => i.Clip.Size)), .. _all.GroupBy(i => i.Game ?? Clips.Unknown).Select(g => new ClipGroup(g.Key, g.Key, g.Count(), g.Sum(i => i.Clip.Size))).OrderBy(g => g.Name == Clips.Unknown).ThenByDescending(g => g.Size)];
         Group = Groups.FirstOrDefault(g => g.Name == old) ?? Groups[0];
@@ -230,6 +233,53 @@ public sealed partial class ClipViewModel : PageViewModel
     private VideoInfo? _info;
     private string? _file;
     private CancellationTokenSource? _stop;
+
+    // ---------- shape and text ----------
+    public const string AsIs = "As recorded";
+    public IReadOnlyList<string> Shapes { get; } = [AsIs, "Tall", "Square"];
+    public IReadOnlyList<string> Places { get; } = ["Top", "Middle", "Bottom"];
+    public IReadOnlyList<string> TextSizes { get; } = ["Small", "Medium", "Large"];
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(OtherShape), nameof(ShapeHint))] public partial string Shape { get; set; } = AsIs;
+    /// <summary>The whole picture with a soft border, instead of cutting its sides off.</summary>
+    [ObservableProperty] public partial bool Whole { get; set; }
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(HasText))] public partial string Text { get; set; } = "";
+    [ObservableProperty] public partial string TextPlace { get; set; } = "Top";
+    [ObservableProperty] public partial string TextSize { get; set; } = "Medium";
+    [ObservableProperty] public partial bool TextShort { get; set; }
+    [ObservableProperty] public partial System.Windows.Media.ImageSource? Preview { get; private set; }
+    public bool OtherShape => Shape != AsIs;
+    public bool HasText => Text.Trim().Length > 0;
+    private bool Edited => OtherShape || HasText;
+    public string ShapeHint => Shape switch { "Tall" => "For TikTok, Shorts and Reels", "Square" => "For posts and profiles", _ => "For Discord and YouTube" };
+    partial void OnShapeChanged(string value) => Changed();
+    partial void OnWholeChanged(bool value) => Changed();
+    partial void OnTextChanged(string value) => Changed();
+    partial void OnTextPlaceChanged(string value) => Changed();
+    partial void OnTextSizeChanged(string value) => Changed();
+    partial void OnTextShortChanged(bool value) => Changed();
+    private System.Windows.Media.Imaging.BitmapSource? _still;
+    private int _look;
+    private void Changed() { Update(); _ = Look(); }
+    private async Task Look()
+    {
+        var turn = ++_look;
+        if (!Edited) { Preview = null; return; }
+        await Task.Delay(120);
+        _still ??= await ImageLoader.LoadAsync(Path, 640) as System.Windows.Media.Imaging.BitmapSource;
+        if (turn != _look || _still is not { } s) return;
+        var p = Core.Recording.FramePlan.Of(s.PixelWidth, s.PixelHeight, Shape, Whole, null);
+        var on = Stickers(p);
+        var made = await Task.Run(() => ClipText.Preview(s, p, on));
+        if (turn == _look) Preview = made;
+    }
+    private IReadOnlyList<Core.Recording.FrameSticker> Stickers(Core.Recording.FramePlan p) => ClipText.Draw(p, Text, TextPlace, TextSize, TextShort ? TimeSpan.FromSeconds(3) : TimeSpan.MaxValue) is { } t ? [t] : [];
+    private Core.Recording.FramePlan Frame(ClipPlan? plan) => Core.Recording.FramePlan.Of((int)_info!.Width, (int)_info.Height, Shape, Whole, (int?)plan?.Height);
+    private Task WriteAsync(string source, string dest, TimeSpan start, TimeSpan end, ClipPlan? plan, IProgress<double> progress, CancellationToken ct)
+    {
+        if (!Edited) return Task.Run(() => VideoTool.WriteAsync(source, dest, start, end, plan, progress, ct));
+        var frame = Frame(plan);
+        return VideoTool.EditAsync(source, dest, start, end, frame, Stickers(frame), plan, progress, ct);
+    }
     public bool Idle => !Busy;
     public bool CanSave => !Busy && Possible;
 
@@ -282,10 +332,10 @@ public sealed partial class ClipViewModel : PageViewModel
         var len = End - Start;
         Saved = null;
         _plan = null;
-        if (Size.Bytes is not { } max) { var whole = !(Start > 0.05 || End < Length - 0.05); Possible = len >= 0.5 && (!whole || HasSounds); Plan = Possible ? $"{T(len)} at the quality it was recorded in" : "Move the ends of the bar to choose what to keep"; return; }
+        if (Size.Bytes is not { } max) { var whole = !(Start > 0.05 || End < Length - 0.05); Possible = len >= 0.5 && (!whole || HasSounds || Edited); Plan = Possible ? Edited && Frame(null) is var f ? $"{T(len)}, {f.Width} × {f.Height}" : $"{T(len)} at the quality it was recorded in" : "Move the ends of the bar to choose what to keep"; return; }
         _plan = Clips.Fit(len, max, _info.Height);
         // A clip that is small already would only grow or lose quality for nothing.
-        if (_plan is { } p && p.VideoBitrate > _info.Bitrate && _info.Bitrate > 0) _plan = p with { VideoBitrate = _info.Bitrate, Height = null };
+        if (_plan is { } p && p.VideoBitrate > _info.Bitrate && _info.Bitrate > 0 && !Edited) _plan = p with { VideoBitrate = _info.Bitrate, Height = null };
         Possible = _plan is not null && len >= 0.5;
         Plan = _plan is { } q ? $"{T(len)} in {(q.Height is { } h ? $"{h}p" : "the same picture size")}, under {Format.Bytes(max)}" : len < 0.5 ? "Choose at least half a second" : $"{T(len)} is too long for {Size.Name}. Keep less of it, or pick a bigger size.";
     }
@@ -297,23 +347,23 @@ public sealed partial class ClipViewModel : PageViewModel
         if (!CanSave) return;
         (Busy, Percent, Saved) = (true, 0, null);
         _stop = new();
-        var dest = Clips.FreeName(Path, Size.Bytes is null ? "(cut)" : $"({Size.Name})");
+        var dest = Clips.FreeName(Path, $"({string.Join(", ", new[] { OtherShape ? Shape.ToLowerInvariant() : HasText ? "text" : null, Size.Bytes is null ? Edited ? null : "cut" : Size.Name }.OfType<string>())})");
         try
         {
             var (start, end, plan) = (TimeSpan.FromSeconds(Start), TimeSpan.FromSeconds(End), _plan);
             var progress = new Progress<double>(p => Percent = p);
             for (var round = 0; ; round++)
             {
-                if (plan is null && HasSounds && Start <= 0.05 && End >= Length - 0.05) { var levels = Sounds.Select(s => s.Level).ToArray(); await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, dest, levels, true, _stop.Token)); }
+                if (plan is null && !Edited && HasSounds && Start <= 0.05 && End >= Length - 0.05) { var levels = Sounds.Select(s => s.Level).ToArray(); await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, dest, levels, true, _stop.Token)); }
                 else if (HasSounds)
                 {
                     // Windows may pick any of the sounds, so it gets a file that only has the chosen mix.
                     var levels = Sounds.Select(s => s.Level).ToArray();
                     var one = dest + ".mix.mp4";
-                    try { await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, one, levels, true, _stop.Token)); await Task.Run(() => VideoTool.WriteAsync(one, dest, start, end, plan, progress, _stop.Token)); }
+                    try { await Task.Run(() => Platform.Recording.ClipFile.Remix(Path, one, levels, true, _stop.Token)); await WriteAsync(one, dest, start, end, plan, progress, _stop.Token); }
                     finally { try { File.Delete(one); } catch (Exception e) when (SafeIo.IsExpected(e)) { } }
                 }
-                else await Task.Run(() => VideoTool.WriteAsync(Path, dest, start, end, plan, progress, _stop.Token));
+                else await WriteAsync(Path, dest, start, end, plan, progress, _stop.Token);
                 var size = new FileInfo(dest).Length;
                 // Graphics card encoders do not always keep to the size they were asked for. One more go, with what was learned.
                 if (Size.Bytes is not { } max || size <= max || plan is null || round == 1) { Saved = $"Saved as {System.IO.Path.GetFileName(dest)} ({Format.Bytes(size)})." + (Size.Bytes < size ? " It came out a little over the limit. Keep a bit less of it and try again." : ""); break; }
@@ -335,6 +385,7 @@ public sealed partial class ClipViewModel : PageViewModel
 // ---------- year in review ----------
 
 public sealed record YearGame(int Rank, string Title, string? Cover, string? Icon, string Time);
+public sealed record YearClip(string Path, string Name, string Game, IRelayCommand Open);
 public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(shell)
 {
     public override string Title => "Your year";
@@ -354,6 +405,25 @@ public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(
     [ObservableProperty] public partial string Since { get; private set; } = "";
     [ObservableProperty] public partial IReadOnlyList<YearGame> Top { get; private set; } = [];
     [ObservableProperty] public partial IReadOnlyList<Bar> Bars { get; private set; } = [];
+    [ObservableProperty] public partial IReadOnlyList<YearClip> Best4 { get; private set; } = [];
+    [ObservableProperty] public partial string ClipsNote { get; private set; } = "";
+    private int _asked;
+    /// <summary>The starred clips of the year. Without any, the newest ones of the games played most, and the page says so.</summary>
+    private async Task ShowClipsAsync(IReadOnlyList<string> games)
+    {
+        var (mine, year) = (++_asked, Year);
+        var titles = Clips.Titles(S.Library.Games);
+        var (l, starred) = await Task.Run(() =>
+        {
+            var liked = S.LikedPictures.All();
+            var all = Clips.Find([Environment.GetFolderPath(Environment.SpecialFolder.MyVideos)]).Where(c => c.ChangedUtc.ToLocalTime().Year == year).Select(c => (Clip: c, Game: Clips.GameOf(c, titles))).ToList();
+            var stars = all.Where(c => liked.Contains(c.Clip.Path)).Take(4).ToList();
+            return stars.Count > 0 ? (stars, true) : (all.Where(c => c.Game is not null && games.Contains(c.Game)).OrderBy(c => games.ToList().IndexOf(c.Game!)).Take(4).ToList(), false);
+        });
+        if (mine != _asked) return;
+        Best4 = [.. l.Select(c => new YearClip(c.Clip.Path, c.Clip.Name, c.Game ?? c.Clip.Folder, new RelayCommand(() => Shell.Open(new ClipViewModel(Shell, c.Clip)))))];
+        ClipsNote = starred ? "The clips you starred this year." : "The newest clips of your most played games. Star the ones you like on the Clips page, and those are shown instead.";
+    }
     private List<PlaySession> _all = [];
 
     public override void Enter()
@@ -372,6 +442,7 @@ public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(
         var r = YearReview.For(_all, Year, TimeZoneInfo.Local);
         HasData = r.Games.Count > 0;
         IsEmpty = !HasData;
+        Best4 = [];
         if (!HasData) return;
         var games = S.Library.Games.ToDictionary(g => g.Id);
         string Name(long id) => games.GetValueOrDefault(id)?.Title ?? "A removed game";
@@ -388,6 +459,7 @@ public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(
         Since = $"Counted by SleekHub since {r.Since!.Value:d MMMM yyyy}. Hours from before that are not included.";
         Top = [.. r.Games.Take(5).Select((g, i) => new YearGame(i + 1, Name(g.GameId), games.GetValueOrDefault(g.GameId)?.EffectiveCover, games.GetValueOrDefault(g.GameId)?.Icon, Format.Playtime(g.Played)))];
         Bars = [.. r.Months.Select(m => new Bar(Month(m.Month), m.Played.TotalMinutes, m.Played > TimeSpan.Zero ? Format.Playtime(m.Played) : "Nothing played"))];
+        _ = ShowClipsAsync([.. r.Games.Take(5).Select(g => Name(g.GameId))]);
     }
 
     [RelayCommand]
@@ -398,8 +470,9 @@ public sealed partial class YearViewModel(ShellViewModel shell) : PageViewModel(
         try
         {
             var covers = await Task.WhenAll(Top.Select(t => (t.Cover ?? t.Icon) is { } c ? ImageLoader.LoadAsync(c, 400) : Task.FromResult<System.Windows.Media.ImageSource?>(null)));
+            var clips = await Task.WhenAll(Best4.Take(3).Select(c => ImageLoader.LoadAsync(c.Path, 600)));
             YearPicture.Save(d.FileName, $"My {Year} in games", $"{Total} played", Top, [("Longest session", Longest, LongestNote), ("Best month", Best, BestNote), ("Days played", Days, DaysNote)],
-                [.. Bars.Select((b, i) => b with { Label = System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetAbbreviatedMonthName(i + 1) })], covers);
+                [.. Bars.Select((b, i) => b with { Label = System.Globalization.CultureInfo.CurrentCulture.DateTimeFormat.GetAbbreviatedMonthName(i + 1) })], covers, [.. clips.OfType<System.Windows.Media.ImageSource>()]);
             S.Toasts.Show("Picture saved", null, ToastKind.Success, "Open", () => Shell.Actions.Try(() => Platform.Shell.OpenPicture(d.FileName), "The picture did not open"));
         }
         catch (Exception e) when (SafeIo.IsExpected(e)) { S.Toasts.Error("The picture was not saved", e); }

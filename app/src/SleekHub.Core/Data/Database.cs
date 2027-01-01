@@ -90,6 +90,7 @@ public sealed class Database
         CREATE TABLE pack_links(game_dir TEXT PRIMARY KEY, name TEXT NOT NULL, file TEXT, url TEXT, seen TEXT, told TEXT, checked_utc TEXT, problem TEXT);
         CREATE TABLE friend_months(name TEXT NOT NULL COLLATE NOCASE, month TEXT NOT NULL, info TEXT NOT NULL, PRIMARY KEY(name, month));
         """,
+        "CREATE TABLE fps_tests(id INTEGER PRIMARY KEY, at_utc TEXT NOT NULL, game TEXT NOT NULL, note TEXT NOT NULL, average REAL NOT NULL, low REAL NOT NULL, seconds INTEGER NOT NULL);",
     ];
 
     private static void Migrate(SqliteConnection c)

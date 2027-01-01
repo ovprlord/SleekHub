@@ -235,6 +235,7 @@ public sealed partial class ConnectionViewModel(ShellViewModel shell) : PageView
 public sealed record MeasureRow(SpeedMeasure M, string When, string Note, string Memory, string Cpu, string Processes, string Startup, IRelayCommand Remove);
 public sealed record MeasureDelta(string Name, string Before, string After, string Change, bool Better, bool Worse);
 
+public sealed record FpsRow(string Game, string Note, string Average, string Low, IRelayCommand Remove);
 public sealed partial class MeasureViewModel(ShellViewModel shell) : PageViewModel(shell)
 {
     public override string Title => "Before and after";
@@ -246,8 +247,35 @@ public sealed partial class MeasureViewModel(ShellViewModel shell) : PageViewMod
     [ObservableProperty] public partial string? CompareText { get; private set; }
     [ObservableProperty] public partial string Note { get; set; } = "";
     private CancellationTokenSource _cts = new();
-    public override void Enter() => Load();
-    public override void Leave() => _cts.Cancel();
+    public override void Enter() { S.FpsRun.Changed += ShowFps; Load(); ShowFps(); }
+    public override void Leave() { S.FpsRun.Changed -= ShowFps; _cts.Cancel(); }
+
+    // ---------- in a game ----------
+    [ObservableProperty] public partial IReadOnlyList<FpsRow> Fps { get; private set; } = [];
+    [ObservableProperty] public partial string FpsNote { get; set; } = "";
+    [ObservableProperty] public partial bool Counting { get; private set; }
+    [ObservableProperty] public partial string FpsStatus { get; private set; } = "";
+    [ObservableProperty] public partial double FpsPercent { get; private set; }
+    [ObservableProperty] public partial string? FpsVerdict { get; private set; }
+    [ObservableProperty] public partial string FpsCompared { get; private set; } = "";
+    /// <summary>Carries on when this page is left: the user has to go to the game for it.</summary>
+    [RelayCommand] private void TestFps() { _ = S.FpsRun.StartAsync(FpsNote.Trim()); FpsNote = ""; }
+    [RelayCommand] private void StopFps() => S.FpsRun.Stop();
+    private void ShowFps()
+    {
+        (FpsStatus, FpsPercent) = (S.FpsRun.Status, S.FpsRun.Percent);
+        if (Counting == S.FpsRun.Armed && Counting) return;
+        Counting = S.FpsRun.Armed;
+        var all = S.FpsTests.All();
+        Fps = [.. all.Take(20).Select(t => new FpsRow(t.Game, string.Join("  ·  ", new[] { t.Note, $"{t.AtUtc.ToLocalTime():d MMM yyyy, HH:mm}" }.Where(x => x.Length > 0)), $"{t.Average:0} FPS", $"{t.Low:0} when slowest", new RelayCommand(() => { S.FpsTests.Remove(t.Id); ShowFps(); })))];
+        FpsVerdict = null;
+        if (all.Count == 0 || all.Skip(1).FirstOrDefault(t => t.Game == all[0].Game) is not { } a) return;
+        var b = all[0];
+        var d = b.Average - a.Average;
+        FpsVerdict = FpsTest.Same(a.Average, b.Average) ? FpsTest.Same(a.Low, b.Low) ? "No real difference" : b.Low > a.Low ? "As fast as before, and it stutters less" : "As fast as before, but it stutters more"
+            : d > 0 ? $"{d:0} FPS more than before" : $"{-d:0} FPS less than before";
+        FpsCompared = $"{b.Game}: {a.Average:0} before, {b.Average:0} now. When slowest: {a.Low:0} before, {b.Low:0} now.";
+    }
 
     [RelayCommand]
     private async Task Measure()

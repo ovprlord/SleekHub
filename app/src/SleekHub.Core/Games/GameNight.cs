@@ -79,6 +79,14 @@ public static class SteamUpdates
             if (SafeIo.ReadText(acf) is { } t && Parse(t) is { } p) l.Add(p);
         return [.. l.OrderBy(x => x.Title, StringComparer.CurrentCultureIgnoreCase)];
     }
+    /// <summary>The update that waits for one game, or null. Steam loads it before the game starts.</summary>
+    public static PendingUpdate? For(string steam, string appId)
+    {
+        if (appId.Length == 0 || !appId.All(char.IsAsciiDigit)) return null;
+        foreach (var lib in SteamScanner.LibraryFolders(steam))
+            if (Path.Combine(lib, "steamapps", $"appmanifest_{appId}.acf") is var f && File.Exists(f)) return SafeIo.ReadText(f) is { } t ? Parse(t) : null;
+        return null;
+    }
     /// <summary>Whether Steam is in the middle of a download or install. Updates that only wait for their turn do not count, since they can wait for days.</summary>
     public static bool Busy(string steam) => SteamScanner.LibraryFolders(steam).SelectMany(lib => SafeIo.Files(Path.Combine(lib, "steamapps"), "appmanifest_*.acf")).Any(f => SafeIo.ReadText(f) is { } t && Downloading(t));
     public static bool Downloading(string acf) =>

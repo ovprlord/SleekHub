@@ -116,6 +116,7 @@ public partial class App : Application
         var quiet = play is not null || e.Args.Contains("--minimized");
         if (!quiet) { ShowWindow(); if (_s.Settings.Current.StartMinimized) _window!.WindowState = WindowState.Minimized; }
         else SetOutOfSight(true);
+        if (!quiet && _s.Settings.Current.BigAtStart) _shell.OpenBig();
 
         WireLibrary();
         _overlay = new Overlay(_s);
@@ -137,6 +138,8 @@ public partial class App : Application
         WatchTools();
         WatchAnime();
         WatchLimits();
+        WatchServers();
+        WatchNight();
         WatchOff();
         WatchSeries();
         WatchChanges();
@@ -149,6 +152,8 @@ public partial class App : Application
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.BackUpAllSaves && _s.Saves.Folder(g.Id) is null && g.Platform is not (GamePlatform.Prism or GamePlatform.Minecraft or GamePlatform.Roblox)) _ = BackUpSavesAsync(g, t); };
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyCrashes) _ = LookAtCrashAsync(g, t); };
         lib.Changed += WatchMoves;
+        // Whoever plays from the sofa comes back to where they started.
+        lib.SessionEnded += (_, _) => Dispatcher.InvokeAsync(async () => { await Task.Delay(1500); if (_shell.Big is not null && _s.Library.Running.Count == 0) ShowWindow(); });
         _s.Sounds.Changed += () => Dispatcher.InvokeAsync(SetSoundKeys);
         _ = Task.Run(async () => { await Task.Delay(TimeSpan.FromSeconds(30)); ClearTestCopies(); });
         // Starting a game lifts efficiency mode; once the game is up SleekHub steps back again.
@@ -243,6 +248,52 @@ public partial class App : Application
         var on = false;
         o.Changed += () => { if (o.On == on) return; on = o.On; _offTimer?.Change(on ? 1000 : Timeout.Infinite, on ? 5000 : Timeout.Infinite); };
     }
+
+    private Timer? _serverTimer, _nightTimer;
+    /// <summary>Copies the worlds of running servers every few hours, where the user asked for it.</summary>
+    private void WatchServers() => _serverTimer = new Timer(async _ =>
+    {
+        if (Interlocked.Exchange(ref _copyingServers, 1) != 0) return;
+        try
+        {
+            if (_s.ServerRuns.Active is not { Count: > 0 } runs) return;
+            var all = _s.Servers.All();
+            foreach (var run in runs.Where(r => r.State == ServerState.Running))
+                // The schedule may have been changed since the server was started.
+                if (all.FirstOrDefault(x => x.Id == run.Info.Id) is { } info && _s.Servers.BackupDue(info, DateTime.UtcNow, run.StartedUtc))
+                    try
+                    {
+                        await run.BackUpAsync(null, _stop.Token, true);
+                        _s.Servers.Thin(info);
+                        _s.ServerRuns.Saved(info.Id);
+                    }
+                    catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException)
+                    {
+                        _s.Log.Error("Automatic server backup", e);
+                        if (_serversTold.Add(info.Id)) Notify($"{info.Name} was not backed up", e.Message); // said once and not every few minutes
+                    }
+        }
+        catch (OperationCanceledException) { }
+        catch (Exception e) { _s.Log.Error("Server backups", e); } // nothing may escape a timer
+        finally { _copyingServers = 0; }
+    }, null, TimeSpan.FromMinutes(2), TimeSpan.FromMinutes(5));
+    private int _copyingServers;
+    private readonly HashSet<string> _serversTold = [];
+
+    private readonly QuietHours _quiet = new();
+    private void WatchNight() => _nightTimer = new Timer(_ =>
+    {
+        try
+        {
+            var c = _s.Settings.Current;
+            if (!_quiet.Due(DateTime.Now, c.QuietHours, c.QuietFrom, c.QuietTo, _s.Library.Running.Count > 0)) return;
+            var title = $"It is {DateTime.Now:t}";
+            Notify(title, "You wanted to be reminded at this hour. Nothing is closed.");
+            // Windows holds messages back during a game in full screen. This one shows above it.
+            Dispatcher.InvokeAsync(() => { if (_window is not { IsActive: true }) _overlay?.Say($"{title}. You wanted to be reminded", false); });
+        }
+        catch (Exception e) { _s.Log.Error("Quiet hours", e); } // nothing may escape a timer
+    }, null, TimeSpan.FromSeconds(50), TimeSpan.FromMinutes(1));
 
     private Timer? _limitTimer;
     private bool _limitsMayMove = true;
@@ -675,7 +726,7 @@ public partial class App : Application
             _packTimer?.Dispose();
             _seriesTimer?.Dispose();
             _offTimer?.Dispose();
-            _limitTimer?.Dispose();
+            _limitTimer?.Dispose(); _serverTimer?.Dispose(); _nightTimer?.Dispose();
             _freeTimer?.Dispose();
             _updateTimer?.Dispose();
             _tray?.Dispose();

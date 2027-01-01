@@ -20,18 +20,19 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 
 | Section | |
 |---|---|
-| Home | Continue playing, pinned websites and apps, live readings, and a health list based only on things SleekHub checked |
+| Home | Your last five games with art, playtime, what you were doing, friends who are online and a warning when a game needs an update first, pinned websites and apps, live readings, and a health list based only on things SleekHub checked |
 | Game Library | Finds Steam, Epic, GOG, Xbox, Prism Launcher, Minecraft, EA, Ubisoft, Battle.net, Riot, Rockstar, Amazon, itch.io and Roblox games. Search, filter, sort, categories, favourites, playtime charts, a random pick, manual entries |
 | Game Launcher | Type a name, press Enter. Prism instances in their own groups, modpack browsing and import |
 | Your own modpacks | Makes a Prism instance for the version and loader you choose, offers only mods that fit, and adds the mods they need |
 | Modpack tools | Share an instance as one `.mrpack` file, see which mods support another Minecraft version and make that copy, find the mod that crashes the game by turning half of them off at a time |
 | Free games | What Epic and Steam give away now, and what Epic has next, with an optional reminder |
-| Full screen and controller | Big covers, started with F11 or the controller's menu button. A controller works everywhere in SleekHub |
+| Big picture mode | Made for a TV and a controller: the game's art across the whole screen, your library, pinned apps, clips and screenshots, a page for each game, and a menu with volume, sleep and shut down. F11 or the controller's menu button opens it, and SleekHub can start in it |
+| Controllers | Xbox, PlayStation 4 and 5, Switch Pro and Joy-Con, and VR controllers while SteamVR runs. They work everywhere in SleekHub, and the signs on screen match the one you hold |
 | Pages of other games | Save backups with restore, screenshots from Steam, Game Bar and recorders, Steam news |
 | Minecraft pages | Turn mods on and off, install and update from Modrinth and CurseForge, for one installation or all at once, pages with pictures, description and every version, roll an update back, find missing or duplicate mods and add the missing ones, copy mods and settings to another installation, save mod sets and switch between them, resource packs and shaders, worlds with backups, servers with players online and ping, screenshots, and logs with the likely cause of a crash explained |
 | Anime | Off until you turn it on in Settings. Crunchyroll and Netflix shows in one list. Continue opens the next episode on the right service in your own browser, with air times, reminders and your own video files |
 | Counter-Strike | Reads old and new crosshair codes with a pixel preview, turns old codes into ones CS2 takes, and makes practice setups. Keeps named copies of your settings, lists your demos and explains launch options |
-| Tools: games | Wishlist with Steam prices, games you and your friends all own, cutting and shrinking recordings, your year in games as a picture, opening launchers at a set time so games update, every screenshot from every game in one place, weekly play limits with a friendly reminder, one feed of updates and news for your Steam games |
+| Tools: games | Wishlist with Steam prices, games you and your friends all own, cutting recordings, changing their shape for phones and putting text on them, your year in games as a picture, opening launchers at a set time so games update, every screenshot from every game in one place, weekly play limits with a friendly reminder, one feed of updates and news for your Steam games |
 | Tools: Minecraft | Make a server from a modpack and run it with console, players and backups, see a world from above, a skin collection, how much memory each pack should have, which mods share a key, what mod updates change before you install them, hosting your world for friends with the Sleek Host mod, matching your mods to a friend's |
 | Tools: watching | A watch list for series on Netflix, Disney+, Prime Video, Crunchyroll, HBO Max, Apple TV, Hulu and YouTube, with seasons, dates of new episodes and reminders. Continue opens the show on your service in your own browser |
 | Tools: PC | Which program slows the PC down right now, whether lag comes from your Wi-Fi or your provider, numbers before and after optimizing, how your drives are doing and when they will be full, what was installed or updated since your PC ran well, a test for keyboard, mouse and controller, whether each screen runs as fast as it can |
@@ -48,6 +49,7 @@ Settings, history and covers live in `%LOCALAPPDATA%\SleekHub`. Delete the exe a
 | Why won't it start? | Looks for missing files, packages and settings when a game does not open |
 | Minecraft, looked after | Modpack health in one look, a World time machine that shows and brings back older days of a world, and one modpack shared with friends who are asked about each change |
 | Sessions and sound | One button opens a game with your voice chat and music. A volume for each program that is remembered |
+| Measuring | Counts the frames per second of a game for one minute, so two tests show whether a change helped |
 | Planning | How long your unfinished games will take, which big games you no longer play, and your month against a friend's by swapping a small file |
 | New PC | Library, themes, saves and modpacks in one file |
 | More tools | Turn the PC off later, carry mouse sensitivity to another game, a reaction test, a Minecraft calculator, and random teams with a tournament bracket |
@@ -92,7 +94,10 @@ SleekHub runs without administrator rights. When a confirmed change needs them, 
 - **Save backups** suggest folders by the game's name; you confirm the right one. Games that only save online cannot be backed up.
 - **World backups** need the game closed. Restoring adds a new world and never replaces one.
 - **Free games** use addresses the shops' own sites use, not official interfaces, so they can stop working. Steam does not say when a free offer ends.
-- **Controllers** are Xbox ones and those that act like one. A PlayStation controller needs Steam or a similar program to do that.
+- **Controllers** other than Xbox ones are read the way they report themselves to Windows. This was built from their documentation and has not been tried on every model. Vibration works on Xbox controllers and on PlayStation ones with a cable. The Switch 2 Pro controller is not supported yet. VR controllers need SteamVR running, and the triggers do nothing.
+- **Big picture mode** is a window on your PC like the rest of SleekHub. It does not appear inside a VR headset by itself; SteamVR's desktop view shows it.
+- **Frames per second** are what Windows shows on the screen, so they end at your screen's own rate. Some games in exclusive full screen cannot be counted.
+- **Server backups on a schedule** are made while the server runs in SleekHub. Only backups made by the schedule are ever thinned out.
 - **Shared packs** link files Modrinth has and include the rest. Friends import the file in Prism Launcher or the Modrinth app.
 - **Servers** need Java, which Prism and the Minecraft Launcher bring along. They stop when SleekHub closes, after saving the world. Friends outside your home need port forwarding or a tunnel, because SleekHub does not touch your router or firewall. Which mods are only for players comes from Modrinth and the mods themselves, and is sometimes wrong.
 - **World map** reads Java Edition worlds from Minecraft 1.2 on. Blocks from mods get a colour guessed from their name.

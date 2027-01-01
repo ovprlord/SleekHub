@@ -49,6 +49,7 @@ public sealed partial class Overlay : IDisposable
         s.Library.RunningChanged += () => d.InvokeAsync(Follow);
         s.Settings.Changed += () => d.InvokeAsync(Follow);
         s.Clips.Saved += p => d.InvokeAsync(() => Say("Clip saved", false));
+        s.FpsRun.Said += (m, bad) => d.InvokeAsync(() => Say(m, bad));
         s.Clips.Failed += m => d.InvokeAsync(() => Say(m, true));
         Later();
     }
@@ -62,10 +63,10 @@ public sealed partial class Overlay : IDisposable
     }
 
     /// <summary>A few words for a moment, also with the strip switched off: the answer to a key that was pressed.</summary>
-    private void Say(string text, bool bad)
+    public void Say(string text, bool bad)
     {
         if (_s.Library.Running.Count == 0) { _s.Toasts.Show(text, null, bad ? ToastKind.Error : ToastKind.Success); return; }
-        (_note, _noteBad, _noteUntil) = (text, bad, DateTime.UtcNow.AddSeconds(3));
+        (_note, _noteBad, _noteUntil) = (text, bad, DateTime.UtcNow.AddSeconds(Math.Max(3, text.Length / 12)));
         _timer.Start();
         Tick();
     }

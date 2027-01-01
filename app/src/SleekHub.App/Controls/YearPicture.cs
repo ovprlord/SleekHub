@@ -13,8 +13,9 @@ public static class YearPicture
     private const int W = 1080, H = 1350;
     private static SolidColorBrush C(uint c) { var b = new SolidColorBrush(Color.FromRgb((byte)(c >> 16), (byte)(c >> 8), (byte)c)); b.Freeze(); return b; }
 
-    public static void Save(string file, string heading, string total, IReadOnlyList<YearGame> games, IReadOnlyList<(string Name, string Value, string Note)> facts, IReadOnlyList<Bar> bars, IReadOnlyList<ImageSource?> covers)
+    public static void Save(string file, string heading, string total, IReadOnlyList<YearGame> games, IReadOnlyList<(string Name, string Value, string Note)> facts, IReadOnlyList<Bar> bars, IReadOnlyList<ImageSource?> covers, IReadOnlyList<ImageSource>? clips = null)
     {
+        var extra = clips is { Count: > 0 } ? 215 : 0;
         var v = new DrawingVisual();
         RenderOptions.SetBitmapScalingMode(v, BitmapScalingMode.HighQuality);
         using (var dc = v.RenderOpen())
@@ -25,7 +26,7 @@ public static class YearPicture
                 var t = new FormattedText(s, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, new Typeface(new FontFamily("Segoe UI Variable Display, Segoe UI, Inter"), FontStyles.Normal, bold ? FontWeights.SemiBold : FontWeights.Normal, FontStretches.Normal), size, b, 1) { MaxTextWidth = max, MaxLineCount = 1, Trimming = TextTrimming.CharacterEllipsis };
                 dc.DrawText(t, new Point(x, yy));
             }
-            dc.DrawRectangle(C(0x0E1011), null, new Rect(0, 0, W, H));
+            dc.DrawRectangle(C(0x0E1011), null, new Rect(0, 0, W, H + extra));
             dc.DrawRectangle(green, null, new Rect(80, 80, 56, 6));
             Text(Words.Say(heading), 80, 104, 64, white, true);
             Text(Words.Say(total), 80, 190, 34, green, true);
@@ -70,9 +71,18 @@ public static class YearPicture
                 if (h > 0) dc.DrawRoundedRectangle(green, null, new Rect(x, 1220 - Math.Max(6, h), step * 0.65, Math.Max(6, h)), 4, 4);
                 if (bars[i].Label.Length > 0) Text(bars[i].Label, x, 1230, 19, soft, false, Math.Max(step, 40));
             }
-            Text("SleekHub", 80, 1290, 20, soft);
+            for (var i = 0; i < Math.Min(3, clips?.Count ?? 0); i++)
+            {
+                var (r, c) = (new Rect(80 + i * 313, 1290, 294, 165), clips![i]);
+                var k = Math.Max(r.Width / c.Width, r.Height / c.Height);
+                dc.DrawRoundedRectangle(card, null, r, 14, 14);
+                dc.PushClip(new RectangleGeometry(r, 14, 14));
+                dc.DrawImage(c, new Rect(r.X + (r.Width - c.Width * k) / 2, r.Y + (r.Height - c.Height * k) / 2, c.Width * k, c.Height * k));
+                dc.Pop();
+            }
+            Text("SleekHub", 80, 1290 + extra, 20, soft);
         }
-        var bmp = new RenderTargetBitmap(W, H, 96, 96, PixelFormats.Pbgra32);
+        var bmp = new RenderTargetBitmap(W, H + extra, 96, 96, PixelFormats.Pbgra32);
         bmp.Render(v);
         var e = new PngBitmapEncoder();
         e.Frames.Add(BitmapFrame.Create(bmp));

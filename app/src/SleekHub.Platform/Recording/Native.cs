@@ -9,7 +9,7 @@ internal static unsafe partial class Native
     [LibraryImport("d3d11.dll")] public static partial int CreateDirect3D11DeviceFromDXGIDevice(nint dxgi, out nint device);
     [LibraryImport("mfplat.dll")] private static partial int MFStartup(uint version, uint flags);
     [LibraryImport("mfplat.dll")] private static partial int MFCreateDXGIDeviceManager(out uint token, out nint manager);
-    [LibraryImport("mfplat.dll")] private static partial int MFCreateMediaType(out nint type);
+    [LibraryImport("mfplat.dll")] public static partial int MFCreateMediaType(out nint type);
     [LibraryImport("mfplat.dll")] private static partial int MFCreateAttributes(out nint attributes, uint size);
     [LibraryImport("mfplat.dll")] private static partial int MFCreateDXGISurfaceBuffer(in Guid iid, nint surface, uint index, int bottomUp, out nint buffer);
     [LibraryImport("mfplat.dll")] private static partial int MFCreateMemoryBuffer(uint size, out nint buffer);
@@ -17,6 +17,8 @@ internal static unsafe partial class Native
     [LibraryImport("mf.dll")] public static partial int MFCreateSampleGrabberSinkActivate(nint type, nint callback, out nint activate);
     [LibraryImport("mfreadwrite.dll")] public static partial int MFCreateSinkWriterFromMediaSink(nint sink, nint attributes, out nint writer);
     [LibraryImport("mfreadwrite.dll", StringMarshalling = StringMarshalling.Utf16)] public static partial int MFCreateSourceReaderFromURL(string url, nint attributes, out nint reader);
+
+    [LibraryImport("mfreadwrite.dll", StringMarshalling = StringMarshalling.Utf16)] public static partial int MFCreateSinkWriterFromURL(string url, nint stream, nint attributes, out nint writer);
 
     public static void Check(int hr) => Marshal.ThrowExceptionForHR(hr);
     private static int _started;

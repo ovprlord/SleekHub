@@ -315,6 +315,35 @@ public sealed class Artwork : FrameworkElement
     /// <summary>Slightly blurred, for a picture that stands behind text.</summary>
     public bool Soft { get; set; }
     private const int SoftWidth = 640;
+    /// <summary>A little larger than its space, and moves against the mouse.</summary>
+    public static readonly DependencyProperty DriftProperty = DependencyProperty.Register(nameof(Drift), typeof(bool), typeof(Artwork), new FrameworkPropertyMetadata(false, FrameworkPropertyMetadataOptions.AffectsRender, (o, _) => ((Artwork)o).Follow()));
+    public bool Drift { get => (bool)GetValue(DriftProperty); set => SetValue(DriftProperty, value); }
+    private const double Room = 1.05;
+    private readonly TranslateTransform _drift = new();
+    private FrameworkElement? _over;
+    private void Follow()
+    {
+        if (_over is { } was) { was.MouseMove -= Pull; was.MouseLeave -= Back; }
+        _over = Drift && IsLoaded ? VisualTreeHelper.GetParent(this) as FrameworkElement : null;
+        if (_over is not { } now) { Glide(0, 0); return; }
+        now.MouseMove += Pull; now.MouseLeave += Back;
+    }
+    private void Pull(object s, System.Windows.Input.MouseEventArgs e)
+    {
+        if (Ui.ReduceMotion || ActualWidth < 1) return;
+        var p = e.GetPosition(this);
+        Glide(0.5 - Math.Clamp(p.X / ActualWidth, 0, 1), 0.5 - Math.Clamp(p.Y / ActualHeight, 0, 1));
+    }
+    private void Back(object s, System.Windows.Input.MouseEventArgs e) => Glide(0, 0);
+    private void Glide(double x, double y)
+    {
+        // At the edges the picture has just enough left over.
+        (x, y) = (x * ActualWidth * (Room - 1) * 0.96, y * ActualHeight * (Room - 1) * 0.96);
+        if (Ui.ReduceMotion) { _drift.BeginAnimation(TranslateTransform.XProperty, null); _drift.BeginAnimation(TranslateTransform.YProperty, null); return; }
+        var ease = new QuadraticEase { EasingMode = EasingMode.EaseOut };
+        _drift.BeginAnimation(TranslateTransform.XProperty, new DoubleAnimation(x, TimeSpan.FromMilliseconds(900)) { EasingFunction = ease });
+        _drift.BeginAnimation(TranslateTransform.YProperty, new DoubleAnimation(y, TimeSpan.FromMilliseconds(900)) { EasingFunction = ease });
+    }
     /// <summary>Darkens the left side so text on top stays readable over any picture.</summary>
     public double Dim { get => (double)GetValue(DimProperty); set => SetValue(DimProperty, value); }
 
@@ -327,7 +356,7 @@ public sealed class Artwork : FrameworkElement
     public Artwork()
     {
         SetResourceReference(BackBrush, "Raised"); SetResourceReference(LineBrush, "Border"); SetResourceReference(ToneBrush, "Accent");
-        Loaded += (_, _) => Reload(); RenderOptions.SetBitmapScalingMode(this, BitmapScalingMode.HighQuality);
+        Loaded += (_, _) => { Reload(); Follow(); }; Unloaded += (_, _) => Follow(); RenderOptions.SetBitmapScalingMode(this, BitmapScalingMode.HighQuality);
     }
     protected override void OnRenderSizeChanged(SizeChangedInfo i) { base.OnRenderSizeChanged(i); if (Wanted() != _width) Reload(); }
 
@@ -377,7 +406,9 @@ public sealed class Artwork : FrameworkElement
             if (whole) dc.DrawRectangle((Brush)GetValue(BackBrush), null, r);
             var k = whole ? Math.Min(r.Width / img.Width, r.Height / img.Height) : Math.Max(r.Width / img.Width, r.Height / img.Height);
             if (Fit) k = Math.Min(k, 2); // small pictures are not blown up into mush
+            if (Drift) { k *= Room; dc.PushTransform(_drift); }
             dc.DrawImage(img, new Rect((r.Width - img.Width * k) / 2, (r.Height - img.Height * k) / 2, img.Width * k, img.Height * k));
+            if (Drift) dc.Pop();
         }
         else
         {

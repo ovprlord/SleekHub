@@ -71,7 +71,7 @@ public sealed partial class HomeViewModel : PageViewModel
     public override string Section => "Home";
     private readonly GameItems _cache;
     public PinsViewModel Pins { get; }
-    [ObservableProperty] public partial GameItem? Hero { get; private set; }
+    [ObservableProperty] public partial GameItem? Hero { get; set; }
     [ObservableProperty] public partial string HeroLabel { get; private set; } = "";
     [ObservableProperty] public partial IReadOnlyList<GameItem> Recent { get; private set; } = [];
     [ObservableProperty] public partial IReadOnlyList<GameItem> Added { get; private set; } = [];
@@ -105,6 +105,8 @@ public sealed partial class HomeViewModel : PageViewModel
         Pins.Refresh();
         RefreshGames();
         PickMetrics();
+        WatchFriends(true);
+        OnPropertyChanged(nameof(Moves));
         if (S.Monitor.Latest is { } m) Show(m);
         if (DateTime.UtcNow - _checked > TimeSpan.FromMinutes(5)) _ = CheckAsync();
     }
@@ -112,6 +114,7 @@ public sealed partial class HomeViewModel : PageViewModel
     {
         _open = false;
         _glance?.Dispose();
+        WatchFriends(false);
         S.Library.Changed -= Queue; S.Library.RunningChanged -= Queue; S.Monitor.Sampled -= OnSample; S.Settings.Changed -= QueueMetrics; S.Changes.HistoryChanged -= Stale;
     }
     private void Stale() => _checked = default;
@@ -134,12 +137,10 @@ public sealed partial class HomeViewModel : PageViewModel
         var running = S.Library.Running.Select(r => r.Game.Id).ToHashSet();
         var played = games.Where(g => g.LastPlayedUtc is not null || running.Contains(g.Id)).OrderByDescending(g => running.Contains(g.Id)).ThenByDescending(g => g.LastPlayedUtc).ToList();
         var hero = played.FirstOrDefault() ?? games.OrderByDescending(g => g.Favorite).ThenByDescending(g => g.AddedUtc).FirstOrDefault();
-        Hero = hero is null ? null : _cache.For(hero);
-        Hero?.FindScene();
-        HeroLabel = Hero is null ? "" : Hero.Running ? "Playing now" : played.Count > 0 ? "Continue playing" : "Ready to play";
+        SetDeck(played.Count > 0 ? _cache.For(played.Take(5)) : hero is null ? [] : [_cache.For(hero)]);
         var recent = _cache.For(played.Skip(1).Take(9));
         if (!recent.SequenceEqual(Recent)) Recent = recent;
-        var seen = recent.Append(Hero).ToHashSet();
+        var seen = recent.Concat(Deck).ToHashSet();
         var added = _cache.For(games.OrderByDescending(g => g.AddedUtc).Take(18)).Where(g => !seen.Contains(g)).Take(9).ToList();
         if (!added.SequenceEqual(Added)) Added = added;
     }

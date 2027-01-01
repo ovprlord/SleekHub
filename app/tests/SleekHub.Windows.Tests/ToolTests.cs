@@ -53,6 +53,51 @@ public sealed class ToolTests(ITestOutputHelper o) : IAsyncLifetime
     }
 
     [Fact]
+    public async Task A_clip_gets_another_shape_and_text()
+    {
+        var f = Clip();
+        static byte[] Look(string file, out int w, out int h)
+        {
+            var b = (System.Windows.Media.Imaging.BitmapSource)SleekHub.App.Services.ArtworkService.VideoPicture(file, 256)!;
+            (w, h) = (b.PixelWidth, b.PixelHeight);
+            var px = new byte[w * h * 4];
+            b.CopyPixels(px, w * 4, 0);
+            return px;
+        }
+        // First in its own shape: what comes out must look like what went in, and not stand on its head.
+        var same = Path.Combine(_dir, "same.mp4");
+        var red = new byte[80 * 40 * 4];
+        for (var i = 0; i < red.Length; i += 4) (red[i + 2], red[i + 3]) = (255, 255);
+        await VideoTool.EditAsync(f, same, TimeSpan.Zero, TimeSpan.FromSeconds(4), SleekHub.Core.Recording.FramePlan.Of(640, 360, "", false, null), [new(red, 0, 0, 80, 40, TimeSpan.MaxValue)], null, new Progress<double>(), default);
+        var i1 = await VideoTool.InfoAsync(same);
+        o.WriteLine($"{i1}, {new FileInfo(same).Length}");
+        Assert.Equal((640u, 360u), (i1.Width, i1.Height));
+        Assert.InRange(i1.Length.TotalSeconds, 3.7, 4.4);
+        Assert.True(i1.HasSound);
+        var (a, b) = (Look(f, out var w, out var h), Look(same, out var w2, out var h2));
+        o.WriteLine($"{w}x{h} and {w2}x{h2}; corner {b[4 * (w2 * 4 + 4)]},{b[4 * (w2 * 4 + 4) + 1]},{b[4 * (w2 * 4 + 4) + 2]}");
+        Assert.Equal((w, h), (w2, h2));
+        double right = 0, turned = 0;
+        for (var y = h / 4; y < h; y++) for (var x = w / 4; x < w; x++) for (var c = 0; c < 3; c++) { right += Math.Abs(a[(y * w + x) * 4 + c] - b[(y * w + x) * 4 + c]); turned += Math.Abs(a[(y * w + x) * 4 + c] - b[((h - 1 - y) * w + x) * 4 + c]); }
+        o.WriteLine($"difference {right:0}, upside down {turned:0}");
+        Assert.True(right < turned / 2);
+        Assert.True(b[4 * (w * 4 + 4) + 2] > 180 && b[4 * (w * 4 + 4) + 1] < 80);
+
+        // Tall, from the middle, with a limit.
+        var tall = Path.Combine(_dir, "tall.mp4");
+        var t = System.Diagnostics.Stopwatch.StartNew();
+        await VideoTool.EditAsync(f, tall, TimeSpan.FromSeconds(2), TimeSpan.FromSeconds(5), SleekHub.Core.Recording.FramePlan.Of(640, 360, "Tall", true, null), [], new ClipPlan(900_000, 96_000, null), null, default);
+        var i2 = await VideoTool.InfoAsync(tall);
+        o.WriteLine($"{i2}, {new FileInfo(tall).Length}, in {t.ElapsedMilliseconds} ms");
+        Assert.Equal((720u, 1280u), (i2.Width, i2.Height));
+        Assert.InRange(i2.Length.TotalSeconds, 2.7, 3.4);
+        using var stop = new CancellationTokenSource();
+        stop.Cancel();
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => VideoTool.EditAsync(f, Path.Combine(_dir, "no.mp4"), TimeSpan.Zero, TimeSpan.FromSeconds(4), SleekHub.Core.Recording.FramePlan.Of(640, 360, "", false, null), [], null, null, stop.Token));
+        Assert.Empty(Directory.GetFiles(_dir, "no*"));
+    }
+
+    [Fact]
     public void A_video_has_a_picture()
     {
         var h = Shell.Thumbnail(Clip(), 256);

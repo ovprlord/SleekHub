@@ -36,6 +36,21 @@ public sealed class AppSettings
     public bool NotifyNewGames { get; set; } = true;
     public bool NotifyUpdates { get; set; } = true;
 
+    /// <summary>The picture behind a game's name on the Home page, where the user chose one: the game's number and the file.</summary>
+    public Dictionary<long, string> Backdrops { get; set; } = [];
+    /// <summary>That picture moves a little with the mouse.</summary>
+    public bool BannerMoves { get; set; } = true;
+    /// <summary>Opens as the full-screen view, and plays small sounds in it.</summary>
+    public bool BigAtStart { get; set; }
+    public bool BigSounds { get; set; } = true;
+    /// <summary>Shows pictures of the user's games after a few minutes without a press.</summary>
+    public bool BigRests { get; set; } = true;
+
+    /// <summary>Off until the user turns it on: says that it is late while a game runs. In minutes after midnight.</summary>
+    public bool QuietHours { get; set; }
+    public int QuietFrom { get; set; } = 23 * 60;
+    public int QuietTo { get; set; } = 6 * 60;
+
     /// <summary>Minutes of play between reminders. 0 is off.</summary>
     public int BreakReminderMinutes { get; set; }
 

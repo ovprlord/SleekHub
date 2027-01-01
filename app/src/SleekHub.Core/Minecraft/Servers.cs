@@ -38,6 +38,10 @@ public sealed record ServerInfo(string Id, string Name, string Minecraft, string
     /// <summary>Set while it runs, to recognise a server that outlived SleekHub.</summary>
     public int? Pid { get; init; }
     public DateTime? StartedUtc { get; init; }
+    /// <summary>Hours between backups made by themselves while it runs. 0 is off.</summary>
+    public int BackupHours { get; init; }
+    /// <summary>How many of those are kept. Backups made by hand are never removed.</summary>
+    public int BackupsKept { get; init; } = 10;
     public string Version => $"{Loader ?? "Vanilla"} {Minecraft}";
 }
 
@@ -319,11 +323,29 @@ public sealed partial class ServerStore(HttpClient http, string root, IAppLog lo
         return SafeIo.IsInside(d, Dir(s)) ? d : Path.Combine(Dir(s), "world");
     }
     public IReadOnlyList<FileInfo> Backups(ServerInfo s) => [.. SafeIo.Files(BackupDir(s), "*.zip").Select(f => new FileInfo(f)).OrderByDescending(f => f.Name, StringComparer.Ordinal)];
-    public FileInfo BackUp(ServerInfo s, IProgress<string>? progress, CancellationToken ct)
+    private const string Auto = " auto.zip";
+    public static bool IsAutomatic(FileInfo f) => f.Name.EndsWith(Auto, StringComparison.Ordinal);
+    /// <summary>Whether it is time for the next backup. Counted from the last one of any kind.</summary>
+    public bool BackupDue(ServerInfo s, DateTime nowUtc, DateTime runningSinceUtc)
+    {
+        if (s.BackupHours <= 0) return false;
+        var last = Backups(s).FirstOrDefault()?.LastWriteTimeUtc ?? DateTime.MinValue;
+        // A server that just started has nothing new yet.
+        return nowUtc - last >= TimeSpan.FromHours(s.BackupHours) && nowUtc - runningSinceUtc >= TimeSpan.FromMinutes(Math.Min(30, s.BackupHours * 60));
+    }
+    /// <summary>Removes the oldest automatic backups beyond the number to keep.</summary>
+    public int Thin(ServerInfo s)
+    {
+        var n = 0;
+        foreach (var f in Backups(s).Where(IsAutomatic).Skip(Math.Max(1, s.BackupsKept)))
+            try { f.Delete(); n++; } catch (Exception e) when (SafeIo.IsExpected(e)) { log.Error("Old server backup", e); }
+        return n;
+    }
+    public FileInfo BackUp(ServerInfo s, IProgress<string>? progress, CancellationToken ct, bool automatic = false)
     {
         var w = WorldDir(s);
         if (!File.Exists(Path.Combine(w, "level.dat"))) throw new IOException("This server has no world yet. Start it once first.");
-        var f = Path.Combine(BackupDir(s), DateTime.Now.ToString("yyyy-MM-dd HH.mm.ss", CultureInfo.InvariantCulture) + ".zip");
+        var f = Path.Combine(BackupDir(s), DateTime.Now.ToString("yyyy-MM-dd HH.mm.ss", CultureInfo.InvariantCulture) + (automatic ? Auto : ".zip"));
         FolderZip.Pack(w, [.. FolderZip.Files(w).Where(x => x.Name != "session.lock")], f, [".mca"], progress, ct);
         return new FileInfo(f);
     }
@@ -419,6 +441,7 @@ public sealed partial class ServerRun : IDisposable
     private readonly Queue<string> _lines = new();
     private readonly List<string> _players = [];
     private TaskCompletionSource? _saved;
+    private int _copying;
     public ServerInfo Info { get; }
     public ServerState State { get; private set; } = ServerState.Starting;
     public string? Trouble { get; private set; }
@@ -516,18 +539,19 @@ public sealed partial class ServerRun : IDisposable
     public void Kill() { try { _p.Kill(true); } catch (Exception e) when (e is InvalidOperationException or System.ComponentModel.Win32Exception) { } }
 
     /// <summary>Holds the server's own saving still while the world is copied, so the copy is all from one moment.</summary>
-    public async Task<FileInfo> BackUpAsync(IProgress<string>? progress, CancellationToken ct)
+    public async Task<FileInfo> BackUpAsync(IProgress<string>? progress, CancellationToken ct, bool automatic = false)
     {
-        if (State != ServerState.Running) return await Task.Run(() => _store.BackUp(Info, progress, ct), ct);
+        if (State != ServerState.Running) return await Task.Run(() => _store.BackUp(Info, progress, ct, automatic), ct);
+        if (Interlocked.Exchange(ref _copying, 1) != 0) throw new IOException("A backup is being made already.");
         _saved = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
         Send("save-off");
         try
         {
             Send("save-all flush");
             if (await Task.WhenAny(_saved.Task, Task.Delay(TimeSpan.FromSeconds(60), ct)) != _saved.Task) throw new IOException("The server did not finish saving within a minute.");
-            return await Task.Run(() => _store.BackUp(Info, progress, ct), ct);
+            return await Task.Run(() => _store.BackUp(Info, progress, ct, automatic), ct);
         }
-        finally { _saved = null; Send("save-on"); }
+        finally { _saved = null; Send("save-on"); _copying = 0; }
     }
 
     /// <summary>A server from an earlier SleekHub that ended without stopping it. The start time guards against a reused process number.</summary>

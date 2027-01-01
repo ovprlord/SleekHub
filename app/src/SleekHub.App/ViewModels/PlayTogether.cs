@@ -124,19 +124,7 @@ public sealed partial class PlayTogetherViewModel(ShellViewModel shell) : PageVi
     {
         try
         {
-            await Task.Run(() =>
-            {
-                var java = SleekHost.Java(S.Javas()) ?? throw new IOException("Sleek Host needs Java 17 or newer, and none was found on this PC.");
-                var quiet = Path.Combine(Path.GetDirectoryName(java.Exe)!, "javaw.exe");
-                var psi = new ProcessStartInfo(File.Exists(quiet) ? quiet : java.Exe) { UseShellExecute = false, CreateNoWindow = true };
-                psi.ArgumentList.Add("-jar");
-                psi.ArgumentList.Add(S.SleekHost.Copy());
-                if (invite is not null) { psi.ArgumentList.Add("--join"); psi.ArgumentList.Add(invite); }
-                if (friends) psi.ArgumentList.Add("--friends");
-                psi.Environment.Remove("JAVA_TOOL_OPTIONS");
-                psi.Environment.Remove("_JAVA_OPTIONS");
-                using var p = Process.Start(psi);
-            });
+            await S.Friends.OpenAsync(invite is not null ? ["--join", invite] : friends ? ["--friends"] : []);
             return true;
         }
         catch (Exception e) when (SafeIo.IsExpected(e) || e is System.ComponentModel.Win32Exception or InvalidDataException) { Problem = "Sleek Host did not open. " + e.Message; return false; }

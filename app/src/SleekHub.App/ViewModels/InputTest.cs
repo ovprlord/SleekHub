@@ -67,11 +67,19 @@ public sealed partial class InputTestViewModel(ShellViewModel shell) : PageViewM
 
     // ---------- controller ----------
 
-    public IReadOnlyList<GearLight> PadButtons { get; } =
-    [
-        new("A", 0x1000), new("B", 0x2000), new("X", 0x4000), new("Y", 0x8000), new("LB", 0x100), new("RB", 0x200), new("View", 0x20), new("Menu", 0x10),
-        new("Up", 1), new("Down", 2), new("Left", 4), new("Right", 8), new("Left stick", 0x40), new("Right stick", 0x80),
-    ];
+    [ObservableProperty] public partial IReadOnlyList<GearLight> PadButtons { get; private set; } = Lights(PadKind.Xbox);
+    [ObservableProperty] public partial string PadName { get; private set; } = "";
+    private static IReadOnlyList<GearLight> Lights(PadKind k)
+    {
+        var names = k switch
+        {
+            PadKind.PlayStation => new[] { "✕", "○", "□", "△", "L1", "R1", "Share", "Options", "L3", "R3" },
+            PadKind.Nintendo => ["A", "B", "X", "Y", "L", "R", "−", "+", "Left stick", "Right stick"],
+            _ => ["A", "B", "X", "Y", "LB", "RB", "View", "Menu", "Left stick", "Right stick"],
+        };
+        int[] bits = [0x1000, 0x2000, 0x4000, 0x8000, 0x100, 0x200, 0x20, 0x10];
+        return [.. bits.Select((b, i) => new GearLight(names[i], b)), new("Up", 1), new("Down", 2), new("Left", 4), new("Right", 8), new(names[8], 0x40), new(names[9], 0x80)];
+    }
     [ObservableProperty, NotifyPropertyChangedFor(nameof(NoPad))] public partial bool HasPad { get; private set; }
     public bool NoPad => !HasPad;
     [ObservableProperty] public partial double LeftX { get; private set; }
@@ -86,8 +94,8 @@ public sealed partial class InputTestViewModel(ShellViewModel shell) : PageViewM
     [ObservableProperty] public partial string? LeftRest { get; private set; }
     [ObservableProperty] public partial string? RightRest { get; private set; }
     private DispatcherTimer? _timer;
-    private int? _pad;
-    private bool _looking;
+    private Pads? _pads;
+    private IPad? _pad;
     private long _shakeUntil;
     private List<PadState>? _samples;
 
@@ -96,35 +104,33 @@ public sealed partial class InputTestViewModel(ShellViewModel shell) : PageViewM
         if (_open && OnPad)
         {
             if (_timer is not null) return;
+            _pads = new();
             _timer = new(DispatcherPriority.Input) { Interval = TimeSpan.FromMilliseconds(16) };
-            _timer.Tick += (_, _) => _ = Tick();
+            _timer.Tick += (_, _) => Tick();
             _timer.Start();
             return;
         }
         _timer?.Stop();
         _timer = null;
         Still();
-        (_pad, HasPad, _samples, Measuring) = (null, false, null, false);
+        _pads?.Dispose();
+        (_pads, _pad, HasPad, _samples, Measuring) = (null, null, false, null, false);
     }
-    private void Still() { if (_shakeUntil == 0) return; _shakeUntil = 0; if (_pad is { } p) Controller.Shake(p, 0, 0); }
+    private void Still() { if (_shakeUntil == 0) return; _shakeUntil = 0; if (_pad is { } p) p.Shake(0, 0); }
 
-    private async Task Tick()
+    private void Tick()
     {
+        if (_pads is not { } pads) return;
         // A controller also reaches windows in the back. A game in front keeps it for itself.
-        if (System.Windows.Application.Current?.MainWindow is not { IsActive: true }) { Still(); return; }
-        if (_pad is not { } pad)
+        if (System.Windows.Application.Current?.MainWindow is not { IsActive: true }) { Still(); pads.Close(); return; }
+        _ = pads.LookAsync(TimeSpan.FromSeconds(2));
+        if (pads.Read() is not { } s) { (_pad, HasPad, _samples, Measuring, _shakeUntil) = (null, false, null, false, 0); return; }
+        if (!ReferenceEquals(pads.Now, _pad))
         {
-            if (_looking) return;
-            _looking = true;
-            var found = await Task.Run(Controller.Find);
-            _looking = false;
-            if (_timer is null) return;
-            (_pad, HasPad) = (found, found is not null);
-            // Looking for one that is not there takes a moment, so not at every step.
-            _timer.Interval = TimeSpan.FromMilliseconds(found is null ? 1500 : 16);
-            return;
+            Still();
+            (_pad, HasPad, _samples, Measuring, LeftRest, RightRest) = (pads.Now, true, null, false, null, null);
+            (PadName, PadButtons) = (_pad!.Name, Lights(_pad.Kind));
         }
-        if (Controller.Read(pad) is not { } s) { (_pad, HasPad, _samples, Measuring, _shakeUntil) = (null, false, null, false, 0); return; }
         if (_shakeUntil != 0 && Environment.TickCount64 >= _shakeUntil) Still();
         foreach (var b in PadButtons) { b.On = (s.Buttons & b.Id) != 0; b.Tried |= b.On; }
         (LeftX, LeftY, RightX, RightY) = (s.LeftX / 32768.0, s.LeftY / 32768.0, s.RightX / 32768.0, s.RightY / 32768.0);
@@ -142,6 +148,6 @@ public sealed partial class InputTestViewModel(ShellViewModel shell) : PageViewM
     private void Shake(double strong, double light)
     {
         if (_pad is not { } p) return;
-        if (Controller.Shake(p, strong, light)) _shakeUntil = Environment.TickCount64 + 700; else S.Toasts.Show("The controller did not answer", null, ToastKind.Error);
+        if (p.Shake(strong, light)) _shakeUntil = Environment.TickCount64 + 700; else S.Toasts.Show("This controller did not vibrate", p.Kind == PadKind.PlayStation ? "PlayStation controllers can only be asked to with a cable." : p.Kind == PadKind.Xbox ? null : "SleekHub can only ask Xbox and PlayStation controllers.", ToastKind.Error);
     }
 }

@@ -58,11 +58,14 @@ public sealed class AppServices : IAsyncDisposable
     public Backlog Backlog { get; }
     public GameNight GameNight { get; }
     public Measurements Measurements { get; }
+    public FpsTests FpsTests { get; }
+    public FpsRunner FpsRun { get; }
     public Skins Skins { get; }
     public LikedPictures LikedPictures { get; }
     public PlayLimits PlayLimits { get; }
     public KeyEdits KeyEdits { get; }
     public SleekHost SleekHost { get; }
+    public FriendsNow Friends => field ??= new(this);
     public SleekHub.Core.CounterStrike.CsFiles CounterStrike { get; }
     public SleekHub.Core.CounterStrike.CrosshairStore Crosshairs { get; }
     public ServerStore Servers { get; }
@@ -142,6 +145,7 @@ public sealed class AppServices : IAsyncDisposable
         (Looks, Sounds) = (new Looks(this), new Sounds(Database));
         Soundboard = new Soundboard(this);
         Skins = new Skins(Path.Combine(DataDir, "skins"));
+        (FpsTests, FpsRun) = (new FpsTests(Database), new FpsRunner(this));
         (LikedPictures, PlayLimits) = (new LikedPictures(Database), new PlayLimits(Database));
         KeyEdits = new KeyEdits(Path.Combine(DataDir, "key-backups"));
         SleekHost = new SleekHost(() => Assembly.GetExecutingAssembly().GetManifestResourceStream("sleek-host.jar")!, Path.Combine(DataDir, "sleek-host"));

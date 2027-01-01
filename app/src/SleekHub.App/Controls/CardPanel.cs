@@ -18,6 +18,7 @@ public sealed class CardPanel : VirtualizingPanel, IScrollInfo
     public double Extra { get; set; } = 54;
 
     private int _cols = 1;
+    public int Columns => _cols;
     private double _w, _h;
     private int Count => ItemsControl.GetItemsOwner(this)?.Items.Count ?? 0;
 

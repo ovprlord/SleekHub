@@ -26,6 +26,14 @@ public static class VideoTool
         catch (Exception e) when (e is COMException or FileNotFoundException or UnauthorizedAccessException) { throw new IOException("Windows cannot read this video. It may use a format that needs an extra codec from the Microsoft Store.", e); }
     }
 
+    /// <summary>Saves a part in another shape or with text on it. Every picture is painted anew, so it takes longer than <see cref="WriteAsync"/>.</summary>
+    public static async Task EditAsync(string source, string dest, TimeSpan start, TimeSpan end, SleekHub.Core.Recording.FramePlan frame, IReadOnlyList<SleekHub.Core.Recording.FrameSticker> stickers, ClipPlan? plan, IProgress<double>? progress, CancellationToken ct)
+    {
+        var info = await InfoAsync(source);
+        var bits = plan?.VideoBitrate ?? Math.Clamp(info.Bitrate, 4_000_000, 40_000_000);
+        await Task.Run(() => Recording.VideoEdit.Write(source, dest, start, end < info.Length ? end : info.Length, frame, stickers, info.HasSound, bits, plan is { VideoBitrate: < 2_500_000 }, progress, ct), ct);
+    }
+
     /// <param name="plan">Null keeps the size and quality.</param>
     public static async Task WriteAsync(string source, string dest, TimeSpan start, TimeSpan end, ClipPlan? plan, IProgress<double>? progress, CancellationToken ct)
     {
