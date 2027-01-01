@@ -1,4 +1,5 @@
 using System.IO.Compression;
+using System.Runtime.InteropServices;
 using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.RegularExpressions;
@@ -19,7 +20,7 @@ public sealed record Release(Version Version, string Name, string PageUrl, strin
 /// </summary>
 public sealed partial class SelfUpdate(HttpClient http)
 {
-    public const string ZipName = "SleekHub.zip", ExeName = "SleekHub.exe";
+    public const string ZipName = "SleekHub.zip", ArmZip = "SleekHub-arm64.zip", OldZip = "SleekHub-x86.zip", ExeName = "SleekHub.exe";
     // GitHub's permanent number for the project. A name can change, and somebody else could then take the old one; the number stays.
     private const string Api = "https://api.github.com/repositories/1511167926/releases/latest";
     [GeneratedRegex(@"\Ahttps://github\.com/[A-Za-z0-9-]{1,39}/[A-Za-z0-9._-]{1,100}/releases/\z")] private static partial Regex Place();
@@ -38,7 +39,10 @@ public sealed partial class SelfUpdate(HttpClient http)
     // 0.18 and 0.18.0 are the same version to people, but not to Version.
     private static Version Plain(Version v) => new(v.Major, v.Minor, Math.Max(0, v.Build));
 
-    public static Release? Read(JsonElement e)
+    /// <summary>The files for this kind of processor, best first. Windows on ARM also runs the usual one, only slower.</summary>
+    public static string[] FilesFor(Architecture system) => system switch { Architecture.Arm64 => [ArmZip, ZipName], Architecture.X86 => [OldZip], _ => [ZipName] };
+
+    public static Release? Read(JsonElement e, Architecture? system = null)
     {
         if (e.ValueKind != JsonValueKind.Object || !Version.TryParse(e.Str("tag_name")?.TrimStart('v', 'V').Split('-', '+')[0], out var v)) return null;
         // Only a release page on GitHub is ever opened, and only a file of the same project is taken.
@@ -47,9 +51,10 @@ public sealed partial class SelfUpdate(HttpClient http)
         var name = e.Str("name") is { Length: > 0 } n ? n : $"SleekHub {v}";
         var none = new Release(Plain(v), name, page);
         if (!e.TryGetProperty("assets", out var assets) || assets.ValueKind != JsonValueKind.Array) return none;
+        foreach (var file in FilesFor(system ?? RuntimeInformation.OSArchitecture))
         foreach (var a in assets.EnumerateArray())
         {
-            if (a.Str("name") != ZipName || a.Str("browser_download_url") is not { } url || !url.StartsWith(files, StringComparison.OrdinalIgnoreCase)) continue;
+            if (a.Str("name") != file || a.Str("browser_download_url") is not { } url || !url.StartsWith(files, StringComparison.OrdinalIgnoreCase)) continue;
             var sum = a.Str("digest") is { } d && d.StartsWith("sha256:", StringComparison.Ordinal) && d.Length == 71 && d[7..].All(char.IsAsciiHexDigit) ? d[7..] : null;
             return none with { ZipUrl = url, Size = a.TryGetProperty("size", out var s) && s.TryGetInt64(out var b) ? b : 0, Sha256 = sum };
         }

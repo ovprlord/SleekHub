@@ -20,8 +20,12 @@ namespace SleekHub.App;
 /// </summary>
 public sealed partial class Overlay : IDisposable
 {
-    [LibraryImport("user32.dll", EntryPoint = "GetWindowLongPtrW")] private static partial nint GetLong(nint h, int i);
-    [LibraryImport("user32.dll", EntryPoint = "SetWindowLongPtrW")] private static partial nint SetLong(nint h, int i, nint v);
+    [LibraryImport("user32.dll", EntryPoint = "GetWindowLongPtrW")] private static partial nint GetLong64(nint h, int i);
+    [LibraryImport("user32.dll", EntryPoint = "GetWindowLongW")] private static partial int GetLong32(nint h, int i);
+    [LibraryImport("user32.dll", EntryPoint = "SetWindowLongPtrW")] private static partial nint SetLong64(nint h, int i, nint v);
+    [LibraryImport("user32.dll", EntryPoint = "SetWindowLongW")] private static partial int SetLong32(nint h, int i, int v);
+    private static nint GetLong(nint h, int i) => nint.Size == 8 ? GetLong64(h, i) : GetLong32(h, i);
+    private static nint SetLong(nint h, int i, nint v) => nint.Size == 8 ? SetLong64(h, i, v) : SetLong32(h, i, (int)v);
     [LibraryImport("user32.dll")] private static partial int SetWindowPos(nint h, nint after, int x, int y, int w, int hh, uint flags);
     [LibraryImport("user32.dll")] private static partial int SetWindowDisplayAffinity(nint h, uint how);
     [LibraryImport("user32.dll")] private static partial uint GetDpiForWindow(nint h);

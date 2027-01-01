@@ -46,6 +46,14 @@ public partial class App : Application
         base.OnStartup(e);
         var dataAt = Array.IndexOf(e.Args, "--data");
         var data = dataAt >= 0 && dataAt + 1 < e.Args.Length ? Path.GetFullPath(e.Args[dataAt + 1]) : null; // a separate profile, used for testing
+        // Windows shows a 32-bit program other folders and settings than it uses itself, so the system tools would look in the wrong places.
+        if (data is null && !Environment.Is64BitProcess && Environment.Is64BitOperatingSystem)
+        {
+            Words.Use("");
+            MessageBox.Show(Words.Say("This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website."), "SleekHub", MessageBoxButton.OK, MessageBoxImage.Information);
+            Shutdown(0);
+            return;
+        }
         // A new version opens while the one it replaces is still closing.
         var after = Array.IndexOf(e.Args, "--updated");
         if (after >= 0 && after + 1 < e.Args.Length && int.TryParse(e.Args[after + 1], out var pid))

@@ -34,21 +34,23 @@ public static unsafe partial class ProcessList
         return [];
     }
 
-    // Field offsets of SYSTEM_PROCESS_INFORMATION on 64-bit Windows (x64 and ARM64 are the same).
+    // Field offsets of SYSTEM_PROCESS_INFORMATION: first for 64-bit Windows (x64 and ARM64 are the same), then for 32-bit Windows.
+    private static readonly bool Wide = sizeof(nint) == 8;
+    private static readonly int Name = Wide ? 64 : 60, Id = Wide ? 80 : 68, Parent = Wide ? 88 : 72, Session = Wide ? 100 : 80, Used = Wide ? 144 : 104, Io = Wide ? 232 : 160;
     private static List<RawProcess> Parse(byte* p)
     {
         var list = new List<RawProcess>(256);
         while (true)
         {
             var next = *(uint*)p;
-            var pid = (int)*(long*)(p + 80);
+            var pid = (int)*(nint*)(p + Id);
             var nameLen = *(ushort*)(p + 56) / 2;
-            var name = *(char**)(p + 64);
+            var name = *(char**)(p + Name);
             if (pid != 0) // the idle process
             {
                 var priv = *(long*)(p + 8);
                 list.Add(new RawProcess(pid, name == null ? "System" : new string(name, 0, nameLen), *(long*)(p + 40) + *(long*)(p + 48), *(long*)(p + 32),
-                    priv > 0 ? (ulong)priv : *(ulong*)(p + 144), *(int*)(p + 100), *(long*)(p + 232) + *(long*)(p + 240)));
+                    priv > 0 ? (ulong)priv : *(nuint*)(p + Used), *(int*)(p + Session), *(long*)(p + Io) + *(long*)(p + Io + 8)));
             }
             if (next == 0) return list;
             p += next;
@@ -61,7 +63,7 @@ public static unsafe partial class ProcessList
         if (Read().Count == 0) return [];
         var d = new Dictionary<int, int>();
         fixed (byte* b = _buf)
-            for (var p = b; ; p += *(uint*)p) { d[(int)*(long*)(p + 80)] = (int)*(long*)(p + 88); if (*(uint*)p == 0) return d; }
+            for (var p = b; ; p += *(uint*)p) { d[(int)*(nint*)(p + Id)] = (int)*(nint*)(p + Parent); if (*(uint*)p == 0) return d; }
     }
 
     /// <summary>Uses the most limited access right there is, which anti-cheat systems permit.</summary>

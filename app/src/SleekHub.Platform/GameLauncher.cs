@@ -113,14 +113,16 @@ public static partial class Shell
         using var _ = Process.Start(new ProcessStartInfo(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "explorer.exe"), $"/select,\"{file}\"") { UseShellExecute = false });
     }
 
-    [StructLayout(LayoutKind.Sequential, Pack = 8)] private struct RecycleInfo { public uint Size; public long Bytes; public long Count; }
-    [LibraryImport("shell32.dll", EntryPoint = "SHQueryRecycleBinW", StringMarshalling = StringMarshalling.Utf16)] private static partial int SHQueryRecycleBin(string? root, ref RecycleInfo i);
+    // This part of Windows leaves no gaps in its structures on 32-bit Windows, and the usual ones on 64-bit.
+    private static readonly int Gap = nint.Size == 8 ? 8 : 4;
+    [LibraryImport("shell32.dll", EntryPoint = "SHQueryRecycleBinW", StringMarshalling = StringMarshalling.Utf16)] private static partial int SHQueryRecycleBin(string? root, [In, Out] byte[] i);
     [LibraryImport("shell32.dll", EntryPoint = "SHEmptyRecycleBinW", StringMarshalling = StringMarshalling.Utf16)] private static partial int SHEmptyRecycleBin(nint hwnd, string? root, uint flags);
 
     public static (long Bytes, long Count)? RecycleBin()
     {
-        var i = new RecycleInfo { Size = (uint)Marshal.SizeOf<RecycleInfo>() };
-        return SHQueryRecycleBin(null, ref i) == 0 ? (i.Bytes, i.Count) : null;
+        var i = new byte[Gap + 16];
+        i[0] = (byte)i.Length;
+        return SHQueryRecycleBin(null, i) == 0 ? (BitConverter.ToInt64(i, Gap), BitConverter.ToInt64(i, Gap + 8)) : null;
     }
 
     public static void EmptyRecycleBin()
@@ -129,6 +131,9 @@ public static partial class Shell
         if (hr != 0 && hr != unchecked((int)0x8000FFFF) /* already empty */) throw new Win32Exception(hr);
     }
 
+    [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode, Pack = 1)]
+    private struct FileOp32 { public nint Hwnd; public uint Func; public string From; public string? To; public ushort Flags; [MarshalAs(UnmanagedType.Bool)] public bool Aborted; public nint Map; public string? Title; }
+    [DllImport("shell32.dll", CharSet = CharSet.Unicode, EntryPoint = "SHFileOperationW")] private static extern int SHFileOperation32(ref FileOp32 op);
     [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
     private struct FileOp { public nint Hwnd; public uint Func; public string From; public string? To; public ushort Flags; [MarshalAs(UnmanagedType.Bool)] public bool Aborted; public nint Map; public string? Title; }
     [DllImport("shell32.dll", CharSet = CharSet.Unicode)] private static extern int SHFileOperation(ref FileOp op);
@@ -136,9 +141,13 @@ public static partial class Shell
     /// <summary>Always the Recycle Bin, never a permanent delete. Windows asks if the file is too big for the bin.</summary>
     public static void MoveToRecycleBin(string file)
     {
-        var op = new FileOp { Func = 3 /* DELETE */, From = file + "\0\0", Flags = 0x40 | 0x10 | 0x4000 /* ALLOWUNDO | NOCONFIRMATION | WANTNUKEWARNING */ };
-        var r = SHFileOperation(ref op);
-        if (op.Aborted) throw new OperationCanceledException("Cancelled.");
+        const uint Delete = 3;
+        const ushort How = 0x40 | 0x10 | 0x4000; // ALLOWUNDO | NOCONFIRMATION | WANTNUKEWARNING
+        int r;
+        bool aborted;
+        if (nint.Size == 8) { var op = new FileOp { Func = Delete, From = file + "\0\0", Flags = How }; r = SHFileOperation(ref op); aborted = op.Aborted; }
+        else { var op = new FileOp32 { Func = Delete, From = file + "\0\0", Flags = How }; r = SHFileOperation32(ref op); aborted = op.Aborted; }
+        if (aborted) throw new OperationCanceledException("Cancelled.");
         if (r != 0 || File.Exists(file) || Directory.Exists(file)) throw new IOException("Windows could not move this to the Recycle Bin. It may be open in another program.");
     }
 }

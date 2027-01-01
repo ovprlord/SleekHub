@@ -51,3 +51,45 @@ jobs:
             app/out/SleekHub.exe
             app/shots
           retention-days: 14
+  # Other kinds of Windows. There are no machines with Windows 10 here; Server 2022 is the closest one to it.
+  other:
+    name: ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: arm64, os: windows-11-arm, rid: win-arm64 }
+          - { name: 32-bit, os: windows-latest, rid: win-x86 }
+          - { name: older-windows, os: windows-2022, rid: win-x64 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults: { run: { working-directory: app, shell: pwsh } }
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with: { sparse-checkout: app }
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+        with: { dotnet-version: 10.0.x }
+      - name: Build the release exe
+        run: dotnet publish src/SleekHub.App -c Release -r ${{ matrix.rid }} -p:PublishSingleFile=true -o out
+      - name: Open the app and look at every page
+        run: ./tools/ui-check.ps1 -Exe out/SleekHub.exe -Out shots -Part pages
+      - name: Clips
+        if: always()
+        run: ./tools/ui-check.ps1 -Exe out/SleekHub.exe -Out shots -Part clips
+      - name: Tests
+        if: always()
+        run: |
+          if ('${{ matrix.rid }}' -eq 'win-x86') {
+            Invoke-WebRequest https://dot.net/v1/dotnet-install.ps1 -OutFile install.ps1
+            ./install.ps1 -Architecture x86 -Runtime windowsdesktop -Channel 10.0 -InstallDir "${env:ProgramFiles(x86)}/dotnet"
+            ${env:DOTNET_ROOT(x86)} = "${env:ProgramFiles(x86)}/dotnet"
+          }
+          dotnet test tests/SleekHub.Windows.Tests -r ${{ matrix.rid }} -p:SelfContained=false --logger "console;verbosity=detailed"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: SleekHub-${{ matrix.name }}
+          path: |
+            app/out/SleekHub.exe
+            app/shots
+          retention-days: 14

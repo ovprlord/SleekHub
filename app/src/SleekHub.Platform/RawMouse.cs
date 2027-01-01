@@ -20,11 +20,12 @@ public static unsafe partial class RawMouse
     public static MouseReport? Read(nint lParam)
     {
         const uint Input = 0x10000003;
-        // A header of 24 bytes, then the mouse part.
+        // A header, which holds two pointers, then the mouse part.
+        var at = 8 + 2 * sizeof(nint);
         var b = stackalloc byte[64];
         uint size = 64;
-        var got = GetRawInputData(lParam, Input, b, ref size, 24);
-        if (got is uint.MaxValue or < 48 || *(uint*)b != 0) return null;
-        return new(*(nint*)(b + 8), *(int*)(b + 36) != 0 || *(int*)(b + 40) != 0, *(ushort*)(b + 28), *(short*)(b + 30));
+        var got = GetRawInputData(lParam, Input, b, ref size, (uint)at);
+        if (got is uint.MaxValue || got < at + 24 || *(uint*)b != 0) return null;
+        return new(*(nint*)(b + 8), *(int*)(b + at + 12) != 0 || *(int*)(b + at + 16) != 0, *(ushort*)(b + at + 4), *(short*)(b + at + 6));
     }
 }

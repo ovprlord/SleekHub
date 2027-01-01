@@ -1,3 +1,4 @@
+using System.Runtime.InteropServices;
 using System.IO.Compression;
 using System.Security.Cryptography;
 using System.Text;
@@ -20,6 +21,20 @@ public sealed class SelfUpdateTests : IDisposable
     }
     private static string Json(string tag, byte[] zip, string url = Url, string? sum = null, string? page = null) =>
         $$"""{"tag_name":"{{tag}}","name":"SleekHub","html_url":"{{page ?? $"https://github.com/ovprlord/SleekHub/releases/tag/{tag}"}}","assets":[{"name":"sleek-host.jar","browser_download_url":"x"},{"name":"SleekHub.zip","size":{{zip.Length}},"digest":"sha256:{{sum ?? Convert.ToHexStringLower(SHA256.HashData(zip))}}","browser_download_url":"{{url}}"}]}""";
+    [Theory]
+    [InlineData(Architecture.X64, "SleekHub.zip,SleekHub-arm64.zip,SleekHub-x86.zip", "SleekHub.zip")]
+    [InlineData(Architecture.Arm64, "SleekHub.zip,SleekHub-arm64.zip,SleekHub-x86.zip", "SleekHub-arm64.zip")]
+    [InlineData(Architecture.X86, "SleekHub.zip,SleekHub-arm64.zip,SleekHub-x86.zip", "SleekHub-x86.zip")]
+    [InlineData(Architecture.Arm64, "SleekHub.zip", "SleekHub.zip")]
+    [InlineData(Architecture.X86, "SleekHub.zip", null)]
+    public void Every_kind_of_Windows_gets_its_own_file(Architecture system, string there, string? taken)
+    {
+        const string home = "https://github.com/ovprlord/SleekHub/releases/";
+        var files = string.Join(",", there.Split(',').Select(f => $$"""{"name":"{{f}}","digest":"sha256:{{new string('a', 64)}}","browser_download_url":"{{home}}download/v0.19.0/{{f}}"}"""));
+        using var d = System.Text.Json.JsonDocument.Parse($$"""{"tag_name":"v0.19.0","html_url":"{{home}}tag/v0.19.0","assets":[{{files}}]}""");
+        Assert.Equal(taken, SelfUpdate.Read(d.RootElement, system)!.ZipUrl?.Split('/')[^1]);
+    }
+
     private SelfUpdate Up() => new(new HttpClient(_web));
 
     [Fact]
