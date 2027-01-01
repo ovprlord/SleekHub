@@ -106,6 +106,8 @@ $failed = @()
 # -Last picks the front-most match, for a dialog button that shares its name with a window button. The window's own X is never meant: a dialog's Close can be greyed out for a moment.
 function Click([string]$name, [int]$wait = 1500, [switch]$Last) {
     $e = $null
+    # GitHub's ARM machines set up their Linux subsystem in a window on top of ours.
+    if ($env:CI) { Get-Process wsl, wslinstaller -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue }
     # The pages about this PC are in a group of the sidebar that starts closed and stays open once it was used.
     if ($name -in 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center' -and -not ($win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $name))) | Where-Object { -not $_.Current.IsOffscreen })) { Click 'This PC' 600 }
     for ($i = 0; $i -lt 20 -and -not $e; $i++) {
@@ -189,7 +191,7 @@ if ($Part -eq 'update') {
     if ((Invoke-RestMethod 'https://api.github.com/releases/latest').tag_name -ne 'v99.0.0') { Get-Content "$keys\error.txt"; throw 'The release page of this machine does not answer.' }
     $path = $proc.MainModule.FileName; $was = (Get-Item $path).VersionInfo.ProductVersion
     Click 'Settings' 1500; Click 'Updates and data' 1000; Click 'Check now' 5000; Shot 'update-found'; Click 'Update' 1500; Shot 'update-ask'; 
-    Click 'Update' 1500 -Last; Shot 'update-loading'
+    Click 'Update' 1500 -Last; if ($proc.HasExited) { 'The update was quicker than this picture' } else { Shot 'update-loading' }
     if (-not $proc.WaitForExit(120000)) { Shot 'update-stuck'; $failed += 'the old version did not close'; Stop-Process -Id $proc.Id } else { "OLD CLOSED with code $($proc.ExitCode)" }
     for ($i = 0; $i -lt 40 -and -not (Get-Process SleekHub -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $path }); $i++) { Start-Sleep 1 }
     Start-Sleep 6; "WAITED $i s"

@@ -84,7 +84,7 @@ jobs:
             ./install.ps1 -Architecture x86 -Runtime windowsdesktop -Channel 10.0 -InstallDir "${env:ProgramFiles(x86)}/dotnet"
             ${env:DOTNET_ROOT(x86)} = "${env:ProgramFiles(x86)}/dotnet"
           }
-          dotnet test tests/SleekHub.Windows.Tests -r ${{ matrix.rid }} -p:SelfContained=false --logger "console;verbosity=detailed"
+          & "$env:ProgramFiles/dotnet/dotnet.exe" test tests/SleekHub.Windows.Tests -r ${{ matrix.rid }} -p:SelfContained=false --logger "console;verbosity=detailed"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
