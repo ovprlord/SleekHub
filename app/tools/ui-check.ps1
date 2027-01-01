@@ -12,6 +12,8 @@ if ($env:CI) {
     # A new Windows account is first asked about its privacy settings, on top of everything else. Only on GitHub's own throw-away machines.
     Get-Process CloudExperienceHost*, WWAHost, UserOOBEBroker, WebExperienceHost* -ErrorAction SilentlyContinue | ForEach-Object { "CLOSING Windows' first questions: $($_.Name)"; Stop-Process -Id $_.Id -Force -ErrorAction SilentlyContinue }
 }
+# GitHub's ARM machines set up their Linux subsystem at some moment, in a window on top of ours.
+if ($env:CI -and $env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { Start-Job { while ($true) { Get-Process wsl -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Milliseconds 300 } } | Out-Null }
 if (-not $Small) {
     if (Get-Command Set-DisplayResolution -ErrorAction SilentlyContinue) { try { Set-DisplayResolution -Width 1920 -Height 1080 -Force | Out-Null; Start-Sleep 3 } catch { "Resolution unchanged: $_" } }
     else {
@@ -106,8 +108,6 @@ $failed = @()
 # -Last picks the front-most match, for a dialog button that shares its name with a window button. The window's own X is never meant: a dialog's Close can be greyed out for a moment.
 function Click([string]$name, [int]$wait = 1500, [switch]$Last) {
     $e = $null
-    # GitHub's ARM machines set up their Linux subsystem in a window on top of ours.
-    if ($env:CI) { Get-Process wsl, wslinstaller -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue }
     # The pages about this PC are in a group of the sidebar that starts closed and stays open once it was used.
     if ($name -in 'PC Optimizer', 'Windows Debloater', 'Performance Monitor', 'Cleanup Center', 'Restore Center' -and -not ($win.FindAll($scope::Descendants, (New-Object Windows.Automation.PropertyCondition($auto::NameProperty, $name))) | Where-Object { -not $_.Current.IsOffscreen })) { Click 'This PC' 600 }
     for ($i = 0; $i -lt 20 -and -not $e; $i++) {
