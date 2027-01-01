@@ -1,0 +1,54 @@
+name: Release
+# Builds the files of a release from the public code, on GitHub's machines. Nobody can add a file by hand on the way.
+# Run it by hand: Actions, Release, Run workflow. With "draft" ticked it also prepares an unpublished release; a person checks and publishes it.
+on:
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: Also prepare an unpublished release with these files
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: release
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    defaults: { run: { working-directory: app, shell: pwsh } }
+    outputs: { version: '${{ steps.pack.outputs.version }}' }
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4.3.1
+        with: { dotnet-version: 10.0.x }
+      - name: Tests
+        run: dotnet test tests/SleekHub.Core.Tests --logger "console;verbosity=minimal"
+      - name: Build for every kind of PC
+        run: |
+          foreach ($kind in 'x64', 'arm64', 'x86') {
+            dotnet publish src/SleekHub.App -c Release -r "win-$kind" -p:PublishSingleFile=true -o "out/$kind"
+            if ($LASTEXITCODE) { exit 1 }
+          }
+      - name: Pack
+        id: pack
+        run: |
+          $version = ([xml](Get-Content Directory.Build.props)).Project.PropertyGroup.Version | Select-Object -First 1
+          New-Item -ItemType Directory files | Out-Null
+          foreach ($f in @{ x64 = 'SleekHub.zip'; arm64 = 'SleekHub-arm64.zip'; x86 = 'SleekHub-x86.zip' }.GetEnumerator()) { Compress-Archive "out/$($f.Key)/SleekHub.exe" "files/$($f.Value)" }
+          Copy-Item assets/sleek-host.jar files/
+          Get-ChildItem files -Include *.zip, *.jar -Recurse | Get-FileHash | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } | Tee-Object files/SHA256.txt
+          "version=$version" >> $env:GITHUB_OUTPUT
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with: { name: release-files, path: app/files, if-no-files-found: error, retention-days: 30 }
+  draft:
+    if: inputs.draft
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { contents: write, actions: read }
+    steps:
+      - name: Prepare the release without publishing it
+        env: { GH_TOKEN: '${{ github.token }}', VERSION: '${{ needs.build.outputs.version }}' }
+        run: |
+          gh run download "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --name release-files --dir files
+          { echo "Describe what is new here."; echo; echo "SHA-256:"; echo '```'; cat files/SHA256.txt; echo '```'; } > notes.md
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --title "SleekHub $VERSION" --notes-file notes.md files/*.zip files/*.jar

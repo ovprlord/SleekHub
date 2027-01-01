@@ -13197,3 +13197,483 @@ Fewer pop-ups.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 이것은 32비트 Windows용 SleekHub인데, 사용 중인 Windows는 64비트입니다. SleekHub 웹사이트에서 다른 버전을 내려받으세요.
 
+Mod safety
+모드 안전
+
+Finds mods that were changed or taken down by their site.
+바뀌었거나 사이트에서 내려간 모드를 찾습니다.
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+내려받은 뒤 바뀌었거나 Modrinth 또는 CurseForge에서 내려간 모드를 찾습니다.
+
+Looking for modpacks…
+모드팩을 찾는 중…
+
+{0}, {n1} of {n2}
+{0}, {n1} / {n2}
+
+{0} should be looked at
+확인이 필요합니다: {0}
+
+Tools, Mod safety says more. Nothing was changed.
+자세한 내용은 도구의 모드 안전에 있습니다. 바뀐 것은 없습니다.
+
+Check them for safety
+안전 확인
+
+{0} no site knows
+어느 사이트도 모르는 것: {0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+이상한 점은 없지만 보증하는 곳도 없습니다. GitHub에서 받은 모드나 직접 바꾼 모드는 여기 나오는 것이 정상입니다.
+
+No mods are turned on
+켜진 모드가 없습니다
+
+One mod should be turned off until you know more
+더 알아볼 때까지 모드 1개를 끄는 것이 좋습니다
+
+{n} mods should be turned off until you know more
+더 알아볼 때까지 모드 {n}개를 끄는 것이 좋습니다
+
+Nothing bad, but a few mods are worth a look
+나쁜 것은 없지만 살펴볼 모드가 몇 개 있습니다
+
+Nothing suspicious was found
+의심스러운 것은 없습니다
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+{1}의 {0}를 확인했습니다. {n}개는 Modrinth나 CurseForge가 지금 제공하는 것과 똑같습니다.
+
+Turn off {0}?
+{0}을(를) 끌까요?
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+파일은 그대로 있지만 게임이 더 이상 불러오지 않습니다. 모드 탭에서 다시 켤 수 있습니다. 이 모드가 필요한 모드도 작동하지 않게 됩니다.
+
+{0} is off
+{0} 꺼짐
+
+Check once a week
+일주일에 한 번 확인
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+SleekHub가 실행되는 동안 Modrinth와 CurseForge에 모드를 물어보고, 살펴봐야 할 때만 알려 줍니다. 파일 지문과 모드의 짧은 이름만 보냅니다.
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+이것은 백신이 아닙니다. 아직 어느 사이트도 알아채지 못한 해로운 모드는 여기서 정상으로 보일 수 있습니다. 믿을 수 있는 사람의 모드만 추가하고 Windows 보안은 켜 두세요.
+
+{0} is not the file that was downloaded
+{0}은(는) 내려받은 파일이 아닙니다
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+{0}에서 받았지만 그 뒤로 내용이 바뀌었습니다. 이런 식으로 모드에 들어가는 바이러스도 있습니다. 직접 바꾼 것이 아니라면 끄고 다시 내려받으세요.
+
+{0} does things a mod should not need
+{0}은(는) 모드에 필요 없는 일을 합니다
+
+{0} does something unusual
+{0}은(는) 평소와 다른 일을 합니다
+
+No site vouches for this file. The program code in it has:
+이 파일을 보증하는 사이트가 없습니다. 코드에 들어 있는 것:
+
+names of the files where launchers, browsers or Discord keep logins
+런처, 브라우저 또는 Discord가 로그인 정보를 보관하는 파일의 이름
+
+an address for sending messages to a Discord or Telegram channel
+Discord나 Telegram 채널로 메시지를 보내는 주소
+
+a way to start with Windows or to switch its protection off
+Windows와 함께 시작하거나 보호 기능을 끄는 방법
+
+a program inside the mod: {0}
+모드 안에 든 프로그램: {0}
+
+{0} was removed from {1}
+{0}이(가) {1}에서 삭제되었습니다
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+페이지 전체가 사라졌습니다. 해로운 모드일 때 사이트가 그렇게 하지만, 제작자가 직접 내리기도 합니다. 다시 쓰기 전에 이유를 알아보세요.
+
+This version of {0} was taken down
+{0}의 이 버전은 내려갔습니다
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+모드는 아직 {0}에 있지만 이 파일은 없습니다. 다른 버전으로 업데이트하는 것이 안전합니다.
+
+{0} is not a file Modrinth knows
+Modrinth가 모르는 {0} 파일입니다
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+Modrinth에 있는 {0}과(와) 같은 이름을 씁니다. CurseForge나 GitHub 파일도 이렇게 보입니다. 다른 곳에서 받았다면 페이지의 파일을 쓰세요.
+
+Update your apps
+앱 업데이트
+
+One list of every program that has a newer version.
+새 버전이 있는 모든 프로그램을 한 목록에서 봅니다.
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+이 PC에서 새 버전이 있는 프로그램입니다. 허락하기 전에는 아무것도 설치하지 않습니다.
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+이 페이지는 Microsoft 앱 설치 관리자에 들어 있는 WinGet을 사용합니다. 이 PC에는 없습니다.
+
+Open it in the Microsoft Store
+Microsoft Store에서 열기
+
+The Microsoft Store did not open
+Microsoft Store가 열리지 않았습니다
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+WinGet에 새 버전이 있는 앱을 묻는 중입니다. 30초쯤 걸릴 수 있습니다.
+
+You do not want updates for it here.
+여기서 업데이트를 보지 않기로 했습니다.
+
+Your apps are up to date
+앱이 모두 최신입니다
+
+One app has a newer version
+앱 1개에 새 버전이 있습니다
+
+{n} apps have a newer version
+앱 {n}개에 새 버전이 있습니다
+
+WinGet knows about most common programs, but not every one.
+WinGet은 흔한 프로그램 대부분을 알지만 전부는 아닙니다.
+
+Choose the ones you want. Each comes from its own maker.
+원하는 것을 고르세요. 각각 제작사에서 받아 옵니다.
+
+Installing programs would slow it down.
+프로그램을 설치하면 느려집니다.
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+WinGet이 새 버전을 내려받아 올바른 파일인지 확인하고 설치 프로그램을 실행합니다. Windows가 권한을 물을 수 있고 열린 앱이 닫힐 수 있습니다. 먼저 작업을 저장하세요.
+
+SleekHub cannot go back to the old version afterwards.
+이후 SleekHub는 이전 버전으로 되돌릴 수 없습니다.
+
+Updating {0}, {n1} of {n2}
+{0} 업데이트 중, {n1} / {n2}
+
+Done after you restart your PC
+PC를 다시 시작하면 끝납니다
+
+Updated
+업데이트됨
+
+{0} updated
+{0} 업데이트됨
+
+{n1} updated, {n2} not
+{n1}개 업데이트됨, {n2}개 실패
+
+Restart your PC to finish.
+PC를 다시 시작하면 완료됩니다.
+
+The list says why.
+이유는 목록에 있습니다.
+
+Stop after this one
+이것까지만 하고 멈추기
+
+Choose all
+모두 선택
+
+Leave it alone
+그대로 두기
+
+Do not list updates for it any more
+이 앱의 업데이트를 더 이상 표시하지 않기
+
+Left alone
+그대로 둔 것
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+이들도 새 버전이 있습니다. SleekHub는 드라이버, 보안 프로그램, Windows 구성 요소를 절대 업데이트하지 않습니다.
+
+Show it again
+다시 표시
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+목록과 내려받기는 Windows에 들어 있는 패키지 관리자 WinGet에서 옵니다. WinGet이 모르는 프로그램은 나오지 않습니다.
+
+SleekHub updates itself, under Settings.
+SleekHub는 설정에서 스스로 업데이트합니다.
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+드라이버이거나 하드웨어용일 수 있어 SleekHub는 건드리지 않습니다.
+
+Security programs update themselves.
+보안 프로그램은 스스로 업데이트합니다.
+
+Windows keeps this up to date.
+Windows가 최신으로 유지합니다.
+
+There is no newer version than the one you have.
+지금 버전보다 새로운 것이 없습니다.
+
+There is no version of it that fits this PC.
+이 PC에 맞는 버전이 없습니다.
+
+The download was not the file it should be, so it was thrown away.
+내려받은 파일이 올바르지 않아 버렸습니다.
+
+Windows found malware in the download, so nothing was installed.
+Windows가 내려받은 파일에서 악성 코드를 발견해 아무것도 설치하지 않았습니다.
+
+The download did not work. Try again later.
+내려받지 못했습니다. 나중에 다시 시도하세요.
+
+The program is open. Close it and try again.
+프로그램이 열려 있습니다. 닫고 다시 시도하세요.
+
+Another installation is running. Try again when it is done.
+다른 설치가 진행 중입니다. 끝난 뒤 다시 시도하세요.
+
+It needs another program that could not be installed.
+설치할 수 없는 다른 프로그램이 필요합니다.
+
+The drive is full.
+드라이브가 가득 찼습니다.
+
+Restart your PC first, then try again.
+먼저 PC를 다시 시작한 뒤 시도하세요.
+
+You cancelled it.
+취소했습니다.
+
+A rule on this PC does not allow it.
+이 PC의 규칙이 허용하지 않습니다.
+
+You told WinGet to keep this version.
+WinGet에 이 버전을 유지하도록 했습니다.
+
+WinGet no longer finds this program.
+WinGet이 이 프로그램을 더 이상 찾지 못합니다.
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+설치 프로그램이 이전 버전을 업데이트할 수 없습니다. 먼저 제거한 뒤 새 버전을 설치하세요.
+
+Its installer stopped with error {0}.
+설치 프로그램이 오류 {0}(으)로 멈췄습니다.
+
+WinGet did not answer in time.
+WinGet이 제때 응답하지 않았습니다.
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+WinGet이 시작되지 않았습니다. Microsoft Store에서 앱 설치 관리자를 찾아 업데이트하세요.
+
+Same settings everywhere
+어디서나 같은 설정
+
+Keys, options and servers from one modpack in all the others.
+한 모드팩의 키, 옵션, 서버를 다른 모든 모드팩에도.
+
+Set up your keys, options and servers once, and use them in every modpack.
+키, 옵션, 서버를 한 번만 정하고 모든 모드팩에서 쓰세요.
+
+Take the settings from
+설정을 가져올 곳
+
+What should be the same
+같게 할 것
+
+Every key, also of mods that both packs have.
+모든 키. 두 팩에 다 있는 모드의 키도 포함합니다.
+
+Mouse and movement
+마우스와 이동
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+감도, 마우스 반전, 웅크리기와 달리기를 누르고 있을지 여부.
+
+The volume of everything, subtitles and the narrator.
+모든 음량, 자막, 내레이터.
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+시야, 메뉴 크기, 거리, 프레임 제한 등 나머지 비디오 설정.
+
+Language, chat and skin
+언어, 채팅, 스킨
+
+The language, how the chat looks and which parts of your skin show.
+언어, 채팅 모양, 스킨에서 보이는 부분.
+
+Servers that are missing are added to the list. None is removed.
+없는 서버를 목록에 추가합니다. 지우는 것은 없습니다.
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+설정이 있는 Minecraft를 찾지 못했습니다. Minecraft는 처음 열 때 설정을 만듭니다.
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+아직 설정이 있는 Minecraft가 하나뿐입니다. 다른 것을 한 번 열면 여기에 나타납니다.
+
+Already the same
+이미 같음
+
+Its settings could not be read
+설정을 읽지 못했습니다
+
+{n} settings
+설정 {n}개
+
+1 setting
+설정 1개
+
+{n} servers
+서버 {n}개
+
+1 server
+서버 1개
+
+{n} modpacks
+모드팩 {n}개
+
+1 modpack
+모드팩 1개
+
+One modpack will change
+모드팩 1개가 바뀝니다
+
+{n} modpacks will change
+모드팩 {n}개가 바뀝니다
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+Minecraft는 닫힐 때 자체 설정을 저장하므로 바꾼 내용이 사라집니다.
+
+It writes its own settings when it closes, so the change would be lost.
+닫힐 때 자체 설정을 저장하므로 바꾼 내용이 사라집니다.
+
+Use the settings of {0}?
+{0}의 설정을 쓸까요?
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+두 모드팩에 다 있는 설정만 게임의 옵션 파일에서 바꿉니다. 이전 파일은 보관합니다.
+
+Change them
+바꾸기
+
+One modpack has the same settings now
+모드팩 1개의 설정이 같아졌습니다
+
+{n} modpacks have the same settings now
+모드팩 {n}개의 설정이 같아졌습니다
+
+Not everything was changed
+모두 바뀌지는 않았습니다
+
+The old settings are back
+이전 설정으로 돌아왔습니다
+
+The old settings were not put back
+이전 설정으로 되돌리지 못했습니다
+
+Use them here
+여기에 사용
+
+Use them in
+사용할 곳
+
+Keep them the same from now on
+앞으로도 같게 유지
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+모드팩을 닫으면 바꾼 설정이 체크한 다른 모드팩으로 전달됩니다. 새 모드팩은 한 번 연 뒤 이 설정을 받습니다.
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+Minecraft 버전마다 일부 설정을 다르게 저장합니다. 그런 설정과 다른 모드팩에 없는 것은 원래 값을 유지합니다. 개별 모드의 설정은 키를 빼고 건드리지 않습니다.
+
+Settings from {0} are in one more modpack
+{0}의 설정이 모드팩 1개에 더 적용되었습니다
+
+Settings from {0} are in {n} more modpacks
+{0}의 설정이 모드팩 {n}개에 더 적용되었습니다
+
+Tools, Same settings everywhere is where you can change that.
+도구의 어디서나 같은 설정에서 바꿀 수 있습니다.
+
+Saves in the cloud
+클라우드 세이브
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+세이브 백업을 OneDrive, Google Drive 또는 Dropbox에 복사합니다.
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+OneDrive, Google Drive, Dropbox 같은 프로그램이 온라인으로 보관하는 폴더를 고르세요. SleekHub가 모든 세이브 백업을 그곳에 복사하고 그 프로그램이 업로드합니다. 다른 PC에서 같은 폴더를 고르면 게임의 세이브 탭에 백업이 나타납니다.
+
+Stop copying
+복사 중지
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+PC마다 각 게임의 최신 자동 백업 5개를(500MB보다 작으면) 그곳에 보관합니다. 직접 만든 것은 그대로 남습니다.
+
+Which folder is kept online?
+온라인으로 보관되는 폴더는 어느 것인가요?
+
+SleekHub keeps its own backups there. Choose another folder.
+그곳은 SleekHub가 자체 백업을 보관하는 곳입니다. 다른 폴더를 고르세요.
+
+The folder {0} is not there.
+{0} 폴더가 없습니다.
+
+The saves could not be copied there
+세이브를 그곳에 복사하지 못했습니다
+
+Save backups are copied there from now on
+이제부터 세이브 백업을 그곳에 복사합니다
+
+The newest backup of {0} is there already.
+{0}의 최신 백업이 이미 있습니다.
+
+Save backups stay on this PC only
+세이브 백업은 이 PC에만 남습니다
+
+Copies that are in the folder already stay there.
+폴더에 이미 있는 사본은 그대로 남습니다.
+
+Every backup is copied to {0} as well.
+모든 백업을 {0}에도 복사합니다.
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+SleekHub는 모든 백업을 OneDrive, Google Drive 또는 Dropbox에도 복사할 수 있습니다.
+
+The copy for your online folder did not work: {t}
+온라인 폴더로 복사하지 못했습니다: {t}
+
+Getting the backup…
+백업을 가져오는 중…
+
+The backup could not be read
+백업을 읽지 못했습니다
+
+In your online folder
+온라인 폴더에 있음
+
+From another PC, or from this one before it was set up anew.
+다른 PC, 또는 새로 설치하기 전의 이 PC에서 온 것입니다.
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+이 게임은 세이브를 Windows 레지스트리에 보관합니다. SleekHub는 파일만 복사하므로 백업할 수 없습니다.
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+이 게임의 것으로 알려졌거나 이름이 같은 폴더입니다. 안을 확인하고 맞는 것을 쓰세요. 고르기 전에는 아무것도 복사하지 않습니다.
+
+It gets a list of known save folders from GitHub every two weeks.
+2주마다 GitHub에서 알려진 세이브 폴더 목록을 받습니다.
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+게임을 닫으면 SleekHub가 세이브가 바뀐 폴더를 찾아 사본을 보관합니다.
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+추측은 틀릴 수 있어 게임의 세이브 탭에 찾은 것을 보여 줍니다. 직접 설정한 게임은 그 선택을 유지합니다.
+
+The server list cannot be read.
+서버 목록을 읽을 수 없습니다.
+
+{0} in {1} looked at, but not every site answered. Try again later.
+{1}의 {0}를 살펴봤지만 응답하지 않은 사이트가 있습니다. 나중에 다시 시도하세요.
+

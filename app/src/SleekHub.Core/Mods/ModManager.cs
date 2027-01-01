@@ -341,12 +341,32 @@ public sealed class ModManager(IReadOnlyList<IModSource> sources, HttpClient htt
     }
 }
 
+/// <param name="HashFormat">Such as sha512, in packwiz's words.</param>
+public sealed record IndexEntry(ModSource Source, string ProjectId, string VersionId, string? Hash, string HashFormat);
+
 /// <summary>
 /// Prism keeps a small packwiz-format file per mod in mods/.index so it knows where each came from. Writing the same file means mods
 /// installed here show up in Prism with their source, and Prism's own update check keeps working.
 /// </summary>
 public static class PrismIndex
 {
+    /// <summary>Where each file says it came from, by file name without ".disabled".</summary>
+    public static IReadOnlyDictionary<string, IndexEntry> Read(string folder)
+    {
+        var d = new Dictionary<string, IndexEntry>(StringComparer.OrdinalIgnoreCase);
+        foreach (var f in SafeIo.Files(Dir(folder), "*.pw.toml"))
+        {
+            if (SafeIo.ReadText(f) is not { Length: < 1 << 20 } t) continue;
+            var i = Ini.Parse(t);
+            string? V(string k) => i.GetValueOrDefault(k)?.Trim('\'', '"', ' ') is { Length: > 0 } v ? v : null;
+            if (V("filename") is not { } name) continue;
+            var hash = (V("download/hash"), V("download/hash-format") ?? "sha512");
+            if (V("update.modrinth/mod-id") is { } m) d[name] = new(ModSource.Modrinth, m, V("update.modrinth/version") ?? "", hash.Item1, hash.Item2);
+            else if (V("update.curseforge/project-id") is { } c && long.TryParse(c, out _)) d[name] = new(ModSource.CurseForge, c, V("update.curseforge/file-id") ?? "", hash.Item1, hash.Item2);
+        }
+        return d;
+    }
+
     private static string Dir(string folder) => Path.Combine(folder, ".index");
 
     public static void Write(string folder, string slug, string name, ModFile f, string fileName)

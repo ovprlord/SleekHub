@@ -13197,3 +13197,483 @@ Fewer pop-ups.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 Це SleekHub для 32-розрядної Windows, а у вас 64-розрядна. Завантажте іншу версію із сайту SleekHub.
 
+Mod safety
+Безпека модів
+
+Finds mods that were changed or taken down by their site.
+Знаходить моди, які змінено або які видалив їхній сайт.
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+Знаходить моди, змінені після завантаження або видалені з Modrinth чи CurseForge.
+
+Looking for modpacks…
+Пошук збірок…
+
+{0}, {n1} of {n2}
+{0}, {n1} з {n2}
+
+{0} should be looked at
+Варто перевірити: {0}
+
+Tools, Mod safety says more. Nothing was changed.
+Докладніше: Інструменти, Безпека модів. Нічого не змінено.
+
+Check them for safety
+Перевірити безпеку
+
+{0} no site knows
+Невідомо жодному сайту: {0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+Нічого дивного в них не знайдено, але ніхто за них не ручається. Моди з GitHub і змінені вами тут звична річ.
+
+No mods are turned on
+Немає увімкнених модів
+
+One mod should be turned off until you know more
+Один мод краще вимкнути, доки не дізнаєтеся більше
+
+{n} mods should be turned off until you know more
+Моди ({n}) краще вимкнути, доки не дізнаєтеся більше
+
+Nothing bad, but a few mods are worth a look
+Нічого поганого, але на кілька модів варто глянути
+
+Nothing suspicious was found
+Нічого підозрілого не знайдено
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+Перевірено: {0}, {1}. {n} повністю збігаються з тим, що зараз пропонує Modrinth або CurseForge.
+
+Turn off {0}?
+Вимкнути {0}?
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+Файл залишиться на місці, але гра більше його не завантажуватиме. Знову увімкнути його можна на вкладці «Моди». Моди, яким він потрібен, теж перестануть працювати.
+
+{0} is off
+{0}: вимкнено
+
+Check once a week
+Перевіряти раз на тиждень
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+Поки SleekHub працює, запитує Modrinth і CurseForge про ваші моди та повідомляє лише тоді, коли якийсь варто перевірити. Надсилаються тільки відбитки файлів і короткі назви модів.
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+Це не антивірус. Шкідливий мод, якого ще не помітив жоден сайт, може виглядати тут нормально. Додавайте моди лише від тих, кому довіряєте, і не вимикайте «Безпеку Windows».
+
+{0} is not the file that was downloaded
+{0}: це не той файл, що був завантажений
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+Він узятий з {0}, але відтоді його вміст змінився. Так у моди записуються деякі віруси. Якщо ви самі його не змінювали, вимкніть його та завантажте знову.
+
+{0} does things a mod should not need
+{0} робить те, що моду не потрібно
+
+{0} does something unusual
+{0} робить щось незвичне
+
+No site vouches for this file. The program code in it has:
+Жоден сайт не ручається за цей файл. У його коді є:
+
+names of the files where launchers, browsers or Discord keep logins
+назви файлів, де лаунчери, браузери або Discord зберігають дані входу
+
+an address for sending messages to a Discord or Telegram channel
+адреса для надсилання повідомлень у канал Discord або Telegram
+
+a way to start with Windows or to switch its protection off
+спосіб запускатися разом з Windows або вимикати її захист
+
+a program inside the mod: {0}
+програма всередині мода: {0}
+
+{0} was removed from {1}
+{0}: видалено з {1}
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+Зникла вся його сторінка. Так сайти чинять зі шкідливими модами, але й автори прибирають свої роботи. Дізнайтеся причину, перш ніж знову грати з ним.
+
+This version of {0} was taken down
+Цю версію {0} видалено
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+Мод досі є на {0}, але не цей файл. Безпечніше оновитися до іншої версії.
+
+{0} is not a file Modrinth knows
+Modrinth не знає цей файл {0}
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+Він називає себе так само, як {0} на Modrinth. Так виглядають і файли з CurseForge чи GitHub. Якщо він з іншого місця, візьміть файл зі сторінки.
+
+Update your apps
+Оновити програми
+
+One list of every program that has a newer version.
+Один список усіх програм, які мають новішу версію.
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+Програми на цьому ПК, які мають новішу версію. Нічого не встановлюється без вашої згоди.
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+Ця сторінка використовує WinGet, частину «Інсталятора програм» Microsoft. На цьому ПК його немає.
+
+Open it in the Microsoft Store
+Відкрити в Microsoft Store
+
+The Microsoft Store did not open
+Microsoft Store не відкрився
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+Запитуємо WinGet, які програми мають новішу версію. Це може тривати пів хвилини.
+
+You do not want updates for it here.
+Ви не хочете бачити тут її оновлення.
+
+Your apps are up to date
+Ваші програми оновлено
+
+One app has a newer version
+Одна програма має новішу версію
+
+{n} apps have a newer version
+Програми з новішою версією: {n}
+
+WinGet knows about most common programs, but not every one.
+WinGet знає більшість поширених програм, але не всі.
+
+Choose the ones you want. Each comes from its own maker.
+Виберіть потрібні. Кожна завантажується від свого розробника.
+
+Installing programs would slow it down.
+Встановлення програм сповільнить її.
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+WinGet завантажує кожну нову версію, перевіряє, чи це той файл, і запускає інсталятор. Windows може попросити дозвіл, а відкрита програма може закритися. Спершу збережіть роботу.
+
+SleekHub cannot go back to the old version afterwards.
+Повернути стару версію SleekHub потім не зможе.
+
+Updating {0}, {n1} of {n2}
+Оновлення {0}, {n1} з {n2}
+
+Done after you restart your PC
+Завершиться після перезавантаження ПК
+
+Updated
+Оновлено
+
+{0} updated
+Оновлено: {0}
+
+{n1} updated, {n2} not
+Оновлено: {n1}, не вдалося: {n2}
+
+Restart your PC to finish.
+Перезавантажте ПК, щоб завершити.
+
+The list says why.
+Причину вказано в списку.
+
+Stop after this one
+Зупинитися після цієї
+
+Choose all
+Вибрати всі
+
+Leave it alone
+Не чіпати
+
+Do not list updates for it any more
+Більше не показувати її оновлення
+
+Left alone
+Не чіпаємо
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+Вони теж мають новішу версію. SleekHub ніколи не оновлює драйвери, захисні програми та частини Windows.
+
+Show it again
+Показувати знову
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+Список і завантаження надає WinGet, менеджер пакетів зі складу Windows. Невідомих йому програм тут немає.
+
+SleekHub updates itself, under Settings.
+SleekHub оновлюється сам, у налаштуваннях.
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+Це може бути драйвер або програма для вашого обладнання, тому SleekHub її не чіпає.
+
+Security programs update themselves.
+Захисні програми оновлюються самі.
+
+Windows keeps this up to date.
+Це оновлює сама Windows.
+
+There is no newer version than the one you have.
+Новішої версії за вашу немає.
+
+There is no version of it that fits this PC.
+Немає версії, що підходить для цього ПК.
+
+The download was not the file it should be, so it was thrown away.
+Завантажено не той файл, тому його видалено.
+
+Windows found malware in the download, so nothing was installed.
+Windows знайшла в завантаженому шкідливу програму, тому нічого не встановлено.
+
+The download did not work. Try again later.
+Завантаження не вдалося. Спробуйте пізніше.
+
+The program is open. Close it and try again.
+Програма відкрита. Закрийте її та спробуйте знову.
+
+Another installation is running. Try again when it is done.
+Триває інше встановлення. Спробуйте, коли воно завершиться.
+
+It needs another program that could not be installed.
+Їй потрібна інша програма, яку не вдалося встановити.
+
+The drive is full.
+Диск заповнений.
+
+Restart your PC first, then try again.
+Спершу перезавантажте ПК, потім спробуйте знову.
+
+You cancelled it.
+Ви скасували.
+
+A rule on this PC does not allow it.
+Правило на цьому ПК це забороняє.
+
+You told WinGet to keep this version.
+Ви наказали WinGet залишити цю версію.
+
+WinGet no longer finds this program.
+WinGet більше не знаходить цю програму.
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+Інсталятор не може оновити стару версію. Спершу видаліть її, потім установіть нову.
+
+Its installer stopped with error {0}.
+Інсталятор зупинився з помилкою {0}.
+
+WinGet did not answer in time.
+WinGet не відповів вчасно.
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+WinGet не запустився. Відкрийте Microsoft Store, знайдіть «Інсталятор програм» і оновіть його.
+
+Same settings everywhere
+Однакові налаштування всюди
+
+Keys, options and servers from one modpack in all the others.
+Клавіші, налаштування та сервери з однієї збірки в усіх інших.
+
+Set up your keys, options and servers once, and use them in every modpack.
+Налаштуйте клавіші, параметри й сервери один раз і використовуйте їх у всіх збірках.
+
+Take the settings from
+Взяти налаштування з
+
+What should be the same
+Що має збігатися
+
+Every key, also of mods that both packs have.
+Усі клавіші, також модів, які є в обох збірках.
+
+Mouse and movement
+Миша та рух
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+Чутливість, інверсія миші, утримання чи натискання для підкрадання та бігу.
+
+The volume of everything, subtitles and the narrator.
+Гучність усього, субтитри та диктор.
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+Поле зору, розмір меню, дальність, межа кадрів та інші налаштування графіки.
+
+Language, chat and skin
+Мова, чат і скін
+
+The language, how the chat looks and which parts of your skin show.
+Мова, вигляд чату та видимі частини скіна.
+
+Servers that are missing are added to the list. None is removed.
+Відсутні сервери додаються до списку. Жоден не видаляється.
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+Не знайдено інсталяцій Minecraft з налаштуваннями. Minecraft створює їх під час першого запуску.
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+Поки що налаштування має лише одна інсталяція Minecraft. Запустіть іншу хоча б раз, і вона з'явиться тут.
+
+Already the same
+Уже збігається
+
+Its settings could not be read
+Не вдалося прочитати налаштування
+
+{n} settings
+Налаштувань: {n}
+
+1 setting
+1 налаштування
+
+{n} servers
+Серверів: {n}
+
+1 server
+1 сервер
+
+{n} modpacks
+збірок: {n}
+
+1 modpack
+1 збірка
+
+One modpack will change
+Зміниться одна збірка
+
+{n} modpacks will change
+Зміниться збірок: {n}
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+Minecraft записує свої налаштування під час закриття, тож зміна зникла б.
+
+It writes its own settings when it closes, so the change would be lost.
+Він записує свої налаштування під час закриття, тож зміна зникла б.
+
+Use the settings of {0}?
+Використати налаштування {0}?
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+Змінюються лише налаштування, які є в обох збірках, у файлі параметрів самої гри. Попередні файли зберігаються.
+
+Change them
+Змінити
+
+One modpack has the same settings now
+Налаштування однієї збірки тепер збігаються
+
+{n} modpacks have the same settings now
+Тепер налаштування збігаються у збірок: {n}
+
+Not everything was changed
+Змінено не все
+
+The old settings are back
+Попередні налаштування повернуто
+
+The old settings were not put back
+Попередні налаштування не повернуто
+
+Use them here
+Застосувати тут
+
+Use them in
+Застосувати в
+
+Keep them the same from now on
+Тримати однаковими й надалі
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+Коли ви закриваєте збірку, змінені в ній налаштування переходять до інших позначених. Нова збірка отримує ці налаштування після першого запуску.
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+Версії Minecraft записують деякі налаштування по-різному. Такі зберігають своє значення, як і все, чого немає в іншій збірці. Налаштування окремих модів не змінюються, крім клавіш.
+
+Settings from {0} are in one more modpack
+Налаштування {0} тепер ще в одній збірці
+
+Settings from {0} are in {n} more modpacks
+Налаштування {0} тепер ще у збірках: {n}
+
+Tools, Same settings everywhere is where you can change that.
+Змінити це можна в розділі «Інструменти», «Однакові налаштування всюди».
+
+Saves in the cloud
+Збереження в хмарі
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+Копіює резервні копії збережень у ваш OneDrive, Google Диск або Dropbox.
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+Виберіть теку, яку OneDrive, Google Диск, Dropbox або схожа програма зберігає в мережі. SleekHub копіює туди кожну копію збережень, а програма її вивантажує. На іншому ПК виберіть ту саму теку, і копії з'являться на вкладці збережень гри.
+
+Stop copying
+Більше не копіювати
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+Там зберігаються п'ять останніх автоматичних копій кожної гри для кожного ПК, якщо вони менші за 500 МБ. Зроблені вами залишаються.
+
+Which folder is kept online?
+Яка тека зберігається в мережі?
+
+SleekHub keeps its own backups there. Choose another folder.
+Там SleekHub зберігає свої копії. Виберіть іншу теку.
+
+The folder {0} is not there.
+Тека {0} недоступна.
+
+The saves could not be copied there
+Не вдалося скопіювати туди збереження
+
+Save backups are copied there from now on
+Відтепер копії збережень надходять туди
+
+The newest backup of {0} is there already.
+Останні копії вже там: {0}.
+
+Save backups stay on this PC only
+Копії збережень залишаються лише на цьому ПК
+
+Copies that are in the folder already stay there.
+Копії, які вже в теці, залишаються.
+
+Every backup is copied to {0} as well.
+Кожна копія надходить і до {0}.
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+SleekHub може копіювати кожну копію і у ваш OneDrive, Google Диск чи Dropbox.
+
+The copy for your online folder did not work: {t}
+Копіювання в мережеву теку не вдалося: {t}
+
+Getting the backup…
+Отримання копії…
+
+The backup could not be read
+Не вдалося прочитати копію
+
+In your online folder
+У вашій мережевій теці
+
+From another PC, or from this one before it was set up anew.
+З іншого ПК або з цього до перевстановлення.
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+Ця гра зберігає дані в реєстрі Windows. SleekHub копіює лише файли, тому не може їх зберегти.
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+Ці теки відомі для цієї гри або мають її назву. Загляньте всередину, щоб упевнитися, і виберіть потрібну. До вибору нічого не копіюється.
+
+It gets a list of known save folders from GitHub every two weeks.
+Раз на два тижні він завантажує з GitHub список відомих тек збережень.
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+Після закриття гри SleekHub знаходить теку, де змінилися збереження, і робить копію.
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Здогад може бути хибним, тому знайдене видно на вкладці збережень гри. Для налаштованих вами ігор лишається ваш вибір.
+
+The server list cannot be read.
+Не вдається прочитати список серверів.
+
+{0} in {1} looked at, but not every site answered. Try again later.
+Переглянуто: {0}, {1}, але відповіли не всі сайти. Спробуйте пізніше.
+

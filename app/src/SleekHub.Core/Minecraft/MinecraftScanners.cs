@@ -8,7 +8,7 @@ public sealed class PrismScanner(PrismService prism) : IGameScanner
 {
     public GamePlatform Platform => GamePlatform.Prism;
 
-    public IReadOnlyList<string> WatchFolders => [.. prism.FindInstalls().Select(i => i.InstancesDir).Where(Directory.Exists)];
+    public IReadOnlyList<string> WatchFolders => [.. prism.FindInstalls().SelectMany(i => i.AllDirs).Where(Directory.Exists)];
 
     public static string PlatformId(PrismInstall i, string instanceId) => (i.Flavor == PrismFlavor.Prism ? "prism:" : "multimc:") + instanceId;
 
@@ -101,6 +101,11 @@ public sealed class MinecraftScanner(KnownPaths paths, Func<string, string?> pac
         return default;
     }
 
+    // Prism can take over both kinds of link, so the apps are started by their own file where that is found.
+    private LaunchSpec ModrinthApp() => App("modrinth://", [.. new[] { paths.LocalAppData, paths.ProgramFiles }.SelectMany(d => new[] { Path.Combine(d, "Modrinth App", "Modrinth App.exe"), Path.Combine(d, "Modrinth App", "theseus_gui.exe") })]);
+    private LaunchSpec CurseForgeApp() => App("curseforge://", [Path.Combine(paths.LocalAppData, "Programs", "CurseForge Windows", "CurseForge.exe")]);
+    private static LaunchSpec App(string link, string[] files) => SafeIo.FirstExisting(files) is { } exe ? new LaunchSpec(LaunchKind.Executable, exe, null, Path.GetDirectoryName(exe)) : new LaunchSpec(LaunchKind.Uri, link);
+
     private void ScanCurseForge(List<DetectedGame> games)
     {
         foreach (var dir in SafeIo.Dirs(Path.Combine(paths.UserProfile, "curseforge", "minecraft", "Instances")))
@@ -117,7 +122,7 @@ public sealed class MinecraftScanner(KnownPaths paths, Func<string, string?> pac
                     Platform = Platform, PlatformId = "curseforge:" + Path.GetFileName(dir), Title = r.Str("name") ?? Path.GetFileName(dir),
                     Subtitle = $"CurseForge, {(string.IsNullOrEmpty(loader) ? "" : char.ToUpperInvariant(loader[0]) + loader[1..] + " ")}{ver}", Group = "CurseForge", InstallDir = dir,
                     // CurseForge has no documented command for starting one instance, so this opens the app.
-                    Launch = new LaunchSpec(LaunchKind.Uri, "curseforge://"),
+                    Launch = CurseForgeApp(),
                 });
             }
             catch (Exception e) when (e is JsonException or InvalidOperationException) { }
@@ -129,6 +134,7 @@ public sealed class MinecraftScanner(KnownPaths paths, Func<string, string?> pac
         var root = Path.Combine(paths.RoamingAppData, "ModrinthApp");
         var db = Path.Combine(root, "app.db");
         if (!File.Exists(db)) return null;
+        var app = ModrinthApp();
         var err = ReadOnlyDb.Query(db, "SELECT path, name, game_version, mod_loader, last_played, submitted_time_played + recent_time_played, icon_path FROM profiles", r =>
         {
             if (r.IsDBNull(0) || r.IsDBNull(1)) return;
@@ -141,7 +147,7 @@ public sealed class MinecraftScanner(KnownPaths paths, Func<string, string?> pac
                 InstallDir = Path.Combine(root, "profiles", r.GetString(0)), IconPath = S(6) is { } icon && File.Exists(icon) ? icon : null,
                 LastPlayedUtc = r.IsDBNull(4) ? null : SteamScanner.UnixTime(r.GetInt64(4).ToString(System.Globalization.CultureInfo.InvariantCulture)),
                 LauncherPlaytime = r.IsDBNull(5) || r.GetInt64(5) <= 0 ? null : TimeSpan.FromSeconds(r.GetInt64(5)),
-                Launch = new LaunchSpec(LaunchKind.Uri, "modrinth://"),
+                Launch = app,
             });
         });
         return err is null ? null : "The Modrinth library could not be read.";

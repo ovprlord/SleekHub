@@ -14,4 +14,4 @@ SleekHub contains or uses these. Each keeps its own license.
 
 Used only for testing, not part of the program: xunit (Apache 2.0) and Microsoft.NET.Test.Sdk (MIT).
 
-Show details come from TVmaze (CC BY-SA). Product names and logos belong to their owners.
+Where games keep their saves comes from the [Ludusavi manifest](https://github.com/mtkennerly/ludusavi-manifest) (MIT, © Matthew T. Kennerly), which is made from [PCGamingWiki](https://www.pcgamingwiki.com) (CC BY-NC-SA 3.0). SleekHub downloads the list when it is needed and does not contain it. Show details come from TVmaze (CC BY-SA). Product names and logos belong to their owners.

@@ -5,6 +5,11 @@ public enum PrismFlavor { Prism, MultiMc }
 /// <summary>A located Prism Launcher (or MultiMC, which it was forked from and shares its on-disk format with).</summary>
 public sealed record PrismInstall(PrismFlavor Flavor, string ExePath, string DataDir, string InstancesDir, string IconsDir)
 {
+    /// <summary>Further folders with instances, which Prism has known since version 12. New instances still go into the first one.</summary>
+    public IReadOnlyList<string> MoreDirs { get; init; } = [];
+    public IEnumerable<string> AllDirs => [InstancesDir, .. MoreDirs];
+    /// <summary>Whether an instance's folder name is used in any of the folders. Prism only shows the first one of a name.</summary>
+    public bool Has(string id) => AllDirs.Any(d => Path.Exists(Path.Combine(d, id)));
     public string Name => Flavor == PrismFlavor.Prism ? "Prism Launcher" : "MultiMC";
 }
 

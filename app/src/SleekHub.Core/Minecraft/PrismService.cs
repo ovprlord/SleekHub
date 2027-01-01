@@ -84,20 +84,45 @@ public sealed partial class PrismService(IRegistryReader reg, KnownPaths paths, 
             var v = cfg.GetValueOrDefault(key);
             return Path.GetFullPath(Path.Combine(data, string.IsNullOrWhiteSpace(v) ? fallback : v));
         }
-        return new PrismInstall(flavor, exe, data, Dir("InstanceDir", "instances"), Dir("IconsDir", "icons"));
+        var main = Dir("InstanceDir", "instances");
+        return new PrismInstall(flavor, exe, data, main, Dir("IconsDir", "icons")) { MoreDirs = More(cfg.GetValueOrDefault("AdditionalInstanceDirs"), data, main) };
+    }
+
+    /// <summary>Prism keeps the further folders as a list in JSON.</summary>
+    private static IReadOnlyList<string> More(string? json, string data, string main)
+    {
+        if (string.IsNullOrWhiteSpace(json)) return [];
+        var list = new List<string>();
+        try
+        {
+            using var doc = JsonDocument.Parse(json);
+            if (doc.RootElement.ValueKind != JsonValueKind.Array) return [];
+            foreach (var e in doc.RootElement.EnumerateArray())
+            {
+                if (e.ValueKind != JsonValueKind.String || e.GetString() is not { Length: > 0 } s) continue;
+                string p;
+                try { p = Path.GetFullPath(Path.Combine(data, s)); } catch (Exception x) when (SafeIo.IsExpected(x)) { continue; }
+                if (!Same(p, main) && !list.Any(o => Same(o, p))) list.Add(p);
+            }
+        }
+        catch (JsonException) { }
+        return list;
+        static bool Same(string a, string b) => Path.TrimEndingDirectorySeparator(a).Equals(Path.TrimEndingDirectorySeparator(b), StringComparison.OrdinalIgnoreCase);
     }
 
     // ---------- instances ----------
 
     public static IReadOnlyList<PrismInstance> ReadInstances(PrismInstall install)
     {
-        var groups = ReadGroups(Path.Combine(install.InstancesDir, "instgroups.json"));
+        // Prism 12 keeps its groups beside its settings. Before that they were in the folder with the instances.
+        var groups = ReadGroups(SafeIo.FirstExisting(Path.Combine(install.DataDir, "instgroups.json"), Path.Combine(install.InstancesDir, "instgroups.json")));
         var list = new List<PrismInstance>();
-        foreach (var dir in SafeIo.Dirs(install.InstancesDir))
+        var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        foreach (var dir in install.AllDirs.SelectMany(SafeIo.Dirs))
         {
             var id = Path.GetFileName(dir);
             if (id.StartsWith('.') || id.StartsWith('_')) continue; // .tmp / _LAUNCHER_TEMP staging folders
-            if (SafeIo.ReadText(Path.Combine(dir, "instance.cfg")) is not { } text) continue;
+            if (SafeIo.ReadText(Path.Combine(dir, "instance.cfg")) is not { } text || !seen.Add(id)) continue;
             var cfg = Ini.Parse(text);
             var (mc, loader, loaderVer) = ReadPack(Path.Combine(dir, "mmc-pack.json"));
             list.Add(new PrismInstance
@@ -127,10 +152,10 @@ public sealed partial class PrismService(IRegistryReader reg, KnownPaths paths, 
     private static long? Long(string? s) => long.TryParse(s, NumberStyles.Integer, CultureInfo.InvariantCulture, out var v) ? v : null;
     private static DateTime? Millis(long? ms) => ms is > 0 and < 32503680000000 ? DateTimeOffset.FromUnixTimeMilliseconds(ms.Value).UtcDateTime : null;
 
-    private static Dictionary<string, string> ReadGroups(string path)
+    private static Dictionary<string, string> ReadGroups(string? path)
     {
         var d = new Dictionary<string, string>();
-        if (SafeIo.ReadText(path) is not { } t) return d;
+        if (path is null || SafeIo.ReadText(path) is not { } t) return d;
         try
         {
             using var doc = JsonDocument.Parse(t);

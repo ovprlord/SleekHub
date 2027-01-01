@@ -13197,3 +13197,483 @@ Fewer pop-ups.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 これは 32 ビット版 Windows 用の SleekHub ですが、お使いの Windows は 64 ビット版です。SleekHub のウェブサイトからもう一方をダウンロードしてください。
 
+Mod safety
+MOD の安全性
+
+Finds mods that were changed or taken down by their site.
+書き換えられた MOD や、サイトから削除された MOD を見つけます。
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+ダウンロード後に変更された MOD や、Modrinth・CurseForge から削除された MOD を見つけます。
+
+Looking for modpacks…
+MODパックを探しています…
+
+{0}, {n1} of {n2}
+{0}、{n1} / {n2}
+
+{0} should be looked at
+確認が必要：{0}
+
+Tools, Mod safety says more. Nothing was changed.
+詳しくは「ツール」の「MOD の安全性」で。何も変更していません。
+
+Check them for safety
+安全性を確認
+
+{0} no site knows
+どのサイトにもないもの：{0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+おかしな点は見つかりませんでしたが、保証する人もいません。GitHub の MOD や自分で変更した MOD がここに出るのは普通です。
+
+No mods are turned on
+有効な MOD はありません
+
+One mod should be turned off until you know more
+1 個の MOD は、詳しくわかるまで無効にしてください
+
+{n} mods should be turned off until you know more
+{n} 個の MOD は、詳しくわかるまで無効にしてください
+
+Nothing bad, but a few mods are worth a look
+悪いものはありませんが、見ておきたい MOD があります
+
+Nothing suspicious was found
+怪しいものは見つかりませんでした
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+{1}の{0}を確認しました。{n} 個は Modrinth または CurseForge が今配布しているものと同じです。
+
+Turn off {0}?
+{0} を無効にしますか？
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+ファイルはそのままですが、ゲームは読み込まなくなります。「MOD」タブでまた有効にできます。これを必要とする MOD も動かなくなります。
+
+{0} is off
+{0} を無効にしました
+
+Check once a week
+週に 1 回確認する
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+SleekHub の実行中に Modrinth と CurseForge に問い合わせ、確認が必要なときだけ知らせます。送るのはファイルの指紋と MOD の短い名前だけです。
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+これはウイルス対策ソフトではありません。まだどのサイトも気づいていない有害な MOD は、ここでは問題なく見えることがあります。信頼できる人の MOD だけを入れ、Windows セキュリティは有効のままにしてください。
+
+{0} is not the file that was downloaded
+{0} はダウンロードしたファイルと違います
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+{0} から入手したものですが、その後中身が変わっています。この方法で MOD に入り込むウイルスもあります。自分で変更していなければ、無効にしてダウンロードし直してください。
+
+{0} does things a mod should not need
+{0} は MOD に不要なことをします
+
+{0} does something unusual
+{0} は普通ではないことをします
+
+No site vouches for this file. The program code in it has:
+このファイルを保証するサイトはありません。コードに含まれているもの：
+
+names of the files where launchers, browsers or Discord keep logins
+ランチャー、ブラウザー、Discord がログイン情報を保存するファイルの名前
+
+an address for sending messages to a Discord or Telegram channel
+Discord や Telegram のチャンネルにメッセージを送るアドレス
+
+a way to start with Windows or to switch its protection off
+Windows と同時に起動する、または保護を切る方法
+
+a program inside the mod: {0}
+MOD の中のプログラム：{0}
+
+{0} was removed from {1}
+{0} は {1} から削除されました
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+ページごとなくなっています。有害な MOD に対する処置のほか、作者が自分で取り下げることもあります。また使う前に理由を調べてください。
+
+This version of {0} was taken down
+{0} のこのバージョンは削除されました
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+MOD は {0} にまだありますが、このファイルはありません。別のバージョンに更新するのが安全です。
+
+{0} is not a file Modrinth knows
+{0} のこのファイルは Modrinth にありません
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+Modrinth にある {0} と同じ名前を名乗っています。CurseForge や GitHub のファイルもこう表示されます。それ以外から入手したなら、ページのものを使ってください。
+
+Update your apps
+アプリを更新
+
+One list of every program that has a newer version.
+新しいバージョンがあるプログラムを一覧にします。
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+この PC で新しいバージョンがあるプログラムです。承認するまで何もインストールしません。
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+このページは Microsoft の「アプリ インストーラー」に含まれる WinGet を使います。この PC にはありません。
+
+Open it in the Microsoft Store
+Microsoft Store で開く
+
+The Microsoft Store did not open
+Microsoft Store が開きませんでした
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+新しいバージョンがあるアプリを WinGet に問い合わせています。30 秒ほどかかることがあります。
+
+You do not want updates for it here.
+ここでは更新を表示しない設定です。
+
+Your apps are up to date
+アプリはすべて最新です
+
+One app has a newer version
+1 個のアプリに新しいバージョンがあります
+
+{n} apps have a newer version
+{n} 個のアプリに新しいバージョンがあります
+
+WinGet knows about most common programs, but not every one.
+WinGet は一般的なプログラムの大半を知っていますが、すべてではありません。
+
+Choose the ones you want. Each comes from its own maker.
+必要なものを選んでください。それぞれ製作元から届きます。
+
+Installing programs would slow it down.
+プログラムのインストールで遅くなります。
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+WinGet が新しいバージョンをダウンロードし、正しいファイルか確かめてインストーラーを実行します。Windows が許可を求めたり、開いているアプリが閉じたりすることがあります。先に作業を保存してください。
+
+SleekHub cannot go back to the old version afterwards.
+更新後、SleekHub は前のバージョンに戻せません。
+
+Updating {0}, {n1} of {n2}
+{0} を更新中、{n1} / {n2}
+
+Done after you restart your PC
+PC を再起動すると完了します
+
+Updated
+更新しました
+
+{0} updated
+{0}を更新しました
+
+{n1} updated, {n2} not
+{n1} 個を更新、{n2} 個は失敗
+
+Restart your PC to finish.
+PC を再起動すると完了します。
+
+The list says why.
+理由は一覧にあります。
+
+Stop after this one
+これが終わったら停止
+
+Choose all
+すべて選ぶ
+
+Leave it alone
+そのままにする
+
+Do not list updates for it any more
+今後このアプリの更新を表示しない
+
+Left alone
+対象外
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+これらにも新しいバージョンがあります。SleekHub はドライバー、セキュリティソフト、Windows の一部を更新しません。
+
+Show it again
+もう一度表示する
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+一覧とダウンロードは Windows 付属のパッケージ マネージャー WinGet によるものです。WinGet が知らないプログラムは出ません。
+
+SleekHub updates itself, under Settings.
+SleekHub は「設定」から自分で更新します。
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+ドライバーかハードウェア用の可能性があるため、SleekHub は触りません。
+
+Security programs update themselves.
+セキュリティソフトは自分で更新します。
+
+Windows keeps this up to date.
+Windows が最新に保ちます。
+
+There is no newer version than the one you have.
+これより新しいバージョンはありません。
+
+There is no version of it that fits this PC.
+この PC に合うバージョンがありません。
+
+The download was not the file it should be, so it was thrown away.
+ダウンロードしたファイルが正しくなかったため破棄しました。
+
+Windows found malware in the download, so nothing was installed.
+Windows がダウンロードからマルウェアを見つけたため、何もインストールしていません。
+
+The download did not work. Try again later.
+ダウンロードできませんでした。後でもう一度お試しください。
+
+The program is open. Close it and try again.
+プログラムが開いています。閉じてからもう一度お試しください。
+
+Another installation is running. Try again when it is done.
+別のインストールが進行中です。終わってからもう一度お試しください。
+
+It needs another program that could not be installed.
+必要な別のプログラムをインストールできませんでした。
+
+The drive is full.
+ドライブがいっぱいです。
+
+Restart your PC first, then try again.
+先に PC を再起動してから、もう一度お試しください。
+
+You cancelled it.
+キャンセルしました。
+
+A rule on this PC does not allow it.
+この PC の規則で許可されていません。
+
+You told WinGet to keep this version.
+WinGet にこのバージョンを保つよう指定しています。
+
+WinGet no longer finds this program.
+WinGet がこのプログラムを見つけられなくなりました。
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+インストーラーは古いバージョンを更新できません。先にアンインストールしてから新しいものを入れてください。
+
+Its installer stopped with error {0}.
+インストーラーがエラー {0} で停止しました。
+
+WinGet did not answer in time.
+WinGet が時間内に応答しませんでした。
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+WinGet が起動しませんでした。Microsoft Store で「アプリ インストーラー」を探して更新してください。
+
+Same settings everywhere
+どこでも同じ設定
+
+Keys, options and servers from one modpack in all the others.
+1 つの MODパックのキー、設定、サーバーをほかのすべてにも。
+
+Set up your keys, options and servers once, and use them in every modpack.
+キー、設定、サーバーを一度決めれば、すべての MODパックで使えます。
+
+Take the settings from
+設定の元
+
+What should be the same
+同じにするもの
+
+Every key, also of mods that both packs have.
+すべてのキー。両方のパックにある MOD のキーも含みます。
+
+Mouse and movement
+マウスと移動
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+感度、マウス反転、スニークとダッシュの長押し・切り替え。
+
+The volume of everything, subtitles and the narrator.
+すべての音量、字幕、ナレーター。
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+視野、メニューの大きさ、描画距離、フレーム上限などのビデオ設定。
+
+Language, chat and skin
+言語、チャット、スキン
+
+The language, how the chat looks and which parts of your skin show.
+言語、チャットの見た目、スキンの表示部分。
+
+Servers that are missing are added to the list. None is removed.
+足りないサーバーを一覧に追加します。削除はしません。
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+設定のある Minecraft が見つかりませんでした。初めて開いたときに設定が作られます。
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+設定のある Minecraft はまだ 1 つだけです。ほかのものを一度開くとここに出ます。
+
+Already the same
+すでに同じ
+
+Its settings could not be read
+設定を読み取れませんでした
+
+{n} settings
+設定 {n} 件
+
+1 setting
+設定 1 件
+
+{n} servers
+サーバー {n} 件
+
+1 server
+サーバー 1 件
+
+{n} modpacks
+MODパック {n} 個
+
+1 modpack
+MODパック 1 個
+
+One modpack will change
+1 個の MODパックが変わります
+
+{n} modpacks will change
+{n} 個の MODパックが変わります
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+Minecraft は閉じるときに自分の設定を書き込むため、変更が失われます。
+
+It writes its own settings when it closes, so the change would be lost.
+閉じるときに自分の設定を書き込むため、変更が失われます。
+
+Use the settings of {0}?
+{0} の設定を使いますか？
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+両方の MODパックにある設定だけを、ゲームの設定ファイルで変更します。元のファイルは残します。
+
+Change them
+変更する
+
+One modpack has the same settings now
+1 個の MODパックが同じ設定になりました
+
+{n} modpacks have the same settings now
+{n} 個の MODパックが同じ設定になりました
+
+Not everything was changed
+一部は変更されませんでした
+
+The old settings are back
+以前の設定に戻しました
+
+The old settings were not put back
+以前の設定に戻せませんでした
+
+Use them here
+ここで使う
+
+Use them in
+使う場所
+
+Keep them the same from now on
+今後も同じに保つ
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+MODパックを閉じると、変更した設定がチェックしたほかのパックに伝わります。新しいパックは一度開いたあとにこの設定になります。
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+Minecraft のバージョンによって書き方が違う設定があります。それらと、相手のパックにないものは元の値のままです。個々の MOD の設定は、キー以外は触りません。
+
+Settings from {0} are in one more modpack
+{0} の設定をほかの 1 個の MODパックにも反映しました
+
+Settings from {0} are in {n} more modpacks
+{0} の設定をほかの {n} 個の MODパックにも反映しました
+
+Tools, Same settings everywhere is where you can change that.
+「ツール」の「どこでも同じ設定」で変えられます。
+
+Saves in the cloud
+セーブをクラウドに
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+セーブのバックアップを OneDrive、Google ドライブ、Dropbox にもコピーします。
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+OneDrive、Google ドライブ、Dropbox などがオンラインに保つフォルダーを選んでください。SleekHub がバックアップをそこへコピーし、そのプログラムがアップロードします。別の PC でも同じフォルダーを選ぶと、ゲームの「セーブ」タブに出ます。
+
+Stop copying
+コピーをやめる
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+PC ごとに、各ゲームの新しい自動バックアップ 5 個（500 MB 未満）をそこに残します。自分で作ったものは残ります。
+
+Which folder is kept online?
+オンラインに保つフォルダーはどれですか？
+
+SleekHub keeps its own backups there. Choose another folder.
+そこには SleekHub 自身のバックアップがあります。別のフォルダーを選んでください。
+
+The folder {0} is not there.
+フォルダー {0} がありません。
+
+The saves could not be copied there
+セーブをそこにコピーできませんでした
+
+Save backups are copied there from now on
+今後、セーブのバックアップをそこにコピーします
+
+The newest backup of {0} is there already.
+{0}の最新バックアップはもうあります。
+
+Save backups stay on this PC only
+セーブのバックアップはこの PC だけに残ります
+
+Copies that are in the folder already stay there.
+フォルダーにあるコピーは残ります。
+
+Every backup is copied to {0} as well.
+バックアップは {0} にもコピーされます。
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+SleekHub はバックアップを OneDrive、Google ドライブ、Dropbox にもコピーできます。
+
+The copy for your online folder did not work: {t}
+オンラインのフォルダーへのコピーに失敗しました：{t}
+
+Getting the backup…
+バックアップを取得中…
+
+The backup could not be read
+バックアップを読み取れませんでした
+
+In your online folder
+オンラインのフォルダー内
+
+From another PC, or from this one before it was set up anew.
+別の PC、またはこの PC を再設定する前のものです。
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+このゲームはセーブを Windows のレジストリに保存します。SleekHub はファイルだけをコピーするため、バックアップできません。
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+このゲーム用として知られているか、名前が一致するフォルダーです。中を確かめてから正しいものを選んでください。選ぶまで何もコピーしません。
+
+It gets a list of known save folders from GitHub every two weeks.
+2 週間ごとに GitHub から既知のセーブフォルダーの一覧を取得します。
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+ゲームを閉じると、SleekHub はセーブが変わったフォルダーを探してコピーを残します。
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+推測は外れることがあるため、見つけたものはゲームの「セーブ」タブに表示します。自分で設定したゲームはその選択のままです。
+
+The server list cannot be read.
+サーバー一覧を読み取れません。
+
+{0} in {1} looked at, but not every site answered. Try again later.
+{1}の{0}を調べましたが、応答しないサイトがありました。後でもう一度お試しください。
+

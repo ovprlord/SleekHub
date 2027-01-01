@@ -60,7 +60,7 @@ public sealed class PrismCreate(HttpClient http)
         // Windows keeps a few names, such as CON, for itself.
         if (id.Length == 0 || System.Text.RegularExpressions.Regex.IsMatch(id, @"^(con|prn|aux|nul|com\d|lpt\d)(\..*)?$", System.Text.RegularExpressions.RegexOptions.IgnoreCase)) id = "Modpack " + id;
         var dest = Path.Combine(prism.InstancesDir, id);
-        for (var n = 2; Directory.Exists(dest) || File.Exists(dest); n++) dest = Path.Combine(prism.InstancesDir, $"{id} {n}");
+        for (var n = 2; prism.Has(Path.GetFileName(dest)); n++) dest = Path.Combine(prism.InstancesDir, $"{id} {n}");
 
         Directory.CreateDirectory(prism.InstancesDir);
         // Prism ignores a folder that starts with a dot, so it never sees a half-made instance.

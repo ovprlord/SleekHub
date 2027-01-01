@@ -91,6 +91,7 @@ public sealed class Database
         CREATE TABLE friend_months(name TEXT NOT NULL COLLATE NOCASE, month TEXT NOT NULL, info TEXT NOT NULL, PRIMARY KEY(name, month));
         """,
         "CREATE TABLE fps_tests(id INTEGER PRIMARY KEY, at_utc TEXT NOT NULL, game TEXT NOT NULL, note TEXT NOT NULL, average REAL NOT NULL, low REAL NOT NULL, seconds INTEGER NOT NULL);",
+        "CREATE TABLE mods_seen(hash TEXT PRIMARY KEY, source TEXT NOT NULL, project TEXT NOT NULL, version TEXT NOT NULL, seen_utc TEXT NOT NULL);",
     ];
 
     private static void Migrate(SqliteConnection c)

@@ -9,8 +9,9 @@ public sealed record SaveBackup(string Path, DateTime CreatedUtc, long SizeBytes
 /// <summary>
 /// Zip copies of a game's save folder. The user confirms which folder that is; SleekHub only suggests ones that match the game's name.
 /// </summary>
-public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLog log)
+public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLog log, SaveAtlas? atlas = null)
 {
+    public string Root => root;
     public const int KeepAutomatic = 10;
     private const string Stamp = "yyyyMMdd-HHmmss";
     private const long TooLarge = 20L << 30;
@@ -43,7 +44,7 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
         string[] shared = [.. Roots().Select(r => r.Dir), paths.UserProfile, Path.Combine(paths.UserProfile, "Desktop"), Path.Combine(paths.UserProfile, "Downloads"), Path.Combine(paths.UserProfile, "AppData"), paths.ProgramData, paths.ProgramFiles, paths.ProgramFilesX86, root];
         return shared.Any(s => Same(p, s) || SafeIo.IsInside(s, p)) ? "Other apps keep their files in that folder too. Choose the game's own folder inside it." : null;
     }
-    private const string Elsewhere = "-moved";
+    private const string Elsewhere = "-moved", OtherPc = "-pc";
     private static readonly string[] NotForSaves = ["Microsoft", "Windows", "Startup", "Start Menu", "Programs", "WindowsPowerShell", "PowerShell"];
     private static readonly HashSet<string> Runs = new(StringComparer.OrdinalIgnoreCase) { "exe", "dll", "com", "scr", "pif", "cpl", "ocx", "sys", "bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "vbs", "vbe", "js", "jse", "wsf", "wsh", "hta", "msi", "msp", "mst", "msc", "jar", "jnlp", "py", "pyw", "lnk", "url", "scf", "inf", "reg", "chm", "xll", "application", "appref-ms", "library-ms", "search-ms", "settingcontent-ms", "msix", "appx", "appinstaller" };
 
@@ -78,6 +79,7 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
     {
         var names = new[] { g.DetectedTitle, g.Title, g.InstallDir is { } d ? Path.GetFileName(d.TrimEnd('\\', '/')) : null, ExeName(g.ExePath) }.OfType<string>().Select(Key).Where(k => k.Length > 2).ToHashSet();
         var found = new List<string>();
+        if (atlas?.Find(g, steam, ct) is { } known) found.AddRange(known.Folders.Where(f => Problem(f) is null));
         void Look(string dir, int depth)
         {
             ct.ThrowIfCancellationRequested();
@@ -95,7 +97,7 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
         }
         if (g.Platform == GamePlatform.Steam && steam is not null)
             foreach (var u in SafeIo.Dirs(Path.Combine(steam, "userdata")))
-                if (Path.Combine(u, g.PlatformId, "remote") is var r && Directory.Exists(r) && SafeIo.Files(r).Length + SafeIo.Dirs(r).Length > 0) found.Add(r);
+                if (Path.Combine(u, g.PlatformId, "remote") is var r && Directory.Exists(r) && SafeIo.Files(r).Length + SafeIo.Dirs(r).Length > 0 && !found.Contains(r, StringComparer.OrdinalIgnoreCase)) found.Add(r);
         foreach (var (dir, depth) in Roots()) Look(dir, depth);
         if (g.InstallDir is { } i) foreach (var n in new[] { "SaveGames", "Saves", "Save", "savegame", "savedata" }) if (Path.Combine(i, n) is var p && Directory.Exists(p) && !found.Contains(p, StringComparer.OrdinalIgnoreCase)) found.Add(p);
         return found;
@@ -152,10 +154,11 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
     }
 
     /// <summary>Takes in a backup made on another PC, so that it stands in the game's list like any other.</summary>
-    public SaveBackup Adopt(long game, string zip, DateTime madeUtc)
+    /// <param name="ownFolder">The user chose the folder on this PC. Otherwise the file named it.</param>
+    public SaveBackup Adopt(long game, string zip, DateTime madeUtc, bool ownFolder = false)
     {
         var folder = Folder(game)?.Path ?? throw new IOException("Choose the save folder first.");
-        var to = Path.Combine(Dir(folder), madeUtc.ToString(Stamp, CultureInfo.InvariantCulture) + Elsewhere + ".zip");
+        var to = Path.Combine(Dir(folder), madeUtc.ToString(Stamp, CultureInfo.InvariantCulture) + (ownFolder ? OtherPc : Elsewhere) + ".zip");
         Directory.CreateDirectory(Path.GetDirectoryName(to)!);
         if (!File.Exists(to)) File.Copy(zip, to);
         return new SaveBackup(to, madeUtc, new FileInfo(to).Length, false);
@@ -166,10 +169,11 @@ public sealed class GameSaves(Database db, KnownPaths paths, string root, IAppLo
     public string? Restore(long game, SaveBackup b, IProgress<string>? progress = null, CancellationToken ct = default)
     {
         var folder = Folder(game)?.Path.TrimEnd('\\', '/') ?? throw new IOException("Choose the save folder first.");
-        // This one came with a file from another PC, and that file also named the folder.
-        if (Path.GetFileNameWithoutExtension(b.Path).EndsWith(Elsewhere, StringComparison.Ordinal))
+        // These came from another PC, the first kind in a file that also named the folder.
+        var name = Path.GetFileNameWithoutExtension(b.Path);
+        if (name.EndsWith(Elsewhere, StringComparison.Ordinal) || name.EndsWith(OtherPc, StringComparison.Ordinal))
         {
-            if (!Trusted(folder)) throw new IOException("Saves from another PC only go into folders where games keep saves. Unpack it yourself if you trust it.");
+            if (name.EndsWith(Elsewhere, StringComparison.Ordinal) && !Trusted(folder)) throw new IOException("Saves from another PC only go into folders where games keep saves. Unpack it yourself if you trust it.");
             using var z = System.IO.Compression.ZipFile.OpenRead(b.Path);
             if (z.Entries.Any(e => IsProgram(e.FullName))) throw new IOException("This backup from another PC holds programs, not only saves. Unpack it yourself if you trust it.");
         }

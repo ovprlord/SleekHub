@@ -13197,3 +13197,483 @@ Fewer pop-ups.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 这是适用于 32 位 Windows 的 SleekHub，而你的系统是 64 位。请从 SleekHub 网站下载另一个版本。
 
+Mod safety
+模组安全
+
+Finds mods that were changed or taken down by their site.
+找出被改动过或被网站下架的模组。
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+找出下载后被改动，或被 Modrinth、CurseForge 下架的模组。
+
+Looking for modpacks…
+正在查找整合包…
+
+{0}, {n1} of {n2}
+{0}，第 {n1} 个，共 {n2} 个
+
+{0} should be looked at
+需要看一下：{0}
+
+Tools, Mod safety says more. Nothing was changed.
+详情见“工具”中的“模组安全”。没有做任何更改。
+
+Check them for safety
+检查安全性
+
+{0} no site knows
+没有网站认识：{0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+其中没有发现异常，但也没有人为它们担保。来自 GitHub 或你自己改过的模组出现在这里很正常。
+
+No mods are turned on
+没有启用任何模组
+
+One mod should be turned off until you know more
+有一个模组最好先停用，弄清楚再说
+
+{n} mods should be turned off until you know more
+有 {n} 个模组最好先停用，弄清楚再说
+
+Nothing bad, but a few mods are worth a look
+没有大问题，但有几个模组值得看看
+
+Nothing suspicious was found
+没有发现可疑之处
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+已检查{1}中的{0}。其中 {n} 个与 Modrinth 或 CurseForge 现在提供的完全一致。
+
+Turn off {0}?
+停用 {0}？
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+文件留在原处，但游戏不再加载它。你可以在“模组”选项卡中重新启用。依赖它的模组也会停止工作。
+
+{0} is off
+{0} 已停用
+
+Check once a week
+每周检查一次
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+SleekHub 运行时向 Modrinth 和 CurseForge 查询你的模组，只有需要留意时才通知你。只发送文件指纹和模组的短名称。
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+这不是杀毒软件。还没有网站发现的有害模组在这里可能看起来正常，所以请只添加你信任的人的模组，并保持 Windows 安全中心开启。
+
+{0} is not the file that was downloaded
+{0} 不是当初下载的文件
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+它来自 {0}，但之后内容被改动过。有些病毒就是这样写进模组的。如果不是你改的，请停用并重新下载。
+
+{0} does things a mod should not need
+{0} 做了模组不该做的事
+
+{0} does something unusual
+{0} 有不寻常的行为
+
+No site vouches for this file. The program code in it has:
+没有网站为这个文件担保。它的代码里有：
+
+names of the files where launchers, browsers or Discord keep logins
+启动器、浏览器或 Discord 保存登录信息的文件名
+
+an address for sending messages to a Discord or Telegram channel
+向 Discord 或 Telegram 频道发送消息的地址
+
+a way to start with Windows or to switch its protection off
+随 Windows 启动或关闭其防护的方法
+
+a program inside the mod: {0}
+模组里带有程序：{0}
+
+{0} was removed from {1}
+{0} 已从 {1} 下架
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+它的整个页面都没了。网站会这样处理有害模组，但作者也可能自己下架。再次使用前请先查明原因。
+
+This version of {0} was taken down
+{0} 的这个版本已下架
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+该模组仍在 {0} 上，但这个文件不在了。更新到其他版本更稳妥。
+
+{0} is not a file Modrinth knows
+Modrinth 不认识这个 {0} 文件
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+它的名称与 Modrinth 上的 {0} 相同。来自 CurseForge 或 GitHub 的文件也会这样。如果来自别处，请改用页面上的文件。
+
+Update your apps
+更新你的应用
+
+One list of every program that has a newer version.
+一份列表，列出所有有新版本的程序。
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+这台电脑上有新版本的程序。未经你同意不会安装任何东西。
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+此页面使用 WinGet，它是 Microsoft“应用安装程序”的一部分。这台电脑上没有它。
+
+Open it in the Microsoft Store
+在 Microsoft Store 中打开
+
+The Microsoft Store did not open
+Microsoft Store 没有打开
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+正在向 WinGet 查询哪些应用有新版本。可能需要半分钟。
+
+You do not want updates for it here.
+你不想在这里看到它的更新。
+
+Your apps are up to date
+你的应用都是最新的
+
+One app has a newer version
+有 1 个应用有新版本
+
+{n} apps have a newer version
+有 {n} 个应用有新版本
+
+WinGet knows about most common programs, but not every one.
+WinGet 认识大多数常见程序，但不是全部。
+
+Choose the ones you want. Each comes from its own maker.
+选择你想要的。每个都来自其开发者。
+
+Installing programs would slow it down.
+安装程序会拖慢它。
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+WinGet 会下载每个新版本，核对文件是否正确，然后运行安装程序。Windows 可能会请求许可，打开的应用可能会关闭。请先保存工作。
+
+SleekHub cannot go back to the old version afterwards.
+之后 SleekHub 无法退回旧版本。
+
+Updating {0}, {n1} of {n2}
+正在更新 {0}，第 {n1} 个，共 {n2} 个
+
+Done after you restart your PC
+重启电脑后完成
+
+Updated
+已更新
+
+{0} updated
+已更新{0}
+
+{n1} updated, {n2} not
+{n1} 个已更新，{n2} 个未更新
+
+Restart your PC to finish.
+重启电脑以完成。
+
+The list says why.
+原因见列表。
+
+Stop after this one
+完成这个后停止
+
+Choose all
+全选
+
+Leave it alone
+别管它
+
+Do not list updates for it any more
+不再列出它的更新
+
+Left alone
+不处理的
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+这些也有新版本。SleekHub 从不更新驱动程序、安全软件或 Windows 组件。
+
+Show it again
+重新显示
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+列表和下载都来自 Windows 自带的包管理器 WinGet。它不认识的程序不会出现在这里。
+
+SleekHub updates itself, under Settings.
+SleekHub 在“设置”中自行更新。
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+它可能是驱动程序或与你的硬件有关，所以 SleekHub 不碰它。
+
+Security programs update themselves.
+安全软件会自行更新。
+
+Windows keeps this up to date.
+Windows 会自行更新它。
+
+There is no newer version than the one you have.
+没有比你现有版本更新的了。
+
+There is no version of it that fits this PC.
+没有适合这台电脑的版本。
+
+The download was not the file it should be, so it was thrown away.
+下载的文件不对，已丢弃。
+
+Windows found malware in the download, so nothing was installed.
+Windows 在下载中发现恶意软件，因此没有安装任何东西。
+
+The download did not work. Try again later.
+下载失败。请稍后再试。
+
+The program is open. Close it and try again.
+程序正在运行。请关闭后重试。
+
+Another installation is running. Try again when it is done.
+另一个安装正在进行。完成后请重试。
+
+It needs another program that could not be installed.
+它需要另一个程序，但无法安装。
+
+The drive is full.
+磁盘已满。
+
+Restart your PC first, then try again.
+请先重启电脑，然后重试。
+
+You cancelled it.
+你已取消。
+
+A rule on this PC does not allow it.
+这台电脑上的规则不允许。
+
+You told WinGet to keep this version.
+你让 WinGet 保留这个版本。
+
+WinGet no longer finds this program.
+WinGet 已找不到这个程序。
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+它的安装程序无法更新旧版本。请先卸载，再安装新版本。
+
+Its installer stopped with error {0}.
+安装程序因错误 {0} 停止。
+
+WinGet did not answer in time.
+WinGet 没有及时响应。
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+WinGet 没有启动。请打开 Microsoft Store，查找“应用安装程序”并更新。
+
+Same settings everywhere
+处处相同的设置
+
+Keys, options and servers from one modpack in all the others.
+把一个整合包的按键、选项和服务器用到其他所有整合包。
+
+Set up your keys, options and servers once, and use them in every modpack.
+按键、选项和服务器只需设置一次，就能用在所有整合包中。
+
+Take the settings from
+设置取自
+
+What should be the same
+哪些要相同
+
+Every key, also of mods that both packs have.
+所有按键，包括两个整合包都有的模组的按键。
+
+Mouse and movement
+鼠标与移动
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+灵敏度、反转鼠标、潜行和疾跑是按住还是切换。
+
+The volume of everything, subtitles and the narrator.
+所有音量、字幕和复述功能。
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+视野、界面大小、渲染距离、帧率上限及其他视频设置。
+
+Language, chat and skin
+语言、聊天和皮肤
+
+The language, how the chat looks and which parts of your skin show.
+语言、聊天外观以及皮肤显示哪些部分。
+
+Servers that are missing are added to the list. None is removed.
+缺少的服务器会加入列表，不会删除任何一个。
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+没有找到带有设置的 Minecraft。Minecraft 首次打开时会写入设置。
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+目前只有一个 Minecraft 有设置。把另一个打开一次，它就会出现在这里。
+
+Already the same
+已经相同
+
+Its settings could not be read
+无法读取它的设置
+
+{n} settings
+{n} 项设置
+
+1 setting
+1 项设置
+
+{n} servers
+{n} 个服务器
+
+1 server
+1 个服务器
+
+{n} modpacks
+{n} 个整合包
+
+1 modpack
+1 个整合包
+
+One modpack will change
+将更改 1 个整合包
+
+{n} modpacks will change
+将更改 {n} 个整合包
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+Minecraft 关闭时会写入自己的设置，更改会丢失。
+
+It writes its own settings when it closes, so the change would be lost.
+它关闭时会写入自己的设置，更改会丢失。
+
+Use the settings of {0}?
+使用 {0} 的设置？
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+只更改两个整合包都有的设置，写在游戏自己的选项文件里。原来的文件会保留。
+
+Change them
+更改
+
+One modpack has the same settings now
+1 个整合包现在设置相同
+
+{n} modpacks have the same settings now
+{n} 个整合包现在设置相同
+
+Not everything was changed
+没有全部更改
+
+The old settings are back
+旧设置已恢复
+
+The old settings were not put back
+旧设置未能恢复
+
+Use them here
+用在这里
+
+Use them in
+用在
+
+Keep them the same from now on
+从现在起保持相同
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+关闭一个整合包时，你在其中更改的设置会传给其他勾选的整合包。新的整合包打开一次后会得到这些设置。
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+不同版本的 Minecraft 对某些设置的写法不同。这些设置保持原值，另一个整合包没有的也一样。除按键外，不会改动单个模组的设置。
+
+Settings from {0} are in one more modpack
+{0} 的设置已用到另外 1 个整合包
+
+Settings from {0} are in {n} more modpacks
+{0} 的设置已用到另外 {n} 个整合包
+
+Tools, Same settings everywhere is where you can change that.
+可以在“工具”的“处处相同的设置”中更改。
+
+Saves in the cloud
+云端存档
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+把存档备份复制到你的 OneDrive、Google Drive 或 Dropbox。
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+选择一个由 OneDrive、Google Drive、Dropbox 或类似程序同步的文件夹。SleekHub 把每个存档备份复制到那里，由该程序上传。在另一台电脑上选择同一个文件夹，备份就会出现在游戏的“存档”选项卡中。
+
+Stop copying
+停止复制
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+每台电脑的每个游戏在那里保留最新的五个自动备份（小于 500 MB）。你自己做的会一直保留。
+
+Which folder is kept online?
+哪个文件夹会同步到网上？
+
+SleekHub keeps its own backups there. Choose another folder.
+SleekHub 自己的备份就放在那里。请选择其他文件夹。
+
+The folder {0} is not there.
+文件夹 {0} 不存在。
+
+The saves could not be copied there
+无法把存档复制到那里
+
+Save backups are copied there from now on
+今后存档备份会复制到那里
+
+The newest backup of {0} is there already.
+{0}的最新备份已在那里。
+
+Save backups stay on this PC only
+存档备份只留在这台电脑上
+
+Copies that are in the folder already stay there.
+文件夹里已有的副本会保留。
+
+Every backup is copied to {0} as well.
+每个备份也会复制到 {0}。
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+SleekHub 也可以把每个备份复制到你的 OneDrive、Google Drive 或 Dropbox。
+
+The copy for your online folder did not work: {t}
+复制到在线文件夹失败：{t}
+
+Getting the backup…
+正在获取备份…
+
+The backup could not be read
+无法读取备份
+
+In your online folder
+在你的在线文件夹中
+
+From another PC, or from this one before it was set up anew.
+来自另一台电脑，或来自重装前的这台电脑。
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+这个游戏把存档放在 Windows 注册表里。SleekHub 只复制文件，所以无法备份。
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+这些是已知属于该游戏或带有其名称的文件夹。请先看看里面再选正确的。在你选择之前不会复制任何内容。
+
+It gets a list of known save folders from GitHub every two weeks.
+它每两周从 GitHub 获取一份已知存档文件夹的列表。
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+关闭游戏后，SleekHub 会查找存档有变化的文件夹并保留一份副本。
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+猜测可能出错，所以游戏的“存档”选项卡会显示找到的内容。你自己设置过的游戏保持你的选择。
+
+The server list cannot be read.
+无法读取服务器列表。
+
+{0} in {1} looked at, but not every site answered. Try again later.
+已查看{1}中的{0}，但并非所有网站都有响应。请稍后再试。
+

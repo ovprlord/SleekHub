@@ -97,6 +97,9 @@ public static partial class ModCheck
     private static string NeedKey(string id) => id.Equals("fabric", StringComparison.OrdinalIgnoreCase) || id.StartsWith("fabric-", StringComparison.OrdinalIgnoreCase) && FabricPart().IsMatch(id) ? "fabric-api" : id;
     [GeneratedRegex(@"^fabric-(api|.*-v\d+)$", RegexOptions.IgnoreCase)] private static partial Regex FabricPart();
 
+    /// <summary>What a mod file calls itself, which is not always its name.</summary>
+    public static IReadOnlyCollection<string> IdsOf(string jar) => Read(jar).Ids;
+
     private static Meta Read(string jar)
     {
         var m = new Meta();

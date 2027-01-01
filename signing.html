@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code signing and privacy | SleekHub</title>
+<meta name="description" content="Who builds and signs SleekHub, what it sends to other sites, and how to remove it.">
+<link rel="canonical" href="https://ovprlord.github.io/SleekHub/signing.html">
+<meta property="og:image" content="https://ovprlord.github.io/SleekHub/img/preview.jpg">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<!-- The download addresses are at the top of this file. -->
+<script src="download.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wide">
+  <a class="name" href="./"><img src="img/icon-64.png" width="28" height="28" alt="">SleekHub</a>
+  <nav aria-label="Site"><a href="./#big-picture">Big picture</a><a href="./#minecraft">Minecraft</a><a href="./#clips">Clips</a><a href="./#windows">Windows</a><a href="themes.html">Themes</a><a href="news.html">News</a></nav>
+  <span class="get" data-download="app" data-label="Download"><span data-soon></span></span>
+</div></header>
+
+<main id="main" class="wide read">
+<h1>Code signing and privacy</h1>
+
+<h2>Code signing policy</h2>
+<p>SleekHub's files are not signed yet. I plan to apply for a free certificate for open source projects. Once the project is accepted, this applies: Free code signing provided by <a href="https://signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>.</p>
+<p>Until then, Windows shows a warning the first time you open SleekHub. Every release page lists the SHA-256 of its files, so you can check that yours is the same.</p>
+<p>Who does what:</p>
+<ul>
+<li>Committers and reviewers: <a href="https://github.com/ovprlord">UhmRaf</a>. Changes from anybody else come as pull requests and are reviewed before they are taken in.</li>
+<li>Approvers: <a href="https://github.com/ovprlord">UhmRaf</a>. Every release has to be approved by hand before it is signed.</li>
+</ul>
+<p>Only files built by GitHub from the <a href="https://github.com/ovprlord/SleekHub/tree/main/app">public code</a> will be signed. The <a href="https://github.com/ovprlord/SleekHub/blob/main/.github/workflows/release.yml">steps of that build</a> are public too. Parts made by others keep their own signatures and are not signed in SleekHub's name.</p>
+
+<h2>Privacy</h2>
+<p>SleekHub has no server, no account, no ads and no usage tracking. I never receive anything from it. Your library, playtime, notes and settings are in one folder on your PC, <code>%LOCALAPPDATA%\SleekHub</code>.</p>
+<p>It does ask other sites for the things it shows. Like any website you visit, they see your IP address and what was asked for:</p>
+<ul>
+<li>GitHub, for new versions of SleekHub once a day, for themes, and for the list of known save folders.</li>
+<li>Steam, Epic Games and GOG for covers, news, prices and free games. Downloading covers can be turned off in Settings, Library.</li>
+<li>Modrinth and CurseForge for mods. To find updates and check mods, SleekHub sends the fingerprints of your mod files and the mods' short names.</li>
+<li>Mojang, Fabric, Quilt, Forge and NeoForge for Minecraft versions, servers and skins.</li>
+<li>Websites you pin, for their icon.</li>
+<li>AniList and TVmaze, if you use the anime and series list.</li>
+<li>WinGet, which is part of Windows, when you open the page for updating your apps.</li>
+</ul>
+<p>Some things only happen after you turn them on:</p>
+<ul>
+<li>Saves in the cloud copies your save backups to a folder you choose. The program that keeps this folder online, such as OneDrive, then uploads them under its own rules.</li>
+<li>Friends in the Sleek Host mod finds your friends through the public BitTorrent network. What it leaves there is encrypted for your friends, but your IP address is visible to that network.</li>
+<li>Opening your world to friends connects your PCs directly, so you see each other's IP address. To find a way through the router, the mod asks a public address server of Cloudflare or Google.</li>
+</ul>
+
+<h2>Changes to your PC</h2>
+<p>SleekHub says what a change does before it is made, asks you first, and asks Windows for administrator rights only when a change needs them. Most changes to Windows can be undone in the Restore Center. Removing an app and deleting files can't, and SleekHub says so first.</p>
+<p>To remove SleekHub, undo your changes in the Restore Center if you want them undone, then delete the exe and the folder <code>%LOCALAPPDATA%\SleekHub</code>.</p>
+
+<p>Questions? <a href="https://github.com/ovprlord/SleekHub/issues">Ask on GitHub</a>.</p>
+</main>
+<footer><div class="wide">
+<p class="links"><a href="./">SleekHub</a><a href="sleek-host.html">Sleek Host mod</a><a href="themes.html">Themes</a><a href="news.html">What's new</a><a href="https://github.com/ovprlord/SleekHub">Code on GitHub</a><a href="signing.html">Code signing and privacy</a><a href="https://github.com/ovprlord/SleekHub/issues">Report a problem</a></p>
+<p>Made by UhmRaf, with a lot of the code written by AI. Not affiliated with Microsoft, Mojang, Valve, Epic Games, Netflix, Crunchyroll, Prism Launcher, Modrinth, CurseForge or anyone else mentioned here. Game names and covers belong to their publishers, who have nothing to do with SleekHub. Screenshots were taken on a test PC; the hours on them are made up. Icons in the program are from Lucide.</p>
+</div></footer>
+</body>
+</html>

@@ -152,6 +152,9 @@ public partial class App : Application
         WatchSeries();
         WatchChanges();
         WatchSharedPacks();
+        WatchMods();
+        lib.RunningChanged += () => _ = Task.Run(_s.PackSettings.Look);
+        lib.SessionEnded += (g, t) => _ = KeepSettingsAsync(g);
         lib.Changed += () => { if (_s.Settings.Current.Look is { Picture: "Game" } or { GameColors: true }) Dispatcher.InvokeAsync(Paint, DispatcherPriority.Background); };
         lib.BreakDue += (g, t) => Notify("Time for a short break?", $"You have been playing {g.Title} for {Format.Playtime(t)}.");
         lib.SessionEnded += (g, t) => { if (_s.Settings.Current.NotifyGameSessions && t > TimeSpan.FromMinutes(1)) Notify(g.Title, $"You played for {Format.Playtime(t)}."); };
@@ -399,6 +402,26 @@ public partial class App : Application
         _ = Task.Run(async () => { await Task.Delay(TimeSpan.FromSeconds(8)); try { _s.Sessions.Resume(); } catch (Exception e) { _s.Log.Error("Game session", e); } });
     }
 
+    private Timer? _modTimer;
+    /// <summary>Once a week, and only if the user wants it, the mods are compared with what their sites say.</summary>
+    private void WatchMods() => _modTimer = new Timer(async _ =>
+    {
+        try { if (await _s.ModSafety.WeeklyAsync(_stop.Token) is { } bad) Notify(bad, "Tools, Mod safety says more. Nothing was changed."); }
+        catch (OperationCanceledException) { }
+        catch (Exception e) { _s.Log.Error("Mod safety", e); } // nothing may escape a timer
+    }, null, TimeSpan.FromMinutes(6), TimeSpan.FromHours(3));
+
+    private async Task KeepSettingsAsync(Game g)
+    {
+        try
+        {
+            await Task.Delay(4000, _stop.Token); // the game writes its settings while closing
+            if (await Task.Run(() => _s.PackSettings.Carry(g)) is > 0 and var n) Notify($"Settings from {g.Title} are in {(n == 1 ? "one more modpack" : $"{n} more modpacks")}", "Tools, Same settings everywhere is where you can change that.");
+        }
+        catch (OperationCanceledException) { }
+        catch (Exception e) when (SafeIo.IsExpected(e) || e is InvalidDataException) { _s.Log.Error("Same settings", e); }
+    }
+
     private DispatcherTimer? _themeTimer;
     /// <summary>Sleeps until the next change between day and night. It looks every hour at least, since the clock can be changed and the PC can sleep.</summary>
     private AppTheme ByClock(AppSettings s)
@@ -576,9 +599,10 @@ public partial class App : Application
         {
             await Task.Delay(5000, _stop.Token); // games often write a last save while closing
             if (_s.Library.Running.Any(r => r.Game.Id == g.Id)) return;
-            await Task.Run(() =>
+            await Task.Run(async () =>
             {
                 var since = DateTime.UtcNow - played - TimeSpan.FromMinutes(1);
+                if (_s.Saves.Folder(g.Id) is null) await _s.SaveAtlas.EnsureAsync(_stop.Token);
                 if (_s.Saves.Folder(g.Id) is null)
                 {
                     if (_s.Saves.FindChanged(g, _s.Steam.FindSteam(), since, _stop.Token) is not { } dir || _s.Saves.Problem(dir) is not null) return;
@@ -586,7 +610,7 @@ public partial class App : Application
                     _s.Log.Info($"Found the saves of {g.Title} in {dir}");
                     Notify($"The saves of {g.Title} are backed up from now on", $"Found in {dir}. You can change that on its Saves tab.");
                 }
-                _s.Saves.Create(g.Id, true, since, null, _stop.Token);
+                if (_s.Saves.Create(g.Id, true, since, null, _stop.Token) is { } b) _s.CopySaves(g, b);
             });
         }
         catch (OperationCanceledException) { }

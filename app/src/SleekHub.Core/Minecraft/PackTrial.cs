@@ -23,7 +23,7 @@ public static partial class PackTrial
         var size = files.Sum(f => f.Length);
         if (new DriveInfo(Path.GetFullPath(prism.InstancesDir)).AvailableFreeSpace < size * 1.3 + (500L << 20)) throw new IOException($"There is not enough space for a copy. It needs {Format.Bytes(size * 1.3)}.");
         var id = $"{pack.Id} (update test)";
-        for (var n = 2; Directory.Exists(Path.Combine(prism.InstancesDir, id)); n++) id = $"{pack.Id} (update test {n})";
+        for (var n = 2; prism.Has(id); n++) id = $"{pack.Id} (update test {n})";
         // Prism does not look at folders that start with a dot.
         var tmp = Path.Combine(prism.InstancesDir, ".sleekhub-" + Guid.NewGuid().ToString("N"));
         try
@@ -93,7 +93,7 @@ public static partial class PackTrial
         return null;
     }
 
-    public static IReadOnlyList<string> Leftovers(PrismInstall prism) => [.. SafeIo.Dirs(prism.InstancesDir).Where(Is)];
+    public static IReadOnlyList<string> Leftovers(PrismInstall prism) => [.. prism.AllDirs.SelectMany(SafeIo.Dirs).Where(Is)];
     public static void Remove(string dir)
     {
         if (!Is(dir)) throw new IOException("This is not a test copy.");

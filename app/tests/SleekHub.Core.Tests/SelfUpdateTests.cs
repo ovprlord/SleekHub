@@ -12,7 +12,7 @@ public sealed class SelfUpdateTests : IDisposable
     public void Dispose() => _b.Dispose();
 
     private static readonly Version Now = new(0, 18, 0);
-    private const string Url = "https://github.com/ovprlord/SleekHub/releases/download/v0.19.0/SleekHub.zip";
+    private const string Url = "https://github.com/ovprlord/SleekHub/releases/download/v0.21.0/SleekHub.zip";
     private static byte[] Zip(string name, string text)
     {
         var ms = new MemoryStream();
@@ -30,8 +30,8 @@ public sealed class SelfUpdateTests : IDisposable
     public void Every_kind_of_Windows_gets_its_own_file(Architecture system, string there, string? taken)
     {
         const string home = "https://github.com/ovprlord/SleekHub/releases/";
-        var files = string.Join(",", there.Split(',').Select(f => $$"""{"name":"{{f}}","digest":"sha256:{{new string('a', 64)}}","browser_download_url":"{{home}}download/v0.19.0/{{f}}"}"""));
-        using var d = System.Text.Json.JsonDocument.Parse($$"""{"tag_name":"v0.19.0","html_url":"{{home}}tag/v0.19.0","assets":[{{files}}]}""");
+        var files = string.Join(",", there.Split(',').Select(f => $$"""{"name":"{{f}}","digest":"sha256:{{new string('a', 64)}}","browser_download_url":"{{home}}download/v0.21.0/{{f}}"}"""));
+        using var d = System.Text.Json.JsonDocument.Parse($$"""{"tag_name":"v0.21.0","html_url":"{{home}}tag/v0.21.0","assets":[{{files}}]}""");
         Assert.Equal(taken, SelfUpdate.Read(d.RootElement, system)!.ZipUrl?.Split('/')[^1]);
     }
 
@@ -42,9 +42,9 @@ public sealed class SelfUpdateTests : IDisposable
     {
         var exe = _b.File("old", "app", "My Hub.exe");
         var zip = Zip("SleekHub.exe", "new");
-        _web.Json("releases/latest", Json("v0.19.0", zip)).File(Url, zip);
+        _web.Json("releases/latest", Json("v0.21.0", zip)).File(Url, zip);
         var r = await Up().CheckAsync(Now, default);
-        Assert.Equal(new Version(0, 19, 0), r!.Version);
+        Assert.Equal(new Version(0, 21, 0), r!.Version);
         Assert.StartsWith("https://github.com/ovprlord/SleekHub/", r.PageUrl);
         var fresh = await Up().FetchAsync(r, exe, null, default);
         Assert.Equal("old", File.ReadAllText(exe));
@@ -70,9 +70,9 @@ public sealed class SelfUpdateTests : IDisposable
     [Fact]
     public async Task Files_from_elsewhere_or_without_a_checksum_are_never_installed()
     {
-        _web.Json("releases/latest", Json("v0.19.0", [], "https://github.com/someone/else/releases/download/v1/SleekHub.zip"));
+        _web.Json("releases/latest", Json("v0.21.0", [], "https://github.com/someone/else/releases/download/v1/SleekHub.zip"));
         Assert.False((await Up().CheckAsync(Now, default))!.CanInstall);
-        _web.Json("releases/latest", Json("v0.19.0", [], sum: "nope"));
+        _web.Json("releases/latest", Json("v0.21.0", [], sum: "nope"));
         var r = await Up().CheckAsync(Now, default);
         Assert.False(r!.CanInstall);
         await Assert.ThrowsAsync<InvalidOperationException>(() => Up().FetchAsync(r, _b.File("old", "a.exe"), null, default));
@@ -81,9 +81,9 @@ public sealed class SelfUpdateTests : IDisposable
     [Fact]
     public async Task The_project_may_change_its_name_but_the_page_must_be_on_GitHub()
     {
-        _web.Json("releases/latest", Json("v0.19.0", [], "https://github.com/New-Name/Hub/releases/download/v0.19.0/SleekHub.zip", page: "https://github.com/New-Name/Hub/releases/tag/v0.19.0"));
+        _web.Json("releases/latest", Json("v0.21.0", [], "https://github.com/New-Name/Hub/releases/download/v0.21.0/SleekHub.zip", page: "https://github.com/New-Name/Hub/releases/tag/v0.21.0"));
         Assert.True((await Up().CheckAsync(Now, default))!.CanInstall);
-        _web.Json("releases/latest", Json("v0.19.0", [], page: "https://evil.example/ovprlord/SleekHub/releases/tag/v0.19.0"));
+        _web.Json("releases/latest", Json("v0.21.0", [], page: "https://evil.example/ovprlord/SleekHub/releases/tag/v0.21.0"));
         await Assert.ThrowsAsync<InvalidOperationException>(() => Up().CheckAsync(Now, default));
     }
 
@@ -95,7 +95,7 @@ public sealed class SelfUpdateTests : IDisposable
         byte[] good = Zip("SleekHub.exe", "new"), wrong = Zip("Other.exe", "new"), junk = Encoding.UTF8.GetBytes("not a zip");
         foreach (var (said, sent) in new[] { (good, wrong), (wrong, wrong), (junk, junk) })
         {
-            _web.Json("releases/latest", Json("v0.19.0", said)).File(Url, sent);
+            _web.Json("releases/latest", Json("v0.21.0", said)).File(Url, sent);
             var r = await Up().CheckAsync(Now, default);
             await Assert.ThrowsAsync<IOException>(() => Up().FetchAsync(r!, exe, null, default));
             Assert.Equal([exe], Directory.GetFiles(dir));

@@ -37,6 +37,10 @@ public sealed class AppServices : IAsyncDisposable
     public ModManager Mods { get; }
     public WorldBackups Worlds { get; }
     public GameSaves Saves { get; }
+    public SaveAtlas SaveAtlas { get; }
+    public SaveCloud SaveCloud { get; }
+    public SafetyRounds ModSafety => field ??= new(this);
+    public PackSettings PackSettings => field ??= new(this);
     public SteamScanner Steam { get; }
     public ModSets ModSets { get; }
     public StoreApps StoreApps { get; }
@@ -135,7 +139,8 @@ public sealed class AppServices : IAsyncDisposable
         Mods = new ModManager([new ModrinthSource(Http), new CurseForgeSource(Http, () => CurseForgeKey)], Http, Path.Combine(DataDir, "mod-backups"), Log);
         ModSets = new ModSets(Database);
         Worlds = new WorldBackups(Path.Combine(DataDir, "world-backups"), Log, () => Settings.Current.KeepOlderWorlds);
-        Saves = new GameSaves(Database, Paths, Path.Combine(DataDir, "save-backups"), Log);
+        Saves = new GameSaves(Database, Paths, Path.Combine(DataDir, "save-backups"), Log, SaveAtlas = new SaveAtlas(Http, Paths, Path.Combine(DataDir, "save-folders.tsv"), Log));
+        SaveCloud = new SaveCloud(() => Settings.Current.SaveCopyFolder, Environment.MachineName, Log);
         Steam = new SteamScanner(reg, Paths);
         (Wishlist, Backlog, GameNight, Measurements) = (new Wishlist(Database), new Backlog(Database), new GameNight(Database), new Measurements(Database));
         Anime = new Core.Anime.AnimeStore(Database);
@@ -213,6 +218,21 @@ public sealed class AppServices : IAsyncDisposable
         if (Library.Running.Count > 0) return "Close your game first. SleekHub is still counting its playtime.";
         if (ServerRuns.Active.Any()) return "Stop your Minecraft server first.";
         return Dialogs.Current is not null ? "Finish what is open first." : null;
+    }
+
+    /// <summary>Puts a save backup in the user's online folder too, if there is one. A failure there never spoils the backup itself.</summary>
+    /// <returns>Why it did not work, or null.</returns>
+    public string? CopySaves(Game g, SaveBackup b)
+    {
+        try { SaveCloud.Copy(g, b); return null; }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { Log.Error("Copy of a save backup", e); return e.Message; }
+    }
+    /// <summary>Folders on this PC that OneDrive, Google Drive and others keep online.</summary>
+    public IReadOnlyList<CloudFolder> CloudFolders()
+    {
+        List<string> drives = [];
+        try { foreach (var d in DriveInfo.GetDrives()) if (d is { DriveType: DriveType.Fixed or DriveType.Network, IsReady: true }) drives.Add(d.Name); } catch (Exception e) when (SafeIo.IsExpected(e)) { }
+        return SaveCloud.Find(Paths, new[] { "OneDrive", "OneDriveConsumer", "OneDriveCommercial" }.Select(Environment.GetEnvironmentVariable), drives);
     }
 
     /// <summary>Downloads a new version and puts it in this one's place. The caller has asked the user, and restarts afterwards.</summary>

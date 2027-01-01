@@ -178,6 +178,33 @@ public class PrismTests
     }
 
     [Fact]
+    public void Reads_all_instance_folders_and_the_new_groups_file_of_prism_12()
+    {
+        var (s, p) = Setup();
+        using var _ = s;
+        string[] d = ["Users", "me", "AppData", "Roaming", "PrismLauncher"];
+        var more = s.Dir("D", "More packs");
+        // As Qt writes it: the list is JSON, and the quotes in it are escaped once more for the settings file.
+        var json = System.Text.Json.JsonSerializer.Serialize(new[] { more, "", more, "instances", "nowhere" });
+        s.File("[General]\nInstanceDir=instances\nAdditionalInstanceDirs=\"" + json.Replace("\\", "\\\\").Replace("\"", "\\\"") + "\"\n", [.. d, "prismlauncher.cfg"]);
+        s.File("name=Elsewhere\n", "D", "More packs", "else", "instance.cfg");
+        s.File("name=Second of its name\n", "D", "More packs", "fab", "instance.cfg");
+        s.File("""{"formatVersion":"1","groups":{"New group":{"hidden":false,"instances":["else"]}}}""", [.. d, "instgroups.json"]);
+
+        var i = p.FindInstalls()[0];
+        Assert.Equal([more, Path.Combine(i.DataDir, "nowhere")], i.MoreDirs);
+        var all = PrismService.ReadInstances(i);
+        Assert.Equal(["All the Mods 9", "Elsewhere", "Fabric Test"], all.Select(x => x.Name).Order());
+        Assert.Equal(("New group", null), (all.Single(x => x.Id == "else").Group, all.Single(x => x.Id == "ATM9").Group));
+        Assert.Equal(2, new PrismScanner(p).WatchFolders.Count);
+        Assert.True(i.Has("else") && !i.Has("other"));
+        Assert.Equal("else 2", PrismCreate.Create(i, "else", "1.21.1", null));
+
+        s.File("[General]\nAdditionalInstanceDirs=[broken\n", [.. d, "prismlauncher.cfg"]);
+        Assert.Empty(p.FindInstalls()[0].MoreDirs);
+    }
+
+    [Fact]
     public void Reads_worlds_servers_and_mods()
     {
         var (s, p) = Setup();

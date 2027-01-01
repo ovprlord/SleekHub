@@ -111,7 +111,7 @@ public sealed partial class SettingsViewModel : PageViewModel
             T("SleekHub updates", "When the update check finds a newer version.", s => s.NotifyUpdates, (s, v) => s.NotifyUpdates = v)];
         Library = [T("Scan when SleekHub opens", "", s => s.ScanOnStartup, (s, v) => s.ScanOnStartup = v),
             new("Watch for new games", "Notices installs and removals while SleekHub is open.", () => C.WatchLibraries, v => { S.Settings.Update(s => s.WatchLibraries = v); S.Library.RestartWatching(); }),
-            T("Back up the saves of every game", "After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.", s => s.BackUpAllSaves, (s, v) => s.BackUpAllSaves = v),
+            T("Back up the saves of every game", "After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy. It gets a list of known save folders from GitHub every two weeks. A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.", s => s.BackUpAllSaves, (s, v) => s.BackUpAllSaves = v),
             T("Track playtime", "Kept on this PC only.", s => s.TrackPlaytime, (s, v) => s.TrackPlaytime = v),
             T("Download covers and website icons", "Asks Steam, Epic, GOG and the pinned site itself. Turn this off and SleekHub uses only pictures already on this PC.", s => s.DownloadArtwork, (s, v) => s.DownloadArtwork = v)];
         Platforms = [.. Enum.GetValues<GamePlatform>().Where(p => p != GamePlatform.Manual).Select(p => new Toggle(p == GamePlatform.Other ? "Other games Windows knows about" : PlatformInfo.Name(p), "", () => !C.DisabledPlatforms.Contains(p.ToString()), v => S.Library.SetPlatform(p, v)))];
@@ -122,6 +122,38 @@ public sealed partial class SettingsViewModel : PageViewModel
         Mods = [T("Offer beta and alpha versions", "Off means only full releases, unless a mod has nothing else.", s => s.AllowBetaMods, (s, v) => s.AllowBetaMods = v)];
         Safety = [T("Create a restore point first", "Before changes that need administrator permission. Windows allows one every 24 hours and only if System Protection is on.", s => s.CreateRestorePoints, (s, v) => s.CreateRestorePoints = v)];
         Updates = [T("Look for new versions", "Asks GitHub when SleekHub opens and once a day. Nothing is downloaded until you press Update.", s => s.LookForUpdates, (s, v) => s.LookForUpdates = v)];
+    }
+
+    // ---------- save backups online ----------
+    public string? CloudFolder => C.SaveCopyFolder;
+    [ObservableProperty] public partial IReadOnlyList<CloudFolder> Clouds { get; private set; } = [];
+    [RelayCommand]
+    private void UseCloud(CloudFolder f)
+    {
+        if (SaveCloud.Problem(f.Path, S.Saves.Root) is { } why) { S.Toasts.Show("That folder cannot be used", why, ToastKind.Error); return; }
+        S.Settings.Update(s => s.SaveCopyFolder = f.Path);
+        OnPropertyChanged(nameof(CloudFolder));
+        // What is there already goes along, so the folder is of use from the first day.
+        _ = Task.Run(() =>
+        {
+            var n = 0;
+            string? no = null;
+            foreach (var g in S.Library.Games) if (S.Saves.List(g.Id).FirstOrDefault() is { } b) { if (S.CopySaves(g, b) is { } e) { no = e; break; } n++; }
+            OnUi(() => { if (no is not null) S.Toasts.Show("The saves could not be copied there", no, ToastKind.Error); else S.Toasts.Show("Save backups are copied there from now on", n > 0 ? $"The newest backup of {Format.Count(n, "game")} is there already." : null, ToastKind.Success); });
+        });
+    }
+    [RelayCommand]
+    private void ChooseCloud()
+    {
+        var d = new Microsoft.Win32.OpenFolderDialog { Title = "Which folder is kept online?" };
+        if (d.ShowDialog() == true) UseCloud(new("", d.FolderName));
+    }
+    [RelayCommand]
+    private void StopCloud()
+    {
+        S.Settings.Update(s => s.SaveCopyFolder = null);
+        OnPropertyChanged(nameof(CloudFolder));
+        S.Toasts.Show("Save backups stay on this PC only", "Copies that are in the folder already stay there.");
     }
 
     /// <summary>What SleekHub itself is using, so its own cost is never a guess.</summary>
@@ -147,6 +179,7 @@ public sealed partial class SettingsViewModel : PageViewModel
         HasKey = S.CurseForgeKey is not null;
         PrismPath = C.PrismPath ?? "Found automatically";
         RefreshUpdateText();
+        _ = Task.Run(() => { var l = S.CloudFolders(); OnUi(() => Clouds = l); });
         foreach (var t in Startup) t.Refresh(); // may have been changed in Windows
         _ = Task.Run(() => { long n = 0; foreach (var f in new DirectoryInfo(S.DataDir).EnumerateFiles("*", new EnumerationOptions { RecurseSubdirectories = true, IgnoreInaccessible = true })) n += f.Length; OnUi(() => DataSize = Format.Bytes(n)); });
     }

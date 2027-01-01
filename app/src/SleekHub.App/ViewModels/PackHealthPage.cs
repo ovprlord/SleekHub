@@ -117,7 +117,7 @@ public sealed partial class PackHealthViewModel(ShellViewModel shell, Game? firs
             HealthKind.Keys => ("Sort out the keys", new RelayCommand(() => Shell.Open(new KeyConflictsViewModel(Shell)))),
             HealthKind.Crash => ("What to try", new RelayCommand(() => Shell.Open(new CrashesViewModel(Shell, p.Game)))),
             HealthKind.Space => ("Free up space", new RelayCommand(() => Shell.Navigate("Cleanup"))),
-            HealthKind.Unknown => ("Show the mods", mods),
+            HealthKind.Unknown => ("Check them for safety", new RelayCommand(() => Shell.Open(new ModSafetyViewModel(Shell)))),
             _ => default,
         };
         return new(f.Title, f.Text, f.Weight == 2 ? "circle-x" : f.Weight == 1 ? "triangle-alert" : "info", f.Weight == 2,

@@ -373,6 +373,20 @@ Tool 'Friend challenge' 2500; Click 'Your name' 400; [Windows.Forms.SendKeys]::S
 if (Test-Path 'C:\check\ana.sleekmonth') { "MONTH $(Get-Content 'C:\check\ana.sleekmonth')"; (Get-Content 'C:\check\ana.sleekmonth' -Raw) -replace 'Ana', 'Ben' -replace '"Minutes": ?\d+', '"Minutes":2140' | Set-Content 'C:\check\ben.sleekmonth'; Click "Open a friend's month" 500; File 'C:\check\ben.sleekmonth'; Shot 'challenge' } else { $failed += 'month file' }
 # Minecraft
 Tool 'Modpack health' 9000; Shot 'pack-health'; Down; Shot 'pack-health-below'
+Tool 'Mod safety' 9000; Shot 'mod-safety'; Down; Shot 'mod-safety-below'
+# The same settings in two modpacks, and back
+$other = Get-ChildItem $inst -Directory | Where-Object { $_.Name -ne 'Sample' -and (Test-Path "$($_.FullName)\instance.cfg") } | Select-Object -First 1
+if ($other) {
+    $dir = if (Test-Path "$($other.FullName)\.minecraft") { "$($other.FullName)\.minecraft" } else { "$($other.FullName)\minecraft" }; New-Item -ItemType Directory -Force $dir | Out-Null
+    "version:3955`nfov:0.5`nsoundCategory_master:0.4`nkey_key.jump:key.keyboard.space" | Set-Content "$mc\options.txt"; "version:3955`nfov:0.0`nsoundCategory_master:1.0`nkey_key.jump:key.keyboard.j" | Set-Content "$dir\options.txt"
+    Tool 'Same settings everywhere' 2500; Shot 'same-settings'; Down; Shot 'same-settings-below'; Click 'Use them here' 1500; Shot 'same-settings-ask'; Click 'Change them' 3000 -Last; Shot 'same-settings-done'
+    $a = Get-Content "$mc\options.txt" -Raw; $b = Get-Content "$dir\options.txt" -Raw; if (($a -match 'fov:0.5') -ne ($b -match 'fov:0.5')) { $failed += 'the settings are not the same' } else { "SAME SETTINGS $($other.Name)" }
+    Click 'Put back' 2000; if (-not ((Get-Content "$mc\options.txt" -Raw) -match 'fov:0.5' -and (Get-Content "$dir\options.txt" -Raw) -match 'fov:0.0')) { $failed += 'the old settings did not come back' }
+} else { $failed += 'a second modpack for the settings' }
+# Only the list: nothing is installed here
+Tool 'Update your apps' 45000; Shot 'app-updates'; Down; Shot 'app-updates-below'
+# Saves in a folder that another program keeps online
+New-Item -ItemType Directory -Force C:\check\cloud | Out-Null; Tool 'Saves in the cloud' 2500; Shot 'cloud'; Click 'Choose a folder' 500; File 'C:\check\cloud'; Shot 'cloud-on'
 Tool 'World time machine' 2500; Shot 'world-time-empty'; Click 'Back up now' 5000; Shot 'world-time'; Click 'Bring this one back' 1500; Shot 'world-time-ask'; Click 'Bring it back' 4000 -Last; Shot 'world-time-back'
 "SAVES $((Get-ChildItem "$mc\saves" -Name) -join ' | ')"; if (@(Get-ChildItem "$mc\saves" -Directory).Count -lt 2) { $failed += 'the old world did not come back' }
 Tool 'Shared modpack' 2000; Shot 'shared-pack'; Click 'Choose where to keep the list' 500; File 'C:\check\pack.json'; Shot 'shared-pack-on'; if (-not (Test-Path 'C:\check\pack.json*')) { $failed += 'shared list' } else { "SHARED LIST $((Get-Item 'C:\check\pack.json*').Length)" }

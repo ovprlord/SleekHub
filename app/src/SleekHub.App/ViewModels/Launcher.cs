@@ -46,7 +46,7 @@ public sealed partial class LauncherViewModel : PageViewModel
     {
         _prism = await Task.Run(() => S.Prism.FindInstalls().FirstOrDefault(i => i.Flavor == PrismFlavor.Prism) ?? S.Prism.FindInstalls().FirstOrDefault());
         HasPrism = _prism is not null;
-        PrismNote = _prism is null ? "Prism Launcher was not found. If it is a portable copy, choose its prismlauncher.exe." : $"Instances in {_prism.InstancesDir}";
+        PrismNote = _prism is null ? "Prism Launcher was not found. If it is a portable copy, choose its prismlauncher.exe." : $"Instances in {string.Join("  ·  ", _prism.AllDirs)}";
         Refresh();
     }
 

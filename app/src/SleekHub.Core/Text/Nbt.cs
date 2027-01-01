@@ -41,6 +41,39 @@ public static class Nbt
         return (Dictionary<string, object?>)r.Payload(10, 0)!;
     }
 
+    /// <summary>Writes what <see cref="Parse"/> read, uncompressed. Number arrays are not kept by it, so data that has any cannot be written.</summary>
+    public static byte[] Write(Dictionary<string, object?> root)
+    {
+        using var ms = new MemoryStream();
+        ms.WriteByte(10);
+        Text(ms, "");
+        Value(ms, root);
+        return ms.ToArray();
+
+        static void Num(Stream s, ulong v, int bytes) { for (var i = bytes - 1; i >= 0; i--) s.WriteByte((byte)(v >> (8 * i))); }
+        static void Text(Stream s, string t) { var b = Encoding.UTF8.GetBytes(t); if (b.Length > ushort.MaxValue) throw new InvalidDataException("A text is too long for NBT."); Num(s, (ulong)b.Length, 2); s.Write(b); }
+        static byte Tag(object? v) => v switch { sbyte => 1, short => 2, int => 3, long => 4, float => 5, double => 6, byte[] => 7, string => 8, List<object?> => 9, Dictionary<string, object?> => 10, int[] => 11, long[] => 12, _ => throw new InvalidDataException("This NBT data cannot be written.") };
+        static void Value(Stream s, object? v)
+        {
+            switch (v)
+            {
+                case sbyte x: s.WriteByte((byte)x); break;
+                case short x: Num(s, (ulong)x, 2); break;
+                case int x: Num(s, (ulong)x, 4); break;
+                case long x: Num(s, (ulong)x, 8); break;
+                case float x: Num(s, BitConverter.SingleToUInt32Bits(x), 4); break;
+                case double x: Num(s, BitConverter.DoubleToUInt64Bits(x), 8); break;
+                case byte[] x: Num(s, (ulong)x.Length, 4); s.Write(x); break;
+                case string x: Text(s, x); break;
+                case int[] x: Num(s, (ulong)x.Length, 4); foreach (var n in x) Num(s, (ulong)n, 4); break;
+                case long[] x: Num(s, (ulong)x.Length, 4); foreach (var n in x) Num(s, (ulong)n, 8); break;
+                case List<object?> x: s.WriteByte(x.Count == 0 ? (byte)0 : Tag(x[0])); Num(s, (ulong)x.Count, 4); foreach (var o in x) { if (Tag(o) != Tag(x[0])) throw new InvalidDataException("This NBT data cannot be written."); Value(s, o); } break;
+                case Dictionary<string, object?> x: foreach (var (n, o) in x) { s.WriteByte(Tag(o)); Text(s, n); Value(s, o); } s.WriteByte(0); break;
+                default: Tag(v); break;
+            }
+        }
+    }
+
     private sealed class Reader(byte[] d, IReadOnlySet<string>? skip)
     {
         // One byte in the file can stand for an entry that takes a hundred in memory.

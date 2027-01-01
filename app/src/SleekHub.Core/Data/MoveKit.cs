@@ -166,7 +166,7 @@ public sealed class MoveKit(Database db, GameSaves saves, string dataDir, KnownP
     {
         if (p.Folder.Length == 0 || p.Folder is "." or ".." || p.Folder.IndexOfAny(['/', '\\', ':']) >= 0) throw new InvalidDataException("This file is damaged.");
         var dest = Path.Combine(prism.InstancesDir, p.Folder);
-        for (var n = 2; Path.Exists(dest); n++) dest = Path.Combine(prism.InstancesDir, $"{p.Folder} {n}");
+        for (var n = 2; prism.Has(Path.GetFileName(dest)); n++) dest = Path.Combine(prism.InstancesDir, $"{p.Folder} {n}");
         // Prism ignores a folder that starts with a dot, so it never sees a half-made instance.
         var tmp = Path.Combine(prism.InstancesDir, ".sleekhub-" + Guid.NewGuid().ToString("N"));
         try

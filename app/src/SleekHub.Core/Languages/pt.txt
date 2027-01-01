@@ -13197,3 +13197,483 @@ Menos janelas pop-up.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 Este é o SleekHub para Windows de 32 bits, e o seu é de 64 bits. Baixe o outro no site do SleekHub.
 
+Mod safety
+Segurança dos mods
+
+Finds mods that were changed or taken down by their site.
+Encontra mods que foram alterados ou tirados do ar pelo site.
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+Encontra mods alterados depois do download ou tirados do ar pelo Modrinth ou CurseForge.
+
+Looking for modpacks…
+Procurando modpacks…
+
+{0}, {n1} of {n2}
+{0}, {n1} de {n2}
+
+{0} should be looked at
+Vale dar uma olhada: {0}
+
+Tools, Mod safety says more. Nothing was changed.
+Veja mais em Ferramentas, Segurança dos mods. Nada foi alterado.
+
+Check them for safety
+Verificar a segurança
+
+{0} no site knows
+Nenhum site conhece: {0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+Nada estranho foi encontrado neles, mas ninguém garante por eles. Mods do GitHub e os que você mesmo alterou são normais aqui.
+
+No mods are turned on
+Nenhum mod está ativado
+
+One mod should be turned off until you know more
+É melhor desativar um mod até você saber mais
+
+{n} mods should be turned off until you know more
+É melhor desativar {n} mods até você saber mais
+
+Nothing bad, but a few mods are worth a look
+Nada grave, mas vale olhar alguns mods
+
+Nothing suspicious was found
+Nada suspeito foi encontrado
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+{0} em {1} verificados. {n} são exatamente o que o Modrinth ou o CurseForge oferece hoje.
+
+Turn off {0}?
+Desativar {0}?
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+O arquivo fica onde está, mas o jogo não o carrega mais. Você pode ativá-lo de novo na aba Mods. Mods que precisam dele também deixam de funcionar.
+
+{0} is off
+{0} está desativado
+
+Check once a week
+Verificar uma vez por semana
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+Pergunta ao Modrinth e ao CurseForge sobre seus mods enquanto o SleekHub está aberto e só avisa quando um precisa de atenção. Só são enviadas as impressões digitais dos arquivos e os nomes curtos dos mods.
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+Isto não é um antivírus. Um mod nocivo que nenhum site notou ainda pode parecer normal aqui, então só adicione mods de quem você confia e deixe a Segurança do Windows ligada.
+
+{0} is not the file that was downloaded
+{0} não é o arquivo que foi baixado
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+Ele veio do {0}, mas o conteúdo mudou depois. Alguns vírus se gravam em mods assim. Se não foi você que alterou, desative-o e baixe de novo.
+
+{0} does things a mod should not need
+{0} faz coisas de que um mod não precisa
+
+{0} does something unusual
+{0} faz algo incomum
+
+No site vouches for this file. The program code in it has:
+Nenhum site garante por este arquivo. O código dele contém:
+
+names of the files where launchers, browsers or Discord keep logins
+nomes dos arquivos onde launchers, navegadores ou o Discord guardam logins
+
+an address for sending messages to a Discord or Telegram channel
+um endereço para enviar mensagens a um canal do Discord ou Telegram
+
+a way to start with Windows or to switch its protection off
+um jeito de iniciar com o Windows ou de desligar a proteção dele
+
+a program inside the mod: {0}
+um programa dentro do mod: {0}
+
+{0} was removed from {1}
+{0} foi removido do {1}
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+A página inteira sumiu. Os sites fazem isso com mods nocivos, mas autores também retiram o próprio trabalho. Descubra o motivo antes de jogar com ele de novo.
+
+This version of {0} was taken down
+Esta versão de {0} foi tirada do ar
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+O mod ainda está no {0}, mas não este arquivo. Atualizar para outra versão é a escolha segura.
+
+{0} is not a file Modrinth knows
+O Modrinth não conhece este arquivo de {0}
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+Ele usa o mesmo nome de {0}, que existe no Modrinth. Arquivos do CurseForge ou GitHub também aparecem assim. Se veio de outro lugar, use o da página.
+
+Update your apps
+Atualizar seus apps
+
+One list of every program that has a newer version.
+Uma lista de todos os programas com versão mais nova.
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+Programas deste PC que têm versão mais nova. Nada é instalado até você dizer que sim.
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+Esta página usa o WinGet, que faz parte do Instalador de Aplicativo da Microsoft. Ele não está neste PC.
+
+Open it in the Microsoft Store
+Abrir na Microsoft Store
+
+The Microsoft Store did not open
+A Microsoft Store não abriu
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+Perguntando ao WinGet quais apps têm versão mais nova. Pode levar meio minuto.
+
+You do not want updates for it here.
+Você não quer atualizações dele aqui.
+
+Your apps are up to date
+Seus apps estão atualizados
+
+One app has a newer version
+Um app tem versão mais nova
+
+{n} apps have a newer version
+{n} apps têm versão mais nova
+
+WinGet knows about most common programs, but not every one.
+O WinGet conhece a maioria dos programas comuns, mas não todos.
+
+Choose the ones you want. Each comes from its own maker.
+Escolha os que você quer. Cada um vem do próprio fabricante.
+
+Installing programs would slow it down.
+Instalar programas o deixaria lento.
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+O WinGet baixa cada versão nova, confere se é o arquivo certo e executa o instalador. O Windows pode pedir permissão, e um app aberto pode fechar. Salve seu trabalho antes.
+
+SleekHub cannot go back to the old version afterwards.
+Depois, o SleekHub não consegue voltar à versão antiga.
+
+Updating {0}, {n1} of {n2}
+Atualizando {0}, {n1} de {n2}
+
+Done after you restart your PC
+Conclui quando você reiniciar o PC
+
+Updated
+Atualizado
+
+{0} updated
+Atualizado: {0}
+
+{n1} updated, {n2} not
+{n1} atualizados, {n2} não
+
+Restart your PC to finish.
+Reinicie o PC para concluir.
+
+The list says why.
+A lista diz o motivo.
+
+Stop after this one
+Parar depois deste
+
+Choose all
+Escolher todos
+
+Leave it alone
+Deixar como está
+
+Do not list updates for it any more
+Não listar mais atualizações dele
+
+Left alone
+Deixados como estão
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+Estes também têm versão mais nova. O SleekHub nunca atualiza drivers, programas de segurança ou partes do Windows.
+
+Show it again
+Mostrar de novo
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+A lista e os downloads vêm do WinGet, o gerenciador de pacotes do Windows. Programas que ele não conhece não aparecem aqui.
+
+SleekHub updates itself, under Settings.
+O SleekHub se atualiza sozinho, em Configurações.
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+Pode ser um driver ou pertencer ao seu hardware, então o SleekHub não mexe nele.
+
+Security programs update themselves.
+Programas de segurança se atualizam sozinhos.
+
+Windows keeps this up to date.
+O Windows mantém isto atualizado.
+
+There is no newer version than the one you have.
+Não há versão mais nova que a sua.
+
+There is no version of it that fits this PC.
+Não há versão que sirva para este PC.
+
+The download was not the file it should be, so it was thrown away.
+O download não era o arquivo certo, então foi descartado.
+
+Windows found malware in the download, so nothing was installed.
+O Windows encontrou malware no download, então nada foi instalado.
+
+The download did not work. Try again later.
+O download não funcionou. Tente mais tarde.
+
+The program is open. Close it and try again.
+O programa está aberto. Feche-o e tente de novo.
+
+Another installation is running. Try again when it is done.
+Outra instalação está em andamento. Tente de novo quando terminar.
+
+It needs another program that could not be installed.
+Ele precisa de outro programa que não pôde ser instalado.
+
+The drive is full.
+A unidade está cheia.
+
+Restart your PC first, then try again.
+Reinicie o PC primeiro e tente de novo.
+
+You cancelled it.
+Você cancelou.
+
+A rule on this PC does not allow it.
+Uma regra deste PC não permite.
+
+You told WinGet to keep this version.
+Você mandou o WinGet manter esta versão.
+
+WinGet no longer finds this program.
+O WinGet não encontra mais este programa.
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+O instalador não consegue atualizar a versão antiga. Desinstale-a primeiro e instale a nova.
+
+Its installer stopped with error {0}.
+O instalador parou com o erro {0}.
+
+WinGet did not answer in time.
+O WinGet não respondeu a tempo.
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+O WinGet não abriu. Abra a Microsoft Store, procure Instalador de Aplicativo e atualize-o.
+
+Same settings everywhere
+As mesmas configurações em todos
+
+Keys, options and servers from one modpack in all the others.
+Teclas, opções e servidores de um modpack em todos os outros.
+
+Set up your keys, options and servers once, and use them in every modpack.
+Configure teclas, opções e servidores uma vez e use em todos os modpacks.
+
+Take the settings from
+Pegar as configurações de
+
+What should be the same
+O que deve ser igual
+
+Every key, also of mods that both packs have.
+Todas as teclas, também de mods que os dois pacotes têm.
+
+Mouse and movement
+Mouse e movimento
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+Sensibilidade, mouse invertido, segurar ou apertar para agachar e correr.
+
+The volume of everything, subtitles and the narrator.
+O volume de tudo, legendas e o narrador.
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+Campo de visão, tamanho dos menus, distância, limite de quadros e o resto do vídeo.
+
+Language, chat and skin
+Idioma, chat e skin
+
+The language, how the chat looks and which parts of your skin show.
+O idioma, a aparência do chat e quais partes da skin aparecem.
+
+Servers that are missing are added to the list. None is removed.
+Servidores que faltam entram na lista. Nenhum é removido.
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+Nenhuma instalação do Minecraft com configurações foi encontrada. O Minecraft as grava na primeira vez que é aberto.
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+Só uma instalação do Minecraft tem configurações até agora. Abra outra uma vez e ela aparece aqui.
+
+Already the same
+Já está igual
+
+Its settings could not be read
+Não foi possível ler as configurações
+
+{n} settings
+{n} configurações
+
+1 setting
+1 configuração
+
+{n} servers
+{n} servidores
+
+1 server
+1 servidor
+
+{n} modpacks
+{n} modpacks
+
+1 modpack
+1 modpack
+
+One modpack will change
+Um modpack vai mudar
+
+{n} modpacks will change
+{n} modpacks vão mudar
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+O Minecraft grava as próprias configurações ao fechar, então a mudança se perderia.
+
+It writes its own settings when it closes, so the change would be lost.
+Ele grava as próprias configurações ao fechar, então a mudança se perderia.
+
+Use the settings of {0}?
+Usar as configurações de {0}?
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+Só mudam as configurações que os dois modpacks têm, no arquivo de opções do próprio jogo. Os arquivos como estavam são guardados.
+
+Change them
+Mudar
+
+One modpack has the same settings now
+Um modpack agora tem as mesmas configurações
+
+{n} modpacks have the same settings now
+{n} modpacks agora têm as mesmas configurações
+
+Not everything was changed
+Nem tudo foi mudado
+
+The old settings are back
+As configurações antigas voltaram
+
+The old settings were not put back
+As configurações antigas não voltaram
+
+Use them here
+Usar aqui
+
+Use them in
+Usar em
+
+Keep them the same from now on
+Manter iguais daqui em diante
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+Ao fechar um modpack, o que você mudou nas configurações vai para os outros marcados. Um modpack novo recebe estas configurações depois de aberto uma vez.
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+As versões do Minecraft gravam algumas configurações de formas diferentes. Essas mantêm o próprio valor, assim como tudo o que o outro modpack não tem. Configurações de mods não são mexidas, fora as teclas.
+
+Settings from {0} are in one more modpack
+As configurações de {0} estão em mais um modpack
+
+Settings from {0} are in {n} more modpacks
+As configurações de {0} estão em mais {n} modpacks
+
+Tools, Same settings everywhere is where you can change that.
+Você pode mudar isso em Ferramentas, As mesmas configurações em todos.
+
+Saves in the cloud
+Saves na nuvem
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+Copia os backups dos saves para seu OneDrive, Google Drive ou Dropbox.
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+Escolha uma pasta que o OneDrive, Google Drive, Dropbox ou programa parecido mantém online. O SleekHub copia cada backup de save para lá, e esse programa envia. No outro PC, escolha a mesma pasta e os backups aparecem na aba Saves do jogo.
+
+Stop copying
+Parar de copiar
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+Os cinco backups automáticos mais novos de cada jogo ficam lá para cada PC, se tiverem menos de 500 MB. Os que você mesmo faz permanecem.
+
+Which folder is kept online?
+Qual pasta fica online?
+
+SleekHub keeps its own backups there. Choose another folder.
+O SleekHub guarda os próprios backups lá. Escolha outra pasta.
+
+The folder {0} is not there.
+A pasta {0} não está lá.
+
+The saves could not be copied there
+Não foi possível copiar os saves para lá
+
+Save backups are copied there from now on
+A partir de agora os backups dos saves são copiados para lá
+
+The newest backup of {0} is there already.
+O backup mais novo de {0} já está lá.
+
+Save backups stay on this PC only
+Os backups dos saves ficam só neste PC
+
+Copies that are in the folder already stay there.
+As cópias que já estão na pasta ficam lá.
+
+Every backup is copied to {0} as well.
+Cada backup também é copiado para {0}.
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+O SleekHub também pode copiar cada backup para seu OneDrive, Google Drive ou Dropbox.
+
+The copy for your online folder did not work: {t}
+A cópia para a pasta online não funcionou: {t}
+
+Getting the backup…
+Buscando o backup…
+
+The backup could not be read
+Não foi possível ler o backup
+
+In your online folder
+Na sua pasta online
+
+From another PC, or from this one before it was set up anew.
+De outro PC, ou deste antes de ser reinstalado.
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+Este jogo guarda os saves no registro do Windows. O SleekHub só copia arquivos, então não consegue fazer backup deles.
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+Estas pastas são conhecidas por este jogo ou têm o nome dele. Olhe dentro para ter certeza e use a certa. Nada é copiado antes de você escolher.
+
+It gets a list of known save folders from GitHub every two weeks.
+A cada duas semanas, ele baixa do GitHub uma lista de pastas de saves conhecidas.
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+Depois que você fecha um jogo, o SleekHub procura a pasta onde os saves mudaram e guarda uma cópia.
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Um palpite pode errar, então a aba Saves do jogo mostra o que foi encontrado. Jogos que você mesmo configurou lá mantêm sua escolha.
+
+The server list cannot be read.
+Não foi possível ler a lista de servidores.
+
+{0} in {1} looked at, but not every site answered. Try again later.
+{0} em {1} vistos, mas nem todos os sites responderam. Tente mais tarde.
+

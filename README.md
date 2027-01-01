@@ -12,7 +12,7 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 ## What it does
 
-**Game library.** Finds installed games from Steam, Epic Games, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, Rockstar, Amazon, itch.io, Roblox, Prism Launcher and the Minecraft Launcher. Counts playtime, backs up saves, and lists the free games on Epic and Steam.
+**Game library.** Finds installed games from Steam, Epic Games, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, Rockstar, Amazon, itch.io, Roblox, Prism Launcher and the Minecraft Launcher. Counts playtime, backs up saves (also to your own OneDrive or Google Drive folder), and lists the free games on Epic and Steam.
 
 **Minecraft mod manager.** Works directly on your Prism Launcher instances, and on those from the CurseForge app, the Modrinth app and the official launcher.
 
@@ -20,6 +20,7 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 - Update a whole modpack, and go back if the new version is worse.
 - Find the mod that crashes your game, and mods that are missing, duplicated or use the same key.
 - See which of your mods are ready for a newer Minecraft version, then make a copy of the instance for it.
+- Check your mods for files that were changed or taken down, and keep your keys and settings the same in every modpack.
 - Read crash logs, back up worlds, and share a modpack as one `.mrpack` file.
 
 ![Checking which mods of a 1.21.1 instance are ready for Minecraft 26.4.1](img/update.webp)
@@ -38,8 +39,9 @@ About 78 MB, 64-bit. Unzip it and open `SleekHub.exe`. There is nothing to insta
 
 ## Is it safe?
 
-- SleekHub is not code signed, so Windows SmartScreen will probably warn you the first time. Choose *More info*, then *Run anyway*. Each release lists the SHA-256 of its files, so you can check that yours is the same.
+- SleekHub is not code signed yet, so Windows SmartScreen will probably warn you the first time. Choose *More info*, then *Run anyway*. Each release lists the SHA-256 of its files, so you can check that yours is the same.
 - It is open source, so anyone can check the [code](app). Its closed list of allowed Windows changes is in [`SafetyPolicy.cs`](app/src/SleekHub.Core/Changes/SafetyPolicy.cs).
+- What it sends to which site, and who builds it, is on the page [code signing and privacy](https://ovprlord.github.io/SleekHub/signing.html).
 - It never touches drivers, Defender, the firewall, Windows Update or anti-cheat.
 - It runs without administrator rights and asks when a change needs them.
 - Most changes to Windows can be undone in the Restore Center. Removing an app and cleaning files cannot, and SleekHub says so first.

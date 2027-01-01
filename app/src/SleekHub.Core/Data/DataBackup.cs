@@ -14,10 +14,10 @@ public sealed class DataBackup(Database db)
         "wishlist", "game_status", "crosshairs", "anime", "anime_spots", "series", "sounds",
         "game_notes", "game_lengths", "setups", "volumes", "pack_links", "friend_months"]; // parents before children
     /// <summary>Describes this one PC, so it is neither written to the file nor replaced by one.</summary>
-    internal static readonly string[] OfThisPc = ["changes", "measurements", "pc_state", "pc_log", "drive_log", "fps_tests"];
+    internal static readonly string[] OfThisPc = ["changes", "measurements", "pc_state", "pc_log", "drive_log", "fps_tests", "mods_seen"];
     /// <summary>Every table must be in one of the two lists; a test holds new ones to it.</summary>
     public static IEnumerable<string> Known => [.. Tables, .. OfThisPc, "settings"];
-    private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.SessionToEnd), nameof(AppSettings.PrismPath)];
+    private static readonly string[] StaysHere = [nameof(AppSettings.CurseForgeKeyProtected), nameof(AppSettings.PowerSchemeToRestore), nameof(AppSettings.SessionToEnd), nameof(AppSettings.PrismPath), nameof(AppSettings.SaveCopyFolder)];
 
     public void Save(string file)
     {

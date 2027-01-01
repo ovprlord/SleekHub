@@ -103,6 +103,21 @@ public sealed class AppSettings
     public bool KeepOlderWorlds { get; set; }
     /// <summary>Off until the user turns it on: finds the save folder of every game that is played and backs it up afterwards.</summary>
     public bool BackUpAllSaves { get; set; }
+    /// <summary>A folder that another program keeps online, where save backups are copied as well. Null is off.</summary>
+    public string? SaveCopyFolder { get; set; }
+    /// <summary>Off until the user turns it on: compares the mods with their sites once a week.</summary>
+    public bool CheckMods { get; set; }
+    public DateTime? ModsCheckedUtc { get; set; }
+    /// <summary>Mods the user was already warned about, by what was wrong and the file.</summary>
+    public HashSet<string> ModsTold { get; set; } = [];
+    /// <summary>Off until the user turns it on: settings changed while playing one modpack go to the others afterwards.</summary>
+    public bool SameSettings { get; set; }
+    public int SameSettingsParts { get; set; } = 63;
+    /// <summary>The installation new ones take their settings from, and those that keep their own.</summary>
+    public string? SameSettingsFrom { get; set; }
+    public HashSet<string> SameSettingsNot { get; set; } = [];
+    /// <summary>Programs the user does not want to hear about in the list of updates, by their WinGet id.</summary>
+    public HashSet<string> AppsLeftAlone { get; set; } = [];
     /// <summary>Off until the user turns it on: a word about last month when a new one begins.</summary>
     public bool NotifyMonth { get; set; }
     public string? MonthTold { get; set; }

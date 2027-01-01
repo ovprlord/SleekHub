@@ -19,6 +19,14 @@ public sealed partial class SaveBackupItem(SaveBackup b, SavesViewModel owner)
     [RelayCommand] private Task Delete() => owner.DeleteAsync(b, When);
 }
 
+/// <summary>A backup in the online folder that is not on this PC.</summary>
+public sealed partial class CloudSaveItem(CloudSave b, SavesViewModel owner)
+{
+    public string When { get; } = $"{b.CreatedUtc.ToLocalTime():d MMMM yyyy, HH:mm}";
+    public string Details { get; } = $"{b.Pc}  ·  {Format.Bytes(b.SizeBytes)}";
+    [RelayCommand] private Task Restore() => owner.TakeAsync(b, When);
+}
+
 /// <summary>Backups of one game's saves, for any game that keeps them in a folder.</summary>
 public sealed partial class SavesViewModel(ShellViewModel shell, Game game) : ObservableObject
 {
@@ -31,6 +39,11 @@ public sealed partial class SavesViewModel(ShellViewModel shell, Game game) : Ob
     [ObservableProperty] public partial bool Looking { get; private set; }
     [ObservableProperty] public partial bool NoneFound { get; private set; }
     [ObservableProperty] public partial IReadOnlyList<SaveBackupItem> Backups { get; private set; } = [];
+    [ObservableProperty] public partial IReadOnlyList<CloudSaveItem> Online { get; private set; } = [];
+    [ObservableProperty] public partial bool InRegistry { get; private set; }
+    /// <summary>Where copies go, or that there is such a thing.</summary>
+    public string CloudText => S.Settings.Current.SaveCopyFolder is { } f ? $"Every backup is copied to {f} as well." : "SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.";
+    [RelayCommand] private void CloudSettings() => shell.Navigate<SettingsViewModel>("Settings", s => s.Tab = "Library");
     [ObservableProperty, NotifyPropertyChangedFor(nameof(Ready))] public partial string? Busy { get; private set; }
     public bool Ready => Busy is null;
 
@@ -45,13 +58,22 @@ public sealed partial class SavesViewModel(ShellViewModel shell, Game game) : Ob
         Refresh();
         if (Folder is null) await SuggestAsync();
     }
-    private void Refresh() => Backups = [.. S.Saves.List(game.Id).Select(b => new SaveBackupItem(b, this))];
+    private void Refresh()
+    {
+        var here = S.Saves.List(game.Id);
+        Backups = [.. here.Select(b => new SaveBackupItem(b, this))];
+        OnPropertyChanged(nameof(CloudText));
+        // An online folder can take its time.
+        _ = Task.Run(() => S.SaveCloud.NotHere(game, here)).ContinueWith(t => { if (t.IsCompletedSuccessfully) Online = [.. t.Result.Take(20).Select(b => new CloudSaveItem(b, this))]; }, TaskScheduler.FromCurrentSynchronizationContext());
+    }
 
     private async Task SuggestAsync()
     {
         (Looking, NoneFound) = (true, false);
+        await S.SaveAtlas.EnsureAsync(default);
         Suggestions = await Task.Run(() => S.Saves.Suggest(game, S.Steam.FindSteam()));
-        (Looking, NoneFound) = (false, Suggestions.Count == 0);
+        InRegistry = Suggestions.Count == 0 && await Task.Run(() => S.SaveAtlas.Find(game, S.Steam.FindSteam(), default)) is { Registry: true };
+        (Looking, NoneFound) = (false, Suggestions.Count == 0 && !InRegistry);
     }
 
     partial void OnAutomaticChanged(bool value) { if (_loaded && Folder is { } f) S.Saves.SetFolder(game.Id, new SaveFolder(f, value)); }
@@ -91,7 +113,7 @@ public sealed partial class SavesViewModel(ShellViewModel shell, Game game) : Ob
         Refresh();
     }
 
-    [RelayCommand] private Task BackUp() => Work("Backing up…", p => ($"{game.Title} backed up", S.Saves.Create(game.Id, false, null, p) is { } b ? Format.Bytes(b.SizeBytes) : null), "The saves were not backed up");
+    [RelayCommand] private Task BackUp() => Work("Backing up…", p => ($"{game.Title} backed up", S.Saves.Create(game.Id, false, null, p) is { } b ? S.CopySaves(game, b) is { } no ? $"The copy for your online folder did not work: {no}" : Format.Bytes(b.SizeBytes) : null), "The saves were not backed up");
 
     public async Task RestoreAsync(SaveBackup b, string when)
     {
@@ -103,6 +125,17 @@ public sealed partial class SavesViewModel(ShellViewModel shell, Game game) : Ob
             if (old is not null) try { Shell.MoveToRecycleBin(old); } catch (Exception e) when (SafeIo.IsExpected(e) || e is OperationCanceledException) { return ("Saves restored", $"The previous folder is still at {old}."); }
             return ("Saves restored", "Your previous saves are the newest backup in this list.");
         }, "The saves were not restored");
+    }
+    public async Task TakeAsync(CloudSave c, string when)
+    {
+        if (Folder is null || Blocked() || Busy is not null) return;
+        SaveBackup? b = null;
+        Busy = "Getting the backup…";
+        try { b = await Task.Run(() => S.Saves.Adopt(game.Id, c.Path, c.CreatedUtc, true)); }
+        catch (Exception e) when (SafeIo.IsExpected(e)) { S.Log.Error("Save backup", e); S.Toasts.Error("The backup could not be read", e); }
+        finally { Busy = null; }
+        Refresh();
+        if (b is not null) await RestoreAsync(b, when);
     }
     public async Task DeleteAsync(SaveBackup b, string when)
     {

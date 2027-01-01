@@ -67,6 +67,8 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
                 Card("Play together", "Host your world for friends without port forwarding.", "users", "sleek host world friends invite essential multiplayer lan", () => new PlayTogetherViewModel(shell)),
                 Card("Match a friend", "Compare your pack with a friend's and get what is missing.", "puzzle", "mods same compare sync friend modpack", () => new MatchPackViewModel(shell)),
                 Card("Modpack health", "Missing mods, conflicts, old mods and memory in one check.", "heart", "modpack check fix broken missing conflict abandoned memory updates", () => new PackHealthViewModel(shell)),
+                Card("Mod safety", "Finds mods that were changed or taken down by their site.", "shield-check", "virus malware safe security removed infected scan modrinth curseforge", () => new ModSafetyViewModel(shell)),
+                Card("Same settings everywhere", "Keys, options and servers from one modpack in all the others.", "copy", "sync keybinds options.txt servers fov sensitivity same modpacks", () => new SameSettingsViewModel(shell)),
                 Card("Shared modpack", "Change your pack, and friends are asked if they want the same.", "link", "sync modpack friends share update github dropbox", () => new SharedPackViewModel(shell)),
                 Card("World time machine", "Look at old backups of a world on a map and go back to one.", "history", "world backup restore time machine undo griefed map", () => new WorldTimeViewModel(shell)),
                 Card("Minecraft calculator", "Portal coordinates, stacks, levels, fuel and beacons.", "calculator", "nether portal coordinates xp experience stack shulker furnace beacon", () => new MinecraftSumsViewModel(shell)),
@@ -89,6 +91,8 @@ public sealed partial class ToolsViewModel(ShellViewModel shell) : PageViewModel
                 Card("Drive health", "How your drives are doing, and when they will be full.", "hard-drive", "disk ssd smart wear space forecast", () => new DriveHealthViewModel(shell)),
                 Card("Storage advisor", "Big games you have not touched for months.", "archive", "space uninstall big games unused free disk full", () => new SpaceAdviceViewModel(shell)),
                 Card("App volume", "How loud each program is, and should always be.", "volume-2", "volume mixer loud quiet sound per app game discord", () => new VolumesViewModel(shell)),
+                Card("Update your apps", "One list of every program that has a newer version.", "circle-arrow-up", "winget update upgrade programs software all browser", () => new AppUpdatesViewModel(shell)),
+                new("Saves in the cloud", "Copy save backups to your OneDrive, Google Drive or Dropbox.", "archive", "save backup cloud sync onedrive google drive dropbox other pc", new RelayCommand(() => shell.Navigate<SettingsViewModel>("Settings", s => s.Tab = "Library"))),
                 Card("Move to a new PC", "Take your library, saves and modpacks along in one file.", "share-2", "new pc transfer migrate move backup export everything reinstall", () => new NewPcViewModel(shell)),
             ]),
         ];

@@ -13197,3 +13197,483 @@ Daha az açılır pencere.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 Bu, 32 bit Windows için olan SleekHub, sizinki ise 64 bit. Lütfen diğerini SleekHub sitesinden indirin.
 
+Mod safety
+Mod güvenliği
+
+Finds mods that were changed or taken down by their site.
+Değiştirilmiş veya sitesinden kaldırılmış modları bulur.
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+İndirildikten sonra değişen veya Modrinth ya da CurseForge tarafından kaldırılan modları bulur.
+
+Looking for modpacks…
+Mod paketleri aranıyor…
+
+{0}, {n1} of {n2}
+{0}, {n1} / {n2}
+
+{0} should be looked at
+Bakılması gereken: {0}
+
+Tools, Mod safety says more. Nothing was changed.
+Ayrıntılar Araçlar, Mod güvenliği bölümünde. Hiçbir şey değiştirilmedi.
+
+Check them for safety
+Güvenliğini denetle
+
+{0} no site knows
+Hiçbir sitenin tanımadığı: {0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+Bunlarda tuhaf bir şey bulunmadı ama kimse de kefil değil. GitHub'dan gelen ve kendi değiştirdiğin modlar burada normaldir.
+
+No mods are turned on
+Açık mod yok
+
+One mod should be turned off until you know more
+Daha fazlasını öğrenene kadar bir modu kapatmalısın
+
+{n} mods should be turned off until you know more
+Daha fazlasını öğrenene kadar {n} modu kapatmalısın
+
+Nothing bad, but a few mods are worth a look
+Kötü bir şey yok ama birkaç moda bakmaya değer
+
+Nothing suspicious was found
+Şüpheli bir şey bulunmadı
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+{1} içinde {0} denetlendi. {n} tanesi Modrinth veya CurseForge'un bugün sunduğunun aynısı.
+
+Turn off {0}?
+{0} kapatılsın mı?
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+Dosya yerinde kalır ama oyun artık onu yüklemez. Modlar sekmesinden yeniden açabilirsin. Ona ihtiyaç duyan modlar da çalışmaz.
+
+{0} is off
+{0} kapalı
+
+Check once a week
+Haftada bir denetle
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+SleekHub açıkken modlarını Modrinth ve CurseForge'a sorar ve yalnızca birine bakman gerektiğinde haber verir. Yalnızca dosyaların parmak izleri ve modların kısa adları gönderilir.
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+Bu bir virüs tarayıcı değildir. Hiçbir sitenin henüz fark etmediği zararlı bir mod burada iyi görünebilir. Yalnızca güvendiğin kişilerin modlarını ekle ve Windows Güvenliği'ni açık tut.
+
+{0} is not the file that was downloaded
+{0} indirilen dosya değil
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+{0} kaynağından geldi ama içeriği sonradan değişti. Bazı virüsler kendini modlara böyle yazar. Sen değiştirmediysen kapat ve yeniden indir.
+
+{0} does things a mod should not need
+{0} bir modun yapmaması gereken şeyler yapıyor
+
+{0} does something unusual
+{0} alışılmadık bir şey yapıyor
+
+No site vouches for this file. The program code in it has:
+Hiçbir site bu dosyaya kefil değil. Kodunda şunlar var:
+
+names of the files where launchers, browsers or Discord keep logins
+başlatıcıların, tarayıcıların veya Discord'un oturumları tuttuğu dosyaların adları
+
+an address for sending messages to a Discord or Telegram channel
+bir Discord veya Telegram kanalına mesaj gönderme adresi
+
+a way to start with Windows or to switch its protection off
+Windows ile başlama veya korumasını kapatma yolu
+
+a program inside the mod: {0}
+modun içinde bir program: {0}
+
+{0} was removed from {1}
+{0}, {1} sitesinden kaldırıldı
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+Sayfasının tamamı kaldırılmış. Siteler bunu zararlı modlara yapar ama yapımcılar da kendi işlerini kaldırabilir. Yeniden oynamadan önce nedenini araştır.
+
+This version of {0} was taken down
+{0} modunun bu sürümü kaldırıldı
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+Mod hâlâ {0} sitesinde ama bu dosya değil. Başka bir sürüme geçmek güvenli seçimdir.
+
+{0} is not a file Modrinth knows
+Modrinth bu {0} dosyasını tanımıyor
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+Modrinth'teki {0} ile aynı adı kullanıyor. CurseForge veya GitHub dosyaları da böyle görünür. Başka yerden geldiyse sayfadakini al.
+
+Update your apps
+Uygulamalarını güncelle
+
+One list of every program that has a newer version.
+Daha yeni sürümü olan tüm programların tek listesi.
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+Bu bilgisayarda daha yeni sürümü olan programlar. Sen söylemeden hiçbir şey kurulmaz.
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+Bu sayfa, Microsoft'un Uygulama Yükleyicisi'nin parçası olan WinGet'i kullanır. Bu bilgisayarda yok.
+
+Open it in the Microsoft Store
+Microsoft Store'da aç
+
+The Microsoft Store did not open
+Microsoft Store açılmadı
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+WinGet'e hangi uygulamaların daha yeni sürümü olduğu soruluyor. Yarım dakika sürebilir.
+
+You do not want updates for it here.
+Bunun güncellemelerini burada istemiyorsun.
+
+Your apps are up to date
+Uygulamaların güncel
+
+One app has a newer version
+Bir uygulamanın daha yeni sürümü var
+
+{n} apps have a newer version
+{n} uygulamanın daha yeni sürümü var
+
+WinGet knows about most common programs, but not every one.
+WinGet yaygın programların çoğunu bilir ama hepsini değil.
+
+Choose the ones you want. Each comes from its own maker.
+İstediklerini seç. Her biri kendi yapımcısından gelir.
+
+Installing programs would slow it down.
+Program kurmak onu yavaşlatır.
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+WinGet her yeni sürümü indirir, doğru dosya olduğunu denetler ve kurulumunu çalıştırır. Windows izin isteyebilir, açık bir uygulama kapanabilir. Önce işini kaydet.
+
+SleekHub cannot go back to the old version afterwards.
+SleekHub sonradan eski sürüme dönemez.
+
+Updating {0}, {n1} of {n2}
+{0} güncelleniyor, {n1} / {n2}
+
+Done after you restart your PC
+Bilgisayarı yeniden başlatınca tamamlanır
+
+Updated
+Güncellendi
+
+{0} updated
+{0} güncellendi
+
+{n1} updated, {n2} not
+{n1} güncellendi, {n2} güncellenemedi
+
+Restart your PC to finish.
+Tamamlamak için bilgisayarı yeniden başlat.
+
+The list says why.
+Nedeni listede yazıyor.
+
+Stop after this one
+Bundan sonra dur
+
+Choose all
+Tümünü seç
+
+Leave it alone
+Dokunma
+
+Do not list updates for it any more
+Güncellemelerini artık listeleme
+
+Left alone
+Dokunulmayanlar
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+Bunların da daha yeni sürümü var. SleekHub sürücüleri, güvenlik programlarını veya Windows parçalarını asla güncellemez.
+
+Show it again
+Yeniden göster
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+Liste ve indirmeler, Windows ile gelen paket yöneticisi WinGet'ten gelir. Tanımadığı programlar burada yer almaz.
+
+SleekHub updates itself, under Settings.
+SleekHub kendini Ayarlar'dan günceller.
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+Sürücü olabilir veya donanımına ait olabilir, bu yüzden SleekHub ona dokunmaz.
+
+Security programs update themselves.
+Güvenlik programları kendini günceller.
+
+Windows keeps this up to date.
+Bunu Windows güncel tutar.
+
+There is no newer version than the one you have.
+Sendekinden daha yeni sürüm yok.
+
+There is no version of it that fits this PC.
+Bu bilgisayara uygun sürümü yok.
+
+The download was not the file it should be, so it was thrown away.
+İndirilen dosya olması gereken değildi, bu yüzden atıldı.
+
+Windows found malware in the download, so nothing was installed.
+Windows indirilen dosyada kötü amaçlı yazılım buldu, bu yüzden hiçbir şey kurulmadı.
+
+The download did not work. Try again later.
+İndirme olmadı. Sonra yeniden dene.
+
+The program is open. Close it and try again.
+Program açık. Kapat ve yeniden dene.
+
+Another installation is running. Try again when it is done.
+Başka bir kurulum sürüyor. Bitince yeniden dene.
+
+It needs another program that could not be installed.
+Kurulamayan başka bir programa ihtiyacı var.
+
+The drive is full.
+Sürücü dolu.
+
+Restart your PC first, then try again.
+Önce bilgisayarı yeniden başlat, sonra yeniden dene.
+
+You cancelled it.
+İptal ettin.
+
+A rule on this PC does not allow it.
+Bu bilgisayardaki bir kural izin vermiyor.
+
+You told WinGet to keep this version.
+WinGet'e bu sürümü korumasını söyledin.
+
+WinGet no longer finds this program.
+WinGet bu programı artık bulamıyor.
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+Kurulumu eski sürümü güncelleyemiyor. Önce onu kaldır, sonra yenisini kur.
+
+Its installer stopped with error {0}.
+Kurulum {0} hatasıyla durdu.
+
+WinGet did not answer in time.
+WinGet zamanında yanıt vermedi.
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+WinGet başlamadı. Microsoft Store'u aç, Uygulama Yükleyicisi'ni bul ve güncelle.
+
+Same settings everywhere
+Her yerde aynı ayarlar
+
+Keys, options and servers from one modpack in all the others.
+Bir mod paketindeki tuşlar, seçenekler ve sunucular diğerlerinin hepsinde.
+
+Set up your keys, options and servers once, and use them in every modpack.
+Tuşlarını, seçeneklerini ve sunucularını bir kez ayarla, her mod paketinde kullan.
+
+Take the settings from
+Ayarları şuradan al
+
+What should be the same
+Neler aynı olsun
+
+Every key, also of mods that both packs have.
+Her tuş, iki pakette de olan modlarınkiler dahil.
+
+Mouse and movement
+Fare ve hareket
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+Hassasiyet, ters fare, eğilme ve koşmada basılı tutma veya basma.
+
+The volume of everything, subtitles and the narrator.
+Her şeyin sesi, altyazılar ve anlatıcı.
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+Görüş alanı, menü boyutu, mesafe, kare sınırı ve diğer görüntü ayarları.
+
+Language, chat and skin
+Dil, sohbet ve skin
+
+The language, how the chat looks and which parts of your skin show.
+Dil, sohbetin görünüşü ve skininin hangi parçalarının göründüğü.
+
+Servers that are missing are added to the list. None is removed.
+Eksik sunucular listeye eklenir. Hiçbiri silinmez.
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+Ayarları olan bir Minecraft kurulumu bulunamadı. Minecraft bunları ilk açılışta yazar.
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+Şimdilik yalnızca bir Minecraft kurulumunun ayarları var. Başka birini bir kez aç, burada görünür.
+
+Already the same
+Zaten aynı
+
+Its settings could not be read
+Ayarları okunamadı
+
+{n} settings
+{n} ayar
+
+1 setting
+1 ayar
+
+{n} servers
+{n} sunucu
+
+1 server
+1 sunucu
+
+{n} modpacks
+{n} mod paketi
+
+1 modpack
+1 mod paketi
+
+One modpack will change
+Bir mod paketi değişecek
+
+{n} modpacks will change
+{n} mod paketi değişecek
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+Minecraft kapanırken kendi ayarlarını yazar, bu yüzden değişiklik kaybolur.
+
+It writes its own settings when it closes, so the change would be lost.
+Kapanırken kendi ayarlarını yazar, bu yüzden değişiklik kaybolur.
+
+Use the settings of {0}?
+{0} ayarları kullanılsın mı?
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+Yalnızca iki mod paketinde de olan ayarlar, oyunun kendi seçenek dosyasında değişir. Eski dosyalar saklanır.
+
+Change them
+Değiştir
+
+One modpack has the same settings now
+Bir mod paketi artık aynı ayarlara sahip
+
+{n} modpacks have the same settings now
+{n} mod paketi artık aynı ayarlara sahip
+
+Not everything was changed
+Her şey değiştirilmedi
+
+The old settings are back
+Eski ayarlar geri geldi
+
+The old settings were not put back
+Eski ayarlar geri konmadı
+
+Use them here
+Burada kullan
+
+Use them in
+Şunlarda kullan
+
+Keep them the same from now on
+Bundan sonra aynı tut
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+Bir mod paketini kapattığında ayarlarında değiştirdiklerin işaretlediğin diğerlerine gider. Yeni bir paket, bir kez açtıktan sonra bu ayarları alır.
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+Minecraft sürümleri bazı ayarları farklı yazar. Onlar kendi değerini korur, diğer pakette olmayan her şey de öyle. Tek tek modların ayarlarına, tuşları dışında dokunulmaz.
+
+Settings from {0} are in one more modpack
+{0} ayarları bir mod paketinde daha
+
+Settings from {0} are in {n} more modpacks
+{0} ayarları {n} mod paketinde daha
+
+Tools, Same settings everywhere is where you can change that.
+Bunu Araçlar, Her yerde aynı ayarlar bölümünden değiştirebilirsin.
+
+Saves in the cloud
+Bulutta kayıtlar
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+Kayıt yedeklerini OneDrive, Google Drive veya Dropbox'ına kopyalar.
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+OneDrive, Google Drive, Dropbox veya benzeri bir programın çevrimiçi tuttuğu bir klasör seç. SleekHub her kayıt yedeğini oraya kopyalar, o program da yükler. Diğer bilgisayarında aynı klasörü seç; yedekler oyunun Kayıtlar sekmesinde görünür.
+
+Stop copying
+Kopyalamayı durdur
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+Her oyunun en yeni beş otomatik yedeği, 500 MB'tan küçükse her bilgisayar için orada tutulur. Kendi yaptıkların kalır.
+
+Which folder is kept online?
+Hangi klasör çevrimiçi tutuluyor?
+
+SleekHub keeps its own backups there. Choose another folder.
+SleekHub kendi yedeklerini orada tutar. Başka bir klasör seç.
+
+The folder {0} is not there.
+{0} klasörü yerinde değil.
+
+The saves could not be copied there
+Kayıtlar oraya kopyalanamadı
+
+Save backups are copied there from now on
+Kayıt yedekleri artık oraya kopyalanacak
+
+The newest backup of {0} is there already.
+{0} için en yeni yedek zaten orada.
+
+Save backups stay on this PC only
+Kayıt yedekleri yalnızca bu bilgisayarda kalır
+
+Copies that are in the folder already stay there.
+Klasörde olan kopyalar orada kalır.
+
+Every backup is copied to {0} as well.
+Her yedek ayrıca {0} konumuna kopyalanır.
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+SleekHub her yedeği OneDrive, Google Drive veya Dropbox'ına da kopyalayabilir.
+
+The copy for your online folder did not work: {t}
+Çevrimiçi klasörüne kopyalama olmadı: {t}
+
+Getting the backup…
+Yedek alınıyor…
+
+The backup could not be read
+Yedek okunamadı
+
+In your online folder
+Çevrimiçi klasöründe
+
+From another PC, or from this one before it was set up anew.
+Başka bir bilgisayardan veya yeniden kurulmadan önce bundan.
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+Bu oyun kayıtlarını Windows kayıt defterinde tutar. SleekHub yalnızca dosya kopyalar, bu yüzden yedekleyemez.
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+Bu klasörler bu oyun için biliniyor veya adını taşıyor. Emin olmak için içine bak, sonra doğru olanı kullan. Sen seçmeden hiçbir şey kopyalanmaz.
+
+It gets a list of known save folders from GitHub every two weeks.
+İki haftada bir GitHub'dan bilinen kayıt klasörlerinin listesini alır.
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+Bir oyunu kapattığında SleekHub kayıtlarının değiştiği klasörü arar ve bir kopyasını saklar.
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Tahmin yanılabilir; oyunun Kayıtlar sekmesi ne bulunduğunu gösterir. Orada kendin ayarladığın oyunlar seçimini korur.
+
+The server list cannot be read.
+Sunucu listesi okunamıyor.
+
+{0} in {1} looked at, but not every site answered. Try again later.
+{1} içinde {0} incelendi ama her site yanıt vermedi. Sonra yeniden dene.
+

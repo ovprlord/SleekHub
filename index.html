@@ -41,7 +41,7 @@
   <span class="soon" data-soon>Not released yet</span>
   <p data-note data-note-ready="Windows 11 and 10. A zip of about 78 MB, nothing to install.">Windows 11 and 10.</p>
 </div>
-<p class="next" data-until="0.19.0" hidden>This page already shows version 0.19.0, which comes out soon. The download is still the version before it.</p>
+<p class="next" data-until="0.20.0" hidden>This page already shows version 0.20.0, which comes out soon. The download is still the version before it.</p>
 <p class="next" data-from="0.19.0" hidden>Another kind of PC? <a href="https://github.com/ovprlord/SleekHub/releases/latest/download/SleekHub-arm64.zip">Windows on ARM</a> (Snapdragon) and <a href="https://github.com/ovprlord/SleekHub/releases/latest/download/SleekHub-x86.zip">32-bit Windows 10</a> have their own download. If you're not sure, take the big button.</p>
 <figure class="shot first" style="--pic:url(img/home.webp)"><a href="img/home.webp"><img src="img/home.webp" width="1356" height="856" alt="The Home page: a big card to continue the last game with art from the game behind it, a short health check of the PC, and a row of recently played games."></a></figure>
 </section>
@@ -160,6 +160,7 @@
 <div><dt>Drives</dt><dd>Health, what takes up space, duplicate files, and when it will be full.</dd></div>
 <div><dt>Test your gear</dt><dd>Every key, button and stick, and whether each screen runs as fast as it can.</dd></div>
 <div><dt>Anime and series</dt><dd>Optional. One watch list across Crunchyroll, Netflix and others. Opens the service in your browser; episodes are ticked off by hand.</dd></div>
+<div><dt>Update your apps</dt><dd>One list of the programs on your PC that have a newer version. You tick the ones you want. Drivers and security programs are left alone.</dd></div>
 <div><dt>On a USB stick</dt><dd>SleekHub, your library and your settings, on any Windows 11 PC.</dd></div>
 </dl>
 </section>
@@ -169,13 +170,13 @@
 <ol>
 <li>Download the zip and unpack it.</li>
 <li>Run <code>SleekHub.exe</code>. There is no installer.</li>
-<li>Windows will probably show a blue "Windows protected your PC" box, because the program isn't code signed. Choose <i>More info</i>, then <i>Run anyway</i>. If you'd rather check the file first, its SHA-256 is on the release page.</li>
+<li>Windows will probably show a blue "Windows protected your PC" box, because the program isn't <a href="signing.html">code signed</a> yet. Choose <i>More info</i>, then <i>Run anyway</i>. If you'd rather check the file first, its SHA-256 is on the release page.</li>
 </ol>
 <div class="get" data-download="app" data-label="Download for Windows"><span data-soon></span></div>
 <p>It looks for new versions once a day and updates when you press Update. To remove it, undo your changes in the Restore Center if you want them undone, then delete the exe and the folder <code>%LOCALAPPDATA%\SleekHub</code>.</p></div>
 <div id="questions"><h2>Questions</h2>
 <details><summary>Which Windows does it need?</summary><p>Windows 11, or Windows 10 from version 2004. It is made for Windows 11, and a few things are missing on 10: some switches don't exist there, and recordings show a yellow frame. There are separate downloads for PCs with an ARM processor and for 32-bit Windows 10. Windows 7 and 8 don't work.</p></details>
-<details><summary>Does it send anything anywhere?</summary><p>There is no usage tracking and no SleekHub server. It does talk to the sites it gets things from: Modrinth and CurseForge for mods, Steam and Epic for covers and prices, AniList and TVmaze for shows. They see the search and your IP address, like when you visit them in a browser.</p></details>
+<details><summary>Does it send anything anywhere?</summary><p>There is no usage tracking and no SleekHub server. It does talk to the sites it gets things from: Modrinth and CurseForge for mods, Steam and Epic for covers and prices, AniList and TVmaze for shows. They see the search and your IP address, like when you visit them in a browser. The <a href="signing.html">privacy page</a> has the full list.</p></details>
 <details><summary>Will it get me banned?</summary><p>SleekHub doesn't inject into games or change anti-cheat files. The overlay is off by default. It is a separate window above the game and puts nothing into it, but every anti-cheat has its own rules and I can't promise anything for them. If you want to be sure in a competitive game, leave it off.</p></details>
 <details><summary>Can I see the code?</summary><p>Yes, SleekHub is open source. The code is <a href="https://github.com/ovprlord/SleekHub/tree/main/app">on GitHub</a> under the GPL 3.0: you can change it and share your version, as long as its code is public too.</p></details>
 <details><summary>Which languages does it have?</summary><p>Fifteen: English, Portuguese (Brazil), Spanish, Russian, French, German, Italian, Polish, Turkish, Ukrainian, Dutch, Indonesian, Chinese, Japanese and Korean. Everything but English was translated by AI and has not been read by native speakers, so tell me on GitHub if something reads wrong.</p></details>
@@ -186,7 +187,7 @@
 </section>
 </main>
 <footer><div class="wide">
-<p class="links"><a href="./">SleekHub</a><a href="sleek-host.html">Sleek Host mod</a><a href="themes.html">Themes</a><a href="news.html">What's new</a><a href="https://github.com/ovprlord/SleekHub">Code on GitHub</a><a href="https://github.com/ovprlord/SleekHub/issues">Report a problem</a></p>
+<p class="links"><a href="./">SleekHub</a><a href="sleek-host.html">Sleek Host mod</a><a href="themes.html">Themes</a><a href="news.html">What's new</a><a href="https://github.com/ovprlord/SleekHub">Code on GitHub</a><a href="signing.html">Code signing and privacy</a><a href="https://github.com/ovprlord/SleekHub/issues">Report a problem</a></p>
 <p>Made by UhmRaf, with a lot of the code written by AI. Not affiliated with Microsoft, Mojang, Valve, Epic Games, Netflix, Crunchyroll, Prism Launcher, Modrinth, CurseForge or anyone else mentioned here. Game names and covers belong to their publishers, who have nothing to do with SleekHub. Screenshots were taken on a test PC; the hours on them are made up. Icons in the program are from Lucide.</p>
 </div></footer>
 </body>

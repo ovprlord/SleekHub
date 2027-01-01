@@ -13197,3 +13197,483 @@ Minder pop-ups.
 This is the SleekHub for 32-bit Windows, and yours is 64-bit. Please download the other one from the SleekHub website.
 Dit is de SleekHub voor 32-bits Windows, en die van jou is 64-bits. Download de andere van de SleekHub-website.
 
+Mod safety
+Veiligheid van mods
+
+Finds mods that were changed or taken down by their site.
+Vindt mods die zijn veranderd of door hun site zijn verwijderd.
+
+Finds mods that were changed after the download or taken down by Modrinth or CurseForge.
+Vindt mods die na het downloaden zijn veranderd of door Modrinth of CurseForge zijn verwijderd.
+
+Looking for modpacks…
+Modpacks zoeken…
+
+{0}, {n1} of {n2}
+{0}, {n1} van {n2}
+
+{0} should be looked at
+Even bekijken: {0}
+
+Tools, Mod safety says more. Nothing was changed.
+Meer bij Hulpmiddelen, Veiligheid van mods. Er is niets veranderd.
+
+Check them for safety
+Veiligheid controleren
+
+{0} no site knows
+Bij geen site bekend: {0}
+
+Nothing odd was found in these, but nobody vouches for them either. Mods from GitHub and ones you changed yourself are normal here.
+Er is niets vreemds in gevonden, maar niemand staat ervoor in. Mods van GitHub en mods die je zelf hebt aangepast zijn hier normaal.
+
+No mods are turned on
+Er staan geen mods aan
+
+One mod should be turned off until you know more
+Zet één mod uit tot je meer weet
+
+{n} mods should be turned off until you know more
+Zet {n} mods uit tot je meer weet
+
+Nothing bad, but a few mods are worth a look
+Niets ergs, maar een paar mods zijn een blik waard
+
+Nothing suspicious was found
+Er is niets verdachts gevonden
+
+{0} in {1} checked. {n} are exactly what Modrinth or CurseForge offers today.
+{0} in {1} gecontroleerd. {n} zijn precies wat Modrinth of CurseForge vandaag aanbiedt.
+
+Turn off {0}?
+{0} uitzetten?
+
+The file stays where it is, but the game no longer loads it. You can turn it on again on the Mods tab. Mods that need it will stop working too.
+Het bestand blijft waar het is, maar het spel laadt het niet meer. Op het tabblad Mods kun je het weer aanzetten. Mods die het nodig hebben, werken dan ook niet meer.
+
+{0} is off
+{0} staat uit
+
+Check once a week
+Eén keer per week controleren
+
+Asks Modrinth and CurseForge about your mods while SleekHub runs, and tells you only when one should be looked at. Only the files' fingerprints and the mods' short names are sent.
+Vraagt Modrinth en CurseForge naar je mods terwijl SleekHub draait en meldt zich alleen als je er een moet bekijken. Alleen de vingerafdrukken van de bestanden en de korte namen van de mods worden verstuurd.
+
+This is no virus scanner. A harmful mod that no site has noticed yet can look fine here, so only add mods from people you trust and keep Windows Security on.
+Dit is geen virusscanner. Een schadelijke mod die nog geen site heeft opgemerkt, kan er hier goed uitzien. Voeg alleen mods toe van mensen die je vertrouwt en laat Windows-beveiliging aan.
+
+{0} is not the file that was downloaded
+{0} is niet het bestand dat is gedownload
+
+It came from {0}, but its contents changed since. Some viruses write themselves into mods this way. If you did not change it yourself, turn it off and download it again.
+Hij kwam van {0}, maar de inhoud is daarna veranderd. Sommige virussen schrijven zich zo in mods. Heb je hem niet zelf aangepast, zet hem dan uit en download hem opnieuw.
+
+{0} does things a mod should not need
+{0} doet dingen die een mod niet nodig heeft
+
+{0} does something unusual
+{0} doet iets ongewoons
+
+No site vouches for this file. The program code in it has:
+Geen site staat in voor dit bestand. In de programmacode staat:
+
+names of the files where launchers, browsers or Discord keep logins
+namen van de bestanden waarin launchers, browsers of Discord logins bewaren
+
+an address for sending messages to a Discord or Telegram channel
+een adres om berichten naar een Discord- of Telegram-kanaal te sturen
+
+a way to start with Windows or to switch its protection off
+een manier om met Windows te starten of de beveiliging uit te zetten
+
+a program inside the mod: {0}
+een programma in de mod: {0}
+
+{0} was removed from {1}
+{0} is van {1} verwijderd
+
+Its whole page is gone. Sites do that with harmful mods, but authors also take their own work down. Look up why before you play with it again.
+De hele pagina is weg. Sites doen dat met schadelijke mods, maar makers halen hun werk ook zelf weg. Zoek uit waarom voor je er weer mee speelt.
+
+This version of {0} was taken down
+Deze versie van {0} is verwijderd
+
+The mod is still on {0}, but not this file. Updating to another version is the safe choice.
+De mod staat nog op {0}, maar dit bestand niet. Bijwerken naar een andere versie is de veilige keuze.
+
+{0} is not a file Modrinth knows
+Modrinth kent dit bestand van {0} niet
+
+It calls itself the same as {0}, which Modrinth has. Files from CurseForge or GitHub look like this too. If it came from anywhere else, take the one from the page.
+Het noemt zich hetzelfde als {0}, dat op Modrinth staat. Bestanden van CurseForge of GitHub zien er ook zo uit. Kwam het ergens anders vandaan, neem dan dat van de pagina.
+
+Update your apps
+Apps bijwerken
+
+One list of every program that has a newer version.
+Eén lijst van elk programma met een nieuwere versie.
+
+Programs on this PC that have a newer version. Nothing is installed until you say so.
+Programma's op deze pc met een nieuwere versie. Er wordt niets geïnstalleerd tot jij het zegt.
+
+This page uses WinGet, which is part of the App Installer from Microsoft. It is missing on this PC.
+Deze pagina gebruikt WinGet, onderdeel van het App-installatieprogramma van Microsoft. Het ontbreekt op deze pc.
+
+Open it in the Microsoft Store
+Openen in de Microsoft Store
+
+The Microsoft Store did not open
+De Microsoft Store ging niet open
+
+Asking WinGet which apps have a newer version. This can take half a minute.
+WinGet wordt gevraagd welke apps een nieuwere versie hebben. Dit kan een halve minuut duren.
+
+You do not want updates for it here.
+Je wilt hier geen updates voor deze app.
+
+Your apps are up to date
+Je apps zijn bijgewerkt
+
+One app has a newer version
+Eén app heeft een nieuwere versie
+
+{n} apps have a newer version
+{n} apps hebben een nieuwere versie
+
+WinGet knows about most common programs, but not every one.
+WinGet kent de meeste gangbare programma's, maar niet allemaal.
+
+Choose the ones you want. Each comes from its own maker.
+Kies wat je wilt. Elk programma komt van zijn eigen maker.
+
+Installing programs would slow it down.
+Programma's installeren zou het vertragen.
+
+WinGet downloads each new version, checks that it is the right file and runs its installer. Windows may ask for permission, and an app that is open may close. Save your work first.
+WinGet downloadt elke nieuwe versie, controleert of het het juiste bestand is en start het installatieprogramma. Windows kan om toestemming vragen en een open app kan sluiten. Sla eerst je werk op.
+
+SleekHub cannot go back to the old version afterwards.
+SleekHub kan daarna niet terug naar de oude versie.
+
+Updating {0}, {n1} of {n2}
+{0} bijwerken, {n1} van {n2}
+
+Done after you restart your PC
+Klaar nadat je de pc opnieuw opstart
+
+Updated
+Bijgewerkt
+
+{0} updated
+{0} bijgewerkt
+
+{n1} updated, {n2} not
+{n1} bijgewerkt, {n2} niet
+
+Restart your PC to finish.
+Start de pc opnieuw op om af te ronden.
+
+The list says why.
+In de lijst staat waarom.
+
+Stop after this one
+Stoppen na deze
+
+Choose all
+Alles kiezen
+
+Leave it alone
+Met rust laten
+
+Do not list updates for it any more
+Updates hiervoor niet meer tonen
+
+Left alone
+Met rust gelaten
+
+These have a newer version too. SleekHub never updates drivers, security programs or parts of Windows.
+Deze hebben ook een nieuwere versie. SleekHub werkt nooit stuurprogramma's, beveiligingsprogramma's of delen van Windows bij.
+
+Show it again
+Weer tonen
+
+The list and the downloads come from WinGet, the package manager that Windows brings along. Programs it does not know are missing here.
+De lijst en de downloads komen van WinGet, de pakketbeheerder van Windows. Programma's die het niet kent, ontbreken hier.
+
+SleekHub updates itself, under Settings.
+SleekHub werkt zichzelf bij, via Instellingen.
+
+It may be a driver or belong to your hardware, so SleekHub leaves it alone.
+Het kan een stuurprogramma zijn of bij je hardware horen, dus SleekHub laat het met rust.
+
+Security programs update themselves.
+Beveiligingsprogramma's werken zichzelf bij.
+
+Windows keeps this up to date.
+Windows houdt dit zelf bij.
+
+There is no newer version than the one you have.
+Er is geen nieuwere versie dan die van jou.
+
+There is no version of it that fits this PC.
+Er is geen versie die bij deze pc past.
+
+The download was not the file it should be, so it was thrown away.
+De download was niet het juiste bestand en is weggegooid.
+
+Windows found malware in the download, so nothing was installed.
+Windows vond malware in de download, dus er is niets geïnstalleerd.
+
+The download did not work. Try again later.
+De download is mislukt. Probeer het later opnieuw.
+
+The program is open. Close it and try again.
+Het programma is open. Sluit het en probeer het opnieuw.
+
+Another installation is running. Try again when it is done.
+Er loopt een andere installatie. Probeer het daarna opnieuw.
+
+It needs another program that could not be installed.
+Het heeft een ander programma nodig dat niet geïnstalleerd kon worden.
+
+The drive is full.
+De schijf is vol.
+
+Restart your PC first, then try again.
+Start eerst de pc opnieuw op en probeer het dan nog eens.
+
+You cancelled it.
+Je hebt het geannuleerd.
+
+A rule on this PC does not allow it.
+Een regel op deze pc staat het niet toe.
+
+You told WinGet to keep this version.
+Je hebt WinGet gezegd deze versie te houden.
+
+WinGet no longer finds this program.
+WinGet vindt dit programma niet meer.
+
+Its installer cannot update the old version. Uninstall it first, then install the new one.
+Het installatieprogramma kan de oude versie niet bijwerken. Verwijder die eerst en installeer dan de nieuwe.
+
+Its installer stopped with error {0}.
+Het installatieprogramma stopte met fout {0}.
+
+WinGet did not answer in time.
+WinGet antwoordde niet op tijd.
+
+WinGet did not start. Open the Microsoft Store, look for App Installer and update it.
+WinGet is niet gestart. Open de Microsoft Store, zoek naar App-installatieprogramma en werk het bij.
+
+Same settings everywhere
+Overal dezelfde instellingen
+
+Keys, options and servers from one modpack in all the others.
+Toetsen, opties en servers van één modpack in alle andere.
+
+Set up your keys, options and servers once, and use them in every modpack.
+Stel je toetsen, opties en servers één keer in en gebruik ze in elk modpack.
+
+Take the settings from
+Instellingen overnemen van
+
+What should be the same
+Wat hetzelfde moet zijn
+
+Every key, also of mods that both packs have.
+Elke toets, ook van mods die beide packs hebben.
+
+Mouse and movement
+Muis en beweging
+
+Sensitivity, inverted mouse, holding or pressing to sneak and sprint.
+Gevoeligheid, omgekeerde muis, ingedrukt houden of indrukken om te sluipen en te sprinten.
+
+The volume of everything, subtitles and the narrator.
+Het volume van alles, ondertiteling en de verteller.
+
+Field of view, size of the menus, distance, frame limit and the rest of the video settings.
+Gezichtsveld, menugrootte, afstand, framelimiet en de rest van de video-instellingen.
+
+Language, chat and skin
+Taal, chat en skin
+
+The language, how the chat looks and which parts of your skin show.
+De taal, hoe de chat eruitziet en welke delen van je skin zichtbaar zijn.
+
+Servers that are missing are added to the list. None is removed.
+Ontbrekende servers komen in de lijst erbij. Er wordt er geen verwijderd.
+
+No Minecraft installation with settings was found. Minecraft writes them when it is opened for the first time.
+Er is geen Minecraft-installatie met instellingen gevonden. Minecraft schrijft ze als het voor het eerst wordt geopend.
+
+Only one Minecraft installation has settings so far. Open another one once, and it shows up here.
+Tot nu toe heeft maar één Minecraft-installatie instellingen. Open een andere één keer, dan verschijnt die hier.
+
+Already the same
+Al hetzelfde
+
+Its settings could not be read
+De instellingen konden niet worden gelezen
+
+{n} settings
+{n} instellingen
+
+1 setting
+1 instelling
+
+{n} servers
+{n} servers
+
+1 server
+1 server
+
+{n} modpacks
+{n} modpacks
+
+1 modpack
+1 modpack
+
+One modpack will change
+Eén modpack verandert
+
+{n} modpacks will change
+{n} modpacks veranderen
+
+Minecraft writes its own settings when it closes, so the change would be lost.
+Minecraft schrijft zijn instellingen bij het sluiten, dus de wijziging zou verloren gaan.
+
+It writes its own settings when it closes, so the change would be lost.
+Het schrijft zijn instellingen bij het sluiten, dus de wijziging zou verloren gaan.
+
+Use the settings of {0}?
+De instellingen van {0} gebruiken?
+
+Only settings that both modpacks have are changed, in the game's own options file. The files as they were are kept.
+Alleen instellingen die beide modpacks hebben veranderen, in het optiebestand van het spel. De oude bestanden worden bewaard.
+
+Change them
+Wijzigen
+
+One modpack has the same settings now
+Eén modpack heeft nu dezelfde instellingen
+
+{n} modpacks have the same settings now
+{n} modpacks hebben nu dezelfde instellingen
+
+Not everything was changed
+Niet alles is gewijzigd
+
+The old settings are back
+De oude instellingen zijn terug
+
+The old settings were not put back
+De oude instellingen zijn niet teruggezet
+
+Use them here
+Hier gebruiken
+
+Use them in
+Gebruiken in
+
+Keep them the same from now on
+Vanaf nu gelijk houden
+
+When you close a modpack, whatever you changed in its settings goes to the others you ticked. A new modpack gets these settings after you opened it once.
+Als je een modpack sluit, gaat wat je in de instellingen hebt gewijzigd naar de andere die je hebt aangevinkt. Een nieuw modpack krijgt deze instellingen nadat je het één keer hebt geopend.
+
+Minecraft versions write some settings in different ways. Those keep their own value, and so does everything the other modpack does not have. Settings of single mods are not touched, apart from their keys.
+Minecraft-versies schrijven sommige instellingen anders. Die houden hun eigen waarde, net als alles wat het andere modpack niet heeft. Instellingen van losse mods blijven ongemoeid, op hun toetsen na.
+
+Settings from {0} are in one more modpack
+De instellingen van {0} staan in nog één modpack
+
+Settings from {0} are in {n} more modpacks
+De instellingen van {0} staan in nog {n} modpacks
+
+Tools, Same settings everywhere is where you can change that.
+Dat verander je bij Hulpmiddelen, Overal dezelfde instellingen.
+
+Saves in the cloud
+Saves in de cloud
+
+Copy save backups to your OneDrive, Google Drive or Dropbox.
+Kopieert back-ups van je saves naar je OneDrive, Google Drive of Dropbox.
+
+Pick a folder that OneDrive, Google Drive, Dropbox or a similar program keeps online. SleekHub copies every save backup there, and that program uploads it. On your other PC, choose the same folder and the backups show up on the game's Saves tab.
+Kies een map die OneDrive, Google Drive, Dropbox of een vergelijkbaar programma online houdt. SleekHub kopieert elke back-up daarheen en dat programma uploadt hem. Kies op je andere pc dezelfde map en de back-ups verschijnen op het tabblad Saves van het spel.
+
+Stop copying
+Stoppen met kopiëren
+
+The newest five automatic backups of each game are kept there for each PC, if they are smaller than 500 MB. Ones you make yourself stay.
+Van elk spel blijven daar per pc de nieuwste vijf automatische back-ups staan, als ze kleiner zijn dan 500 MB. Die je zelf maakt blijven.
+
+Which folder is kept online?
+Welke map wordt online gehouden?
+
+SleekHub keeps its own backups there. Choose another folder.
+SleekHub bewaart daar zijn eigen back-ups. Kies een andere map.
+
+The folder {0} is not there.
+De map {0} is er niet.
+
+The saves could not be copied there
+De saves konden daar niet heen worden gekopieerd
+
+Save backups are copied there from now on
+Back-ups worden voortaan daarheen gekopieerd
+
+The newest backup of {0} is there already.
+De nieuwste back-up van {0} staat er al.
+
+Save backups stay on this PC only
+Back-ups blijven alleen op deze pc
+
+Copies that are in the folder already stay there.
+Kopieën die al in de map staan, blijven daar.
+
+Every backup is copied to {0} as well.
+Elke back-up gaat ook naar {0}.
+
+SleekHub can copy every backup to your OneDrive, Google Drive or Dropbox as well.
+SleekHub kan elke back-up ook naar je OneDrive, Google Drive of Dropbox kopiëren.
+
+The copy for your online folder did not work: {t}
+De kopie voor je online map is mislukt: {t}
+
+Getting the backup…
+Back-up ophalen…
+
+The backup could not be read
+De back-up kon niet worden gelezen
+
+In your online folder
+In je online map
+
+From another PC, or from this one before it was set up anew.
+Van een andere pc, of van deze voordat hij opnieuw werd ingericht.
+
+This game keeps its saves in the Windows registry. SleekHub only copies files, so it cannot back them up.
+Dit spel bewaart zijn saves in het Windows-register. SleekHub kopieert alleen bestanden en kan er dus geen back-up van maken.
+
+These folders are known for this game or carry its name. Look inside to be sure, then use the right one. Nothing is copied before you choose.
+Deze mappen zijn bekend van dit spel of dragen de naam ervan. Kijk erin om zeker te zijn en gebruik dan de juiste. Er wordt niets gekopieerd voor je kiest.
+
+It gets a list of known save folders from GitHub every two weeks.
+Elke twee weken haalt het een lijst met bekende save-mappen van GitHub.
+
+After you close a game, SleekHub looks for the folder where its saves changed and keeps a copy.
+Als je een spel sluit, zoekt SleekHub de map waarin de saves zijn veranderd en bewaart een kopie.
+
+A guess can miss, so the Saves tab of a game shows what it found. Games you set up there yourself keep your choice.
+Een gok kan missen, dus het tabblad Saves van een spel toont wat er is gevonden. Spellen die je daar zelf hebt ingesteld, houden jouw keuze.
+
+The server list cannot be read.
+De serverlijst kan niet worden gelezen.
+
+{0} in {1} looked at, but not every site answered. Try again later.
+{0} in {1} bekeken, maar niet elke site antwoordde. Probeer het later opnieuw.
+
